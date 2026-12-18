@@ -307,8 +307,7 @@ public final class FileSystemsImpl {
                 @QueryParam("marker") String marker, @QueryParam("maxResults") Integer maxResults,
                 @QueryParam("include") String include, @QueryParam("showonly") ListBlobsShowOnly showonly,
                 @QueryParam("timeout") Integer timeout, @HeaderParam("x-ms-version") String version,
-                @HeaderParam("x-ms-client-request-id") String requestId,
-                @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+                @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
                 Context context);
 
         @Get("/{filesystem}")
@@ -321,8 +320,7 @@ public final class FileSystemsImpl {
             @QueryParam("maxResults") Integer maxResults, @QueryParam("include") String include,
             @QueryParam("showonly") ListBlobsShowOnly showonly, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
-            Context context);
+            @HeaderParam("Accept") String accept, Context context);
 
         @Get("/{filesystem}")
         @ExpectedResponses({ 200 })
@@ -334,8 +332,7 @@ public final class FileSystemsImpl {
                 @QueryParam("marker") String marker, @QueryParam("maxResults") Integer maxResults,
                 @QueryParam("include") String include, @QueryParam("showonly") ListBlobsShowOnly showonly,
                 @QueryParam("timeout") Integer timeout, @HeaderParam("x-ms-version") String version,
-                @HeaderParam("x-ms-client-request-id") String requestId,
-                @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+                @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
                 Context context);
 
         @Get("/{filesystem}")
@@ -348,8 +345,7 @@ public final class FileSystemsImpl {
             @QueryParam("maxResults") Integer maxResults, @QueryParam("include") String include,
             @QueryParam("showonly") ListBlobsShowOnly showonly, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
-            Context context);
+            @HeaderParam("Accept") String accept, Context context);
     }
 
     /**
@@ -2101,8 +2097,6 @@ public final class FileSystemsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws DataLakeStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -2111,11 +2105,10 @@ public final class FileSystemsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<FileSystemsListBlobHierarchySegmentHeaders, ListBlobsHierarchySegmentResponse>>
         listBlobHierarchySegmentWithResponseAsync(String prefix, String delimiter, String marker, Integer maxResults,
-            List<ListBlobsIncludeItem> include, ListBlobsShowOnly showonly, Integer timeout, String requestId,
-            Integer requestPriority) {
+            List<ListBlobsIncludeItem> include, ListBlobsShowOnly showonly, Integer timeout, String requestId) {
         return FluxUtil
             .withContext(context -> listBlobHierarchySegmentWithResponseAsync(prefix, delimiter, marker, maxResults,
-                include, showonly, timeout, requestId, requestPriority, context))
+                include, showonly, timeout, requestId, context))
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
 
@@ -2140,8 +2133,6 @@ public final class FileSystemsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws DataLakeStorageExceptionInternal thrown if the request is rejected by server.
@@ -2152,7 +2143,7 @@ public final class FileSystemsImpl {
     public Mono<ResponseBase<FileSystemsListBlobHierarchySegmentHeaders, ListBlobsHierarchySegmentResponse>>
         listBlobHierarchySegmentWithResponseAsync(String prefix, String delimiter, String marker, Integer maxResults,
             List<ListBlobsIncludeItem> include, ListBlobsShowOnly showonly, Integer timeout, String requestId,
-            Integer requestPriority, Context context) {
+            Context context) {
         final String restype = "container";
         final String comp = "list";
         final String accept = "application/xml";
@@ -2164,7 +2155,7 @@ public final class FileSystemsImpl {
         return service
             .listBlobHierarchySegment(this.client.getUrl(), this.client.getFileSystem(), restype, comp, prefix,
                 delimiter, marker, maxResults, includeConverted, showonly, timeout, this.client.getVersion(), requestId,
-                requestPriority, accept, context)
+                accept, context)
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
 
@@ -2189,8 +2180,6 @@ public final class FileSystemsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws DataLakeStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -2199,9 +2188,9 @@ public final class FileSystemsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ListBlobsHierarchySegmentResponse> listBlobHierarchySegmentAsync(String prefix, String delimiter,
         String marker, Integer maxResults, List<ListBlobsIncludeItem> include, ListBlobsShowOnly showonly,
-        Integer timeout, String requestId, Integer requestPriority) {
+        Integer timeout, String requestId) {
         return listBlobHierarchySegmentWithResponseAsync(prefix, delimiter, marker, maxResults, include, showonly,
-            timeout, requestId, requestPriority)
+            timeout, requestId)
                 .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException)
                 .flatMap(res -> Mono.justOrEmpty(res.getValue()));
     }
@@ -2227,8 +2216,6 @@ public final class FileSystemsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws DataLakeStorageExceptionInternal thrown if the request is rejected by server.
@@ -2238,9 +2225,9 @@ public final class FileSystemsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ListBlobsHierarchySegmentResponse> listBlobHierarchySegmentAsync(String prefix, String delimiter,
         String marker, Integer maxResults, List<ListBlobsIncludeItem> include, ListBlobsShowOnly showonly,
-        Integer timeout, String requestId, Integer requestPriority, Context context) {
+        Integer timeout, String requestId, Context context) {
         return listBlobHierarchySegmentWithResponseAsync(prefix, delimiter, marker, maxResults, include, showonly,
-            timeout, requestId, requestPriority, context)
+            timeout, requestId, context)
                 .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException)
                 .flatMap(res -> Mono.justOrEmpty(res.getValue()));
     }
@@ -2266,8 +2253,6 @@ public final class FileSystemsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws DataLakeStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -2276,10 +2261,10 @@ public final class FileSystemsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<ListBlobsHierarchySegmentResponse>> listBlobHierarchySegmentNoCustomHeadersWithResponseAsync(
         String prefix, String delimiter, String marker, Integer maxResults, List<ListBlobsIncludeItem> include,
-        ListBlobsShowOnly showonly, Integer timeout, String requestId, Integer requestPriority) {
+        ListBlobsShowOnly showonly, Integer timeout, String requestId) {
         return FluxUtil
             .withContext(context -> listBlobHierarchySegmentNoCustomHeadersWithResponseAsync(prefix, delimiter, marker,
-                maxResults, include, showonly, timeout, requestId, requestPriority, context))
+                maxResults, include, showonly, timeout, requestId, context))
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
 
@@ -2304,8 +2289,6 @@ public final class FileSystemsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws DataLakeStorageExceptionInternal thrown if the request is rejected by server.
@@ -2315,7 +2298,7 @@ public final class FileSystemsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<ListBlobsHierarchySegmentResponse>> listBlobHierarchySegmentNoCustomHeadersWithResponseAsync(
         String prefix, String delimiter, String marker, Integer maxResults, List<ListBlobsIncludeItem> include,
-        ListBlobsShowOnly showonly, Integer timeout, String requestId, Integer requestPriority, Context context) {
+        ListBlobsShowOnly showonly, Integer timeout, String requestId, Context context) {
         final String restype = "container";
         final String comp = "list";
         final String accept = "application/xml";
@@ -2327,7 +2310,7 @@ public final class FileSystemsImpl {
         return service
             .listBlobHierarchySegmentNoCustomHeaders(this.client.getUrl(), this.client.getFileSystem(), restype, comp,
                 prefix, delimiter, marker, maxResults, includeConverted, showonly, timeout, this.client.getVersion(),
-                requestId, requestPriority, accept, context)
+                requestId, accept, context)
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
 
@@ -2352,8 +2335,6 @@ public final class FileSystemsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws DataLakeStorageExceptionInternal thrown if the request is rejected by server.
@@ -2364,7 +2345,7 @@ public final class FileSystemsImpl {
     public ResponseBase<FileSystemsListBlobHierarchySegmentHeaders, ListBlobsHierarchySegmentResponse>
         listBlobHierarchySegmentWithResponse(String prefix, String delimiter, String marker, Integer maxResults,
             List<ListBlobsIncludeItem> include, ListBlobsShowOnly showonly, Integer timeout, String requestId,
-            Integer requestPriority, Context context) {
+            Context context) {
         try {
             final String restype = "container";
             final String comp = "list";
@@ -2376,7 +2357,7 @@ public final class FileSystemsImpl {
                     .collect(Collectors.joining(","));
             return service.listBlobHierarchySegmentSync(this.client.getUrl(), this.client.getFileSystem(), restype,
                 comp, prefix, delimiter, marker, maxResults, includeConverted, showonly, timeout,
-                this.client.getVersion(), requestId, requestPriority, accept, context);
+                this.client.getVersion(), requestId, accept, context);
         } catch (DataLakeStorageExceptionInternal internalException) {
             throw ModelHelper.mapToDataLakeStorageException(internalException);
         }
@@ -2403,8 +2384,6 @@ public final class FileSystemsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws DataLakeStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -2413,10 +2392,10 @@ public final class FileSystemsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public ListBlobsHierarchySegmentResponse listBlobHierarchySegment(String prefix, String delimiter, String marker,
         Integer maxResults, List<ListBlobsIncludeItem> include, ListBlobsShowOnly showonly, Integer timeout,
-        String requestId, Integer requestPriority) {
+        String requestId) {
         try {
             return listBlobHierarchySegmentWithResponse(prefix, delimiter, marker, maxResults, include, showonly,
-                timeout, requestId, requestPriority, Context.NONE).getValue();
+                timeout, requestId, Context.NONE).getValue();
         } catch (DataLakeStorageExceptionInternal internalException) {
             throw ModelHelper.mapToDataLakeStorageException(internalException);
         }
@@ -2443,8 +2422,6 @@ public final class FileSystemsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws DataLakeStorageExceptionInternal thrown if the request is rejected by server.
@@ -2454,7 +2431,7 @@ public final class FileSystemsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Response<ListBlobsHierarchySegmentResponse> listBlobHierarchySegmentNoCustomHeadersWithResponse(
         String prefix, String delimiter, String marker, Integer maxResults, List<ListBlobsIncludeItem> include,
-        ListBlobsShowOnly showonly, Integer timeout, String requestId, Integer requestPriority, Context context) {
+        ListBlobsShowOnly showonly, Integer timeout, String requestId, Context context) {
         try {
             final String restype = "container";
             final String comp = "list";
@@ -2466,7 +2443,7 @@ public final class FileSystemsImpl {
                     .collect(Collectors.joining(","));
             return service.listBlobHierarchySegmentNoCustomHeadersSync(this.client.getUrl(),
                 this.client.getFileSystem(), restype, comp, prefix, delimiter, marker, maxResults, includeConverted,
-                showonly, timeout, this.client.getVersion(), requestId, requestPriority, accept, context);
+                showonly, timeout, this.client.getVersion(), requestId, accept, context);
         } catch (DataLakeStorageExceptionInternal internalException) {
             throw ModelHelper.mapToDataLakeStorageException(internalException);
         }

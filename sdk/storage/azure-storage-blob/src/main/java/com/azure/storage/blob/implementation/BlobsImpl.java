@@ -127,8 +127,7 @@ public final class BlobsImpl {
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Get("/{containerName}/{blob}")
@@ -149,8 +148,7 @@ public final class BlobsImpl {
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Get("/{containerName}/{blob}")
@@ -171,8 +169,7 @@ public final class BlobsImpl {
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Get("/{containerName}/{blob}")
@@ -193,8 +190,7 @@ public final class BlobsImpl {
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Head("/{containerName}/{blob}")
@@ -211,8 +207,7 @@ public final class BlobsImpl {
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Head("/{containerName}/{blob}")
@@ -229,8 +224,7 @@ public final class BlobsImpl {
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Head("/{containerName}/{blob}")
@@ -247,8 +241,7 @@ public final class BlobsImpl {
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Head("/{containerName}/{blob}")
@@ -265,8 +258,7 @@ public final class BlobsImpl {
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Delete("/{containerName}/{blob}")
@@ -282,7 +274,6 @@ public final class BlobsImpl {
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
             @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @QueryParam("deletetype") BlobDeleteType blobDeleteType,
             @HeaderParam("x-ms-access-tier-if-modified-since") DateTimeRfc1123 accessTierIfModifiedSince,
             @HeaderParam("x-ms-access-tier-if-unmodified-since") DateTimeRfc1123 accessTierIfUnmodifiedSince,
@@ -301,7 +292,6 @@ public final class BlobsImpl {
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
             @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @QueryParam("deletetype") BlobDeleteType blobDeleteType,
             @HeaderParam("x-ms-access-tier-if-modified-since") DateTimeRfc1123 accessTierIfModifiedSince,
             @HeaderParam("x-ms-access-tier-if-unmodified-since") DateTimeRfc1123 accessTierIfUnmodifiedSince,
@@ -320,7 +310,6 @@ public final class BlobsImpl {
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
             @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @QueryParam("deletetype") BlobDeleteType blobDeleteType,
             @HeaderParam("x-ms-access-tier-if-modified-since") DateTimeRfc1123 accessTierIfModifiedSince,
             @HeaderParam("x-ms-access-tier-if-unmodified-since") DateTimeRfc1123 accessTierIfUnmodifiedSince,
@@ -339,7 +328,6 @@ public final class BlobsImpl {
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
             @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @QueryParam("deletetype") BlobDeleteType blobDeleteType,
             @HeaderParam("x-ms-access-tier-if-modified-since") DateTimeRfc1123 accessTierIfModifiedSince,
             @HeaderParam("x-ms-access-tier-if-unmodified-since") DateTimeRfc1123 accessTierIfUnmodifiedSince,
@@ -362,8 +350,7 @@ public final class BlobsImpl {
             @HeaderParam("x-ms-encryption-key-sha256") String encryptionKeySha256,
             @HeaderParam("x-ms-encryption-algorithm") EncryptionAlgorithmType encryptionAlgorithm,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
-            Context context);
+            @HeaderParam("Accept") String accept, Context context);
 
         @Get("/{containerName}/{blob}")
         @ExpectedResponses({ 200, 204 })
@@ -382,8 +369,7 @@ public final class BlobsImpl {
             @HeaderParam("x-ms-encryption-key-sha256") String encryptionKeySha256,
             @HeaderParam("x-ms-encryption-algorithm") EncryptionAlgorithmType encryptionAlgorithm,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
-            Context context);
+            @HeaderParam("Accept") String accept, Context context);
 
         @Get("/{containerName}/{blob}")
         @ExpectedResponses({ 200, 204 })
@@ -402,8 +388,7 @@ public final class BlobsImpl {
             @HeaderParam("x-ms-encryption-key-sha256") String encryptionKeySha256,
             @HeaderParam("x-ms-encryption-algorithm") EncryptionAlgorithmType encryptionAlgorithm,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
-            Context context);
+            @HeaderParam("Accept") String accept, Context context);
 
         @Get("/{containerName}/{blob}")
         @ExpectedResponses({ 200, 204 })
@@ -422,8 +407,7 @@ public final class BlobsImpl {
             @HeaderParam("x-ms-encryption-key-sha256") String encryptionKeySha256,
             @HeaderParam("x-ms-encryption-algorithm") EncryptionAlgorithmType encryptionAlgorithm,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
-            Context context);
+            @HeaderParam("Accept") String accept, Context context);
 
         @Put("/{containerName}/{blob}")
         @ExpectedResponses({ 200 })
@@ -432,8 +416,7 @@ public final class BlobsImpl {
             @PathParam("containerName") String containerName, @PathParam("blob") String blob,
             @QueryParam("comp") String comp, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
-            Context context);
+            @HeaderParam("Accept") String accept, Context context);
 
         @Put("/{containerName}/{blob}")
         @ExpectedResponses({ 200 })
@@ -442,8 +425,7 @@ public final class BlobsImpl {
             @PathParam("containerName") String containerName, @PathParam("blob") String blob,
             @QueryParam("comp") String comp, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
-            Context context);
+            @HeaderParam("Accept") String accept, Context context);
 
         @Put("/{containerName}/{blob}")
         @ExpectedResponses({ 200 })
@@ -452,8 +434,7 @@ public final class BlobsImpl {
             @PathParam("containerName") String containerName, @PathParam("blob") String blob,
             @QueryParam("comp") String comp, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
-            Context context);
+            @HeaderParam("Accept") String accept, Context context);
 
         @Put("/{containerName}/{blob}")
         @ExpectedResponses({ 200 })
@@ -462,8 +443,7 @@ public final class BlobsImpl {
             @PathParam("containerName") String containerName, @PathParam("blob") String blob,
             @QueryParam("comp") String comp, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
-            Context context);
+            @HeaderParam("Accept") String accept, Context context);
 
         @Put("/{containerName}/{blob}")
         @ExpectedResponses({ 200 })
@@ -472,7 +452,6 @@ public final class BlobsImpl {
             @PathParam("containerName") String containerName, @PathParam("blob") String blob,
             @QueryParam("comp") String comp, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @HeaderParam("x-ms-expiry-option") BlobExpiryOptions expiryOptions,
             @HeaderParam("x-ms-expiry-time") String expiresOn, @HeaderParam("Accept") String accept, Context context);
 
@@ -483,7 +462,6 @@ public final class BlobsImpl {
             @PathParam("containerName") String containerName, @PathParam("blob") String blob,
             @QueryParam("comp") String comp, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @HeaderParam("x-ms-expiry-option") BlobExpiryOptions expiryOptions,
             @HeaderParam("x-ms-expiry-time") String expiresOn, @HeaderParam("Accept") String accept, Context context);
 
@@ -494,7 +472,6 @@ public final class BlobsImpl {
             @PathParam("containerName") String containerName, @PathParam("blob") String blob,
             @QueryParam("comp") String comp, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @HeaderParam("x-ms-expiry-option") BlobExpiryOptions expiryOptions,
             @HeaderParam("x-ms-expiry-time") String expiresOn, @HeaderParam("Accept") String accept, Context context);
 
@@ -505,7 +482,6 @@ public final class BlobsImpl {
             @PathParam("containerName") String containerName, @PathParam("blob") String blob,
             @QueryParam("comp") String comp, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @HeaderParam("x-ms-expiry-option") BlobExpiryOptions expiryOptions,
             @HeaderParam("x-ms-expiry-time") String expiresOn, @HeaderParam("Accept") String accept, Context context);
 
@@ -527,8 +503,7 @@ public final class BlobsImpl {
             @HeaderParam("x-ms-if-tags") String ifTags,
             @HeaderParam("x-ms-blob-content-disposition") String contentDisposition,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
-            Context context);
+            @HeaderParam("Accept") String accept, Context context);
 
         @Put("/{containerName}/{blob}")
         @ExpectedResponses({ 200 })
@@ -548,8 +523,7 @@ public final class BlobsImpl {
             @HeaderParam("x-ms-if-tags") String ifTags,
             @HeaderParam("x-ms-blob-content-disposition") String contentDisposition,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
-            Context context);
+            @HeaderParam("Accept") String accept, Context context);
 
         @Put("/{containerName}/{blob}")
         @ExpectedResponses({ 200 })
@@ -569,8 +543,7 @@ public final class BlobsImpl {
             @HeaderParam("x-ms-if-tags") String ifTags,
             @HeaderParam("x-ms-blob-content-disposition") String contentDisposition,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
-            Context context);
+            @HeaderParam("Accept") String accept, Context context);
 
         @Put("/{containerName}/{blob}")
         @ExpectedResponses({ 200 })
@@ -590,8 +563,7 @@ public final class BlobsImpl {
             @HeaderParam("x-ms-if-tags") String ifTags,
             @HeaderParam("x-ms-blob-content-disposition") String contentDisposition,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
-            Context context);
+            @HeaderParam("Accept") String accept, Context context);
 
         @Put("/{containerName}/{blob}")
         @ExpectedResponses({ 200 })
@@ -600,7 +572,6 @@ public final class BlobsImpl {
             @PathParam("containerName") String containerName, @PathParam("blob") String blob,
             @QueryParam("comp") String comp, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("x-ms-immutability-policy-until-date") DateTimeRfc1123 immutabilityPolicyExpiry,
             @HeaderParam("x-ms-immutability-policy-mode") BlobImmutabilityPolicyMode immutabilityPolicyMode,
@@ -614,7 +585,6 @@ public final class BlobsImpl {
             @PathParam("containerName") String containerName, @PathParam("blob") String blob,
             @QueryParam("comp") String comp, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("x-ms-immutability-policy-until-date") DateTimeRfc1123 immutabilityPolicyExpiry,
             @HeaderParam("x-ms-immutability-policy-mode") BlobImmutabilityPolicyMode immutabilityPolicyMode,
@@ -628,7 +598,6 @@ public final class BlobsImpl {
             @PathParam("containerName") String containerName, @PathParam("blob") String blob,
             @QueryParam("comp") String comp, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("x-ms-immutability-policy-until-date") DateTimeRfc1123 immutabilityPolicyExpiry,
             @HeaderParam("x-ms-immutability-policy-mode") BlobImmutabilityPolicyMode immutabilityPolicyMode,
@@ -642,7 +611,6 @@ public final class BlobsImpl {
             @PathParam("containerName") String containerName, @PathParam("blob") String blob,
             @QueryParam("comp") String comp, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("x-ms-immutability-policy-until-date") DateTimeRfc1123 immutabilityPolicyExpiry,
             @HeaderParam("x-ms-immutability-policy-mode") BlobImmutabilityPolicyMode immutabilityPolicyMode,
@@ -656,8 +624,8 @@ public final class BlobsImpl {
             @HostParam("url") String url, @PathParam("containerName") String containerName,
             @PathParam("blob") String blob, @QueryParam("comp") String comp, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("snapshot") String snapshot,
-            @QueryParam("versionid") String versionId, @HeaderParam("Accept") String accept, Context context);
+            @QueryParam("snapshot") String snapshot, @QueryParam("versionid") String versionId,
+            @HeaderParam("Accept") String accept, Context context);
 
         @Delete("/{containerName}/{blob}")
         @ExpectedResponses({ 200 })
@@ -666,8 +634,8 @@ public final class BlobsImpl {
             @PathParam("containerName") String containerName, @PathParam("blob") String blob,
             @QueryParam("comp") String comp, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("snapshot") String snapshot,
-            @QueryParam("versionid") String versionId, @HeaderParam("Accept") String accept, Context context);
+            @QueryParam("snapshot") String snapshot, @QueryParam("versionid") String versionId,
+            @HeaderParam("Accept") String accept, Context context);
 
         @Delete("/{containerName}/{blob}")
         @ExpectedResponses({ 200 })
@@ -676,8 +644,8 @@ public final class BlobsImpl {
             @HostParam("url") String url, @PathParam("containerName") String containerName,
             @PathParam("blob") String blob, @QueryParam("comp") String comp, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("snapshot") String snapshot,
-            @QueryParam("versionid") String versionId, @HeaderParam("Accept") String accept, Context context);
+            @QueryParam("snapshot") String snapshot, @QueryParam("versionid") String versionId,
+            @HeaderParam("Accept") String accept, Context context);
 
         @Delete("/{containerName}/{blob}")
         @ExpectedResponses({ 200 })
@@ -686,8 +654,8 @@ public final class BlobsImpl {
             @PathParam("containerName") String containerName, @PathParam("blob") String blob,
             @QueryParam("comp") String comp, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("snapshot") String snapshot,
-            @QueryParam("versionid") String versionId, @HeaderParam("Accept") String accept, Context context);
+            @QueryParam("snapshot") String snapshot, @QueryParam("versionid") String versionId,
+            @HeaderParam("Accept") String accept, Context context);
 
         @Put("/{containerName}/{blob}")
         @ExpectedResponses({ 200 })
@@ -696,7 +664,6 @@ public final class BlobsImpl {
             @PathParam("containerName") String containerName, @PathParam("blob") String blob,
             @QueryParam("comp") String comp, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @HeaderParam("x-ms-legal-hold") boolean legalHold, @QueryParam("snapshot") String snapshot,
             @QueryParam("versionid") String versionId, @HeaderParam("Accept") String accept, Context context);
 
@@ -707,7 +674,6 @@ public final class BlobsImpl {
             @PathParam("containerName") String containerName, @PathParam("blob") String blob,
             @QueryParam("comp") String comp, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @HeaderParam("x-ms-legal-hold") boolean legalHold, @QueryParam("snapshot") String snapshot,
             @QueryParam("versionid") String versionId, @HeaderParam("Accept") String accept, Context context);
 
@@ -718,7 +684,6 @@ public final class BlobsImpl {
             @PathParam("containerName") String containerName, @PathParam("blob") String blob,
             @QueryParam("comp") String comp, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @HeaderParam("x-ms-legal-hold") boolean legalHold, @QueryParam("snapshot") String snapshot,
             @QueryParam("versionid") String versionId, @HeaderParam("Accept") String accept, Context context);
 
@@ -729,7 +694,6 @@ public final class BlobsImpl {
             @PathParam("containerName") String containerName, @PathParam("blob") String blob,
             @QueryParam("comp") String comp, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @HeaderParam("x-ms-legal-hold") boolean legalHold, @QueryParam("snapshot") String snapshot,
             @QueryParam("versionid") String versionId, @HeaderParam("Accept") String accept, Context context);
 
@@ -748,8 +712,7 @@ public final class BlobsImpl {
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Put("/{containerName}/{blob}")
@@ -767,8 +730,7 @@ public final class BlobsImpl {
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Put("/{containerName}/{blob}")
@@ -786,8 +748,7 @@ public final class BlobsImpl {
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Put("/{containerName}/{blob}")
@@ -805,8 +766,7 @@ public final class BlobsImpl {
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Put("/{containerName}/{blob}")
@@ -821,8 +781,7 @@ public final class BlobsImpl {
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Put("/{containerName}/{blob}")
@@ -837,8 +796,7 @@ public final class BlobsImpl {
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Put("/{containerName}/{blob}")
@@ -853,8 +811,7 @@ public final class BlobsImpl {
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Put("/{containerName}/{blob}")
@@ -869,8 +826,7 @@ public final class BlobsImpl {
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Put("/{containerName}/{blob}")
@@ -884,8 +840,7 @@ public final class BlobsImpl {
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Put("/{containerName}/{blob}")
@@ -899,8 +854,7 @@ public final class BlobsImpl {
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Put("/{containerName}/{blob}")
@@ -914,8 +868,7 @@ public final class BlobsImpl {
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Put("/{containerName}/{blob}")
@@ -929,8 +882,7 @@ public final class BlobsImpl {
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Put("/{containerName}/{blob}")
@@ -944,8 +896,7 @@ public final class BlobsImpl {
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Put("/{containerName}/{blob}")
@@ -959,8 +910,7 @@ public final class BlobsImpl {
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Put("/{containerName}/{blob}")
@@ -974,8 +924,7 @@ public final class BlobsImpl {
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Put("/{containerName}/{blob}")
@@ -989,8 +938,7 @@ public final class BlobsImpl {
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Put("/{containerName}/{blob}")
@@ -1005,8 +953,7 @@ public final class BlobsImpl {
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Put("/{containerName}/{blob}")
@@ -1021,8 +968,7 @@ public final class BlobsImpl {
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Put("/{containerName}/{blob}")
@@ -1037,8 +983,7 @@ public final class BlobsImpl {
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Put("/{containerName}/{blob}")
@@ -1053,8 +998,7 @@ public final class BlobsImpl {
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Put("/{containerName}/{blob}")
@@ -1068,8 +1012,7 @@ public final class BlobsImpl {
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Put("/{containerName}/{blob}")
@@ -1083,8 +1026,7 @@ public final class BlobsImpl {
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Put("/{containerName}/{blob}")
@@ -1098,8 +1040,7 @@ public final class BlobsImpl {
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Put("/{containerName}/{blob}")
@@ -1113,8 +1054,7 @@ public final class BlobsImpl {
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Put("/{containerName}/{blob}")
@@ -1133,8 +1073,7 @@ public final class BlobsImpl {
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-lease-id") String leaseId,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
-            Context context);
+            @HeaderParam("Accept") String accept, Context context);
 
         @Put("/{containerName}/{blob}")
         @ExpectedResponses({ 201 })
@@ -1152,8 +1091,7 @@ public final class BlobsImpl {
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-lease-id") String leaseId,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
-            Context context);
+            @HeaderParam("Accept") String accept, Context context);
 
         @Put("/{containerName}/{blob}")
         @ExpectedResponses({ 201 })
@@ -1171,8 +1109,7 @@ public final class BlobsImpl {
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-lease-id") String leaseId,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
-            Context context);
+            @HeaderParam("Accept") String accept, Context context);
 
         @Put("/{containerName}/{blob}")
         @ExpectedResponses({ 201 })
@@ -1190,8 +1127,7 @@ public final class BlobsImpl {
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-lease-id") String leaseId,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
-            Context context);
+            @HeaderParam("Accept") String accept, Context context);
 
         @Put("/{containerName}/{blob}")
         @ExpectedResponses({ 202 })
@@ -1211,9 +1147,8 @@ public final class BlobsImpl {
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-copy-source") String copySource,
             @HeaderParam("x-ms-lease-id") String leaseId, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority,
-            @HeaderParam("x-ms-tags") String blobTagsString, @HeaderParam("x-ms-seal-blob") Boolean sealBlob,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("x-ms-tags") String blobTagsString,
+            @HeaderParam("x-ms-seal-blob") Boolean sealBlob,
             @HeaderParam("x-ms-immutability-policy-until-date") DateTimeRfc1123 immutabilityPolicyExpiry,
             @HeaderParam("x-ms-immutability-policy-mode") BlobImmutabilityPolicyMode immutabilityPolicyMode,
             @HeaderParam("x-ms-legal-hold") Boolean legalHold, @HeaderParam("Accept") String accept, Context context);
@@ -1236,9 +1171,8 @@ public final class BlobsImpl {
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-copy-source") String copySource,
             @HeaderParam("x-ms-lease-id") String leaseId, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority,
-            @HeaderParam("x-ms-tags") String blobTagsString, @HeaderParam("x-ms-seal-blob") Boolean sealBlob,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("x-ms-tags") String blobTagsString,
+            @HeaderParam("x-ms-seal-blob") Boolean sealBlob,
             @HeaderParam("x-ms-immutability-policy-until-date") DateTimeRfc1123 immutabilityPolicyExpiry,
             @HeaderParam("x-ms-immutability-policy-mode") BlobImmutabilityPolicyMode immutabilityPolicyMode,
             @HeaderParam("x-ms-legal-hold") Boolean legalHold, @HeaderParam("Accept") String accept, Context context);
@@ -1261,9 +1195,8 @@ public final class BlobsImpl {
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-copy-source") String copySource,
             @HeaderParam("x-ms-lease-id") String leaseId, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority,
-            @HeaderParam("x-ms-tags") String blobTagsString, @HeaderParam("x-ms-seal-blob") Boolean sealBlob,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("x-ms-tags") String blobTagsString,
+            @HeaderParam("x-ms-seal-blob") Boolean sealBlob,
             @HeaderParam("x-ms-immutability-policy-until-date") DateTimeRfc1123 immutabilityPolicyExpiry,
             @HeaderParam("x-ms-immutability-policy-mode") BlobImmutabilityPolicyMode immutabilityPolicyMode,
             @HeaderParam("x-ms-legal-hold") Boolean legalHold, @HeaderParam("Accept") String accept, Context context);
@@ -1286,9 +1219,8 @@ public final class BlobsImpl {
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-copy-source") String copySource,
             @HeaderParam("x-ms-lease-id") String leaseId, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority,
-            @HeaderParam("x-ms-tags") String blobTagsString, @HeaderParam("x-ms-seal-blob") Boolean sealBlob,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("x-ms-tags") String blobTagsString,
+            @HeaderParam("x-ms-seal-blob") Boolean sealBlob,
             @HeaderParam("x-ms-immutability-policy-until-date") DateTimeRfc1123 immutabilityPolicyExpiry,
             @HeaderParam("x-ms-immutability-policy-mode") BlobImmutabilityPolicyMode immutabilityPolicyMode,
             @HeaderParam("x-ms-legal-hold") Boolean legalHold, @HeaderParam("Accept") String accept, Context context);
@@ -1310,7 +1242,6 @@ public final class BlobsImpl {
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-copy-source") String copySource,
             @HeaderParam("x-ms-lease-id") String leaseId, @HeaderParam("x-ms-version") String version,
             @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @HeaderParam("x-ms-source-content-md5") String sourceContentMD5,
             @HeaderParam("x-ms-tags") String blobTagsString,
             @HeaderParam("x-ms-immutability-policy-until-date") DateTimeRfc1123 immutabilityPolicyExpiry,
@@ -1339,7 +1270,6 @@ public final class BlobsImpl {
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-copy-source") String copySource,
             @HeaderParam("x-ms-lease-id") String leaseId, @HeaderParam("x-ms-version") String version,
             @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @HeaderParam("x-ms-source-content-md5") String sourceContentMD5,
             @HeaderParam("x-ms-tags") String blobTagsString,
             @HeaderParam("x-ms-immutability-policy-until-date") DateTimeRfc1123 immutabilityPolicyExpiry,
@@ -1368,7 +1298,6 @@ public final class BlobsImpl {
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-copy-source") String copySource,
             @HeaderParam("x-ms-lease-id") String leaseId, @HeaderParam("x-ms-version") String version,
             @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @HeaderParam("x-ms-source-content-md5") String sourceContentMD5,
             @HeaderParam("x-ms-tags") String blobTagsString,
             @HeaderParam("x-ms-immutability-policy-until-date") DateTimeRfc1123 immutabilityPolicyExpiry,
@@ -1397,7 +1326,6 @@ public final class BlobsImpl {
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-copy-source") String copySource,
             @HeaderParam("x-ms-lease-id") String leaseId, @HeaderParam("x-ms-version") String version,
             @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @HeaderParam("x-ms-source-content-md5") String sourceContentMD5,
             @HeaderParam("x-ms-tags") String blobTagsString,
             @HeaderParam("x-ms-immutability-policy-until-date") DateTimeRfc1123 immutabilityPolicyExpiry,
@@ -1417,8 +1345,7 @@ public final class BlobsImpl {
             @QueryParam("comp") String comp, @HeaderParam("x-ms-copy-action") String copyActionAbortConstant,
             @QueryParam("copyid") String copyId, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-lease-id") String leaseId, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Put("/{containerName}/{blob}")
@@ -1429,8 +1356,7 @@ public final class BlobsImpl {
             @QueryParam("comp") String comp, @HeaderParam("x-ms-copy-action") String copyActionAbortConstant,
             @QueryParam("copyid") String copyId, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-lease-id") String leaseId, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Put("/{containerName}/{blob}")
@@ -1441,8 +1367,7 @@ public final class BlobsImpl {
             @QueryParam("comp") String comp, @HeaderParam("x-ms-copy-action") String copyActionAbortConstant,
             @QueryParam("copyid") String copyId, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-lease-id") String leaseId, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Put("/{containerName}/{blob}")
@@ -1453,8 +1378,7 @@ public final class BlobsImpl {
             @QueryParam("comp") String comp, @HeaderParam("x-ms-copy-action") String copyActionAbortConstant,
             @QueryParam("copyid") String copyId, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-lease-id") String leaseId, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Put("/{containerName}/{blob}")
@@ -1467,8 +1391,8 @@ public final class BlobsImpl {
             @HeaderParam("x-ms-access-tier") AccessTier tier,
             @HeaderParam("x-ms-rehydrate-priority") RehydratePriority rehydratePriority,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("x-ms-lease-id") String leaseId,
-            @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("Accept") String accept, Context context);
+            @HeaderParam("x-ms-lease-id") String leaseId, @HeaderParam("x-ms-if-tags") String ifTags,
+            @HeaderParam("Accept") String accept, Context context);
 
         @Put("/{containerName}/{blob}")
         @ExpectedResponses({ 200, 202 })
@@ -1480,8 +1404,8 @@ public final class BlobsImpl {
             @HeaderParam("x-ms-access-tier") AccessTier tier,
             @HeaderParam("x-ms-rehydrate-priority") RehydratePriority rehydratePriority,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("x-ms-lease-id") String leaseId,
-            @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("Accept") String accept, Context context);
+            @HeaderParam("x-ms-lease-id") String leaseId, @HeaderParam("x-ms-if-tags") String ifTags,
+            @HeaderParam("Accept") String accept, Context context);
 
         @Put("/{containerName}/{blob}")
         @ExpectedResponses({ 200, 202 })
@@ -1493,8 +1417,8 @@ public final class BlobsImpl {
             @HeaderParam("x-ms-access-tier") AccessTier tier,
             @HeaderParam("x-ms-rehydrate-priority") RehydratePriority rehydratePriority,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("x-ms-lease-id") String leaseId,
-            @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("Accept") String accept, Context context);
+            @HeaderParam("x-ms-lease-id") String leaseId, @HeaderParam("x-ms-if-tags") String ifTags,
+            @HeaderParam("Accept") String accept, Context context);
 
         @Put("/{containerName}/{blob}")
         @ExpectedResponses({ 200, 202 })
@@ -1506,8 +1430,8 @@ public final class BlobsImpl {
             @HeaderParam("x-ms-access-tier") AccessTier tier,
             @HeaderParam("x-ms-rehydrate-priority") RehydratePriority rehydratePriority,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("x-ms-lease-id") String leaseId,
-            @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("Accept") String accept, Context context);
+            @HeaderParam("x-ms-lease-id") String leaseId, @HeaderParam("x-ms-if-tags") String ifTags,
+            @HeaderParam("Accept") String accept, Context context);
 
         @Get("/{containerName}/{blob}")
         @ExpectedResponses({ 200 })
@@ -1516,8 +1440,7 @@ public final class BlobsImpl {
             @PathParam("containerName") String containerName, @PathParam("blob") String blob,
             @QueryParam("restype") String restype, @QueryParam("comp") String comp,
             @QueryParam("timeout") Integer timeout, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Get("/{containerName}/{blob}")
@@ -1527,8 +1450,7 @@ public final class BlobsImpl {
             @PathParam("containerName") String containerName, @PathParam("blob") String blob,
             @QueryParam("restype") String restype, @QueryParam("comp") String comp,
             @QueryParam("timeout") Integer timeout, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Get("/{containerName}/{blob}")
@@ -1538,8 +1460,7 @@ public final class BlobsImpl {
             @PathParam("containerName") String containerName, @PathParam("blob") String blob,
             @QueryParam("restype") String restype, @QueryParam("comp") String comp,
             @QueryParam("timeout") Integer timeout, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Get("/{containerName}/{blob}")
@@ -1549,8 +1470,7 @@ public final class BlobsImpl {
             @PathParam("containerName") String containerName, @PathParam("blob") String blob,
             @QueryParam("restype") String restype, @QueryParam("comp") String comp,
             @QueryParam("timeout") Integer timeout, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Post("/{containerName}/{blob}")
@@ -1568,7 +1488,6 @@ public final class BlobsImpl {
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
             @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @BodyParam("application/xml") QueryRequest queryRequest, @HeaderParam("Accept") String accept,
             Context context);
 
@@ -1587,7 +1506,6 @@ public final class BlobsImpl {
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
             @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @BodyParam("application/xml") QueryRequest queryRequest, @HeaderParam("Accept") String accept,
             Context context);
 
@@ -1606,7 +1524,6 @@ public final class BlobsImpl {
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
             @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @BodyParam("application/xml") QueryRequest queryRequest, @HeaderParam("Accept") String accept,
             Context context);
 
@@ -1625,7 +1542,6 @@ public final class BlobsImpl {
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
             @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @BodyParam("application/xml") QueryRequest queryRequest, @HeaderParam("Accept") String accept,
             Context context);
 
@@ -1636,9 +1552,8 @@ public final class BlobsImpl {
             @PathParam("containerName") String containerName, @PathParam("blob") String blob,
             @QueryParam("comp") String comp, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("snapshot") String snapshot,
-            @QueryParam("versionid") String versionId, @HeaderParam("x-ms-if-tags") String ifTags,
-            @HeaderParam("x-ms-lease-id") String leaseId,
+            @QueryParam("snapshot") String snapshot, @QueryParam("versionid") String versionId,
+            @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-lease-id") String leaseId,
             @HeaderParam("x-ms-blob-if-modified-since") DateTimeRfc1123 ifModifiedSince,
             @HeaderParam("x-ms-blob-if-unmodified-since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("x-ms-blob-if-match") String ifMatch,
@@ -1652,9 +1567,8 @@ public final class BlobsImpl {
             @PathParam("containerName") String containerName, @PathParam("blob") String blob,
             @QueryParam("comp") String comp, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("snapshot") String snapshot,
-            @QueryParam("versionid") String versionId, @HeaderParam("x-ms-if-tags") String ifTags,
-            @HeaderParam("x-ms-lease-id") String leaseId,
+            @QueryParam("snapshot") String snapshot, @QueryParam("versionid") String versionId,
+            @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-lease-id") String leaseId,
             @HeaderParam("x-ms-blob-if-modified-since") DateTimeRfc1123 ifModifiedSince,
             @HeaderParam("x-ms-blob-if-unmodified-since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("x-ms-blob-if-match") String ifMatch,
@@ -1668,9 +1582,8 @@ public final class BlobsImpl {
             @PathParam("containerName") String containerName, @PathParam("blob") String blob,
             @QueryParam("comp") String comp, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("snapshot") String snapshot,
-            @QueryParam("versionid") String versionId, @HeaderParam("x-ms-if-tags") String ifTags,
-            @HeaderParam("x-ms-lease-id") String leaseId,
+            @QueryParam("snapshot") String snapshot, @QueryParam("versionid") String versionId,
+            @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-lease-id") String leaseId,
             @HeaderParam("x-ms-blob-if-modified-since") DateTimeRfc1123 ifModifiedSince,
             @HeaderParam("x-ms-blob-if-unmodified-since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("x-ms-blob-if-match") String ifMatch,
@@ -1684,9 +1597,8 @@ public final class BlobsImpl {
             @PathParam("containerName") String containerName, @PathParam("blob") String blob,
             @QueryParam("comp") String comp, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("snapshot") String snapshot,
-            @QueryParam("versionid") String versionId, @HeaderParam("x-ms-if-tags") String ifTags,
-            @HeaderParam("x-ms-lease-id") String leaseId,
+            @QueryParam("snapshot") String snapshot, @QueryParam("versionid") String versionId,
+            @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-lease-id") String leaseId,
             @HeaderParam("x-ms-blob-if-modified-since") DateTimeRfc1123 ifModifiedSince,
             @HeaderParam("x-ms-blob-if-unmodified-since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("x-ms-blob-if-match") String ifMatch,
@@ -1702,8 +1614,7 @@ public final class BlobsImpl {
             @QueryParam("timeout") Integer timeout, @QueryParam("versionid") String versionId,
             @HeaderParam("Content-MD5") String transactionalContentMD5,
             @HeaderParam("x-ms-content-crc64") String transactionalContentCrc64,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("x-ms-if-tags") String ifTags,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("x-ms-if-tags") String ifTags,
             @HeaderParam("x-ms-lease-id") String leaseId,
             @HeaderParam("x-ms-blob-if-modified-since") DateTimeRfc1123 ifModifiedSince,
             @HeaderParam("x-ms-blob-if-unmodified-since") DateTimeRfc1123 ifUnmodifiedSince,
@@ -1720,8 +1631,7 @@ public final class BlobsImpl {
             @QueryParam("timeout") Integer timeout, @QueryParam("versionid") String versionId,
             @HeaderParam("Content-MD5") String transactionalContentMD5,
             @HeaderParam("x-ms-content-crc64") String transactionalContentCrc64,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("x-ms-if-tags") String ifTags,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("x-ms-if-tags") String ifTags,
             @HeaderParam("x-ms-lease-id") String leaseId,
             @HeaderParam("x-ms-blob-if-modified-since") DateTimeRfc1123 ifModifiedSince,
             @HeaderParam("x-ms-blob-if-unmodified-since") DateTimeRfc1123 ifUnmodifiedSince,
@@ -1738,8 +1648,7 @@ public final class BlobsImpl {
             @QueryParam("timeout") Integer timeout, @QueryParam("versionid") String versionId,
             @HeaderParam("Content-MD5") String transactionalContentMD5,
             @HeaderParam("x-ms-content-crc64") String transactionalContentCrc64,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("x-ms-if-tags") String ifTags,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("x-ms-if-tags") String ifTags,
             @HeaderParam("x-ms-lease-id") String leaseId,
             @HeaderParam("x-ms-blob-if-modified-since") DateTimeRfc1123 ifModifiedSince,
             @HeaderParam("x-ms-blob-if-unmodified-since") DateTimeRfc1123 ifUnmodifiedSince,
@@ -1756,8 +1665,7 @@ public final class BlobsImpl {
             @QueryParam("timeout") Integer timeout, @QueryParam("versionid") String versionId,
             @HeaderParam("Content-MD5") String transactionalContentMD5,
             @HeaderParam("x-ms-content-crc64") String transactionalContentCrc64,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("x-ms-if-tags") String ifTags,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("x-ms-if-tags") String ifTags,
             @HeaderParam("x-ms-lease-id") String leaseId,
             @HeaderParam("x-ms-blob-if-modified-since") DateTimeRfc1123 ifModifiedSince,
             @HeaderParam("x-ms-blob-if-unmodified-since") DateTimeRfc1123 ifUnmodifiedSince,
@@ -1798,9 +1706,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -1812,11 +1717,11 @@ public final class BlobsImpl {
         String blob, String snapshot, String versionId, Integer timeout, String range, String leaseId,
         Boolean rangeGetContentMD5, Boolean rangeGetContentCRC64, String structuredBodyType,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String requestId, Integer requestPriority, CpkInfo cpkInfo) {
+        String ifTags, String requestId, CpkInfo cpkInfo) {
         return FluxUtil
             .withContext(context -> downloadWithResponseAsync(containerName, blob, snapshot, versionId, timeout, range,
                 leaseId, rangeGetContentMD5, rangeGetContentCRC64, structuredBodyType, ifModifiedSince,
-                ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, cpkInfo, context))
+                ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, cpkInfo, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -1852,9 +1757,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -1867,7 +1769,7 @@ public final class BlobsImpl {
         String blob, String snapshot, String versionId, Integer timeout, String range, String leaseId,
         Boolean rangeGetContentMD5, Boolean rangeGetContentCRC64, String structuredBodyType,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String requestId, Integer requestPriority, CpkInfo cpkInfo, Context context) {
+        String ifTags, String requestId, CpkInfo cpkInfo, Context context) {
         final String accept = "application/xml";
         String encryptionKeyInternal = null;
         if (cpkInfo != null) {
@@ -1892,7 +1794,7 @@ public final class BlobsImpl {
             .download(this.client.getUrl(), containerName, blob, snapshot, versionId, timeout, range, leaseId,
                 rangeGetContentMD5, rangeGetContentCRC64, structuredBodyType, encryptionKey, encryptionKeySha256,
                 encryptionAlgorithm, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
-                this.client.getVersion(), requestId, requestPriority, accept, context)
+                this.client.getVersion(), requestId, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -1928,9 +1830,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -1941,10 +1840,10 @@ public final class BlobsImpl {
     public Flux<ByteBuffer> downloadAsync(String containerName, String blob, String snapshot, String versionId,
         Integer timeout, String range, String leaseId, Boolean rangeGetContentMD5, Boolean rangeGetContentCRC64,
         String structuredBodyType, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch, String ifTags, String requestId, Integer requestPriority, CpkInfo cpkInfo) {
+        String ifNoneMatch, String ifTags, String requestId, CpkInfo cpkInfo) {
         return downloadWithResponseAsync(containerName, blob, snapshot, versionId, timeout, range, leaseId,
             rangeGetContentMD5, rangeGetContentCRC64, structuredBodyType, ifModifiedSince, ifUnmodifiedSince, ifMatch,
-            ifNoneMatch, ifTags, requestId, requestPriority, cpkInfo)
+            ifNoneMatch, ifTags, requestId, cpkInfo)
                 .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMapMany(fluxByteBufferResponse -> fluxByteBufferResponse.getValue());
     }
@@ -1981,9 +1880,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -1995,11 +1891,10 @@ public final class BlobsImpl {
     public Flux<ByteBuffer> downloadAsync(String containerName, String blob, String snapshot, String versionId,
         Integer timeout, String range, String leaseId, Boolean rangeGetContentMD5, Boolean rangeGetContentCRC64,
         String structuredBodyType, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch, String ifTags, String requestId, Integer requestPriority, CpkInfo cpkInfo,
-        Context context) {
+        String ifNoneMatch, String ifTags, String requestId, CpkInfo cpkInfo, Context context) {
         return downloadWithResponseAsync(containerName, blob, snapshot, versionId, timeout, range, leaseId,
             rangeGetContentMD5, rangeGetContentCRC64, structuredBodyType, ifModifiedSince, ifUnmodifiedSince, ifMatch,
-            ifNoneMatch, ifTags, requestId, requestPriority, cpkInfo, context)
+            ifNoneMatch, ifTags, requestId, cpkInfo, context)
                 .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMapMany(fluxByteBufferResponse -> fluxByteBufferResponse.getValue());
     }
@@ -2036,9 +1931,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -2050,11 +1942,11 @@ public final class BlobsImpl {
         String snapshot, String versionId, Integer timeout, String range, String leaseId, Boolean rangeGetContentMD5,
         Boolean rangeGetContentCRC64, String structuredBodyType, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        Integer requestPriority, CpkInfo cpkInfo) {
+        CpkInfo cpkInfo) {
         return FluxUtil
             .withContext(context -> downloadNoCustomHeadersWithResponseAsync(containerName, blob, snapshot, versionId,
                 timeout, range, leaseId, rangeGetContentMD5, rangeGetContentCRC64, structuredBodyType, ifModifiedSince,
-                ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, cpkInfo, context))
+                ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, cpkInfo, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -2090,9 +1982,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -2105,7 +1994,7 @@ public final class BlobsImpl {
         String snapshot, String versionId, Integer timeout, String range, String leaseId, Boolean rangeGetContentMD5,
         Boolean rangeGetContentCRC64, String structuredBodyType, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        Integer requestPriority, CpkInfo cpkInfo, Context context) {
+        CpkInfo cpkInfo, Context context) {
         final String accept = "application/xml";
         String encryptionKeyInternal = null;
         if (cpkInfo != null) {
@@ -2130,7 +2019,7 @@ public final class BlobsImpl {
             .downloadNoCustomHeaders(this.client.getUrl(), containerName, blob, snapshot, versionId, timeout, range,
                 leaseId, rangeGetContentMD5, rangeGetContentCRC64, structuredBodyType, encryptionKey,
                 encryptionKeySha256, encryptionAlgorithm, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch,
-                ifNoneMatch, ifTags, this.client.getVersion(), requestId, requestPriority, accept, context)
+                ifNoneMatch, ifTags, this.client.getVersion(), requestId, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -2166,9 +2055,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -2181,7 +2067,7 @@ public final class BlobsImpl {
         String snapshot, String versionId, Integer timeout, String range, String leaseId, Boolean rangeGetContentMD5,
         Boolean rangeGetContentCRC64, String structuredBodyType, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        Integer requestPriority, CpkInfo cpkInfo, Context context) {
+        CpkInfo cpkInfo, Context context) {
         try {
             final String accept = "application/xml";
             String encryptionKeyInternal = null;
@@ -2206,7 +2092,7 @@ public final class BlobsImpl {
             return service.downloadSync(this.client.getUrl(), containerName, blob, snapshot, versionId, timeout, range,
                 leaseId, rangeGetContentMD5, rangeGetContentCRC64, structuredBodyType, encryptionKey,
                 encryptionKeySha256, encryptionAlgorithm, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch,
-                ifNoneMatch, ifTags, this.client.getVersion(), requestId, requestPriority, accept, context);
+                ifNoneMatch, ifTags, this.client.getVersion(), requestId, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -2244,9 +2130,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -2257,11 +2140,11 @@ public final class BlobsImpl {
     public InputStream download(String containerName, String blob, String snapshot, String versionId, Integer timeout,
         String range, String leaseId, Boolean rangeGetContentMD5, Boolean rangeGetContentCRC64,
         String structuredBodyType, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch, String ifTags, String requestId, Integer requestPriority, CpkInfo cpkInfo) {
+        String ifNoneMatch, String ifTags, String requestId, CpkInfo cpkInfo) {
         try {
             return downloadWithResponse(containerName, blob, snapshot, versionId, timeout, range, leaseId,
                 rangeGetContentMD5, rangeGetContentCRC64, structuredBodyType, ifModifiedSince, ifUnmodifiedSince,
-                ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, cpkInfo, Context.NONE).getValue();
+                ifMatch, ifNoneMatch, ifTags, requestId, cpkInfo, Context.NONE).getValue();
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -2299,9 +2182,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -2314,7 +2194,7 @@ public final class BlobsImpl {
         String versionId, Integer timeout, String range, String leaseId, Boolean rangeGetContentMD5,
         Boolean rangeGetContentCRC64, String structuredBodyType, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        Integer requestPriority, CpkInfo cpkInfo, Context context) {
+        CpkInfo cpkInfo, Context context) {
         try {
             final String accept = "application/xml";
             String encryptionKeyInternal = null;
@@ -2339,7 +2219,7 @@ public final class BlobsImpl {
             return service.downloadNoCustomHeadersSync(this.client.getUrl(), containerName, blob, snapshot, versionId,
                 timeout, range, leaseId, rangeGetContentMD5, rangeGetContentCRC64, structuredBodyType, encryptionKey,
                 encryptionKeySha256, encryptionAlgorithm, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch,
-                ifNoneMatch, ifTags, this.client.getVersion(), requestId, requestPriority, accept, context);
+                ifNoneMatch, ifTags, this.client.getVersion(), requestId, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -2370,9 +2250,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -2383,11 +2260,10 @@ public final class BlobsImpl {
     public Mono<ResponseBase<BlobsGetPropertiesHeaders, Void>> getPropertiesWithResponseAsync(String containerName,
         String blob, String snapshot, String versionId, Integer timeout, String leaseId, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        Integer requestPriority, CpkInfo cpkInfo) {
+        CpkInfo cpkInfo) {
         return FluxUtil
             .withContext(context -> getPropertiesWithResponseAsync(containerName, blob, snapshot, versionId, timeout,
-                leaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority,
-                cpkInfo, context))
+                leaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, cpkInfo, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -2416,9 +2292,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -2430,7 +2303,7 @@ public final class BlobsImpl {
     public Mono<ResponseBase<BlobsGetPropertiesHeaders, Void>> getPropertiesWithResponseAsync(String containerName,
         String blob, String snapshot, String versionId, Integer timeout, String leaseId, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        Integer requestPriority, CpkInfo cpkInfo, Context context) {
+        CpkInfo cpkInfo, Context context) {
         final String accept = "application/xml";
         String encryptionKeyInternal = null;
         if (cpkInfo != null) {
@@ -2454,8 +2327,8 @@ public final class BlobsImpl {
         return service
             .getProperties(this.client.getUrl(), containerName, blob, snapshot, versionId, timeout, leaseId,
                 encryptionKey, encryptionKeySha256, encryptionAlgorithm, ifModifiedSinceConverted,
-                ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags, this.client.getVersion(), requestId,
-                requestPriority, accept, context)
+                ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags, this.client.getVersion(), requestId, accept,
+                context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -2484,9 +2357,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -2496,9 +2366,9 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Void> getPropertiesAsync(String containerName, String blob, String snapshot, String versionId,
         Integer timeout, String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince,
-        String ifMatch, String ifNoneMatch, String ifTags, String requestId, Integer requestPriority, CpkInfo cpkInfo) {
+        String ifMatch, String ifNoneMatch, String ifTags, String requestId, CpkInfo cpkInfo) {
         return getPropertiesWithResponseAsync(containerName, blob, snapshot, versionId, timeout, leaseId,
-            ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, cpkInfo)
+            ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, cpkInfo)
                 .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
@@ -2528,9 +2398,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -2541,11 +2408,10 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Void> getPropertiesAsync(String containerName, String blob, String snapshot, String versionId,
         Integer timeout, String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince,
-        String ifMatch, String ifNoneMatch, String ifTags, String requestId, Integer requestPriority, CpkInfo cpkInfo,
-        Context context) {
+        String ifMatch, String ifNoneMatch, String ifTags, String requestId, CpkInfo cpkInfo, Context context) {
         return getPropertiesWithResponseAsync(containerName, blob, snapshot, versionId, timeout, leaseId,
-            ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, cpkInfo,
-            context).onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
+            ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, cpkInfo, context)
+                .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
 
@@ -2574,9 +2440,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -2587,11 +2450,11 @@ public final class BlobsImpl {
     public Mono<Response<Void>> getPropertiesNoCustomHeadersWithResponseAsync(String containerName, String blob,
         String snapshot, String versionId, Integer timeout, String leaseId, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        Integer requestPriority, CpkInfo cpkInfo) {
+        CpkInfo cpkInfo) {
         return FluxUtil
             .withContext(context -> getPropertiesNoCustomHeadersWithResponseAsync(containerName, blob, snapshot,
                 versionId, timeout, leaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags,
-                requestId, requestPriority, cpkInfo, context))
+                requestId, cpkInfo, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -2620,9 +2483,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -2634,7 +2494,7 @@ public final class BlobsImpl {
     public Mono<Response<Void>> getPropertiesNoCustomHeadersWithResponseAsync(String containerName, String blob,
         String snapshot, String versionId, Integer timeout, String leaseId, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        Integer requestPriority, CpkInfo cpkInfo, Context context) {
+        CpkInfo cpkInfo, Context context) {
         final String accept = "application/xml";
         String encryptionKeyInternal = null;
         if (cpkInfo != null) {
@@ -2658,8 +2518,8 @@ public final class BlobsImpl {
         return service
             .getPropertiesNoCustomHeaders(this.client.getUrl(), containerName, blob, snapshot, versionId, timeout,
                 leaseId, encryptionKey, encryptionKeySha256, encryptionAlgorithm, ifModifiedSinceConverted,
-                ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags, this.client.getVersion(), requestId,
-                requestPriority, accept, context)
+                ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags, this.client.getVersion(), requestId, accept,
+                context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -2688,9 +2548,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -2702,7 +2559,7 @@ public final class BlobsImpl {
     public ResponseBase<BlobsGetPropertiesHeaders, Void> getPropertiesWithResponse(String containerName, String blob,
         String snapshot, String versionId, Integer timeout, String leaseId, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        Integer requestPriority, CpkInfo cpkInfo, Context context) {
+        CpkInfo cpkInfo, Context context) {
         try {
             final String accept = "application/xml";
             String encryptionKeyInternal = null;
@@ -2726,8 +2583,8 @@ public final class BlobsImpl {
                 = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
             return service.getPropertiesSync(this.client.getUrl(), containerName, blob, snapshot, versionId, timeout,
                 leaseId, encryptionKey, encryptionKeySha256, encryptionAlgorithm, ifModifiedSinceConverted,
-                ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags, this.client.getVersion(), requestId,
-                requestPriority, accept, context);
+                ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags, this.client.getVersion(), requestId, accept,
+                context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -2758,9 +2615,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -2769,9 +2623,9 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public void getProperties(String containerName, String blob, String snapshot, String versionId, Integer timeout,
         String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch, String ifTags, String requestId, Integer requestPriority, CpkInfo cpkInfo) {
+        String ifNoneMatch, String ifTags, String requestId, CpkInfo cpkInfo) {
         getPropertiesWithResponse(containerName, blob, snapshot, versionId, timeout, leaseId, ifModifiedSince,
-            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, cpkInfo, Context.NONE);
+            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, cpkInfo, Context.NONE);
     }
 
     /**
@@ -2799,9 +2653,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -2813,7 +2664,7 @@ public final class BlobsImpl {
     public Response<Void> getPropertiesNoCustomHeadersWithResponse(String containerName, String blob, String snapshot,
         String versionId, Integer timeout, String leaseId, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        Integer requestPriority, CpkInfo cpkInfo, Context context) {
+        CpkInfo cpkInfo, Context context) {
         try {
             final String accept = "application/xml";
             String encryptionKeyInternal = null;
@@ -2838,7 +2689,7 @@ public final class BlobsImpl {
             return service.getPropertiesNoCustomHeadersSync(this.client.getUrl(), containerName, blob, snapshot,
                 versionId, timeout, leaseId, encryptionKey, encryptionKeySha256, encryptionAlgorithm,
                 ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
-                this.client.getVersion(), requestId, requestPriority, accept, context);
+                this.client.getVersion(), requestId, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -2885,9 +2736,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param blobDeleteType Optional. Only possible value is 'permanent', which specifies to permanently delete a blob
      * if blob soft delete is enabled.
      * @param accessTierIfModifiedSince Specify this header value to operate only on a blob if the access-tier has been
@@ -2903,12 +2751,12 @@ public final class BlobsImpl {
     public Mono<ResponseBase<BlobsDeleteHeaders, Void>> deleteWithResponseAsync(String containerName, String blob,
         String snapshot, String versionId, Integer timeout, String leaseId, DeleteSnapshotsOptionType deleteSnapshots,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String requestId, Integer requestPriority, BlobDeleteType blobDeleteType,
-        OffsetDateTime accessTierIfModifiedSince, OffsetDateTime accessTierIfUnmodifiedSince) {
+        String ifTags, String requestId, BlobDeleteType blobDeleteType, OffsetDateTime accessTierIfModifiedSince,
+        OffsetDateTime accessTierIfUnmodifiedSince) {
         return FluxUtil
             .withContext(context -> deleteWithResponseAsync(containerName, blob, snapshot, versionId, timeout, leaseId,
                 deleteSnapshots, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId,
-                requestPriority, blobDeleteType, accessTierIfModifiedSince, accessTierIfUnmodifiedSince, context))
+                blobDeleteType, accessTierIfModifiedSince, accessTierIfUnmodifiedSince, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -2953,9 +2801,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param blobDeleteType Optional. Only possible value is 'permanent', which specifies to permanently delete a blob
      * if blob soft delete is enabled.
      * @param accessTierIfModifiedSince Specify this header value to operate only on a blob if the access-tier has been
@@ -2972,8 +2817,8 @@ public final class BlobsImpl {
     public Mono<ResponseBase<BlobsDeleteHeaders, Void>> deleteWithResponseAsync(String containerName, String blob,
         String snapshot, String versionId, Integer timeout, String leaseId, DeleteSnapshotsOptionType deleteSnapshots,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String requestId, Integer requestPriority, BlobDeleteType blobDeleteType,
-        OffsetDateTime accessTierIfModifiedSince, OffsetDateTime accessTierIfUnmodifiedSince, Context context) {
+        String ifTags, String requestId, BlobDeleteType blobDeleteType, OffsetDateTime accessTierIfModifiedSince,
+        OffsetDateTime accessTierIfUnmodifiedSince, Context context) {
         final String accept = "application/xml";
         DateTimeRfc1123 ifModifiedSinceConverted
             = ifModifiedSince == null ? null : new DateTimeRfc1123(ifModifiedSince);
@@ -2986,8 +2831,8 @@ public final class BlobsImpl {
         return service
             .delete(this.client.getUrl(), containerName, blob, snapshot, versionId, timeout, leaseId, deleteSnapshots,
                 ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
-                this.client.getVersion(), requestId, requestPriority, blobDeleteType,
-                accessTierIfModifiedSinceConverted, accessTierIfUnmodifiedSinceConverted, accept, context)
+                this.client.getVersion(), requestId, blobDeleteType, accessTierIfModifiedSinceConverted,
+                accessTierIfUnmodifiedSinceConverted, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -3032,9 +2877,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param blobDeleteType Optional. Only possible value is 'permanent', which specifies to permanently delete a blob
      * if blob soft delete is enabled.
      * @param accessTierIfModifiedSince Specify this header value to operate only on a blob if the access-tier has been
@@ -3050,11 +2892,11 @@ public final class BlobsImpl {
     public Mono<Void> deleteAsync(String containerName, String blob, String snapshot, String versionId, Integer timeout,
         String leaseId, DeleteSnapshotsOptionType deleteSnapshots, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        Integer requestPriority, BlobDeleteType blobDeleteType, OffsetDateTime accessTierIfModifiedSince,
+        BlobDeleteType blobDeleteType, OffsetDateTime accessTierIfModifiedSince,
         OffsetDateTime accessTierIfUnmodifiedSince) {
         return deleteWithResponseAsync(containerName, blob, snapshot, versionId, timeout, leaseId, deleteSnapshots,
-            ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority,
-            blobDeleteType, accessTierIfModifiedSince, accessTierIfUnmodifiedSince)
+            ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, blobDeleteType,
+            accessTierIfModifiedSince, accessTierIfUnmodifiedSince)
                 .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
@@ -3100,9 +2942,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param blobDeleteType Optional. Only possible value is 'permanent', which specifies to permanently delete a blob
      * if blob soft delete is enabled.
      * @param accessTierIfModifiedSince Specify this header value to operate only on a blob if the access-tier has been
@@ -3119,11 +2958,11 @@ public final class BlobsImpl {
     public Mono<Void> deleteAsync(String containerName, String blob, String snapshot, String versionId, Integer timeout,
         String leaseId, DeleteSnapshotsOptionType deleteSnapshots, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        Integer requestPriority, BlobDeleteType blobDeleteType, OffsetDateTime accessTierIfModifiedSince,
+        BlobDeleteType blobDeleteType, OffsetDateTime accessTierIfModifiedSince,
         OffsetDateTime accessTierIfUnmodifiedSince, Context context) {
         return deleteWithResponseAsync(containerName, blob, snapshot, versionId, timeout, leaseId, deleteSnapshots,
-            ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority,
-            blobDeleteType, accessTierIfModifiedSince, accessTierIfUnmodifiedSince, context)
+            ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, blobDeleteType,
+            accessTierIfModifiedSince, accessTierIfUnmodifiedSince, context)
                 .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
@@ -3169,9 +3008,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param blobDeleteType Optional. Only possible value is 'permanent', which specifies to permanently delete a blob
      * if blob soft delete is enabled.
      * @param accessTierIfModifiedSince Specify this header value to operate only on a blob if the access-tier has been
@@ -3187,13 +3023,12 @@ public final class BlobsImpl {
     public Mono<Response<Void>> deleteNoCustomHeadersWithResponseAsync(String containerName, String blob,
         String snapshot, String versionId, Integer timeout, String leaseId, DeleteSnapshotsOptionType deleteSnapshots,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String requestId, Integer requestPriority, BlobDeleteType blobDeleteType,
-        OffsetDateTime accessTierIfModifiedSince, OffsetDateTime accessTierIfUnmodifiedSince) {
+        String ifTags, String requestId, BlobDeleteType blobDeleteType, OffsetDateTime accessTierIfModifiedSince,
+        OffsetDateTime accessTierIfUnmodifiedSince) {
         return FluxUtil
             .withContext(context -> deleteNoCustomHeadersWithResponseAsync(containerName, blob, snapshot, versionId,
                 timeout, leaseId, deleteSnapshots, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags,
-                requestId, requestPriority, blobDeleteType, accessTierIfModifiedSince, accessTierIfUnmodifiedSince,
-                context))
+                requestId, blobDeleteType, accessTierIfModifiedSince, accessTierIfUnmodifiedSince, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -3238,9 +3073,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param blobDeleteType Optional. Only possible value is 'permanent', which specifies to permanently delete a blob
      * if blob soft delete is enabled.
      * @param accessTierIfModifiedSince Specify this header value to operate only on a blob if the access-tier has been
@@ -3257,8 +3089,8 @@ public final class BlobsImpl {
     public Mono<Response<Void>> deleteNoCustomHeadersWithResponseAsync(String containerName, String blob,
         String snapshot, String versionId, Integer timeout, String leaseId, DeleteSnapshotsOptionType deleteSnapshots,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String requestId, Integer requestPriority, BlobDeleteType blobDeleteType,
-        OffsetDateTime accessTierIfModifiedSince, OffsetDateTime accessTierIfUnmodifiedSince, Context context) {
+        String ifTags, String requestId, BlobDeleteType blobDeleteType, OffsetDateTime accessTierIfModifiedSince,
+        OffsetDateTime accessTierIfUnmodifiedSince, Context context) {
         final String accept = "application/xml";
         DateTimeRfc1123 ifModifiedSinceConverted
             = ifModifiedSince == null ? null : new DateTimeRfc1123(ifModifiedSince);
@@ -3271,8 +3103,8 @@ public final class BlobsImpl {
         return service
             .deleteNoCustomHeaders(this.client.getUrl(), containerName, blob, snapshot, versionId, timeout, leaseId,
                 deleteSnapshots, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
-                this.client.getVersion(), requestId, requestPriority, blobDeleteType,
-                accessTierIfModifiedSinceConverted, accessTierIfUnmodifiedSinceConverted, accept, context)
+                this.client.getVersion(), requestId, blobDeleteType, accessTierIfModifiedSinceConverted,
+                accessTierIfUnmodifiedSinceConverted, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -3317,9 +3149,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param blobDeleteType Optional. Only possible value is 'permanent', which specifies to permanently delete a blob
      * if blob soft delete is enabled.
      * @param accessTierIfModifiedSince Specify this header value to operate only on a blob if the access-tier has been
@@ -3336,8 +3165,8 @@ public final class BlobsImpl {
     public ResponseBase<BlobsDeleteHeaders, Void> deleteWithResponse(String containerName, String blob, String snapshot,
         String versionId, Integer timeout, String leaseId, DeleteSnapshotsOptionType deleteSnapshots,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String requestId, Integer requestPriority, BlobDeleteType blobDeleteType,
-        OffsetDateTime accessTierIfModifiedSince, OffsetDateTime accessTierIfUnmodifiedSince, Context context) {
+        String ifTags, String requestId, BlobDeleteType blobDeleteType, OffsetDateTime accessTierIfModifiedSince,
+        OffsetDateTime accessTierIfUnmodifiedSince, Context context) {
         try {
             final String accept = "application/xml";
             DateTimeRfc1123 ifModifiedSinceConverted
@@ -3350,8 +3179,8 @@ public final class BlobsImpl {
                 = accessTierIfUnmodifiedSince == null ? null : new DateTimeRfc1123(accessTierIfUnmodifiedSince);
             return service.deleteSync(this.client.getUrl(), containerName, blob, snapshot, versionId, timeout, leaseId,
                 deleteSnapshots, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
-                this.client.getVersion(), requestId, requestPriority, blobDeleteType,
-                accessTierIfModifiedSinceConverted, accessTierIfUnmodifiedSinceConverted, accept, context);
+                this.client.getVersion(), requestId, blobDeleteType, accessTierIfModifiedSinceConverted,
+                accessTierIfUnmodifiedSinceConverted, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -3398,9 +3227,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param blobDeleteType Optional. Only possible value is 'permanent', which specifies to permanently delete a blob
      * if blob soft delete is enabled.
      * @param accessTierIfModifiedSince Specify this header value to operate only on a blob if the access-tier has been
@@ -3415,11 +3241,11 @@ public final class BlobsImpl {
     public void delete(String containerName, String blob, String snapshot, String versionId, Integer timeout,
         String leaseId, DeleteSnapshotsOptionType deleteSnapshots, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        Integer requestPriority, BlobDeleteType blobDeleteType, OffsetDateTime accessTierIfModifiedSince,
+        BlobDeleteType blobDeleteType, OffsetDateTime accessTierIfModifiedSince,
         OffsetDateTime accessTierIfUnmodifiedSince) {
         deleteWithResponse(containerName, blob, snapshot, versionId, timeout, leaseId, deleteSnapshots, ifModifiedSince,
-            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, blobDeleteType,
-            accessTierIfModifiedSince, accessTierIfUnmodifiedSince, Context.NONE);
+            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, blobDeleteType, accessTierIfModifiedSince,
+            accessTierIfUnmodifiedSince, Context.NONE);
     }
 
     /**
@@ -3463,9 +3289,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param blobDeleteType Optional. Only possible value is 'permanent', which specifies to permanently delete a blob
      * if blob soft delete is enabled.
      * @param accessTierIfModifiedSince Specify this header value to operate only on a blob if the access-tier has been
@@ -3482,8 +3305,8 @@ public final class BlobsImpl {
     public Response<Void> deleteNoCustomHeadersWithResponse(String containerName, String blob, String snapshot,
         String versionId, Integer timeout, String leaseId, DeleteSnapshotsOptionType deleteSnapshots,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String requestId, Integer requestPriority, BlobDeleteType blobDeleteType,
-        OffsetDateTime accessTierIfModifiedSince, OffsetDateTime accessTierIfUnmodifiedSince, Context context) {
+        String ifTags, String requestId, BlobDeleteType blobDeleteType, OffsetDateTime accessTierIfModifiedSince,
+        OffsetDateTime accessTierIfUnmodifiedSince, Context context) {
         try {
             final String accept = "application/xml";
             DateTimeRfc1123 ifModifiedSinceConverted
@@ -3496,7 +3319,7 @@ public final class BlobsImpl {
                 = accessTierIfUnmodifiedSince == null ? null : new DateTimeRfc1123(accessTierIfUnmodifiedSince);
             return service.deleteNoCustomHeadersSync(this.client.getUrl(), containerName, blob, snapshot, versionId,
                 timeout, leaseId, deleteSnapshots, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch,
-                ifNoneMatch, ifTags, this.client.getVersion(), requestId, requestPriority, blobDeleteType,
+                ifNoneMatch, ifTags, this.client.getVersion(), requestId, blobDeleteType,
                 accessTierIfModifiedSinceConverted, accessTierIfUnmodifiedSinceConverted, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
@@ -3539,9 +3362,6 @@ public final class BlobsImpl {
      * @param ifNoneMatch Specify an ETag value to operate only on blobs without a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -3552,12 +3372,11 @@ public final class BlobsImpl {
     public Mono<ResponseBase<BlobsGetLayoutHeaders, BlobLayoutInternal>> getLayoutWithResponseAsync(
         String containerName, String blob, String snapshot, String versionId, String marker, Integer maxresults,
         Integer timeout, String range, String leaseId, String ifTags, OffsetDateTime ifModifiedSince,
-        OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String requestId, Integer requestPriority,
-        CpkInfo cpkInfo) {
+        OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String requestId, CpkInfo cpkInfo) {
         return FluxUtil
             .withContext(context -> getLayoutWithResponseAsync(containerName, blob, snapshot, versionId, marker,
                 maxresults, timeout, range, leaseId, ifTags, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch,
-                requestId, requestPriority, cpkInfo, context))
+                requestId, cpkInfo, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -3597,9 +3416,6 @@ public final class BlobsImpl {
      * @param ifNoneMatch Specify an ETag value to operate only on blobs without a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -3611,8 +3427,8 @@ public final class BlobsImpl {
     public Mono<ResponseBase<BlobsGetLayoutHeaders, BlobLayoutInternal>> getLayoutWithResponseAsync(
         String containerName, String blob, String snapshot, String versionId, String marker, Integer maxresults,
         Integer timeout, String range, String leaseId, String ifTags, OffsetDateTime ifModifiedSince,
-        OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String requestId, Integer requestPriority,
-        CpkInfo cpkInfo, Context context) {
+        OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String requestId, CpkInfo cpkInfo,
+        Context context) {
         final String comp = "layout";
         final String accept = "application/xml";
         String encryptionKeyInternal = null;
@@ -3638,7 +3454,7 @@ public final class BlobsImpl {
             .getLayout(this.client.getUrl(), containerName, blob, comp, snapshot, versionId, marker, maxresults,
                 timeout, range, leaseId, ifTags, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch,
                 ifNoneMatch, encryptionKey, encryptionKeySha256, encryptionAlgorithm, this.client.getVersion(),
-                requestId, requestPriority, accept, context)
+                requestId, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -3678,9 +3494,6 @@ public final class BlobsImpl {
      * @param ifNoneMatch Specify an ETag value to operate only on blobs without a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -3691,10 +3504,10 @@ public final class BlobsImpl {
     public Mono<BlobLayoutInternal> getLayoutAsync(String containerName, String blob, String snapshot, String versionId,
         String marker, Integer maxresults, Integer timeout, String range, String leaseId, String ifTags,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String requestId, Integer requestPriority, CpkInfo cpkInfo) {
+        String requestId, CpkInfo cpkInfo) {
         return getLayoutWithResponseAsync(containerName, blob, snapshot, versionId, marker, maxresults, timeout, range,
-            leaseId, ifTags, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, requestId, requestPriority,
-            cpkInfo).onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
+            leaseId, ifTags, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, requestId, cpkInfo)
+                .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(res -> Mono.justOrEmpty(res.getValue()));
     }
 
@@ -3734,9 +3547,6 @@ public final class BlobsImpl {
      * @param ifNoneMatch Specify an ETag value to operate only on blobs without a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -3748,10 +3558,10 @@ public final class BlobsImpl {
     public Mono<BlobLayoutInternal> getLayoutAsync(String containerName, String blob, String snapshot, String versionId,
         String marker, Integer maxresults, Integer timeout, String range, String leaseId, String ifTags,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String requestId, Integer requestPriority, CpkInfo cpkInfo, Context context) {
+        String requestId, CpkInfo cpkInfo, Context context) {
         return getLayoutWithResponseAsync(containerName, blob, snapshot, versionId, marker, maxresults, timeout, range,
-            leaseId, ifTags, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, requestId, requestPriority,
-            cpkInfo, context).onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
+            leaseId, ifTags, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, requestId, cpkInfo, context)
+                .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(res -> Mono.justOrEmpty(res.getValue()));
     }
 
@@ -3791,9 +3601,6 @@ public final class BlobsImpl {
      * @param ifNoneMatch Specify an ETag value to operate only on blobs without a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -3804,11 +3611,11 @@ public final class BlobsImpl {
     public Mono<Response<BlobLayoutInternal>> getLayoutNoCustomHeadersWithResponseAsync(String containerName,
         String blob, String snapshot, String versionId, String marker, Integer maxresults, Integer timeout,
         String range, String leaseId, String ifTags, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince,
-        String ifMatch, String ifNoneMatch, String requestId, Integer requestPriority, CpkInfo cpkInfo) {
+        String ifMatch, String ifNoneMatch, String requestId, CpkInfo cpkInfo) {
         return FluxUtil
             .withContext(context -> getLayoutNoCustomHeadersWithResponseAsync(containerName, blob, snapshot, versionId,
                 marker, maxresults, timeout, range, leaseId, ifTags, ifModifiedSince, ifUnmodifiedSince, ifMatch,
-                ifNoneMatch, requestId, requestPriority, cpkInfo, context))
+                ifNoneMatch, requestId, cpkInfo, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -3848,9 +3655,6 @@ public final class BlobsImpl {
      * @param ifNoneMatch Specify an ETag value to operate only on blobs without a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -3862,8 +3666,7 @@ public final class BlobsImpl {
     public Mono<Response<BlobLayoutInternal>> getLayoutNoCustomHeadersWithResponseAsync(String containerName,
         String blob, String snapshot, String versionId, String marker, Integer maxresults, Integer timeout,
         String range, String leaseId, String ifTags, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince,
-        String ifMatch, String ifNoneMatch, String requestId, Integer requestPriority, CpkInfo cpkInfo,
-        Context context) {
+        String ifMatch, String ifNoneMatch, String requestId, CpkInfo cpkInfo, Context context) {
         final String comp = "layout";
         final String accept = "application/xml";
         String encryptionKeyInternal = null;
@@ -3889,7 +3692,7 @@ public final class BlobsImpl {
             .getLayoutNoCustomHeaders(this.client.getUrl(), containerName, blob, comp, snapshot, versionId, marker,
                 maxresults, timeout, range, leaseId, ifTags, ifModifiedSinceConverted, ifUnmodifiedSinceConverted,
                 ifMatch, ifNoneMatch, encryptionKey, encryptionKeySha256, encryptionAlgorithm, this.client.getVersion(),
-                requestId, requestPriority, accept, context)
+                requestId, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -3929,9 +3732,6 @@ public final class BlobsImpl {
      * @param ifNoneMatch Specify an ETag value to operate only on blobs without a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -3943,8 +3743,7 @@ public final class BlobsImpl {
     public ResponseBase<BlobsGetLayoutHeaders, BlobLayoutInternal> getLayoutWithResponse(String containerName,
         String blob, String snapshot, String versionId, String marker, Integer maxresults, Integer timeout,
         String range, String leaseId, String ifTags, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince,
-        String ifMatch, String ifNoneMatch, String requestId, Integer requestPriority, CpkInfo cpkInfo,
-        Context context) {
+        String ifMatch, String ifNoneMatch, String requestId, CpkInfo cpkInfo, Context context) {
         try {
             final String comp = "layout";
             final String accept = "application/xml";
@@ -3970,7 +3769,7 @@ public final class BlobsImpl {
             return service.getLayoutSync(this.client.getUrl(), containerName, blob, comp, snapshot, versionId, marker,
                 maxresults, timeout, range, leaseId, ifTags, ifModifiedSinceConverted, ifUnmodifiedSinceConverted,
                 ifMatch, ifNoneMatch, encryptionKey, encryptionKeySha256, encryptionAlgorithm, this.client.getVersion(),
-                requestId, requestPriority, accept, context);
+                requestId, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -4012,9 +3811,6 @@ public final class BlobsImpl {
      * @param ifNoneMatch Specify an ETag value to operate only on blobs without a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -4025,11 +3821,11 @@ public final class BlobsImpl {
     public BlobLayoutInternal getLayout(String containerName, String blob, String snapshot, String versionId,
         String marker, Integer maxresults, Integer timeout, String range, String leaseId, String ifTags,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String requestId, Integer requestPriority, CpkInfo cpkInfo) {
+        String requestId, CpkInfo cpkInfo) {
         try {
             return getLayoutWithResponse(containerName, blob, snapshot, versionId, marker, maxresults, timeout, range,
-                leaseId, ifTags, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, requestId, requestPriority,
-                cpkInfo, Context.NONE).getValue();
+                leaseId, ifTags, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, requestId, cpkInfo,
+                Context.NONE).getValue();
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -4071,9 +3867,6 @@ public final class BlobsImpl {
      * @param ifNoneMatch Specify an ETag value to operate only on blobs without a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -4085,7 +3878,7 @@ public final class BlobsImpl {
     public Response<BlobLayoutInternal> getLayoutNoCustomHeadersWithResponse(String containerName, String blob,
         String snapshot, String versionId, String marker, Integer maxresults, Integer timeout, String range,
         String leaseId, String ifTags, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch, String requestId, Integer requestPriority, CpkInfo cpkInfo, Context context) {
+        String ifNoneMatch, String requestId, CpkInfo cpkInfo, Context context) {
         try {
             final String comp = "layout";
             final String accept = "application/xml";
@@ -4111,7 +3904,7 @@ public final class BlobsImpl {
             return service.getLayoutNoCustomHeadersSync(this.client.getUrl(), containerName, blob, comp, snapshot,
                 versionId, marker, maxresults, timeout, range, leaseId, ifTags, ifModifiedSinceConverted,
                 ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, encryptionKey, encryptionKeySha256,
-                encryptionAlgorithm, this.client.getVersion(), requestId, requestPriority, accept, context);
+                encryptionAlgorithm, this.client.getVersion(), requestId, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -4127,9 +3920,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -4137,10 +3927,9 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<BlobsUndeleteHeaders, Void>> undeleteWithResponseAsync(String containerName, String blob,
-        Integer timeout, String requestId, Integer requestPriority) {
+        Integer timeout, String requestId) {
         return FluxUtil
-            .withContext(
-                context -> undeleteWithResponseAsync(containerName, blob, timeout, requestId, requestPriority, context))
+            .withContext(context -> undeleteWithResponseAsync(containerName, blob, timeout, requestId, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -4154,9 +3943,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -4165,12 +3951,12 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<BlobsUndeleteHeaders, Void>> undeleteWithResponseAsync(String containerName, String blob,
-        Integer timeout, String requestId, Integer requestPriority, Context context) {
+        Integer timeout, String requestId, Context context) {
         final String comp = "undelete";
         final String accept = "application/xml";
         return service
             .undelete(this.client.getUrl(), containerName, blob, comp, timeout, this.client.getVersion(), requestId,
-                requestPriority, accept, context)
+                accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -4184,18 +3970,14 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
      * @return A {@link Mono} that completes when a successful response is received.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Void> undeleteAsync(String containerName, String blob, Integer timeout, String requestId,
-        Integer requestPriority) {
-        return undeleteWithResponseAsync(containerName, blob, timeout, requestId, requestPriority)
+    public Mono<Void> undeleteAsync(String containerName, String blob, Integer timeout, String requestId) {
+        return undeleteWithResponseAsync(containerName, blob, timeout, requestId)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
             .flatMap(ignored -> Mono.empty());
     }
@@ -4210,9 +3992,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -4221,8 +4000,8 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Void> undeleteAsync(String containerName, String blob, Integer timeout, String requestId,
-        Integer requestPriority, Context context) {
-        return undeleteWithResponseAsync(containerName, blob, timeout, requestId, requestPriority, context)
+        Context context) {
+        return undeleteWithResponseAsync(containerName, blob, timeout, requestId, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
             .flatMap(ignored -> Mono.empty());
     }
@@ -4237,9 +4016,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -4247,10 +4023,10 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<Void>> undeleteNoCustomHeadersWithResponseAsync(String containerName, String blob,
-        Integer timeout, String requestId, Integer requestPriority) {
+        Integer timeout, String requestId) {
         return FluxUtil
-            .withContext(context -> undeleteNoCustomHeadersWithResponseAsync(containerName, blob, timeout, requestId,
-                requestPriority, context))
+            .withContext(
+                context -> undeleteNoCustomHeadersWithResponseAsync(containerName, blob, timeout, requestId, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -4264,9 +4040,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -4275,12 +4048,12 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<Void>> undeleteNoCustomHeadersWithResponseAsync(String containerName, String blob,
-        Integer timeout, String requestId, Integer requestPriority, Context context) {
+        Integer timeout, String requestId, Context context) {
         final String comp = "undelete";
         final String accept = "application/xml";
         return service
             .undeleteNoCustomHeaders(this.client.getUrl(), containerName, blob, comp, timeout, this.client.getVersion(),
-                requestId, requestPriority, accept, context)
+                requestId, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -4294,9 +4067,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -4305,12 +4075,12 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public ResponseBase<BlobsUndeleteHeaders, Void> undeleteWithResponse(String containerName, String blob,
-        Integer timeout, String requestId, Integer requestPriority, Context context) {
+        Integer timeout, String requestId, Context context) {
         try {
             final String comp = "undelete";
             final String accept = "application/xml";
             return service.undeleteSync(this.client.getUrl(), containerName, blob, comp, timeout,
-                this.client.getVersion(), requestId, requestPriority, accept, context);
+                this.client.getVersion(), requestId, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -4326,17 +4096,13 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public void undelete(String containerName, String blob, Integer timeout, String requestId,
-        Integer requestPriority) {
-        undeleteWithResponse(containerName, blob, timeout, requestId, requestPriority, Context.NONE);
+    public void undelete(String containerName, String blob, Integer timeout, String requestId) {
+        undeleteWithResponse(containerName, blob, timeout, requestId, Context.NONE);
     }
 
     /**
@@ -4349,9 +4115,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -4360,12 +4123,12 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Response<Void> undeleteNoCustomHeadersWithResponse(String containerName, String blob, Integer timeout,
-        String requestId, Integer requestPriority, Context context) {
+        String requestId, Context context) {
         try {
             final String comp = "undelete";
             final String accept = "application/xml";
             return service.undeleteNoCustomHeadersSync(this.client.getUrl(), containerName, blob, comp, timeout,
-                this.client.getVersion(), requestId, requestPriority, accept, context);
+                this.client.getVersion(), requestId, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -4382,9 +4145,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param expiresOn The time to set the blob to expiry.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -4393,10 +4153,10 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<BlobsSetExpiryHeaders, Void>> setExpiryWithResponseAsync(String containerName, String blob,
-        BlobExpiryOptions expiryOptions, Integer timeout, String requestId, Integer requestPriority, String expiresOn) {
+        BlobExpiryOptions expiryOptions, Integer timeout, String requestId, String expiresOn) {
         return FluxUtil
             .withContext(context -> setExpiryWithResponseAsync(containerName, blob, expiryOptions, timeout, requestId,
-                requestPriority, expiresOn, context))
+                expiresOn, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -4411,9 +4171,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param expiresOn The time to set the blob to expiry.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -4423,13 +4180,12 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<BlobsSetExpiryHeaders, Void>> setExpiryWithResponseAsync(String containerName, String blob,
-        BlobExpiryOptions expiryOptions, Integer timeout, String requestId, Integer requestPriority, String expiresOn,
-        Context context) {
+        BlobExpiryOptions expiryOptions, Integer timeout, String requestId, String expiresOn, Context context) {
         final String comp = "expiry";
         final String accept = "application/xml";
         return service
             .setExpiry(this.client.getUrl(), containerName, blob, comp, timeout, this.client.getVersion(), requestId,
-                requestPriority, expiryOptions, expiresOn, accept, context)
+                expiryOptions, expiresOn, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -4444,9 +4200,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param expiresOn The time to set the blob to expiry.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -4455,10 +4208,10 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Void> setExpiryAsync(String containerName, String blob, BlobExpiryOptions expiryOptions,
-        Integer timeout, String requestId, Integer requestPriority, String expiresOn) {
-        return setExpiryWithResponseAsync(containerName, blob, expiryOptions, timeout, requestId, requestPriority,
-            expiresOn).onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
-                .flatMap(ignored -> Mono.empty());
+        Integer timeout, String requestId, String expiresOn) {
+        return setExpiryWithResponseAsync(containerName, blob, expiryOptions, timeout, requestId, expiresOn)
+            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
+            .flatMap(ignored -> Mono.empty());
     }
 
     /**
@@ -4472,9 +4225,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param expiresOn The time to set the blob to expiry.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -4484,10 +4234,10 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Void> setExpiryAsync(String containerName, String blob, BlobExpiryOptions expiryOptions,
-        Integer timeout, String requestId, Integer requestPriority, String expiresOn, Context context) {
-        return setExpiryWithResponseAsync(containerName, blob, expiryOptions, timeout, requestId, requestPriority,
-            expiresOn, context).onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
-                .flatMap(ignored -> Mono.empty());
+        Integer timeout, String requestId, String expiresOn, Context context) {
+        return setExpiryWithResponseAsync(containerName, blob, expiryOptions, timeout, requestId, expiresOn, context)
+            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
+            .flatMap(ignored -> Mono.empty());
     }
 
     /**
@@ -4501,9 +4251,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param expiresOn The time to set the blob to expiry.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -4512,10 +4259,10 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<Void>> setExpiryNoCustomHeadersWithResponseAsync(String containerName, String blob,
-        BlobExpiryOptions expiryOptions, Integer timeout, String requestId, Integer requestPriority, String expiresOn) {
+        BlobExpiryOptions expiryOptions, Integer timeout, String requestId, String expiresOn) {
         return FluxUtil
             .withContext(context -> setExpiryNoCustomHeadersWithResponseAsync(containerName, blob, expiryOptions,
-                timeout, requestId, requestPriority, expiresOn, context))
+                timeout, requestId, expiresOn, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -4530,9 +4277,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param expiresOn The time to set the blob to expiry.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -4542,13 +4286,12 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<Void>> setExpiryNoCustomHeadersWithResponseAsync(String containerName, String blob,
-        BlobExpiryOptions expiryOptions, Integer timeout, String requestId, Integer requestPriority, String expiresOn,
-        Context context) {
+        BlobExpiryOptions expiryOptions, Integer timeout, String requestId, String expiresOn, Context context) {
         final String comp = "expiry";
         final String accept = "application/xml";
         return service
             .setExpiryNoCustomHeaders(this.client.getUrl(), containerName, blob, comp, timeout,
-                this.client.getVersion(), requestId, requestPriority, expiryOptions, expiresOn, accept, context)
+                this.client.getVersion(), requestId, expiryOptions, expiresOn, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -4563,9 +4306,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param expiresOn The time to set the blob to expiry.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -4575,13 +4315,12 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public ResponseBase<BlobsSetExpiryHeaders, Void> setExpiryWithResponse(String containerName, String blob,
-        BlobExpiryOptions expiryOptions, Integer timeout, String requestId, Integer requestPriority, String expiresOn,
-        Context context) {
+        BlobExpiryOptions expiryOptions, Integer timeout, String requestId, String expiresOn, Context context) {
         try {
             final String comp = "expiry";
             final String accept = "application/xml";
             return service.setExpirySync(this.client.getUrl(), containerName, blob, comp, timeout,
-                this.client.getVersion(), requestId, requestPriority, expiryOptions, expiresOn, accept, context);
+                this.client.getVersion(), requestId, expiryOptions, expiresOn, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -4598,9 +4337,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param expiresOn The time to set the blob to expiry.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -4608,9 +4344,8 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public void setExpiry(String containerName, String blob, BlobExpiryOptions expiryOptions, Integer timeout,
-        String requestId, Integer requestPriority, String expiresOn) {
-        setExpiryWithResponse(containerName, blob, expiryOptions, timeout, requestId, requestPriority, expiresOn,
-            Context.NONE);
+        String requestId, String expiresOn) {
+        setExpiryWithResponse(containerName, blob, expiryOptions, timeout, requestId, expiresOn, Context.NONE);
     }
 
     /**
@@ -4624,9 +4359,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param expiresOn The time to set the blob to expiry.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -4636,13 +4368,12 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Response<Void> setExpiryNoCustomHeadersWithResponse(String containerName, String blob,
-        BlobExpiryOptions expiryOptions, Integer timeout, String requestId, Integer requestPriority, String expiresOn,
-        Context context) {
+        BlobExpiryOptions expiryOptions, Integer timeout, String requestId, String expiresOn, Context context) {
         try {
             final String comp = "expiry";
             final String accept = "application/xml";
             return service.setExpiryNoCustomHeadersSync(this.client.getUrl(), containerName, blob, comp, timeout,
-                this.client.getVersion(), requestId, requestPriority, expiryOptions, expiresOn, accept, context);
+                this.client.getVersion(), requestId, expiryOptions, expiresOn, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -4666,9 +4397,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param blobHttpHeaders Parameter group.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -4678,12 +4406,10 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<BlobsSetHttpHeadersHeaders, Void>> setHttpHeadersWithResponseAsync(String containerName,
         String blob, Integer timeout, String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince,
-        String ifMatch, String ifNoneMatch, String ifTags, String requestId, Integer requestPriority,
-        BlobHttpHeaders blobHttpHeaders) {
+        String ifMatch, String ifNoneMatch, String ifTags, String requestId, BlobHttpHeaders blobHttpHeaders) {
         return FluxUtil
             .withContext(context -> setHttpHeadersWithResponseAsync(containerName, blob, timeout, leaseId,
-                ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority,
-                blobHttpHeaders, context))
+                ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, blobHttpHeaders, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -4705,9 +4431,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param blobHttpHeaders Parameter group.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -4718,8 +4441,8 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<BlobsSetHttpHeadersHeaders, Void>> setHttpHeadersWithResponseAsync(String containerName,
         String blob, Integer timeout, String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince,
-        String ifMatch, String ifNoneMatch, String ifTags, String requestId, Integer requestPriority,
-        BlobHttpHeaders blobHttpHeaders, Context context) {
+        String ifMatch, String ifNoneMatch, String ifTags, String requestId, BlobHttpHeaders blobHttpHeaders,
+        Context context) {
         final String comp = "properties";
         final String accept = "application/xml";
         String cacheControlInternal = null;
@@ -4761,7 +4484,7 @@ public final class BlobsImpl {
             .setHttpHeaders(this.client.getUrl(), containerName, blob, comp, timeout, cacheControl, contentType,
                 contentMd5Converted, contentEncoding, contentLanguage, leaseId, ifModifiedSinceConverted,
                 ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags, contentDisposition, this.client.getVersion(),
-                requestId, requestPriority, accept, context)
+                requestId, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -4783,9 +4506,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param blobHttpHeaders Parameter group.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -4795,9 +4515,9 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Void> setHttpHeadersAsync(String containerName, String blob, Integer timeout, String leaseId,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String requestId, Integer requestPriority, BlobHttpHeaders blobHttpHeaders) {
+        String ifTags, String requestId, BlobHttpHeaders blobHttpHeaders) {
         return setHttpHeadersWithResponseAsync(containerName, blob, timeout, leaseId, ifModifiedSince,
-            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, blobHttpHeaders)
+            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, blobHttpHeaders)
                 .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
@@ -4820,9 +4540,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param blobHttpHeaders Parameter group.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -4833,9 +4550,9 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Void> setHttpHeadersAsync(String containerName, String blob, Integer timeout, String leaseId,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String requestId, Integer requestPriority, BlobHttpHeaders blobHttpHeaders, Context context) {
+        String ifTags, String requestId, BlobHttpHeaders blobHttpHeaders, Context context) {
         return setHttpHeadersWithResponseAsync(containerName, blob, timeout, leaseId, ifModifiedSince,
-            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, blobHttpHeaders, context)
+            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, blobHttpHeaders, context)
                 .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
@@ -4858,9 +4575,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param blobHttpHeaders Parameter group.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -4870,12 +4584,11 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<Void>> setHttpHeadersNoCustomHeadersWithResponseAsync(String containerName, String blob,
         Integer timeout, String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince,
-        String ifMatch, String ifNoneMatch, String ifTags, String requestId, Integer requestPriority,
-        BlobHttpHeaders blobHttpHeaders) {
+        String ifMatch, String ifNoneMatch, String ifTags, String requestId, BlobHttpHeaders blobHttpHeaders) {
         return FluxUtil
             .withContext(context -> setHttpHeadersNoCustomHeadersWithResponseAsync(containerName, blob, timeout,
-                leaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority,
-                blobHttpHeaders, context))
+                leaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, blobHttpHeaders,
+                context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -4897,9 +4610,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param blobHttpHeaders Parameter group.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -4910,8 +4620,8 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<Void>> setHttpHeadersNoCustomHeadersWithResponseAsync(String containerName, String blob,
         Integer timeout, String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince,
-        String ifMatch, String ifNoneMatch, String ifTags, String requestId, Integer requestPriority,
-        BlobHttpHeaders blobHttpHeaders, Context context) {
+        String ifMatch, String ifNoneMatch, String ifTags, String requestId, BlobHttpHeaders blobHttpHeaders,
+        Context context) {
         final String comp = "properties";
         final String accept = "application/xml";
         String cacheControlInternal = null;
@@ -4953,7 +4663,7 @@ public final class BlobsImpl {
             .setHttpHeadersNoCustomHeaders(this.client.getUrl(), containerName, blob, comp, timeout, cacheControl,
                 contentType, contentMd5Converted, contentEncoding, contentLanguage, leaseId, ifModifiedSinceConverted,
                 ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags, contentDisposition, this.client.getVersion(),
-                requestId, requestPriority, accept, context)
+                requestId, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -4975,9 +4685,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param blobHttpHeaders Parameter group.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -4988,8 +4695,8 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public ResponseBase<BlobsSetHttpHeadersHeaders, Void> setHttpHeadersWithResponse(String containerName, String blob,
         Integer timeout, String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince,
-        String ifMatch, String ifNoneMatch, String ifTags, String requestId, Integer requestPriority,
-        BlobHttpHeaders blobHttpHeaders, Context context) {
+        String ifMatch, String ifNoneMatch, String ifTags, String requestId, BlobHttpHeaders blobHttpHeaders,
+        Context context) {
         try {
             final String comp = "properties";
             final String accept = "application/xml";
@@ -5031,7 +4738,7 @@ public final class BlobsImpl {
             return service.setHttpHeadersSync(this.client.getUrl(), containerName, blob, comp, timeout, cacheControl,
                 contentType, contentMd5Converted, contentEncoding, contentLanguage, leaseId, ifModifiedSinceConverted,
                 ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags, contentDisposition, this.client.getVersion(),
-                requestId, requestPriority, accept, context);
+                requestId, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -5055,9 +4762,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param blobHttpHeaders Parameter group.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -5066,9 +4770,9 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public void setHttpHeaders(String containerName, String blob, Integer timeout, String leaseId,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String requestId, Integer requestPriority, BlobHttpHeaders blobHttpHeaders) {
+        String ifTags, String requestId, BlobHttpHeaders blobHttpHeaders) {
         setHttpHeadersWithResponse(containerName, blob, timeout, leaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch,
-            ifNoneMatch, ifTags, requestId, requestPriority, blobHttpHeaders, Context.NONE);
+            ifNoneMatch, ifTags, requestId, blobHttpHeaders, Context.NONE);
     }
 
     /**
@@ -5089,9 +4793,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param blobHttpHeaders Parameter group.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -5102,8 +4803,7 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Response<Void> setHttpHeadersNoCustomHeadersWithResponse(String containerName, String blob, Integer timeout,
         String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch, String ifTags, String requestId, Integer requestPriority, BlobHttpHeaders blobHttpHeaders,
-        Context context) {
+        String ifNoneMatch, String ifTags, String requestId, BlobHttpHeaders blobHttpHeaders, Context context) {
         try {
             final String comp = "properties";
             final String accept = "application/xml";
@@ -5145,7 +4845,7 @@ public final class BlobsImpl {
             return service.setHttpHeadersNoCustomHeadersSync(this.client.getUrl(), containerName, blob, comp, timeout,
                 cacheControl, contentType, contentMd5Converted, contentEncoding, contentLanguage, leaseId,
                 ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags, contentDisposition,
-                this.client.getVersion(), requestId, requestPriority, accept, context);
+                this.client.getVersion(), requestId, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -5161,9 +4861,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param ifUnmodifiedSince Specify this header value to operate only on a blob if it has not been modified since
      * the specified date/time.
      * @param immutabilityPolicyExpiry Specifies the date time when the blobs immutability policy is set to expire.
@@ -5181,13 +4878,12 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<BlobsSetImmutabilityPolicyHeaders, Void>> setImmutabilityPolicyWithResponseAsync(
-        String containerName, String blob, Integer timeout, String requestId, Integer requestPriority,
-        OffsetDateTime ifUnmodifiedSince, OffsetDateTime immutabilityPolicyExpiry,
-        BlobImmutabilityPolicyMode immutabilityPolicyMode, String snapshot, String versionId) {
+        String containerName, String blob, Integer timeout, String requestId, OffsetDateTime ifUnmodifiedSince,
+        OffsetDateTime immutabilityPolicyExpiry, BlobImmutabilityPolicyMode immutabilityPolicyMode, String snapshot,
+        String versionId) {
         return FluxUtil
             .withContext(context -> setImmutabilityPolicyWithResponseAsync(containerName, blob, timeout, requestId,
-                requestPriority, ifUnmodifiedSince, immutabilityPolicyExpiry, immutabilityPolicyMode, snapshot,
-                versionId, context))
+                ifUnmodifiedSince, immutabilityPolicyExpiry, immutabilityPolicyMode, snapshot, versionId, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -5201,9 +4897,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param ifUnmodifiedSince Specify this header value to operate only on a blob if it has not been modified since
      * the specified date/time.
      * @param immutabilityPolicyExpiry Specifies the date time when the blobs immutability policy is set to expire.
@@ -5222,9 +4915,9 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<BlobsSetImmutabilityPolicyHeaders, Void>> setImmutabilityPolicyWithResponseAsync(
-        String containerName, String blob, Integer timeout, String requestId, Integer requestPriority,
-        OffsetDateTime ifUnmodifiedSince, OffsetDateTime immutabilityPolicyExpiry,
-        BlobImmutabilityPolicyMode immutabilityPolicyMode, String snapshot, String versionId, Context context) {
+        String containerName, String blob, Integer timeout, String requestId, OffsetDateTime ifUnmodifiedSince,
+        OffsetDateTime immutabilityPolicyExpiry, BlobImmutabilityPolicyMode immutabilityPolicyMode, String snapshot,
+        String versionId, Context context) {
         final String comp = "immutabilityPolicies";
         final String accept = "application/xml";
         DateTimeRfc1123 ifUnmodifiedSinceConverted
@@ -5233,7 +4926,157 @@ public final class BlobsImpl {
             = immutabilityPolicyExpiry == null ? null : new DateTimeRfc1123(immutabilityPolicyExpiry);
         return service
             .setImmutabilityPolicy(this.client.getUrl(), containerName, blob, comp, timeout, this.client.getVersion(),
-                requestId, requestPriority, ifUnmodifiedSinceConverted, immutabilityPolicyExpiryConverted,
+                requestId, ifUnmodifiedSinceConverted, immutabilityPolicyExpiryConverted, immutabilityPolicyMode,
+                snapshot, versionId, accept, context)
+            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
+    }
+
+    /**
+     * The Set Immutability Policy operation sets the immutability policy on the blob.
+     *
+     * @param containerName The container name.
+     * @param blob The blob name.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @param ifUnmodifiedSince Specify this header value to operate only on a blob if it has not been modified since
+     * the specified date/time.
+     * @param immutabilityPolicyExpiry Specifies the date time when the blobs immutability policy is set to expire.
+     * @param immutabilityPolicyMode Specifies the immutability policy mode to set on the blob.
+     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
+     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
+     * of a Blob.&lt;/a&gt;.
+     * @param versionId The version id parameter is an opaque DateTime value that, when present, specifies the version
+     * of the blob to operate on. It's for service version 2019-10-10 and newer.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return A {@link Mono} that completes when a successful response is received.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Mono<Void> setImmutabilityPolicyAsync(String containerName, String blob, Integer timeout, String requestId,
+        OffsetDateTime ifUnmodifiedSince, OffsetDateTime immutabilityPolicyExpiry,
+        BlobImmutabilityPolicyMode immutabilityPolicyMode, String snapshot, String versionId) {
+        return setImmutabilityPolicyWithResponseAsync(containerName, blob, timeout, requestId, ifUnmodifiedSince,
+            immutabilityPolicyExpiry, immutabilityPolicyMode, snapshot, versionId)
+                .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
+                .flatMap(ignored -> Mono.empty());
+    }
+
+    /**
+     * The Set Immutability Policy operation sets the immutability policy on the blob.
+     *
+     * @param containerName The container name.
+     * @param blob The blob name.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @param ifUnmodifiedSince Specify this header value to operate only on a blob if it has not been modified since
+     * the specified date/time.
+     * @param immutabilityPolicyExpiry Specifies the date time when the blobs immutability policy is set to expire.
+     * @param immutabilityPolicyMode Specifies the immutability policy mode to set on the blob.
+     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
+     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
+     * of a Blob.&lt;/a&gt;.
+     * @param versionId The version id parameter is an opaque DateTime value that, when present, specifies the version
+     * of the blob to operate on. It's for service version 2019-10-10 and newer.
+     * @param context The context to associate with this operation.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return A {@link Mono} that completes when a successful response is received.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Mono<Void> setImmutabilityPolicyAsync(String containerName, String blob, Integer timeout, String requestId,
+        OffsetDateTime ifUnmodifiedSince, OffsetDateTime immutabilityPolicyExpiry,
+        BlobImmutabilityPolicyMode immutabilityPolicyMode, String snapshot, String versionId, Context context) {
+        return setImmutabilityPolicyWithResponseAsync(containerName, blob, timeout, requestId, ifUnmodifiedSince,
+            immutabilityPolicyExpiry, immutabilityPolicyMode, snapshot, versionId, context)
+                .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
+                .flatMap(ignored -> Mono.empty());
+    }
+
+    /**
+     * The Set Immutability Policy operation sets the immutability policy on the blob.
+     *
+     * @param containerName The container name.
+     * @param blob The blob name.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @param ifUnmodifiedSince Specify this header value to operate only on a blob if it has not been modified since
+     * the specified date/time.
+     * @param immutabilityPolicyExpiry Specifies the date time when the blobs immutability policy is set to expire.
+     * @param immutabilityPolicyMode Specifies the immutability policy mode to set on the blob.
+     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
+     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
+     * of a Blob.&lt;/a&gt;.
+     * @param versionId The version id parameter is an opaque DateTime value that, when present, specifies the version
+     * of the blob to operate on. It's for service version 2019-10-10 and newer.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return the {@link Response} on successful completion of {@link Mono}.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Mono<Response<Void>> setImmutabilityPolicyNoCustomHeadersWithResponseAsync(String containerName, String blob,
+        Integer timeout, String requestId, OffsetDateTime ifUnmodifiedSince, OffsetDateTime immutabilityPolicyExpiry,
+        BlobImmutabilityPolicyMode immutabilityPolicyMode, String snapshot, String versionId) {
+        return FluxUtil
+            .withContext(context -> setImmutabilityPolicyNoCustomHeadersWithResponseAsync(containerName, blob, timeout,
+                requestId, ifUnmodifiedSince, immutabilityPolicyExpiry, immutabilityPolicyMode, snapshot, versionId,
+                context))
+            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
+    }
+
+    /**
+     * The Set Immutability Policy operation sets the immutability policy on the blob.
+     *
+     * @param containerName The container name.
+     * @param blob The blob name.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @param ifUnmodifiedSince Specify this header value to operate only on a blob if it has not been modified since
+     * the specified date/time.
+     * @param immutabilityPolicyExpiry Specifies the date time when the blobs immutability policy is set to expire.
+     * @param immutabilityPolicyMode Specifies the immutability policy mode to set on the blob.
+     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
+     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
+     * of a Blob.&lt;/a&gt;.
+     * @param versionId The version id parameter is an opaque DateTime value that, when present, specifies the version
+     * of the blob to operate on. It's for service version 2019-10-10 and newer.
+     * @param context The context to associate with this operation.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return the {@link Response} on successful completion of {@link Mono}.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Mono<Response<Void>> setImmutabilityPolicyNoCustomHeadersWithResponseAsync(String containerName, String blob,
+        Integer timeout, String requestId, OffsetDateTime ifUnmodifiedSince, OffsetDateTime immutabilityPolicyExpiry,
+        BlobImmutabilityPolicyMode immutabilityPolicyMode, String snapshot, String versionId, Context context) {
+        final String comp = "immutabilityPolicies";
+        final String accept = "application/xml";
+        DateTimeRfc1123 ifUnmodifiedSinceConverted
+            = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
+        DateTimeRfc1123 immutabilityPolicyExpiryConverted
+            = immutabilityPolicyExpiry == null ? null : new DateTimeRfc1123(immutabilityPolicyExpiry);
+        return service
+            .setImmutabilityPolicyNoCustomHeaders(this.client.getUrl(), containerName, blob, comp, timeout,
+                this.client.getVersion(), requestId, ifUnmodifiedSinceConverted, immutabilityPolicyExpiryConverted,
                 immutabilityPolicyMode, snapshot, versionId, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
@@ -5248,173 +5091,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
-     * @param ifUnmodifiedSince Specify this header value to operate only on a blob if it has not been modified since
-     * the specified date/time.
-     * @param immutabilityPolicyExpiry Specifies the date time when the blobs immutability policy is set to expire.
-     * @param immutabilityPolicyMode Specifies the immutability policy mode to set on the blob.
-     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
-     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
-     * of a Blob.&lt;/a&gt;.
-     * @param versionId The version id parameter is an opaque DateTime value that, when present, specifies the version
-     * of the blob to operate on. It's for service version 2019-10-10 and newer.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return A {@link Mono} that completes when a successful response is received.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Void> setImmutabilityPolicyAsync(String containerName, String blob, Integer timeout, String requestId,
-        Integer requestPriority, OffsetDateTime ifUnmodifiedSince, OffsetDateTime immutabilityPolicyExpiry,
-        BlobImmutabilityPolicyMode immutabilityPolicyMode, String snapshot, String versionId) {
-        return setImmutabilityPolicyWithResponseAsync(containerName, blob, timeout, requestId, requestPriority,
-            ifUnmodifiedSince, immutabilityPolicyExpiry, immutabilityPolicyMode, snapshot, versionId)
-                .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
-                .flatMap(ignored -> Mono.empty());
-    }
-
-    /**
-     * The Set Immutability Policy operation sets the immutability policy on the blob.
-     *
-     * @param containerName The container name.
-     * @param blob The blob name.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
-     * @param ifUnmodifiedSince Specify this header value to operate only on a blob if it has not been modified since
-     * the specified date/time.
-     * @param immutabilityPolicyExpiry Specifies the date time when the blobs immutability policy is set to expire.
-     * @param immutabilityPolicyMode Specifies the immutability policy mode to set on the blob.
-     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
-     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
-     * of a Blob.&lt;/a&gt;.
-     * @param versionId The version id parameter is an opaque DateTime value that, when present, specifies the version
-     * of the blob to operate on. It's for service version 2019-10-10 and newer.
-     * @param context The context to associate with this operation.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return A {@link Mono} that completes when a successful response is received.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Void> setImmutabilityPolicyAsync(String containerName, String blob, Integer timeout, String requestId,
-        Integer requestPriority, OffsetDateTime ifUnmodifiedSince, OffsetDateTime immutabilityPolicyExpiry,
-        BlobImmutabilityPolicyMode immutabilityPolicyMode, String snapshot, String versionId, Context context) {
-        return setImmutabilityPolicyWithResponseAsync(containerName, blob, timeout, requestId, requestPriority,
-            ifUnmodifiedSince, immutabilityPolicyExpiry, immutabilityPolicyMode, snapshot, versionId, context)
-                .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
-                .flatMap(ignored -> Mono.empty());
-    }
-
-    /**
-     * The Set Immutability Policy operation sets the immutability policy on the blob.
-     *
-     * @param containerName The container name.
-     * @param blob The blob name.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
-     * @param ifUnmodifiedSince Specify this header value to operate only on a blob if it has not been modified since
-     * the specified date/time.
-     * @param immutabilityPolicyExpiry Specifies the date time when the blobs immutability policy is set to expire.
-     * @param immutabilityPolicyMode Specifies the immutability policy mode to set on the blob.
-     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
-     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
-     * of a Blob.&lt;/a&gt;.
-     * @param versionId The version id parameter is an opaque DateTime value that, when present, specifies the version
-     * of the blob to operate on. It's for service version 2019-10-10 and newer.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return the {@link Response} on successful completion of {@link Mono}.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Response<Void>> setImmutabilityPolicyNoCustomHeadersWithResponseAsync(String containerName, String blob,
-        Integer timeout, String requestId, Integer requestPriority, OffsetDateTime ifUnmodifiedSince,
-        OffsetDateTime immutabilityPolicyExpiry, BlobImmutabilityPolicyMode immutabilityPolicyMode, String snapshot,
-        String versionId) {
-        return FluxUtil
-            .withContext(context -> setImmutabilityPolicyNoCustomHeadersWithResponseAsync(containerName, blob, timeout,
-                requestId, requestPriority, ifUnmodifiedSince, immutabilityPolicyExpiry, immutabilityPolicyMode,
-                snapshot, versionId, context))
-            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
-    }
-
-    /**
-     * The Set Immutability Policy operation sets the immutability policy on the blob.
-     *
-     * @param containerName The container name.
-     * @param blob The blob name.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
-     * @param ifUnmodifiedSince Specify this header value to operate only on a blob if it has not been modified since
-     * the specified date/time.
-     * @param immutabilityPolicyExpiry Specifies the date time when the blobs immutability policy is set to expire.
-     * @param immutabilityPolicyMode Specifies the immutability policy mode to set on the blob.
-     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
-     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
-     * of a Blob.&lt;/a&gt;.
-     * @param versionId The version id parameter is an opaque DateTime value that, when present, specifies the version
-     * of the blob to operate on. It's for service version 2019-10-10 and newer.
-     * @param context The context to associate with this operation.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return the {@link Response} on successful completion of {@link Mono}.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Response<Void>> setImmutabilityPolicyNoCustomHeadersWithResponseAsync(String containerName, String blob,
-        Integer timeout, String requestId, Integer requestPriority, OffsetDateTime ifUnmodifiedSince,
-        OffsetDateTime immutabilityPolicyExpiry, BlobImmutabilityPolicyMode immutabilityPolicyMode, String snapshot,
-        String versionId, Context context) {
-        final String comp = "immutabilityPolicies";
-        final String accept = "application/xml";
-        DateTimeRfc1123 ifUnmodifiedSinceConverted
-            = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
-        DateTimeRfc1123 immutabilityPolicyExpiryConverted
-            = immutabilityPolicyExpiry == null ? null : new DateTimeRfc1123(immutabilityPolicyExpiry);
-        return service
-            .setImmutabilityPolicyNoCustomHeaders(this.client.getUrl(), containerName, blob, comp, timeout,
-                this.client.getVersion(), requestId, requestPriority, ifUnmodifiedSinceConverted,
-                immutabilityPolicyExpiryConverted, immutabilityPolicyMode, snapshot, versionId, accept, context)
-            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
-    }
-
-    /**
-     * The Set Immutability Policy operation sets the immutability policy on the blob.
-     *
-     * @param containerName The container name.
-     * @param blob The blob name.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param ifUnmodifiedSince Specify this header value to operate only on a blob if it has not been modified since
      * the specified date/time.
      * @param immutabilityPolicyExpiry Specifies the date time when the blobs immutability policy is set to expire.
@@ -5433,7 +5109,7 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public ResponseBase<BlobsSetImmutabilityPolicyHeaders, Void> setImmutabilityPolicyWithResponse(String containerName,
-        String blob, Integer timeout, String requestId, Integer requestPriority, OffsetDateTime ifUnmodifiedSince,
+        String blob, Integer timeout, String requestId, OffsetDateTime ifUnmodifiedSince,
         OffsetDateTime immutabilityPolicyExpiry, BlobImmutabilityPolicyMode immutabilityPolicyMode, String snapshot,
         String versionId, Context context) {
         try {
@@ -5444,8 +5120,8 @@ public final class BlobsImpl {
             DateTimeRfc1123 immutabilityPolicyExpiryConverted
                 = immutabilityPolicyExpiry == null ? null : new DateTimeRfc1123(immutabilityPolicyExpiry);
             return service.setImmutabilityPolicySync(this.client.getUrl(), containerName, blob, comp, timeout,
-                this.client.getVersion(), requestId, requestPriority, ifUnmodifiedSinceConverted,
-                immutabilityPolicyExpiryConverted, immutabilityPolicyMode, snapshot, versionId, accept, context);
+                this.client.getVersion(), requestId, ifUnmodifiedSinceConverted, immutabilityPolicyExpiryConverted,
+                immutabilityPolicyMode, snapshot, versionId, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -5461,9 +5137,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param ifUnmodifiedSince Specify this header value to operate only on a blob if it has not been modified since
      * the specified date/time.
      * @param immutabilityPolicyExpiry Specifies the date time when the blobs immutability policy is set to expire.
@@ -5480,9 +5153,9 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public void setImmutabilityPolicy(String containerName, String blob, Integer timeout, String requestId,
-        Integer requestPriority, OffsetDateTime ifUnmodifiedSince, OffsetDateTime immutabilityPolicyExpiry,
+        OffsetDateTime ifUnmodifiedSince, OffsetDateTime immutabilityPolicyExpiry,
         BlobImmutabilityPolicyMode immutabilityPolicyMode, String snapshot, String versionId) {
-        setImmutabilityPolicyWithResponse(containerName, blob, timeout, requestId, requestPriority, ifUnmodifiedSince,
+        setImmutabilityPolicyWithResponse(containerName, blob, timeout, requestId, ifUnmodifiedSince,
             immutabilityPolicyExpiry, immutabilityPolicyMode, snapshot, versionId, Context.NONE);
     }
 
@@ -5496,9 +5169,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param ifUnmodifiedSince Specify this header value to operate only on a blob if it has not been modified since
      * the specified date/time.
      * @param immutabilityPolicyExpiry Specifies the date time when the blobs immutability policy is set to expire.
@@ -5517,9 +5187,8 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Response<Void> setImmutabilityPolicyNoCustomHeadersWithResponse(String containerName, String blob,
-        Integer timeout, String requestId, Integer requestPriority, OffsetDateTime ifUnmodifiedSince,
-        OffsetDateTime immutabilityPolicyExpiry, BlobImmutabilityPolicyMode immutabilityPolicyMode, String snapshot,
-        String versionId, Context context) {
+        Integer timeout, String requestId, OffsetDateTime ifUnmodifiedSince, OffsetDateTime immutabilityPolicyExpiry,
+        BlobImmutabilityPolicyMode immutabilityPolicyMode, String snapshot, String versionId, Context context) {
         try {
             final String comp = "immutabilityPolicies";
             final String accept = "application/xml";
@@ -5528,7 +5197,7 @@ public final class BlobsImpl {
             DateTimeRfc1123 immutabilityPolicyExpiryConverted
                 = immutabilityPolicyExpiry == null ? null : new DateTimeRfc1123(immutabilityPolicyExpiry);
             return service.setImmutabilityPolicyNoCustomHeadersSync(this.client.getUrl(), containerName, blob, comp,
-                timeout, this.client.getVersion(), requestId, requestPriority, ifUnmodifiedSinceConverted,
+                timeout, this.client.getVersion(), requestId, ifUnmodifiedSinceConverted,
                 immutabilityPolicyExpiryConverted, immutabilityPolicyMode, snapshot, versionId, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
@@ -5545,9 +5214,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
      * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
@@ -5561,11 +5227,10 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<BlobsDeleteImmutabilityPolicyHeaders, Void>> deleteImmutabilityPolicyWithResponseAsync(
-        String containerName, String blob, Integer timeout, String requestId, Integer requestPriority, String snapshot,
-        String versionId) {
+        String containerName, String blob, Integer timeout, String requestId, String snapshot, String versionId) {
         return FluxUtil
             .withContext(context -> deleteImmutabilityPolicyWithResponseAsync(containerName, blob, timeout, requestId,
-                requestPriority, snapshot, versionId, context))
+                snapshot, versionId, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -5579,9 +5244,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
      * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
@@ -5596,149 +5258,13 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<BlobsDeleteImmutabilityPolicyHeaders, Void>> deleteImmutabilityPolicyWithResponseAsync(
-        String containerName, String blob, Integer timeout, String requestId, Integer requestPriority, String snapshot,
-        String versionId, Context context) {
-        final String comp = "immutabilityPolicies";
-        final String accept = "application/xml";
-        return service
-            .deleteImmutabilityPolicy(this.client.getUrl(), containerName, blob, comp, timeout,
-                this.client.getVersion(), requestId, requestPriority, snapshot, versionId, accept, context)
-            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
-    }
-
-    /**
-     * The Delete Immutability Policy operation deletes the immutability policy on the blob.
-     *
-     * @param containerName The container name.
-     * @param blob The blob name.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
-     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
-     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
-     * of a Blob.&lt;/a&gt;.
-     * @param versionId The version id parameter is an opaque DateTime value that, when present, specifies the version
-     * of the blob to operate on. It's for service version 2019-10-10 and newer.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return A {@link Mono} that completes when a successful response is received.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Void> deleteImmutabilityPolicyAsync(String containerName, String blob, Integer timeout,
-        String requestId, Integer requestPriority, String snapshot, String versionId) {
-        return deleteImmutabilityPolicyWithResponseAsync(containerName, blob, timeout, requestId, requestPriority,
-            snapshot, versionId).onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
-                .flatMap(ignored -> Mono.empty());
-    }
-
-    /**
-     * The Delete Immutability Policy operation deletes the immutability policy on the blob.
-     *
-     * @param containerName The container name.
-     * @param blob The blob name.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
-     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
-     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
-     * of a Blob.&lt;/a&gt;.
-     * @param versionId The version id parameter is an opaque DateTime value that, when present, specifies the version
-     * of the blob to operate on. It's for service version 2019-10-10 and newer.
-     * @param context The context to associate with this operation.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return A {@link Mono} that completes when a successful response is received.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Void> deleteImmutabilityPolicyAsync(String containerName, String blob, Integer timeout,
-        String requestId, Integer requestPriority, String snapshot, String versionId, Context context) {
-        return deleteImmutabilityPolicyWithResponseAsync(containerName, blob, timeout, requestId, requestPriority,
-            snapshot, versionId, context)
-                .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
-                .flatMap(ignored -> Mono.empty());
-    }
-
-    /**
-     * The Delete Immutability Policy operation deletes the immutability policy on the blob.
-     *
-     * @param containerName The container name.
-     * @param blob The blob name.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
-     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
-     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
-     * of a Blob.&lt;/a&gt;.
-     * @param versionId The version id parameter is an opaque DateTime value that, when present, specifies the version
-     * of the blob to operate on. It's for service version 2019-10-10 and newer.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return the {@link Response} on successful completion of {@link Mono}.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Response<Void>> deleteImmutabilityPolicyNoCustomHeadersWithResponseAsync(String containerName,
-        String blob, Integer timeout, String requestId, Integer requestPriority, String snapshot, String versionId) {
-        return FluxUtil
-            .withContext(context -> deleteImmutabilityPolicyNoCustomHeadersWithResponseAsync(containerName, blob,
-                timeout, requestId, requestPriority, snapshot, versionId, context))
-            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
-    }
-
-    /**
-     * The Delete Immutability Policy operation deletes the immutability policy on the blob.
-     *
-     * @param containerName The container name.
-     * @param blob The blob name.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
-     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
-     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
-     * of a Blob.&lt;/a&gt;.
-     * @param versionId The version id parameter is an opaque DateTime value that, when present, specifies the version
-     * of the blob to operate on. It's for service version 2019-10-10 and newer.
-     * @param context The context to associate with this operation.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return the {@link Response} on successful completion of {@link Mono}.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Response<Void>> deleteImmutabilityPolicyNoCustomHeadersWithResponseAsync(String containerName,
-        String blob, Integer timeout, String requestId, Integer requestPriority, String snapshot, String versionId,
+        String containerName, String blob, Integer timeout, String requestId, String snapshot, String versionId,
         Context context) {
         final String comp = "immutabilityPolicies";
         final String accept = "application/xml";
         return service
-            .deleteImmutabilityPolicyNoCustomHeaders(this.client.getUrl(), containerName, blob, comp, timeout,
-                this.client.getVersion(), requestId, requestPriority, snapshot, versionId, accept, context)
+            .deleteImmutabilityPolicy(this.client.getUrl(), containerName, blob, comp, timeout,
+                this.client.getVersion(), requestId, snapshot, versionId, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -5752,9 +5278,128 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
+     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
+     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
+     * of a Blob.&lt;/a&gt;.
+     * @param versionId The version id parameter is an opaque DateTime value that, when present, specifies the version
+     * of the blob to operate on. It's for service version 2019-10-10 and newer.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return A {@link Mono} that completes when a successful response is received.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Mono<Void> deleteImmutabilityPolicyAsync(String containerName, String blob, Integer timeout,
+        String requestId, String snapshot, String versionId) {
+        return deleteImmutabilityPolicyWithResponseAsync(containerName, blob, timeout, requestId, snapshot, versionId)
+            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
+            .flatMap(ignored -> Mono.empty());
+    }
+
+    /**
+     * The Delete Immutability Policy operation deletes the immutability policy on the blob.
+     *
+     * @param containerName The container name.
+     * @param blob The blob name.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
+     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
+     * of a Blob.&lt;/a&gt;.
+     * @param versionId The version id parameter is an opaque DateTime value that, when present, specifies the version
+     * of the blob to operate on. It's for service version 2019-10-10 and newer.
+     * @param context The context to associate with this operation.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return A {@link Mono} that completes when a successful response is received.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Mono<Void> deleteImmutabilityPolicyAsync(String containerName, String blob, Integer timeout,
+        String requestId, String snapshot, String versionId, Context context) {
+        return deleteImmutabilityPolicyWithResponseAsync(containerName, blob, timeout, requestId, snapshot, versionId,
+            context).onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
+                .flatMap(ignored -> Mono.empty());
+    }
+
+    /**
+     * The Delete Immutability Policy operation deletes the immutability policy on the blob.
+     *
+     * @param containerName The container name.
+     * @param blob The blob name.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
+     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
+     * of a Blob.&lt;/a&gt;.
+     * @param versionId The version id parameter is an opaque DateTime value that, when present, specifies the version
+     * of the blob to operate on. It's for service version 2019-10-10 and newer.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return the {@link Response} on successful completion of {@link Mono}.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Mono<Response<Void>> deleteImmutabilityPolicyNoCustomHeadersWithResponseAsync(String containerName,
+        String blob, Integer timeout, String requestId, String snapshot, String versionId) {
+        return FluxUtil
+            .withContext(context -> deleteImmutabilityPolicyNoCustomHeadersWithResponseAsync(containerName, blob,
+                timeout, requestId, snapshot, versionId, context))
+            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
+    }
+
+    /**
+     * The Delete Immutability Policy operation deletes the immutability policy on the blob.
+     *
+     * @param containerName The container name.
+     * @param blob The blob name.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
+     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
+     * of a Blob.&lt;/a&gt;.
+     * @param versionId The version id parameter is an opaque DateTime value that, when present, specifies the version
+     * of the blob to operate on. It's for service version 2019-10-10 and newer.
+     * @param context The context to associate with this operation.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return the {@link Response} on successful completion of {@link Mono}.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Mono<Response<Void>> deleteImmutabilityPolicyNoCustomHeadersWithResponseAsync(String containerName,
+        String blob, Integer timeout, String requestId, String snapshot, String versionId, Context context) {
+        final String comp = "immutabilityPolicies";
+        final String accept = "application/xml";
+        return service
+            .deleteImmutabilityPolicyNoCustomHeaders(this.client.getUrl(), containerName, blob, comp, timeout,
+                this.client.getVersion(), requestId, snapshot, versionId, accept, context)
+            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
+    }
+
+    /**
+     * The Delete Immutability Policy operation deletes the immutability policy on the blob.
+     *
+     * @param containerName The container name.
+     * @param blob The blob name.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
      * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
      * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
@@ -5769,13 +5414,13 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public ResponseBase<BlobsDeleteImmutabilityPolicyHeaders, Void> deleteImmutabilityPolicyWithResponse(
-        String containerName, String blob, Integer timeout, String requestId, Integer requestPriority, String snapshot,
-        String versionId, Context context) {
+        String containerName, String blob, Integer timeout, String requestId, String snapshot, String versionId,
+        Context context) {
         try {
             final String comp = "immutabilityPolicies";
             final String accept = "application/xml";
             return service.deleteImmutabilityPolicySync(this.client.getUrl(), containerName, blob, comp, timeout,
-                this.client.getVersion(), requestId, requestPriority, snapshot, versionId, accept, context);
+                this.client.getVersion(), requestId, snapshot, versionId, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -5791,9 +5436,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
      * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
@@ -5806,9 +5448,9 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public void deleteImmutabilityPolicy(String containerName, String blob, Integer timeout, String requestId,
-        Integer requestPriority, String snapshot, String versionId) {
-        deleteImmutabilityPolicyWithResponse(containerName, blob, timeout, requestId, requestPriority, snapshot,
-            versionId, Context.NONE);
+        String snapshot, String versionId) {
+        deleteImmutabilityPolicyWithResponse(containerName, blob, timeout, requestId, snapshot, versionId,
+            Context.NONE);
     }
 
     /**
@@ -5821,9 +5463,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
      * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
@@ -5838,13 +5477,12 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Response<Void> deleteImmutabilityPolicyNoCustomHeadersWithResponse(String containerName, String blob,
-        Integer timeout, String requestId, Integer requestPriority, String snapshot, String versionId,
-        Context context) {
+        Integer timeout, String requestId, String snapshot, String versionId, Context context) {
         try {
             final String comp = "immutabilityPolicies";
             final String accept = "application/xml";
             return service.deleteImmutabilityPolicyNoCustomHeadersSync(this.client.getUrl(), containerName, blob, comp,
-                timeout, this.client.getVersion(), requestId, requestPriority, snapshot, versionId, accept, context);
+                timeout, this.client.getVersion(), requestId, snapshot, versionId, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -5861,9 +5499,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
      * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
@@ -5877,11 +5512,10 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<BlobsSetLegalHoldHeaders, Void>> setLegalHoldWithResponseAsync(String containerName,
-        String blob, boolean legalHold, Integer timeout, String requestId, Integer requestPriority, String snapshot,
-        String versionId) {
+        String blob, boolean legalHold, Integer timeout, String requestId, String snapshot, String versionId) {
         return FluxUtil
             .withContext(context -> setLegalHoldWithResponseAsync(containerName, blob, legalHold, timeout, requestId,
-                requestPriority, snapshot, versionId, context))
+                snapshot, versionId, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -5896,9 +5530,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
      * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
@@ -5913,13 +5544,13 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<BlobsSetLegalHoldHeaders, Void>> setLegalHoldWithResponseAsync(String containerName,
-        String blob, boolean legalHold, Integer timeout, String requestId, Integer requestPriority, String snapshot,
-        String versionId, Context context) {
+        String blob, boolean legalHold, Integer timeout, String requestId, String snapshot, String versionId,
+        Context context) {
         final String comp = "legalhold";
         final String accept = "application/xml";
         return service
             .setLegalHold(this.client.getUrl(), containerName, blob, comp, timeout, this.client.getVersion(), requestId,
-                requestPriority, legalHold, snapshot, versionId, accept, context)
+                legalHold, snapshot, versionId, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -5934,9 +5565,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
      * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
@@ -5950,10 +5578,10 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Void> setLegalHoldAsync(String containerName, String blob, boolean legalHold, Integer timeout,
-        String requestId, Integer requestPriority, String snapshot, String versionId) {
-        return setLegalHoldWithResponseAsync(containerName, blob, legalHold, timeout, requestId, requestPriority,
-            snapshot, versionId).onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
-                .flatMap(ignored -> Mono.empty());
+        String requestId, String snapshot, String versionId) {
+        return setLegalHoldWithResponseAsync(containerName, blob, legalHold, timeout, requestId, snapshot, versionId)
+            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
+            .flatMap(ignored -> Mono.empty());
     }
 
     /**
@@ -5967,9 +5595,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
      * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
@@ -5984,10 +5609,9 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Void> setLegalHoldAsync(String containerName, String blob, boolean legalHold, Integer timeout,
-        String requestId, Integer requestPriority, String snapshot, String versionId, Context context) {
-        return setLegalHoldWithResponseAsync(containerName, blob, legalHold, timeout, requestId, requestPriority,
-            snapshot, versionId, context)
-                .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
+        String requestId, String snapshot, String versionId, Context context) {
+        return setLegalHoldWithResponseAsync(containerName, blob, legalHold, timeout, requestId, snapshot, versionId,
+            context).onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
 
@@ -6002,9 +5626,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
      * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
@@ -6018,11 +5639,10 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<Void>> setLegalHoldNoCustomHeadersWithResponseAsync(String containerName, String blob,
-        boolean legalHold, Integer timeout, String requestId, Integer requestPriority, String snapshot,
-        String versionId) {
+        boolean legalHold, Integer timeout, String requestId, String snapshot, String versionId) {
         return FluxUtil
             .withContext(context -> setLegalHoldNoCustomHeadersWithResponseAsync(containerName, blob, legalHold,
-                timeout, requestId, requestPriority, snapshot, versionId, context))
+                timeout, requestId, snapshot, versionId, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -6037,9 +5657,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
      * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
@@ -6054,13 +5671,12 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<Void>> setLegalHoldNoCustomHeadersWithResponseAsync(String containerName, String blob,
-        boolean legalHold, Integer timeout, String requestId, Integer requestPriority, String snapshot,
-        String versionId, Context context) {
+        boolean legalHold, Integer timeout, String requestId, String snapshot, String versionId, Context context) {
         final String comp = "legalhold";
         final String accept = "application/xml";
         return service
             .setLegalHoldNoCustomHeaders(this.client.getUrl(), containerName, blob, comp, timeout,
-                this.client.getVersion(), requestId, requestPriority, legalHold, snapshot, versionId, accept, context)
+                this.client.getVersion(), requestId, legalHold, snapshot, versionId, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -6075,9 +5691,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
      * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
@@ -6092,13 +5705,12 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public ResponseBase<BlobsSetLegalHoldHeaders, Void> setLegalHoldWithResponse(String containerName, String blob,
-        boolean legalHold, Integer timeout, String requestId, Integer requestPriority, String snapshot,
-        String versionId, Context context) {
+        boolean legalHold, Integer timeout, String requestId, String snapshot, String versionId, Context context) {
         try {
             final String comp = "legalhold";
             final String accept = "application/xml";
             return service.setLegalHoldSync(this.client.getUrl(), containerName, blob, comp, timeout,
-                this.client.getVersion(), requestId, requestPriority, legalHold, snapshot, versionId, accept, context);
+                this.client.getVersion(), requestId, legalHold, snapshot, versionId, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -6115,9 +5727,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
      * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
@@ -6130,9 +5739,8 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public void setLegalHold(String containerName, String blob, boolean legalHold, Integer timeout, String requestId,
-        Integer requestPriority, String snapshot, String versionId) {
-        setLegalHoldWithResponse(containerName, blob, legalHold, timeout, requestId, requestPriority, snapshot,
-            versionId, Context.NONE);
+        String snapshot, String versionId) {
+        setLegalHoldWithResponse(containerName, blob, legalHold, timeout, requestId, snapshot, versionId, Context.NONE);
     }
 
     /**
@@ -6146,9 +5754,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
      * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
@@ -6163,13 +5768,12 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Response<Void> setLegalHoldNoCustomHeadersWithResponse(String containerName, String blob, boolean legalHold,
-        Integer timeout, String requestId, Integer requestPriority, String snapshot, String versionId,
-        Context context) {
+        Integer timeout, String requestId, String snapshot, String versionId, Context context) {
         try {
             final String comp = "legalhold";
             final String accept = "application/xml";
             return service.setLegalHoldNoCustomHeadersSync(this.client.getUrl(), containerName, blob, comp, timeout,
-                this.client.getVersion(), requestId, requestPriority, legalHold, snapshot, versionId, accept, context);
+                this.client.getVersion(), requestId, legalHold, snapshot, versionId, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -6200,9 +5804,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param encryptionScopeParam Parameter group.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -6214,10 +5815,10 @@ public final class BlobsImpl {
     public Mono<ResponseBase<BlobsSetMetadataHeaders, Void>> setMetadataWithResponseAsync(String containerName,
         String blob, Integer timeout, Map<String, String> metadata, String leaseId, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        Integer requestPriority, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam) {
+        CpkInfo cpkInfo, EncryptionScope encryptionScopeParam) {
         return FluxUtil
             .withContext(context -> setMetadataWithResponseAsync(containerName, blob, timeout, metadata, leaseId,
-                ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, cpkInfo,
+                ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, cpkInfo,
                 encryptionScopeParam, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
@@ -6247,9 +5848,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param encryptionScopeParam Parameter group.
      * @param context The context to associate with this operation.
@@ -6262,7 +5860,7 @@ public final class BlobsImpl {
     public Mono<ResponseBase<BlobsSetMetadataHeaders, Void>> setMetadataWithResponseAsync(String containerName,
         String blob, Integer timeout, Map<String, String> metadata, String leaseId, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        Integer requestPriority, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam, Context context) {
+        CpkInfo cpkInfo, EncryptionScope encryptionScopeParam, Context context) {
         final String comp = "metadata";
         final String accept = "application/xml";
         String encryptionKeyInternal = null;
@@ -6292,8 +5890,8 @@ public final class BlobsImpl {
         return service
             .setMetadata(this.client.getUrl(), containerName, blob, comp, timeout, metadata, leaseId, encryptionKey,
                 encryptionKeySha256, encryptionAlgorithm, encryptionScope, ifModifiedSinceConverted,
-                ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags, this.client.getVersion(), requestId,
-                requestPriority, accept, context)
+                ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags, this.client.getVersion(), requestId, accept,
+                context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -6322,9 +5920,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param encryptionScopeParam Parameter group.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -6335,10 +5930,9 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Void> setMetadataAsync(String containerName, String blob, Integer timeout, Map<String, String> metadata,
         String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch, String ifTags, String requestId, Integer requestPriority, CpkInfo cpkInfo,
-        EncryptionScope encryptionScopeParam) {
+        String ifNoneMatch, String ifTags, String requestId, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam) {
         return setMetadataWithResponseAsync(containerName, blob, timeout, metadata, leaseId, ifModifiedSince,
-            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, cpkInfo, encryptionScopeParam)
+            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, cpkInfo, encryptionScopeParam)
                 .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
@@ -6368,9 +5962,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param encryptionScopeParam Parameter group.
      * @param context The context to associate with this operation.
@@ -6382,11 +5973,11 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Void> setMetadataAsync(String containerName, String blob, Integer timeout, Map<String, String> metadata,
         String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch, String ifTags, String requestId, Integer requestPriority, CpkInfo cpkInfo,
-        EncryptionScope encryptionScopeParam, Context context) {
+        String ifNoneMatch, String ifTags, String requestId, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam,
+        Context context) {
         return setMetadataWithResponseAsync(containerName, blob, timeout, metadata, leaseId, ifModifiedSince,
-            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, cpkInfo, encryptionScopeParam,
-            context).onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
+            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, cpkInfo, encryptionScopeParam, context)
+                .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
 
@@ -6415,9 +6006,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param encryptionScopeParam Parameter group.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -6429,11 +6017,11 @@ public final class BlobsImpl {
     public Mono<Response<Void>> setMetadataNoCustomHeadersWithResponseAsync(String containerName, String blob,
         Integer timeout, Map<String, String> metadata, String leaseId, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        Integer requestPriority, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam) {
+        CpkInfo cpkInfo, EncryptionScope encryptionScopeParam) {
         return FluxUtil
             .withContext(context -> setMetadataNoCustomHeadersWithResponseAsync(containerName, blob, timeout, metadata,
-                leaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority,
-                cpkInfo, encryptionScopeParam, context))
+                leaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, cpkInfo,
+                encryptionScopeParam, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -6462,9 +6050,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param encryptionScopeParam Parameter group.
      * @param context The context to associate with this operation.
@@ -6477,7 +6062,7 @@ public final class BlobsImpl {
     public Mono<Response<Void>> setMetadataNoCustomHeadersWithResponseAsync(String containerName, String blob,
         Integer timeout, Map<String, String> metadata, String leaseId, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        Integer requestPriority, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam, Context context) {
+        CpkInfo cpkInfo, EncryptionScope encryptionScopeParam, Context context) {
         final String comp = "metadata";
         final String accept = "application/xml";
         String encryptionKeyInternal = null;
@@ -6507,8 +6092,8 @@ public final class BlobsImpl {
         return service
             .setMetadataNoCustomHeaders(this.client.getUrl(), containerName, blob, comp, timeout, metadata, leaseId,
                 encryptionKey, encryptionKeySha256, encryptionAlgorithm, encryptionScope, ifModifiedSinceConverted,
-                ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags, this.client.getVersion(), requestId,
-                requestPriority, accept, context)
+                ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags, this.client.getVersion(), requestId, accept,
+                context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -6537,9 +6122,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param encryptionScopeParam Parameter group.
      * @param context The context to associate with this operation.
@@ -6552,7 +6134,7 @@ public final class BlobsImpl {
     public ResponseBase<BlobsSetMetadataHeaders, Void> setMetadataWithResponse(String containerName, String blob,
         Integer timeout, Map<String, String> metadata, String leaseId, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        Integer requestPriority, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam, Context context) {
+        CpkInfo cpkInfo, EncryptionScope encryptionScopeParam, Context context) {
         try {
             final String comp = "metadata";
             final String accept = "application/xml";
@@ -6582,8 +6164,8 @@ public final class BlobsImpl {
                 = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
             return service.setMetadataSync(this.client.getUrl(), containerName, blob, comp, timeout, metadata, leaseId,
                 encryptionKey, encryptionKeySha256, encryptionAlgorithm, encryptionScope, ifModifiedSinceConverted,
-                ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags, this.client.getVersion(), requestId,
-                requestPriority, accept, context);
+                ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags, this.client.getVersion(), requestId, accept,
+                context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -6614,9 +6196,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param encryptionScopeParam Parameter group.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -6626,10 +6205,9 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public void setMetadata(String containerName, String blob, Integer timeout, Map<String, String> metadata,
         String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch, String ifTags, String requestId, Integer requestPriority, CpkInfo cpkInfo,
-        EncryptionScope encryptionScopeParam) {
+        String ifNoneMatch, String ifTags, String requestId, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam) {
         setMetadataWithResponse(containerName, blob, timeout, metadata, leaseId, ifModifiedSince, ifUnmodifiedSince,
-            ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, cpkInfo, encryptionScopeParam, Context.NONE);
+            ifMatch, ifNoneMatch, ifTags, requestId, cpkInfo, encryptionScopeParam, Context.NONE);
     }
 
     /**
@@ -6657,9 +6235,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param encryptionScopeParam Parameter group.
      * @param context The context to associate with this operation.
@@ -6671,7 +6246,7 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Response<Void> setMetadataNoCustomHeadersWithResponse(String containerName, String blob, Integer timeout,
         Map<String, String> metadata, String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince,
-        String ifMatch, String ifNoneMatch, String ifTags, String requestId, Integer requestPriority, CpkInfo cpkInfo,
+        String ifMatch, String ifNoneMatch, String ifTags, String requestId, CpkInfo cpkInfo,
         EncryptionScope encryptionScopeParam, Context context) {
         try {
             final String comp = "metadata";
@@ -6703,7 +6278,7 @@ public final class BlobsImpl {
             return service.setMetadataNoCustomHeadersSync(this.client.getUrl(), containerName, blob, comp, timeout,
                 metadata, leaseId, encryptionKey, encryptionKeySha256, encryptionAlgorithm, encryptionScope,
                 ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
-                this.client.getVersion(), requestId, requestPriority, accept, context);
+                this.client.getVersion(), requestId, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -6732,9 +6307,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -6743,12 +6315,10 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<BlobsAcquireLeaseHeaders, Void>> acquireLeaseWithResponseAsync(String containerName,
         String blob, Integer timeout, Integer duration, String proposedLeaseId, OffsetDateTime ifModifiedSince,
-        OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        Integer requestPriority) {
+        OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId) {
         return FluxUtil
             .withContext(context -> acquireLeaseWithResponseAsync(containerName, blob, timeout, duration,
-                proposedLeaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId,
-                requestPriority, context))
+                proposedLeaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -6775,9 +6345,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -6788,7 +6355,7 @@ public final class BlobsImpl {
     public Mono<ResponseBase<BlobsAcquireLeaseHeaders, Void>> acquireLeaseWithResponseAsync(String containerName,
         String blob, Integer timeout, Integer duration, String proposedLeaseId, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        Integer requestPriority, Context context) {
+        Context context) {
         final String comp = "lease";
         final String action = "acquire";
         final String accept = "application/xml";
@@ -6799,7 +6366,7 @@ public final class BlobsImpl {
         return service
             .acquireLease(this.client.getUrl(), containerName, blob, comp, action, timeout, duration, proposedLeaseId,
                 ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
-                this.client.getVersion(), requestId, requestPriority, accept, context)
+                this.client.getVersion(), requestId, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -6826,9 +6393,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -6837,9 +6401,9 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Void> acquireLeaseAsync(String containerName, String blob, Integer timeout, Integer duration,
         String proposedLeaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch, String ifTags, String requestId, Integer requestPriority) {
+        String ifNoneMatch, String ifTags, String requestId) {
         return acquireLeaseWithResponseAsync(containerName, blob, timeout, duration, proposedLeaseId, ifModifiedSince,
-            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority)
+            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId)
                 .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
@@ -6867,9 +6431,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -6879,9 +6440,9 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Void> acquireLeaseAsync(String containerName, String blob, Integer timeout, Integer duration,
         String proposedLeaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch, String ifTags, String requestId, Integer requestPriority, Context context) {
+        String ifNoneMatch, String ifTags, String requestId, Context context) {
         return acquireLeaseWithResponseAsync(containerName, blob, timeout, duration, proposedLeaseId, ifModifiedSince,
-            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, context)
+            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, context)
                 .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
@@ -6909,9 +6470,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -6920,12 +6478,10 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<Void>> acquireLeaseNoCustomHeadersWithResponseAsync(String containerName, String blob,
         Integer timeout, Integer duration, String proposedLeaseId, OffsetDateTime ifModifiedSince,
-        OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        Integer requestPriority) {
+        OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId) {
         return FluxUtil
             .withContext(context -> acquireLeaseNoCustomHeadersWithResponseAsync(containerName, blob, timeout, duration,
-                proposedLeaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId,
-                requestPriority, context))
+                proposedLeaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -6952,9 +6508,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -6965,7 +6518,7 @@ public final class BlobsImpl {
     public Mono<Response<Void>> acquireLeaseNoCustomHeadersWithResponseAsync(String containerName, String blob,
         Integer timeout, Integer duration, String proposedLeaseId, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        Integer requestPriority, Context context) {
+        Context context) {
         final String comp = "lease";
         final String action = "acquire";
         final String accept = "application/xml";
@@ -6976,7 +6529,7 @@ public final class BlobsImpl {
         return service
             .acquireLeaseNoCustomHeaders(this.client.getUrl(), containerName, blob, comp, action, timeout, duration,
                 proposedLeaseId, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
-                this.client.getVersion(), requestId, requestPriority, accept, context)
+                this.client.getVersion(), requestId, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -7003,9 +6556,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -7016,7 +6566,7 @@ public final class BlobsImpl {
     public ResponseBase<BlobsAcquireLeaseHeaders, Void> acquireLeaseWithResponse(String containerName, String blob,
         Integer timeout, Integer duration, String proposedLeaseId, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        Integer requestPriority, Context context) {
+        Context context) {
         try {
             final String comp = "lease";
             final String action = "acquire";
@@ -7027,7 +6577,7 @@ public final class BlobsImpl {
                 = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
             return service.acquireLeaseSync(this.client.getUrl(), containerName, blob, comp, action, timeout, duration,
                 proposedLeaseId, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
-                this.client.getVersion(), requestId, requestPriority, accept, context);
+                this.client.getVersion(), requestId, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -7056,9 +6606,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -7066,9 +6613,9 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public void acquireLease(String containerName, String blob, Integer timeout, Integer duration,
         String proposedLeaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch, String ifTags, String requestId, Integer requestPriority) {
+        String ifNoneMatch, String ifTags, String requestId) {
         acquireLeaseWithResponse(containerName, blob, timeout, duration, proposedLeaseId, ifModifiedSince,
-            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, Context.NONE);
+            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, Context.NONE);
     }
 
     /**
@@ -7094,9 +6641,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -7106,7 +6650,7 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Response<Void> acquireLeaseNoCustomHeadersWithResponse(String containerName, String blob, Integer timeout,
         Integer duration, String proposedLeaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince,
-        String ifMatch, String ifNoneMatch, String ifTags, String requestId, Integer requestPriority, Context context) {
+        String ifMatch, String ifNoneMatch, String ifTags, String requestId, Context context) {
         try {
             final String comp = "lease";
             final String action = "acquire";
@@ -7117,7 +6661,7 @@ public final class BlobsImpl {
                 = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
             return service.acquireLeaseNoCustomHeadersSync(this.client.getUrl(), containerName, blob, comp, action,
                 timeout, duration, proposedLeaseId, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch,
-                ifNoneMatch, ifTags, this.client.getVersion(), requestId, requestPriority, accept, context);
+                ifNoneMatch, ifTags, this.client.getVersion(), requestId, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -7141,9 +6685,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -7152,10 +6693,10 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<BlobsReleaseLeaseHeaders, Void>> releaseLeaseWithResponseAsync(String containerName,
         String blob, String leaseId, Integer timeout, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince,
-        String ifMatch, String ifNoneMatch, String ifTags, String requestId, Integer requestPriority) {
+        String ifMatch, String ifNoneMatch, String ifTags, String requestId) {
         return FluxUtil
             .withContext(context -> releaseLeaseWithResponseAsync(containerName, blob, leaseId, timeout,
-                ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, context))
+                ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -7177,9 +6718,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -7189,7 +6727,7 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<BlobsReleaseLeaseHeaders, Void>> releaseLeaseWithResponseAsync(String containerName,
         String blob, String leaseId, Integer timeout, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince,
-        String ifMatch, String ifNoneMatch, String ifTags, String requestId, Integer requestPriority, Context context) {
+        String ifMatch, String ifNoneMatch, String ifTags, String requestId, Context context) {
         final String comp = "lease";
         final String action = "release";
         final String accept = "application/xml";
@@ -7200,7 +6738,7 @@ public final class BlobsImpl {
         return service
             .releaseLease(this.client.getUrl(), containerName, blob, comp, action, timeout, leaseId,
                 ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
-                this.client.getVersion(), requestId, requestPriority, accept, context)
+                this.client.getVersion(), requestId, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -7222,9 +6760,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -7233,9 +6768,9 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Void> releaseLeaseAsync(String containerName, String blob, String leaseId, Integer timeout,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String requestId, Integer requestPriority) {
+        String ifTags, String requestId) {
         return releaseLeaseWithResponseAsync(containerName, blob, leaseId, timeout, ifModifiedSince, ifUnmodifiedSince,
-            ifMatch, ifNoneMatch, ifTags, requestId, requestPriority)
+            ifMatch, ifNoneMatch, ifTags, requestId)
                 .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
@@ -7258,9 +6793,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -7270,9 +6802,9 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Void> releaseLeaseAsync(String containerName, String blob, String leaseId, Integer timeout,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String requestId, Integer requestPriority, Context context) {
+        String ifTags, String requestId, Context context) {
         return releaseLeaseWithResponseAsync(containerName, blob, leaseId, timeout, ifModifiedSince, ifUnmodifiedSince,
-            ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, context)
+            ifMatch, ifNoneMatch, ifTags, requestId, context)
                 .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
@@ -7295,9 +6827,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -7306,10 +6835,10 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<Void>> releaseLeaseNoCustomHeadersWithResponseAsync(String containerName, String blob,
         String leaseId, Integer timeout, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince,
-        String ifMatch, String ifNoneMatch, String ifTags, String requestId, Integer requestPriority) {
+        String ifMatch, String ifNoneMatch, String ifTags, String requestId) {
         return FluxUtil
             .withContext(context -> releaseLeaseNoCustomHeadersWithResponseAsync(containerName, blob, leaseId, timeout,
-                ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, context))
+                ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -7331,9 +6860,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -7343,7 +6869,7 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<Void>> releaseLeaseNoCustomHeadersWithResponseAsync(String containerName, String blob,
         String leaseId, Integer timeout, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince,
-        String ifMatch, String ifNoneMatch, String ifTags, String requestId, Integer requestPriority, Context context) {
+        String ifMatch, String ifNoneMatch, String ifTags, String requestId, Context context) {
         final String comp = "lease";
         final String action = "release";
         final String accept = "application/xml";
@@ -7354,7 +6880,7 @@ public final class BlobsImpl {
         return service
             .releaseLeaseNoCustomHeaders(this.client.getUrl(), containerName, blob, comp, action, timeout, leaseId,
                 ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
-                this.client.getVersion(), requestId, requestPriority, accept, context)
+                this.client.getVersion(), requestId, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -7376,9 +6902,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -7388,7 +6911,7 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public ResponseBase<BlobsReleaseLeaseHeaders, Void> releaseLeaseWithResponse(String containerName, String blob,
         String leaseId, Integer timeout, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince,
-        String ifMatch, String ifNoneMatch, String ifTags, String requestId, Integer requestPriority, Context context) {
+        String ifMatch, String ifNoneMatch, String ifTags, String requestId, Context context) {
         try {
             final String comp = "lease";
             final String action = "release";
@@ -7399,7 +6922,7 @@ public final class BlobsImpl {
                 = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
             return service.releaseLeaseSync(this.client.getUrl(), containerName, blob, comp, action, timeout, leaseId,
                 ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
-                this.client.getVersion(), requestId, requestPriority, accept, context);
+                this.client.getVersion(), requestId, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -7423,9 +6946,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -7433,9 +6953,9 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public void releaseLease(String containerName, String blob, String leaseId, Integer timeout,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String requestId, Integer requestPriority) {
+        String ifTags, String requestId) {
         releaseLeaseWithResponse(containerName, blob, leaseId, timeout, ifModifiedSince, ifUnmodifiedSince, ifMatch,
-            ifNoneMatch, ifTags, requestId, requestPriority, Context.NONE);
+            ifNoneMatch, ifTags, requestId, Context.NONE);
     }
 
     /**
@@ -7456,9 +6976,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -7468,7 +6985,7 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Response<Void> releaseLeaseNoCustomHeadersWithResponse(String containerName, String blob, String leaseId,
         Integer timeout, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch, String ifTags, String requestId, Integer requestPriority, Context context) {
+        String ifNoneMatch, String ifTags, String requestId, Context context) {
         try {
             final String comp = "lease";
             final String action = "release";
@@ -7479,7 +6996,7 @@ public final class BlobsImpl {
                 = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
             return service.releaseLeaseNoCustomHeadersSync(this.client.getUrl(), containerName, blob, comp, action,
                 timeout, leaseId, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
-                this.client.getVersion(), requestId, requestPriority, accept, context);
+                this.client.getVersion(), requestId, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -7503,9 +7020,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -7514,10 +7028,10 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<BlobsRenewLeaseHeaders, Void>> renewLeaseWithResponseAsync(String containerName,
         String blob, String leaseId, Integer timeout, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince,
-        String ifMatch, String ifNoneMatch, String ifTags, String requestId, Integer requestPriority) {
+        String ifMatch, String ifNoneMatch, String ifTags, String requestId) {
         return FluxUtil
             .withContext(context -> renewLeaseWithResponseAsync(containerName, blob, leaseId, timeout, ifModifiedSince,
-                ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, context))
+                ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -7539,9 +7053,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -7551,7 +7062,7 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<BlobsRenewLeaseHeaders, Void>> renewLeaseWithResponseAsync(String containerName,
         String blob, String leaseId, Integer timeout, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince,
-        String ifMatch, String ifNoneMatch, String ifTags, String requestId, Integer requestPriority, Context context) {
+        String ifMatch, String ifNoneMatch, String ifTags, String requestId, Context context) {
         final String comp = "lease";
         final String action = "renew";
         final String accept = "application/xml";
@@ -7562,7 +7073,7 @@ public final class BlobsImpl {
         return service
             .renewLease(this.client.getUrl(), containerName, blob, comp, action, timeout, leaseId,
                 ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
-                this.client.getVersion(), requestId, requestPriority, accept, context)
+                this.client.getVersion(), requestId, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -7584,9 +7095,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -7595,9 +7103,9 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Void> renewLeaseAsync(String containerName, String blob, String leaseId, Integer timeout,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String requestId, Integer requestPriority) {
+        String ifTags, String requestId) {
         return renewLeaseWithResponseAsync(containerName, blob, leaseId, timeout, ifModifiedSince, ifUnmodifiedSince,
-            ifMatch, ifNoneMatch, ifTags, requestId, requestPriority)
+            ifMatch, ifNoneMatch, ifTags, requestId)
                 .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
@@ -7620,9 +7128,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -7632,9 +7137,9 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Void> renewLeaseAsync(String containerName, String blob, String leaseId, Integer timeout,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String requestId, Integer requestPriority, Context context) {
+        String ifTags, String requestId, Context context) {
         return renewLeaseWithResponseAsync(containerName, blob, leaseId, timeout, ifModifiedSince, ifUnmodifiedSince,
-            ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, context)
+            ifMatch, ifNoneMatch, ifTags, requestId, context)
                 .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
@@ -7657,9 +7162,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -7668,10 +7170,10 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<Void>> renewLeaseNoCustomHeadersWithResponseAsync(String containerName, String blob,
         String leaseId, Integer timeout, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince,
-        String ifMatch, String ifNoneMatch, String ifTags, String requestId, Integer requestPriority) {
+        String ifMatch, String ifNoneMatch, String ifTags, String requestId) {
         return FluxUtil
             .withContext(context -> renewLeaseNoCustomHeadersWithResponseAsync(containerName, blob, leaseId, timeout,
-                ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, context))
+                ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -7693,9 +7195,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -7705,7 +7204,7 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<Void>> renewLeaseNoCustomHeadersWithResponseAsync(String containerName, String blob,
         String leaseId, Integer timeout, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince,
-        String ifMatch, String ifNoneMatch, String ifTags, String requestId, Integer requestPriority, Context context) {
+        String ifMatch, String ifNoneMatch, String ifTags, String requestId, Context context) {
         final String comp = "lease";
         final String action = "renew";
         final String accept = "application/xml";
@@ -7716,7 +7215,7 @@ public final class BlobsImpl {
         return service
             .renewLeaseNoCustomHeaders(this.client.getUrl(), containerName, blob, comp, action, timeout, leaseId,
                 ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
-                this.client.getVersion(), requestId, requestPriority, accept, context)
+                this.client.getVersion(), requestId, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -7738,9 +7237,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -7750,7 +7246,7 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public ResponseBase<BlobsRenewLeaseHeaders, Void> renewLeaseWithResponse(String containerName, String blob,
         String leaseId, Integer timeout, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince,
-        String ifMatch, String ifNoneMatch, String ifTags, String requestId, Integer requestPriority, Context context) {
+        String ifMatch, String ifNoneMatch, String ifTags, String requestId, Context context) {
         try {
             final String comp = "lease";
             final String action = "renew";
@@ -7761,7 +7257,7 @@ public final class BlobsImpl {
                 = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
             return service.renewLeaseSync(this.client.getUrl(), containerName, blob, comp, action, timeout, leaseId,
                 ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
-                this.client.getVersion(), requestId, requestPriority, accept, context);
+                this.client.getVersion(), requestId, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -7785,9 +7281,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -7795,9 +7288,9 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public void renewLease(String containerName, String blob, String leaseId, Integer timeout,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String requestId, Integer requestPriority) {
+        String ifTags, String requestId) {
         renewLeaseWithResponse(containerName, blob, leaseId, timeout, ifModifiedSince, ifUnmodifiedSince, ifMatch,
-            ifNoneMatch, ifTags, requestId, requestPriority, Context.NONE);
+            ifNoneMatch, ifTags, requestId, Context.NONE);
     }
 
     /**
@@ -7818,9 +7311,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -7830,7 +7320,7 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Response<Void> renewLeaseNoCustomHeadersWithResponse(String containerName, String blob, String leaseId,
         Integer timeout, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch, String ifTags, String requestId, Integer requestPriority, Context context) {
+        String ifNoneMatch, String ifTags, String requestId, Context context) {
         try {
             final String comp = "lease";
             final String action = "renew";
@@ -7841,7 +7331,7 @@ public final class BlobsImpl {
                 = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
             return service.renewLeaseNoCustomHeadersSync(this.client.getUrl(), containerName, blob, comp, action,
                 timeout, leaseId, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
-                this.client.getVersion(), requestId, requestPriority, accept, context);
+                this.client.getVersion(), requestId, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -7868,9 +7358,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -7879,11 +7366,10 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<BlobsChangeLeaseHeaders, Void>> changeLeaseWithResponseAsync(String containerName,
         String blob, String leaseId, String proposedLeaseId, Integer timeout, OffsetDateTime ifModifiedSince,
-        OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        Integer requestPriority) {
+        OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId) {
         return FluxUtil
             .withContext(context -> changeLeaseWithResponseAsync(containerName, blob, leaseId, proposedLeaseId, timeout,
-                ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, context))
+                ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -7908,9 +7394,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -7921,7 +7404,7 @@ public final class BlobsImpl {
     public Mono<ResponseBase<BlobsChangeLeaseHeaders, Void>> changeLeaseWithResponseAsync(String containerName,
         String blob, String leaseId, String proposedLeaseId, Integer timeout, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        Integer requestPriority, Context context) {
+        Context context) {
         final String comp = "lease";
         final String action = "change";
         final String accept = "application/xml";
@@ -7932,7 +7415,7 @@ public final class BlobsImpl {
         return service
             .changeLease(this.client.getUrl(), containerName, blob, comp, action, timeout, leaseId, proposedLeaseId,
                 ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
-                this.client.getVersion(), requestId, requestPriority, accept, context)
+                this.client.getVersion(), requestId, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -7957,9 +7440,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -7968,9 +7448,9 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Void> changeLeaseAsync(String containerName, String blob, String leaseId, String proposedLeaseId,
         Integer timeout, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch, String ifTags, String requestId, Integer requestPriority) {
+        String ifNoneMatch, String ifTags, String requestId) {
         return changeLeaseWithResponseAsync(containerName, blob, leaseId, proposedLeaseId, timeout, ifModifiedSince,
-            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority)
+            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId)
                 .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
@@ -7996,9 +7476,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -8008,9 +7485,9 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Void> changeLeaseAsync(String containerName, String blob, String leaseId, String proposedLeaseId,
         Integer timeout, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch, String ifTags, String requestId, Integer requestPriority, Context context) {
+        String ifNoneMatch, String ifTags, String requestId, Context context) {
         return changeLeaseWithResponseAsync(containerName, blob, leaseId, proposedLeaseId, timeout, ifModifiedSince,
-            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, context)
+            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, context)
                 .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
@@ -8036,9 +7513,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -8047,12 +7521,11 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<Void>> changeLeaseNoCustomHeadersWithResponseAsync(String containerName, String blob,
         String leaseId, String proposedLeaseId, Integer timeout, OffsetDateTime ifModifiedSince,
-        OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        Integer requestPriority) {
+        OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId) {
         return FluxUtil
-            .withContext(context -> changeLeaseNoCustomHeadersWithResponseAsync(containerName, blob, leaseId,
-                proposedLeaseId, timeout, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId,
-                requestPriority, context))
+            .withContext(
+                context -> changeLeaseNoCustomHeadersWithResponseAsync(containerName, blob, leaseId, proposedLeaseId,
+                    timeout, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -8077,9 +7550,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -8090,7 +7560,7 @@ public final class BlobsImpl {
     public Mono<Response<Void>> changeLeaseNoCustomHeadersWithResponseAsync(String containerName, String blob,
         String leaseId, String proposedLeaseId, Integer timeout, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        Integer requestPriority, Context context) {
+        Context context) {
         final String comp = "lease";
         final String action = "change";
         final String accept = "application/xml";
@@ -8101,7 +7571,7 @@ public final class BlobsImpl {
         return service
             .changeLeaseNoCustomHeaders(this.client.getUrl(), containerName, blob, comp, action, timeout, leaseId,
                 proposedLeaseId, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
-                this.client.getVersion(), requestId, requestPriority, accept, context)
+                this.client.getVersion(), requestId, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -8126,9 +7596,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -8139,7 +7606,7 @@ public final class BlobsImpl {
     public ResponseBase<BlobsChangeLeaseHeaders, Void> changeLeaseWithResponse(String containerName, String blob,
         String leaseId, String proposedLeaseId, Integer timeout, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        Integer requestPriority, Context context) {
+        Context context) {
         try {
             final String comp = "lease";
             final String action = "change";
@@ -8150,7 +7617,7 @@ public final class BlobsImpl {
                 = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
             return service.changeLeaseSync(this.client.getUrl(), containerName, blob, comp, action, timeout, leaseId,
                 proposedLeaseId, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
-                this.client.getVersion(), requestId, requestPriority, accept, context);
+                this.client.getVersion(), requestId, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -8177,9 +7644,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -8187,9 +7651,9 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public void changeLease(String containerName, String blob, String leaseId, String proposedLeaseId, Integer timeout,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String requestId, Integer requestPriority) {
+        String ifTags, String requestId) {
         changeLeaseWithResponse(containerName, blob, leaseId, proposedLeaseId, timeout, ifModifiedSince,
-            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, Context.NONE);
+            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, Context.NONE);
     }
 
     /**
@@ -8213,9 +7677,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -8225,7 +7686,7 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Response<Void> changeLeaseNoCustomHeadersWithResponse(String containerName, String blob, String leaseId,
         String proposedLeaseId, Integer timeout, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince,
-        String ifMatch, String ifNoneMatch, String ifTags, String requestId, Integer requestPriority, Context context) {
+        String ifMatch, String ifNoneMatch, String ifTags, String requestId, Context context) {
         try {
             final String comp = "lease";
             final String action = "change";
@@ -8236,7 +7697,7 @@ public final class BlobsImpl {
                 = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
             return service.changeLeaseNoCustomHeadersSync(this.client.getUrl(), containerName, blob, comp, action,
                 timeout, leaseId, proposedLeaseId, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch,
-                ifNoneMatch, ifTags, this.client.getVersion(), requestId, requestPriority, accept, context);
+                ifNoneMatch, ifTags, this.client.getVersion(), requestId, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -8265,9 +7726,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -8276,11 +7734,10 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<BlobsBreakLeaseHeaders, Void>> breakLeaseWithResponseAsync(String containerName,
         String blob, Integer timeout, Integer breakPeriod, OffsetDateTime ifModifiedSince,
-        OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        Integer requestPriority) {
+        OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId) {
         return FluxUtil
             .withContext(context -> breakLeaseWithResponseAsync(containerName, blob, timeout, breakPeriod,
-                ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, context))
+                ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -8307,9 +7764,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -8320,7 +7774,7 @@ public final class BlobsImpl {
     public Mono<ResponseBase<BlobsBreakLeaseHeaders, Void>> breakLeaseWithResponseAsync(String containerName,
         String blob, Integer timeout, Integer breakPeriod, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        Integer requestPriority, Context context) {
+        Context context) {
         final String comp = "lease";
         final String action = "break";
         final String accept = "application/xml";
@@ -8331,7 +7785,7 @@ public final class BlobsImpl {
         return service
             .breakLease(this.client.getUrl(), containerName, blob, comp, action, timeout, breakPeriod,
                 ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
-                this.client.getVersion(), requestId, requestPriority, accept, context)
+                this.client.getVersion(), requestId, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -8358,9 +7812,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -8369,9 +7820,9 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Void> breakLeaseAsync(String containerName, String blob, Integer timeout, Integer breakPeriod,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String requestId, Integer requestPriority) {
+        String ifTags, String requestId) {
         return breakLeaseWithResponseAsync(containerName, blob, timeout, breakPeriod, ifModifiedSince,
-            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority)
+            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId)
                 .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
@@ -8399,9 +7850,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -8411,9 +7859,9 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Void> breakLeaseAsync(String containerName, String blob, Integer timeout, Integer breakPeriod,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String requestId, Integer requestPriority, Context context) {
+        String ifTags, String requestId, Context context) {
         return breakLeaseWithResponseAsync(containerName, blob, timeout, breakPeriod, ifModifiedSince,
-            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, context)
+            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, context)
                 .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
@@ -8441,9 +7889,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -8452,11 +7897,10 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<Void>> breakLeaseNoCustomHeadersWithResponseAsync(String containerName, String blob,
         Integer timeout, Integer breakPeriod, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince,
-        String ifMatch, String ifNoneMatch, String ifTags, String requestId, Integer requestPriority) {
+        String ifMatch, String ifNoneMatch, String ifTags, String requestId) {
         return FluxUtil
             .withContext(context -> breakLeaseNoCustomHeadersWithResponseAsync(containerName, blob, timeout,
-                breakPeriod, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId,
-                requestPriority, context))
+                breakPeriod, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -8483,9 +7927,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -8495,7 +7936,7 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<Void>> breakLeaseNoCustomHeadersWithResponseAsync(String containerName, String blob,
         Integer timeout, Integer breakPeriod, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince,
-        String ifMatch, String ifNoneMatch, String ifTags, String requestId, Integer requestPriority, Context context) {
+        String ifMatch, String ifNoneMatch, String ifTags, String requestId, Context context) {
         final String comp = "lease";
         final String action = "break";
         final String accept = "application/xml";
@@ -8506,7 +7947,7 @@ public final class BlobsImpl {
         return service
             .breakLeaseNoCustomHeaders(this.client.getUrl(), containerName, blob, comp, action, timeout, breakPeriod,
                 ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
-                this.client.getVersion(), requestId, requestPriority, accept, context)
+                this.client.getVersion(), requestId, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -8533,9 +7974,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -8545,7 +7983,7 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public ResponseBase<BlobsBreakLeaseHeaders, Void> breakLeaseWithResponse(String containerName, String blob,
         Integer timeout, Integer breakPeriod, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince,
-        String ifMatch, String ifNoneMatch, String ifTags, String requestId, Integer requestPriority, Context context) {
+        String ifMatch, String ifNoneMatch, String ifTags, String requestId, Context context) {
         try {
             final String comp = "lease";
             final String action = "break";
@@ -8556,7 +7994,7 @@ public final class BlobsImpl {
                 = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
             return service.breakLeaseSync(this.client.getUrl(), containerName, blob, comp, action, timeout, breakPeriod,
                 ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
-                this.client.getVersion(), requestId, requestPriority, accept, context);
+                this.client.getVersion(), requestId, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -8585,9 +8023,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -8595,9 +8030,9 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public void breakLease(String containerName, String blob, Integer timeout, Integer breakPeriod,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String requestId, Integer requestPriority) {
+        String ifTags, String requestId) {
         breakLeaseWithResponse(containerName, blob, timeout, breakPeriod, ifModifiedSince, ifUnmodifiedSince, ifMatch,
-            ifNoneMatch, ifTags, requestId, requestPriority, Context.NONE);
+            ifNoneMatch, ifTags, requestId, Context.NONE);
     }
 
     /**
@@ -8623,9 +8058,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -8635,7 +8067,7 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Response<Void> breakLeaseNoCustomHeadersWithResponse(String containerName, String blob, Integer timeout,
         Integer breakPeriod, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch, String ifTags, String requestId, Integer requestPriority, Context context) {
+        String ifNoneMatch, String ifTags, String requestId, Context context) {
         try {
             final String comp = "lease";
             final String action = "break";
@@ -8646,7 +8078,7 @@ public final class BlobsImpl {
                 = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
             return service.breakLeaseNoCustomHeadersSync(this.client.getUrl(), containerName, blob, comp, action,
                 timeout, breakPeriod, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch,
-                ifTags, this.client.getVersion(), requestId, requestPriority, accept, context);
+                ifTags, this.client.getVersion(), requestId, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -8676,9 +8108,6 @@ public final class BlobsImpl {
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param encryptionScopeParam Parameter group.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -8690,11 +8119,11 @@ public final class BlobsImpl {
     public Mono<ResponseBase<BlobsCreateSnapshotHeaders, Void>> createSnapshotWithResponseAsync(String containerName,
         String blob, Integer timeout, Map<String, String> metadata, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String leaseId,
-        String requestId, Integer requestPriority, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam) {
+        String requestId, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam) {
         return FluxUtil
             .withContext(context -> createSnapshotWithResponseAsync(containerName, blob, timeout, metadata,
-                ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, leaseId, requestId, requestPriority,
-                cpkInfo, encryptionScopeParam, context))
+                ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, leaseId, requestId, cpkInfo,
+                encryptionScopeParam, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -8722,9 +8151,6 @@ public final class BlobsImpl {
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param encryptionScopeParam Parameter group.
      * @param context The context to associate with this operation.
@@ -8737,8 +8163,7 @@ public final class BlobsImpl {
     public Mono<ResponseBase<BlobsCreateSnapshotHeaders, Void>> createSnapshotWithResponseAsync(String containerName,
         String blob, Integer timeout, Map<String, String> metadata, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String leaseId,
-        String requestId, Integer requestPriority, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam,
-        Context context) {
+        String requestId, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam, Context context) {
         final String comp = "snapshot";
         final String accept = "application/xml";
         String encryptionKeyInternal = null;
@@ -8769,7 +8194,7 @@ public final class BlobsImpl {
             .createSnapshot(this.client.getUrl(), containerName, blob, comp, timeout, metadata, encryptionKey,
                 encryptionKeySha256, encryptionAlgorithm, encryptionScope, ifModifiedSinceConverted,
                 ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags, leaseId, this.client.getVersion(), requestId,
-                requestPriority, accept, context)
+                accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -8797,9 +8222,6 @@ public final class BlobsImpl {
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param encryptionScopeParam Parameter group.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -8810,57 +8232,10 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Void> createSnapshotAsync(String containerName, String blob, Integer timeout,
         Map<String, String> metadata, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch, String ifTags, String leaseId, String requestId, Integer requestPriority, CpkInfo cpkInfo,
+        String ifNoneMatch, String ifTags, String leaseId, String requestId, CpkInfo cpkInfo,
         EncryptionScope encryptionScopeParam) {
         return createSnapshotWithResponseAsync(containerName, blob, timeout, metadata, ifModifiedSince,
-            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, leaseId, requestId, requestPriority, cpkInfo,
-            encryptionScopeParam).onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
-                .flatMap(ignored -> Mono.empty());
-    }
-
-    /**
-     * The Create Snapshot operation creates a read-only snapshot of a blob.
-     *
-     * @param containerName The container name.
-     * @param blob The blob name.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param metadata Optional. Specifies a user-defined name-value pair associated with the blob. If no name-value
-     * pairs are specified, the operation will copy the metadata from the source blob or file to the destination blob.
-     * If one or more name-value pairs are specified, the destination blob is created with the specified metadata, and
-     * metadata is not copied from the source blob or file. Note that beginning with version 2009-09-19, metadata names
-     * must adhere to the naming rules for C# identifiers. See Naming and Referencing Containers, Blobs, and Metadata
-     * for more information.
-     * @param ifModifiedSince Specify this header value to operate only on a blob if it has been modified since the
-     * specified date/time.
-     * @param ifUnmodifiedSince Specify this header value to operate only on a blob if it has not been modified since
-     * the specified date/time.
-     * @param ifMatch Specify an ETag value to operate only on blobs with a matching value.
-     * @param ifNoneMatch Specify an ETag value to operate only on blobs without a matching value.
-     * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
-     * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
-     * @param cpkInfo Parameter group.
-     * @param encryptionScopeParam Parameter group.
-     * @param context The context to associate with this operation.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return A {@link Mono} that completes when a successful response is received.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Void> createSnapshotAsync(String containerName, String blob, Integer timeout,
-        Map<String, String> metadata, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch, String ifTags, String leaseId, String requestId, Integer requestPriority, CpkInfo cpkInfo,
-        EncryptionScope encryptionScopeParam, Context context) {
-        return createSnapshotWithResponseAsync(containerName, blob, timeout, metadata, ifModifiedSince,
-            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, leaseId, requestId, requestPriority, cpkInfo,
-            encryptionScopeParam, context)
+            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, leaseId, requestId, cpkInfo, encryptionScopeParam)
                 .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
@@ -8889,9 +8264,49 @@ public final class BlobsImpl {
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
+     * @param cpkInfo Parameter group.
+     * @param encryptionScopeParam Parameter group.
+     * @param context The context to associate with this operation.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return A {@link Mono} that completes when a successful response is received.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Mono<Void> createSnapshotAsync(String containerName, String blob, Integer timeout,
+        Map<String, String> metadata, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
+        String ifNoneMatch, String ifTags, String leaseId, String requestId, CpkInfo cpkInfo,
+        EncryptionScope encryptionScopeParam, Context context) {
+        return createSnapshotWithResponseAsync(containerName, blob, timeout, metadata, ifModifiedSince,
+            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, leaseId, requestId, cpkInfo, encryptionScopeParam, context)
+                .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
+                .flatMap(ignored -> Mono.empty());
+    }
+
+    /**
+     * The Create Snapshot operation creates a read-only snapshot of a blob.
+     *
+     * @param containerName The container name.
+     * @param blob The blob name.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param metadata Optional. Specifies a user-defined name-value pair associated with the blob. If no name-value
+     * pairs are specified, the operation will copy the metadata from the source blob or file to the destination blob.
+     * If one or more name-value pairs are specified, the destination blob is created with the specified metadata, and
+     * metadata is not copied from the source blob or file. Note that beginning with version 2009-09-19, metadata names
+     * must adhere to the naming rules for C# identifiers. See Naming and Referencing Containers, Blobs, and Metadata
+     * for more information.
+     * @param ifModifiedSince Specify this header value to operate only on a blob if it has been modified since the
+     * specified date/time.
+     * @param ifUnmodifiedSince Specify this header value to operate only on a blob if it has not been modified since
+     * the specified date/time.
+     * @param ifMatch Specify an ETag value to operate only on blobs with a matching value.
+     * @param ifNoneMatch Specify an ETag value to operate only on blobs without a matching value.
+     * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
+     * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
      * @param cpkInfo Parameter group.
      * @param encryptionScopeParam Parameter group.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -8902,12 +8317,12 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<Void>> createSnapshotNoCustomHeadersWithResponseAsync(String containerName, String blob,
         Integer timeout, Map<String, String> metadata, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince,
-        String ifMatch, String ifNoneMatch, String ifTags, String leaseId, String requestId, Integer requestPriority,
-        CpkInfo cpkInfo, EncryptionScope encryptionScopeParam) {
+        String ifMatch, String ifNoneMatch, String ifTags, String leaseId, String requestId, CpkInfo cpkInfo,
+        EncryptionScope encryptionScopeParam) {
         return FluxUtil
             .withContext(context -> createSnapshotNoCustomHeadersWithResponseAsync(containerName, blob, timeout,
-                metadata, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, leaseId, requestId,
-                requestPriority, cpkInfo, encryptionScopeParam, context))
+                metadata, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, leaseId, requestId, cpkInfo,
+                encryptionScopeParam, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -8935,9 +8350,6 @@ public final class BlobsImpl {
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param encryptionScopeParam Parameter group.
      * @param context The context to associate with this operation.
@@ -8949,8 +8361,8 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<Void>> createSnapshotNoCustomHeadersWithResponseAsync(String containerName, String blob,
         Integer timeout, Map<String, String> metadata, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince,
-        String ifMatch, String ifNoneMatch, String ifTags, String leaseId, String requestId, Integer requestPriority,
-        CpkInfo cpkInfo, EncryptionScope encryptionScopeParam, Context context) {
+        String ifMatch, String ifNoneMatch, String ifTags, String leaseId, String requestId, CpkInfo cpkInfo,
+        EncryptionScope encryptionScopeParam, Context context) {
         final String comp = "snapshot";
         final String accept = "application/xml";
         String encryptionKeyInternal = null;
@@ -8981,7 +8393,7 @@ public final class BlobsImpl {
             .createSnapshotNoCustomHeaders(this.client.getUrl(), containerName, blob, comp, timeout, metadata,
                 encryptionKey, encryptionKeySha256, encryptionAlgorithm, encryptionScope, ifModifiedSinceConverted,
                 ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags, leaseId, this.client.getVersion(), requestId,
-                requestPriority, accept, context)
+                accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -9009,9 +8421,6 @@ public final class BlobsImpl {
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param encryptionScopeParam Parameter group.
      * @param context The context to associate with this operation.
@@ -9023,8 +8432,8 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public ResponseBase<BlobsCreateSnapshotHeaders, Void> createSnapshotWithResponse(String containerName, String blob,
         Integer timeout, Map<String, String> metadata, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince,
-        String ifMatch, String ifNoneMatch, String ifTags, String leaseId, String requestId, Integer requestPriority,
-        CpkInfo cpkInfo, EncryptionScope encryptionScopeParam, Context context) {
+        String ifMatch, String ifNoneMatch, String ifTags, String leaseId, String requestId, CpkInfo cpkInfo,
+        EncryptionScope encryptionScopeParam, Context context) {
         try {
             final String comp = "snapshot";
             final String accept = "application/xml";
@@ -9055,7 +8464,7 @@ public final class BlobsImpl {
             return service.createSnapshotSync(this.client.getUrl(), containerName, blob, comp, timeout, metadata,
                 encryptionKey, encryptionKeySha256, encryptionAlgorithm, encryptionScope, ifModifiedSinceConverted,
                 ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags, leaseId, this.client.getVersion(), requestId,
-                requestPriority, accept, context);
+                accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -9085,9 +8494,6 @@ public final class BlobsImpl {
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param encryptionScopeParam Parameter group.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -9097,10 +8503,9 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public void createSnapshot(String containerName, String blob, Integer timeout, Map<String, String> metadata,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String leaseId, String requestId, Integer requestPriority, CpkInfo cpkInfo,
-        EncryptionScope encryptionScopeParam) {
+        String ifTags, String leaseId, String requestId, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam) {
         createSnapshotWithResponse(containerName, blob, timeout, metadata, ifModifiedSince, ifUnmodifiedSince, ifMatch,
-            ifNoneMatch, ifTags, leaseId, requestId, requestPriority, cpkInfo, encryptionScopeParam, Context.NONE);
+            ifNoneMatch, ifTags, leaseId, requestId, cpkInfo, encryptionScopeParam, Context.NONE);
     }
 
     /**
@@ -9127,9 +8532,6 @@ public final class BlobsImpl {
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param encryptionScopeParam Parameter group.
      * @param context The context to associate with this operation.
@@ -9141,7 +8543,7 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Response<Void> createSnapshotNoCustomHeadersWithResponse(String containerName, String blob, Integer timeout,
         Map<String, String> metadata, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch, String ifTags, String leaseId, String requestId, Integer requestPriority, CpkInfo cpkInfo,
+        String ifNoneMatch, String ifTags, String leaseId, String requestId, CpkInfo cpkInfo,
         EncryptionScope encryptionScopeParam, Context context) {
         try {
             final String comp = "snapshot";
@@ -9173,7 +8575,7 @@ public final class BlobsImpl {
             return service.createSnapshotNoCustomHeadersSync(this.client.getUrl(), containerName, blob, comp, timeout,
                 metadata, encryptionKey, encryptionKeySha256, encryptionAlgorithm, encryptionScope,
                 ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags, leaseId,
-                this.client.getVersion(), requestId, requestPriority, accept, context);
+                this.client.getVersion(), requestId, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -9215,9 +8617,6 @@ public final class BlobsImpl {
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param blobTagsString Optional. Used to set blob tags in various blob operations.
      * @param sealBlob Overrides the sealed state of the destination blob. Service version 2019-12-12 and newer.
      * @param immutabilityPolicyExpiry Specifies the date time when the blobs immutability policy is set to expire.
@@ -9234,15 +8633,14 @@ public final class BlobsImpl {
         AccessTier tier, RehydratePriority rehydratePriority, OffsetDateTime sourceIfModifiedSince,
         OffsetDateTime sourceIfUnmodifiedSince, String sourceIfMatch, String sourceIfNoneMatch, String sourceIfTags,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String leaseId, String requestId, Integer requestPriority, String blobTagsString,
-        Boolean sealBlob, OffsetDateTime immutabilityPolicyExpiry, BlobImmutabilityPolicyMode immutabilityPolicyMode,
-        Boolean legalHold) {
+        String ifTags, String leaseId, String requestId, String blobTagsString, Boolean sealBlob,
+        OffsetDateTime immutabilityPolicyExpiry, BlobImmutabilityPolicyMode immutabilityPolicyMode, Boolean legalHold) {
         return FluxUtil
-            .withContext(context -> startCopyFromURLWithResponseAsync(containerName, blob, copySource, timeout,
-                metadata, tier, rehydratePriority, sourceIfModifiedSince, sourceIfUnmodifiedSince, sourceIfMatch,
-                sourceIfNoneMatch, sourceIfTags, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags,
-                leaseId, requestId, requestPriority, blobTagsString, sealBlob, immutabilityPolicyExpiry,
-                immutabilityPolicyMode, legalHold, context))
+            .withContext(
+                context -> startCopyFromURLWithResponseAsync(containerName, blob, copySource, timeout, metadata, tier,
+                    rehydratePriority, sourceIfModifiedSince, sourceIfUnmodifiedSince, sourceIfMatch, sourceIfNoneMatch,
+                    sourceIfTags, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, leaseId, requestId,
+                    blobTagsString, sealBlob, immutabilityPolicyExpiry, immutabilityPolicyMode, legalHold, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -9282,9 +8680,6 @@ public final class BlobsImpl {
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param blobTagsString Optional. Used to set blob tags in various blob operations.
      * @param sealBlob Overrides the sealed state of the destination blob. Service version 2019-12-12 and newer.
      * @param immutabilityPolicyExpiry Specifies the date time when the blobs immutability policy is set to expire.
@@ -9302,9 +8697,9 @@ public final class BlobsImpl {
         AccessTier tier, RehydratePriority rehydratePriority, OffsetDateTime sourceIfModifiedSince,
         OffsetDateTime sourceIfUnmodifiedSince, String sourceIfMatch, String sourceIfNoneMatch, String sourceIfTags,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String leaseId, String requestId, Integer requestPriority, String blobTagsString,
-        Boolean sealBlob, OffsetDateTime immutabilityPolicyExpiry, BlobImmutabilityPolicyMode immutabilityPolicyMode,
-        Boolean legalHold, Context context) {
+        String ifTags, String leaseId, String requestId, String blobTagsString, Boolean sealBlob,
+        OffsetDateTime immutabilityPolicyExpiry, BlobImmutabilityPolicyMode immutabilityPolicyMode, Boolean legalHold,
+        Context context) {
         final String accept = "application/xml";
         DateTimeRfc1123 sourceIfModifiedSinceConverted
             = sourceIfModifiedSince == null ? null : new DateTimeRfc1123(sourceIfModifiedSince);
@@ -9320,7 +8715,7 @@ public final class BlobsImpl {
             .startCopyFromURL(this.client.getUrl(), containerName, blob, timeout, metadata, tier, rehydratePriority,
                 sourceIfModifiedSinceConverted, sourceIfUnmodifiedSinceConverted, sourceIfMatch, sourceIfNoneMatch,
                 sourceIfTags, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
-                copySource, leaseId, this.client.getVersion(), requestId, requestPriority, blobTagsString, sealBlob,
+                copySource, leaseId, this.client.getVersion(), requestId, blobTagsString, sealBlob,
                 immutabilityPolicyExpiryConverted, immutabilityPolicyMode, legalHold, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
@@ -9361,9 +8756,6 @@ public final class BlobsImpl {
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param blobTagsString Optional. Used to set blob tags in various blob operations.
      * @param sealBlob Overrides the sealed state of the destination blob. Service version 2019-12-12 and newer.
      * @param immutabilityPolicyExpiry Specifies the date time when the blobs immutability policy is set to expire.
@@ -9379,13 +8771,13 @@ public final class BlobsImpl {
         Map<String, String> metadata, AccessTier tier, RehydratePriority rehydratePriority,
         OffsetDateTime sourceIfModifiedSince, OffsetDateTime sourceIfUnmodifiedSince, String sourceIfMatch,
         String sourceIfNoneMatch, String sourceIfTags, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince,
-        String ifMatch, String ifNoneMatch, String ifTags, String leaseId, String requestId, Integer requestPriority,
-        String blobTagsString, Boolean sealBlob, OffsetDateTime immutabilityPolicyExpiry,
-        BlobImmutabilityPolicyMode immutabilityPolicyMode, Boolean legalHold) {
+        String ifMatch, String ifNoneMatch, String ifTags, String leaseId, String requestId, String blobTagsString,
+        Boolean sealBlob, OffsetDateTime immutabilityPolicyExpiry, BlobImmutabilityPolicyMode immutabilityPolicyMode,
+        Boolean legalHold) {
         return startCopyFromURLWithResponseAsync(containerName, blob, copySource, timeout, metadata, tier,
             rehydratePriority, sourceIfModifiedSince, sourceIfUnmodifiedSince, sourceIfMatch, sourceIfNoneMatch,
             sourceIfTags, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, leaseId, requestId,
-            requestPriority, blobTagsString, sealBlob, immutabilityPolicyExpiry, immutabilityPolicyMode, legalHold)
+            blobTagsString, sealBlob, immutabilityPolicyExpiry, immutabilityPolicyMode, legalHold)
                 .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
@@ -9426,9 +8818,6 @@ public final class BlobsImpl {
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param blobTagsString Optional. Used to set blob tags in various blob operations.
      * @param sealBlob Overrides the sealed state of the destination blob. Service version 2019-12-12 and newer.
      * @param immutabilityPolicyExpiry Specifies the date time when the blobs immutability policy is set to expire.
@@ -9445,14 +8834,14 @@ public final class BlobsImpl {
         Map<String, String> metadata, AccessTier tier, RehydratePriority rehydratePriority,
         OffsetDateTime sourceIfModifiedSince, OffsetDateTime sourceIfUnmodifiedSince, String sourceIfMatch,
         String sourceIfNoneMatch, String sourceIfTags, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince,
-        String ifMatch, String ifNoneMatch, String ifTags, String leaseId, String requestId, Integer requestPriority,
-        String blobTagsString, Boolean sealBlob, OffsetDateTime immutabilityPolicyExpiry,
-        BlobImmutabilityPolicyMode immutabilityPolicyMode, Boolean legalHold, Context context) {
+        String ifMatch, String ifNoneMatch, String ifTags, String leaseId, String requestId, String blobTagsString,
+        Boolean sealBlob, OffsetDateTime immutabilityPolicyExpiry, BlobImmutabilityPolicyMode immutabilityPolicyMode,
+        Boolean legalHold, Context context) {
         return startCopyFromURLWithResponseAsync(containerName, blob, copySource, timeout, metadata, tier,
             rehydratePriority, sourceIfModifiedSince, sourceIfUnmodifiedSince, sourceIfMatch, sourceIfNoneMatch,
             sourceIfTags, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, leaseId, requestId,
-            requestPriority, blobTagsString, sealBlob, immutabilityPolicyExpiry, immutabilityPolicyMode, legalHold,
-            context).onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
+            blobTagsString, sealBlob, immutabilityPolicyExpiry, immutabilityPolicyMode, legalHold, context)
+                .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
 
@@ -9492,9 +8881,6 @@ public final class BlobsImpl {
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param blobTagsString Optional. Used to set blob tags in various blob operations.
      * @param sealBlob Overrides the sealed state of the destination blob. Service version 2019-12-12 and newer.
      * @param immutabilityPolicyExpiry Specifies the date time when the blobs immutability policy is set to expire.
@@ -9511,15 +8897,14 @@ public final class BlobsImpl {
         RehydratePriority rehydratePriority, OffsetDateTime sourceIfModifiedSince,
         OffsetDateTime sourceIfUnmodifiedSince, String sourceIfMatch, String sourceIfNoneMatch, String sourceIfTags,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String leaseId, String requestId, Integer requestPriority, String blobTagsString,
-        Boolean sealBlob, OffsetDateTime immutabilityPolicyExpiry, BlobImmutabilityPolicyMode immutabilityPolicyMode,
-        Boolean legalHold) {
+        String ifTags, String leaseId, String requestId, String blobTagsString, Boolean sealBlob,
+        OffsetDateTime immutabilityPolicyExpiry, BlobImmutabilityPolicyMode immutabilityPolicyMode, Boolean legalHold) {
         return FluxUtil
             .withContext(context -> startCopyFromURLNoCustomHeadersWithResponseAsync(containerName, blob, copySource,
                 timeout, metadata, tier, rehydratePriority, sourceIfModifiedSince, sourceIfUnmodifiedSince,
                 sourceIfMatch, sourceIfNoneMatch, sourceIfTags, ifModifiedSince, ifUnmodifiedSince, ifMatch,
-                ifNoneMatch, ifTags, leaseId, requestId, requestPriority, blobTagsString, sealBlob,
-                immutabilityPolicyExpiry, immutabilityPolicyMode, legalHold, context))
+                ifNoneMatch, ifTags, leaseId, requestId, blobTagsString, sealBlob, immutabilityPolicyExpiry,
+                immutabilityPolicyMode, legalHold, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -9559,9 +8944,6 @@ public final class BlobsImpl {
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param blobTagsString Optional. Used to set blob tags in various blob operations.
      * @param sealBlob Overrides the sealed state of the destination blob. Service version 2019-12-12 and newer.
      * @param immutabilityPolicyExpiry Specifies the date time when the blobs immutability policy is set to expire.
@@ -9579,9 +8961,9 @@ public final class BlobsImpl {
         RehydratePriority rehydratePriority, OffsetDateTime sourceIfModifiedSince,
         OffsetDateTime sourceIfUnmodifiedSince, String sourceIfMatch, String sourceIfNoneMatch, String sourceIfTags,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String leaseId, String requestId, Integer requestPriority, String blobTagsString,
-        Boolean sealBlob, OffsetDateTime immutabilityPolicyExpiry, BlobImmutabilityPolicyMode immutabilityPolicyMode,
-        Boolean legalHold, Context context) {
+        String ifTags, String leaseId, String requestId, String blobTagsString, Boolean sealBlob,
+        OffsetDateTime immutabilityPolicyExpiry, BlobImmutabilityPolicyMode immutabilityPolicyMode, Boolean legalHold,
+        Context context) {
         final String accept = "application/xml";
         DateTimeRfc1123 sourceIfModifiedSinceConverted
             = sourceIfModifiedSince == null ? null : new DateTimeRfc1123(sourceIfModifiedSince);
@@ -9593,11 +8975,12 @@ public final class BlobsImpl {
             = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
         DateTimeRfc1123 immutabilityPolicyExpiryConverted
             = immutabilityPolicyExpiry == null ? null : new DateTimeRfc1123(immutabilityPolicyExpiry);
-        return service.startCopyFromURLNoCustomHeaders(this.client.getUrl(), containerName, blob, timeout, metadata,
-            tier, rehydratePriority, sourceIfModifiedSinceConverted, sourceIfUnmodifiedSinceConverted, sourceIfMatch,
-            sourceIfNoneMatch, sourceIfTags, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch,
-            ifTags, copySource, leaseId, this.client.getVersion(), requestId, requestPriority, blobTagsString, sealBlob,
-            immutabilityPolicyExpiryConverted, immutabilityPolicyMode, legalHold, accept, context)
+        return service
+            .startCopyFromURLNoCustomHeaders(this.client.getUrl(), containerName, blob, timeout, metadata, tier,
+                rehydratePriority, sourceIfModifiedSinceConverted, sourceIfUnmodifiedSinceConverted, sourceIfMatch,
+                sourceIfNoneMatch, sourceIfTags, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch,
+                ifNoneMatch, ifTags, copySource, leaseId, this.client.getVersion(), requestId, blobTagsString, sealBlob,
+                immutabilityPolicyExpiryConverted, immutabilityPolicyMode, legalHold, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -9637,9 +9020,6 @@ public final class BlobsImpl {
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param blobTagsString Optional. Used to set blob tags in various blob operations.
      * @param sealBlob Overrides the sealed state of the destination blob. Service version 2019-12-12 and newer.
      * @param immutabilityPolicyExpiry Specifies the date time when the blobs immutability policy is set to expire.
@@ -9657,9 +9037,9 @@ public final class BlobsImpl {
         RehydratePriority rehydratePriority, OffsetDateTime sourceIfModifiedSince,
         OffsetDateTime sourceIfUnmodifiedSince, String sourceIfMatch, String sourceIfNoneMatch, String sourceIfTags,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String leaseId, String requestId, Integer requestPriority, String blobTagsString,
-        Boolean sealBlob, OffsetDateTime immutabilityPolicyExpiry, BlobImmutabilityPolicyMode immutabilityPolicyMode,
-        Boolean legalHold, Context context) {
+        String ifTags, String leaseId, String requestId, String blobTagsString, Boolean sealBlob,
+        OffsetDateTime immutabilityPolicyExpiry, BlobImmutabilityPolicyMode immutabilityPolicyMode, Boolean legalHold,
+        Context context) {
         try {
             final String accept = "application/xml";
             DateTimeRfc1123 sourceIfModifiedSinceConverted
@@ -9675,9 +9055,8 @@ public final class BlobsImpl {
             return service.startCopyFromURLSync(this.client.getUrl(), containerName, blob, timeout, metadata, tier,
                 rehydratePriority, sourceIfModifiedSinceConverted, sourceIfUnmodifiedSinceConverted, sourceIfMatch,
                 sourceIfNoneMatch, sourceIfTags, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch,
-                ifNoneMatch, ifTags, copySource, leaseId, this.client.getVersion(), requestId, requestPriority,
-                blobTagsString, sealBlob, immutabilityPolicyExpiryConverted, immutabilityPolicyMode, legalHold, accept,
-                context);
+                ifNoneMatch, ifTags, copySource, leaseId, this.client.getVersion(), requestId, blobTagsString, sealBlob,
+                immutabilityPolicyExpiryConverted, immutabilityPolicyMode, legalHold, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -9719,9 +9098,6 @@ public final class BlobsImpl {
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param blobTagsString Optional. Used to set blob tags in various blob operations.
      * @param sealBlob Overrides the sealed state of the destination blob. Service version 2019-12-12 and newer.
      * @param immutabilityPolicyExpiry Specifies the date time when the blobs immutability policy is set to expire.
@@ -9736,13 +9112,13 @@ public final class BlobsImpl {
         Map<String, String> metadata, AccessTier tier, RehydratePriority rehydratePriority,
         OffsetDateTime sourceIfModifiedSince, OffsetDateTime sourceIfUnmodifiedSince, String sourceIfMatch,
         String sourceIfNoneMatch, String sourceIfTags, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince,
-        String ifMatch, String ifNoneMatch, String ifTags, String leaseId, String requestId, Integer requestPriority,
-        String blobTagsString, Boolean sealBlob, OffsetDateTime immutabilityPolicyExpiry,
-        BlobImmutabilityPolicyMode immutabilityPolicyMode, Boolean legalHold) {
+        String ifMatch, String ifNoneMatch, String ifTags, String leaseId, String requestId, String blobTagsString,
+        Boolean sealBlob, OffsetDateTime immutabilityPolicyExpiry, BlobImmutabilityPolicyMode immutabilityPolicyMode,
+        Boolean legalHold) {
         startCopyFromURLWithResponse(containerName, blob, copySource, timeout, metadata, tier, rehydratePriority,
             sourceIfModifiedSince, sourceIfUnmodifiedSince, sourceIfMatch, sourceIfNoneMatch, sourceIfTags,
-            ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, leaseId, requestId, requestPriority,
-            blobTagsString, sealBlob, immutabilityPolicyExpiry, immutabilityPolicyMode, legalHold, Context.NONE);
+            ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, leaseId, requestId, blobTagsString,
+            sealBlob, immutabilityPolicyExpiry, immutabilityPolicyMode, legalHold, Context.NONE);
     }
 
     /**
@@ -9781,9 +9157,6 @@ public final class BlobsImpl {
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param blobTagsString Optional. Used to set blob tags in various blob operations.
      * @param sealBlob Overrides the sealed state of the destination blob. Service version 2019-12-12 and newer.
      * @param immutabilityPolicyExpiry Specifies the date time when the blobs immutability policy is set to expire.
@@ -9801,9 +9174,9 @@ public final class BlobsImpl {
         RehydratePriority rehydratePriority, OffsetDateTime sourceIfModifiedSince,
         OffsetDateTime sourceIfUnmodifiedSince, String sourceIfMatch, String sourceIfNoneMatch, String sourceIfTags,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String leaseId, String requestId, Integer requestPriority, String blobTagsString,
-        Boolean sealBlob, OffsetDateTime immutabilityPolicyExpiry, BlobImmutabilityPolicyMode immutabilityPolicyMode,
-        Boolean legalHold, Context context) {
+        String ifTags, String leaseId, String requestId, String blobTagsString, Boolean sealBlob,
+        OffsetDateTime immutabilityPolicyExpiry, BlobImmutabilityPolicyMode immutabilityPolicyMode, Boolean legalHold,
+        Context context) {
         try {
             final String accept = "application/xml";
             DateTimeRfc1123 sourceIfModifiedSinceConverted
@@ -9819,9 +9192,8 @@ public final class BlobsImpl {
             return service.startCopyFromURLNoCustomHeadersSync(this.client.getUrl(), containerName, blob, timeout,
                 metadata, tier, rehydratePriority, sourceIfModifiedSinceConverted, sourceIfUnmodifiedSinceConverted,
                 sourceIfMatch, sourceIfNoneMatch, sourceIfTags, ifModifiedSinceConverted, ifUnmodifiedSinceConverted,
-                ifMatch, ifNoneMatch, ifTags, copySource, leaseId, this.client.getVersion(), requestId, requestPriority,
-                blobTagsString, sealBlob, immutabilityPolicyExpiryConverted, immutabilityPolicyMode, legalHold, accept,
-                context);
+                ifMatch, ifNoneMatch, ifTags, copySource, leaseId, this.client.getVersion(), requestId, blobTagsString,
+                sealBlob, immutabilityPolicyExpiryConverted, immutabilityPolicyMode, legalHold, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -9862,9 +9234,6 @@ public final class BlobsImpl {
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param sourceContentMD5 Specify the md5 calculated for the range of bytes that must be read from the copy source.
      * @param blobTagsString Optional. Used to set blob tags in various blob operations.
      * @param immutabilityPolicyExpiry Specifies the date time when the blobs immutability policy is set to expire.
@@ -9886,17 +9255,17 @@ public final class BlobsImpl {
         String blob, String copySource, Integer timeout, Map<String, String> metadata, AccessTier tier,
         OffsetDateTime sourceIfModifiedSince, OffsetDateTime sourceIfUnmodifiedSince, String sourceIfMatch,
         String sourceIfNoneMatch, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch, String ifTags, String leaseId, String requestId, Integer requestPriority,
-        byte[] sourceContentMD5, String blobTagsString, OffsetDateTime immutabilityPolicyExpiry,
+        String ifNoneMatch, String ifTags, String leaseId, String requestId, byte[] sourceContentMD5,
+        String blobTagsString, OffsetDateTime immutabilityPolicyExpiry,
         BlobImmutabilityPolicyMode immutabilityPolicyMode, Boolean legalHold, String copySourceAuthorization,
         BlobCopySourceTagsMode copySourceTags, FileShareTokenIntent fileRequestIntent,
         EncryptionScope encryptionScopeParam) {
         return FluxUtil
             .withContext(context -> copyFromURLWithResponseAsync(containerName, blob, copySource, timeout, metadata,
                 tier, sourceIfModifiedSince, sourceIfUnmodifiedSince, sourceIfMatch, sourceIfNoneMatch, ifModifiedSince,
-                ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, leaseId, requestId, requestPriority, sourceContentMD5,
-                blobTagsString, immutabilityPolicyExpiry, immutabilityPolicyMode, legalHold, copySourceAuthorization,
-                copySourceTags, fileRequestIntent, encryptionScopeParam, context))
+                ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, leaseId, requestId, sourceContentMD5, blobTagsString,
+                immutabilityPolicyExpiry, immutabilityPolicyMode, legalHold, copySourceAuthorization, copySourceTags,
+                fileRequestIntent, encryptionScopeParam, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -9935,9 +9304,6 @@ public final class BlobsImpl {
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param sourceContentMD5 Specify the md5 calculated for the range of bytes that must be read from the copy source.
      * @param blobTagsString Optional. Used to set blob tags in various blob operations.
      * @param immutabilityPolicyExpiry Specifies the date time when the blobs immutability policy is set to expire.
@@ -9960,8 +9326,8 @@ public final class BlobsImpl {
         String blob, String copySource, Integer timeout, Map<String, String> metadata, AccessTier tier,
         OffsetDateTime sourceIfModifiedSince, OffsetDateTime sourceIfUnmodifiedSince, String sourceIfMatch,
         String sourceIfNoneMatch, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch, String ifTags, String leaseId, String requestId, Integer requestPriority,
-        byte[] sourceContentMD5, String blobTagsString, OffsetDateTime immutabilityPolicyExpiry,
+        String ifNoneMatch, String ifTags, String leaseId, String requestId, byte[] sourceContentMD5,
+        String blobTagsString, OffsetDateTime immutabilityPolicyExpiry,
         BlobImmutabilityPolicyMode immutabilityPolicyMode, Boolean legalHold, String copySourceAuthorization,
         BlobCopySourceTagsMode copySourceTags, FileShareTokenIntent fileRequestIntent,
         EncryptionScope encryptionScopeParam, Context context) {
@@ -9987,7 +9353,7 @@ public final class BlobsImpl {
             .copyFromURL(this.client.getUrl(), containerName, blob, xMsRequiresSync, timeout, metadata, tier,
                 sourceIfModifiedSinceConverted, sourceIfUnmodifiedSinceConverted, sourceIfMatch, sourceIfNoneMatch,
                 ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags, copySource, leaseId,
-                this.client.getVersion(), requestId, requestPriority, sourceContentMD5Converted, blobTagsString,
+                this.client.getVersion(), requestId, sourceContentMD5Converted, blobTagsString,
                 immutabilityPolicyExpiryConverted, immutabilityPolicyMode, legalHold, copySourceAuthorization,
                 encryptionScope, copySourceTags, fileRequestIntent, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
@@ -10028,9 +9394,6 @@ public final class BlobsImpl {
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param sourceContentMD5 Specify the md5 calculated for the range of bytes that must be read from the copy source.
      * @param blobTagsString Optional. Used to set blob tags in various blob operations.
      * @param immutabilityPolicyExpiry Specifies the date time when the blobs immutability policy is set to expire.
@@ -10052,16 +9415,15 @@ public final class BlobsImpl {
         Map<String, String> metadata, AccessTier tier, OffsetDateTime sourceIfModifiedSince,
         OffsetDateTime sourceIfUnmodifiedSince, String sourceIfMatch, String sourceIfNoneMatch,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String leaseId, String requestId, Integer requestPriority, byte[] sourceContentMD5,
-        String blobTagsString, OffsetDateTime immutabilityPolicyExpiry,
-        BlobImmutabilityPolicyMode immutabilityPolicyMode, Boolean legalHold, String copySourceAuthorization,
-        BlobCopySourceTagsMode copySourceTags, FileShareTokenIntent fileRequestIntent,
+        String ifTags, String leaseId, String requestId, byte[] sourceContentMD5, String blobTagsString,
+        OffsetDateTime immutabilityPolicyExpiry, BlobImmutabilityPolicyMode immutabilityPolicyMode, Boolean legalHold,
+        String copySourceAuthorization, BlobCopySourceTagsMode copySourceTags, FileShareTokenIntent fileRequestIntent,
         EncryptionScope encryptionScopeParam) {
         return copyFromURLWithResponseAsync(containerName, blob, copySource, timeout, metadata, tier,
             sourceIfModifiedSince, sourceIfUnmodifiedSince, sourceIfMatch, sourceIfNoneMatch, ifModifiedSince,
-            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, leaseId, requestId, requestPriority, sourceContentMD5,
-            blobTagsString, immutabilityPolicyExpiry, immutabilityPolicyMode, legalHold, copySourceAuthorization,
-            copySourceTags, fileRequestIntent, encryptionScopeParam)
+            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, leaseId, requestId, sourceContentMD5, blobTagsString,
+            immutabilityPolicyExpiry, immutabilityPolicyMode, legalHold, copySourceAuthorization, copySourceTags,
+            fileRequestIntent, encryptionScopeParam)
                 .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
@@ -10101,9 +9463,6 @@ public final class BlobsImpl {
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param sourceContentMD5 Specify the md5 calculated for the range of bytes that must be read from the copy source.
      * @param blobTagsString Optional. Used to set blob tags in various blob operations.
      * @param immutabilityPolicyExpiry Specifies the date time when the blobs immutability policy is set to expire.
@@ -10126,16 +9485,15 @@ public final class BlobsImpl {
         Map<String, String> metadata, AccessTier tier, OffsetDateTime sourceIfModifiedSince,
         OffsetDateTime sourceIfUnmodifiedSince, String sourceIfMatch, String sourceIfNoneMatch,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String leaseId, String requestId, Integer requestPriority, byte[] sourceContentMD5,
-        String blobTagsString, OffsetDateTime immutabilityPolicyExpiry,
-        BlobImmutabilityPolicyMode immutabilityPolicyMode, Boolean legalHold, String copySourceAuthorization,
-        BlobCopySourceTagsMode copySourceTags, FileShareTokenIntent fileRequestIntent,
+        String ifTags, String leaseId, String requestId, byte[] sourceContentMD5, String blobTagsString,
+        OffsetDateTime immutabilityPolicyExpiry, BlobImmutabilityPolicyMode immutabilityPolicyMode, Boolean legalHold,
+        String copySourceAuthorization, BlobCopySourceTagsMode copySourceTags, FileShareTokenIntent fileRequestIntent,
         EncryptionScope encryptionScopeParam, Context context) {
         return copyFromURLWithResponseAsync(containerName, blob, copySource, timeout, metadata, tier,
             sourceIfModifiedSince, sourceIfUnmodifiedSince, sourceIfMatch, sourceIfNoneMatch, ifModifiedSince,
-            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, leaseId, requestId, requestPriority, sourceContentMD5,
-            blobTagsString, immutabilityPolicyExpiry, immutabilityPolicyMode, legalHold, copySourceAuthorization,
-            copySourceTags, fileRequestIntent, encryptionScopeParam, context)
+            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, leaseId, requestId, sourceContentMD5, blobTagsString,
+            immutabilityPolicyExpiry, immutabilityPolicyMode, legalHold, copySourceAuthorization, copySourceTags,
+            fileRequestIntent, encryptionScopeParam, context)
                 .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
@@ -10175,9 +9533,6 @@ public final class BlobsImpl {
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param sourceContentMD5 Specify the md5 calculated for the range of bytes that must be read from the copy source.
      * @param blobTagsString Optional. Used to set blob tags in various blob operations.
      * @param immutabilityPolicyExpiry Specifies the date time when the blobs immutability policy is set to expire.
@@ -10199,8 +9554,8 @@ public final class BlobsImpl {
         String copySource, Integer timeout, Map<String, String> metadata, AccessTier tier,
         OffsetDateTime sourceIfModifiedSince, OffsetDateTime sourceIfUnmodifiedSince, String sourceIfMatch,
         String sourceIfNoneMatch, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch, String ifTags, String leaseId, String requestId, Integer requestPriority,
-        byte[] sourceContentMD5, String blobTagsString, OffsetDateTime immutabilityPolicyExpiry,
+        String ifNoneMatch, String ifTags, String leaseId, String requestId, byte[] sourceContentMD5,
+        String blobTagsString, OffsetDateTime immutabilityPolicyExpiry,
         BlobImmutabilityPolicyMode immutabilityPolicyMode, Boolean legalHold, String copySourceAuthorization,
         BlobCopySourceTagsMode copySourceTags, FileShareTokenIntent fileRequestIntent,
         EncryptionScope encryptionScopeParam) {
@@ -10208,8 +9563,8 @@ public final class BlobsImpl {
             .withContext(context -> copyFromURLNoCustomHeadersWithResponseAsync(containerName, blob, copySource,
                 timeout, metadata, tier, sourceIfModifiedSince, sourceIfUnmodifiedSince, sourceIfMatch,
                 sourceIfNoneMatch, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, leaseId, requestId,
-                requestPriority, sourceContentMD5, blobTagsString, immutabilityPolicyExpiry, immutabilityPolicyMode,
-                legalHold, copySourceAuthorization, copySourceTags, fileRequestIntent, encryptionScopeParam, context))
+                sourceContentMD5, blobTagsString, immutabilityPolicyExpiry, immutabilityPolicyMode, legalHold,
+                copySourceAuthorization, copySourceTags, fileRequestIntent, encryptionScopeParam, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -10248,9 +9603,6 @@ public final class BlobsImpl {
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param sourceContentMD5 Specify the md5 calculated for the range of bytes that must be read from the copy source.
      * @param blobTagsString Optional. Used to set blob tags in various blob operations.
      * @param immutabilityPolicyExpiry Specifies the date time when the blobs immutability policy is set to expire.
@@ -10273,8 +9625,8 @@ public final class BlobsImpl {
         String copySource, Integer timeout, Map<String, String> metadata, AccessTier tier,
         OffsetDateTime sourceIfModifiedSince, OffsetDateTime sourceIfUnmodifiedSince, String sourceIfMatch,
         String sourceIfNoneMatch, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch, String ifTags, String leaseId, String requestId, Integer requestPriority,
-        byte[] sourceContentMD5, String blobTagsString, OffsetDateTime immutabilityPolicyExpiry,
+        String ifNoneMatch, String ifTags, String leaseId, String requestId, byte[] sourceContentMD5,
+        String blobTagsString, OffsetDateTime immutabilityPolicyExpiry,
         BlobImmutabilityPolicyMode immutabilityPolicyMode, Boolean legalHold, String copySourceAuthorization,
         BlobCopySourceTagsMode copySourceTags, FileShareTokenIntent fileRequestIntent,
         EncryptionScope encryptionScopeParam, Context context) {
@@ -10300,9 +9652,9 @@ public final class BlobsImpl {
             .copyFromURLNoCustomHeaders(this.client.getUrl(), containerName, blob, xMsRequiresSync, timeout, metadata,
                 tier, sourceIfModifiedSinceConverted, sourceIfUnmodifiedSinceConverted, sourceIfMatch,
                 sourceIfNoneMatch, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
-                copySource, leaseId, this.client.getVersion(), requestId, requestPriority, sourceContentMD5Converted,
-                blobTagsString, immutabilityPolicyExpiryConverted, immutabilityPolicyMode, legalHold,
-                copySourceAuthorization, encryptionScope, copySourceTags, fileRequestIntent, accept, context)
+                copySource, leaseId, this.client.getVersion(), requestId, sourceContentMD5Converted, blobTagsString,
+                immutabilityPolicyExpiryConverted, immutabilityPolicyMode, legalHold, copySourceAuthorization,
+                encryptionScope, copySourceTags, fileRequestIntent, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -10341,9 +9693,6 @@ public final class BlobsImpl {
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param sourceContentMD5 Specify the md5 calculated for the range of bytes that must be read from the copy source.
      * @param blobTagsString Optional. Used to set blob tags in various blob operations.
      * @param immutabilityPolicyExpiry Specifies the date time when the blobs immutability policy is set to expire.
@@ -10366,8 +9715,8 @@ public final class BlobsImpl {
         String copySource, Integer timeout, Map<String, String> metadata, AccessTier tier,
         OffsetDateTime sourceIfModifiedSince, OffsetDateTime sourceIfUnmodifiedSince, String sourceIfMatch,
         String sourceIfNoneMatch, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch, String ifTags, String leaseId, String requestId, Integer requestPriority,
-        byte[] sourceContentMD5, String blobTagsString, OffsetDateTime immutabilityPolicyExpiry,
+        String ifNoneMatch, String ifTags, String leaseId, String requestId, byte[] sourceContentMD5,
+        String blobTagsString, OffsetDateTime immutabilityPolicyExpiry,
         BlobImmutabilityPolicyMode immutabilityPolicyMode, Boolean legalHold, String copySourceAuthorization,
         BlobCopySourceTagsMode copySourceTags, FileShareTokenIntent fileRequestIntent,
         EncryptionScope encryptionScopeParam, Context context) {
@@ -10393,9 +9742,9 @@ public final class BlobsImpl {
             return service.copyFromURLSync(this.client.getUrl(), containerName, blob, xMsRequiresSync, timeout,
                 metadata, tier, sourceIfModifiedSinceConverted, sourceIfUnmodifiedSinceConverted, sourceIfMatch,
                 sourceIfNoneMatch, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
-                copySource, leaseId, this.client.getVersion(), requestId, requestPriority, sourceContentMD5Converted,
-                blobTagsString, immutabilityPolicyExpiryConverted, immutabilityPolicyMode, legalHold,
-                copySourceAuthorization, encryptionScope, copySourceTags, fileRequestIntent, accept, context);
+                copySource, leaseId, this.client.getVersion(), requestId, sourceContentMD5Converted, blobTagsString,
+                immutabilityPolicyExpiryConverted, immutabilityPolicyMode, legalHold, copySourceAuthorization,
+                encryptionScope, copySourceTags, fileRequestIntent, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -10436,9 +9785,6 @@ public final class BlobsImpl {
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param sourceContentMD5 Specify the md5 calculated for the range of bytes that must be read from the copy source.
      * @param blobTagsString Optional. Used to set blob tags in various blob operations.
      * @param immutabilityPolicyExpiry Specifies the date time when the blobs immutability policy is set to expire.
@@ -10459,16 +9805,15 @@ public final class BlobsImpl {
         Map<String, String> metadata, AccessTier tier, OffsetDateTime sourceIfModifiedSince,
         OffsetDateTime sourceIfUnmodifiedSince, String sourceIfMatch, String sourceIfNoneMatch,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String leaseId, String requestId, Integer requestPriority, byte[] sourceContentMD5,
-        String blobTagsString, OffsetDateTime immutabilityPolicyExpiry,
-        BlobImmutabilityPolicyMode immutabilityPolicyMode, Boolean legalHold, String copySourceAuthorization,
-        BlobCopySourceTagsMode copySourceTags, FileShareTokenIntent fileRequestIntent,
+        String ifTags, String leaseId, String requestId, byte[] sourceContentMD5, String blobTagsString,
+        OffsetDateTime immutabilityPolicyExpiry, BlobImmutabilityPolicyMode immutabilityPolicyMode, Boolean legalHold,
+        String copySourceAuthorization, BlobCopySourceTagsMode copySourceTags, FileShareTokenIntent fileRequestIntent,
         EncryptionScope encryptionScopeParam) {
         copyFromURLWithResponse(containerName, blob, copySource, timeout, metadata, tier, sourceIfModifiedSince,
             sourceIfUnmodifiedSince, sourceIfMatch, sourceIfNoneMatch, ifModifiedSince, ifUnmodifiedSince, ifMatch,
-            ifNoneMatch, ifTags, leaseId, requestId, requestPriority, sourceContentMD5, blobTagsString,
-            immutabilityPolicyExpiry, immutabilityPolicyMode, legalHold, copySourceAuthorization, copySourceTags,
-            fileRequestIntent, encryptionScopeParam, Context.NONE);
+            ifNoneMatch, ifTags, leaseId, requestId, sourceContentMD5, blobTagsString, immutabilityPolicyExpiry,
+            immutabilityPolicyMode, legalHold, copySourceAuthorization, copySourceTags, fileRequestIntent,
+            encryptionScopeParam, Context.NONE);
     }
 
     /**
@@ -10506,9 +9851,6 @@ public final class BlobsImpl {
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param sourceContentMD5 Specify the md5 calculated for the range of bytes that must be read from the copy source.
      * @param blobTagsString Optional. Used to set blob tags in various blob operations.
      * @param immutabilityPolicyExpiry Specifies the date time when the blobs immutability policy is set to expire.
@@ -10531,10 +9873,9 @@ public final class BlobsImpl {
         Integer timeout, Map<String, String> metadata, AccessTier tier, OffsetDateTime sourceIfModifiedSince,
         OffsetDateTime sourceIfUnmodifiedSince, String sourceIfMatch, String sourceIfNoneMatch,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String leaseId, String requestId, Integer requestPriority, byte[] sourceContentMD5,
-        String blobTagsString, OffsetDateTime immutabilityPolicyExpiry,
-        BlobImmutabilityPolicyMode immutabilityPolicyMode, Boolean legalHold, String copySourceAuthorization,
-        BlobCopySourceTagsMode copySourceTags, FileShareTokenIntent fileRequestIntent,
+        String ifTags, String leaseId, String requestId, byte[] sourceContentMD5, String blobTagsString,
+        OffsetDateTime immutabilityPolicyExpiry, BlobImmutabilityPolicyMode immutabilityPolicyMode, Boolean legalHold,
+        String copySourceAuthorization, BlobCopySourceTagsMode copySourceTags, FileShareTokenIntent fileRequestIntent,
         EncryptionScope encryptionScopeParam, Context context) {
         try {
             final String xMsRequiresSync = "true";
@@ -10558,7 +9899,7 @@ public final class BlobsImpl {
             return service.copyFromURLNoCustomHeadersSync(this.client.getUrl(), containerName, blob, xMsRequiresSync,
                 timeout, metadata, tier, sourceIfModifiedSinceConverted, sourceIfUnmodifiedSinceConverted,
                 sourceIfMatch, sourceIfNoneMatch, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch,
-                ifNoneMatch, ifTags, copySource, leaseId, this.client.getVersion(), requestId, requestPriority,
+                ifNoneMatch, ifTags, copySource, leaseId, this.client.getVersion(), requestId,
                 sourceContentMD5Converted, blobTagsString, immutabilityPolicyExpiryConverted, immutabilityPolicyMode,
                 legalHold, copySourceAuthorization, encryptionScope, copySourceTags, fileRequestIntent, accept,
                 context);
@@ -10580,9 +9921,6 @@ public final class BlobsImpl {
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -10590,11 +9928,10 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<BlobsAbortCopyFromURLHeaders, Void>> abortCopyFromURLWithResponseAsync(
-        String containerName, String blob, String copyId, Integer timeout, String leaseId, String requestId,
-        Integer requestPriority) {
+        String containerName, String blob, String copyId, Integer timeout, String leaseId, String requestId) {
         return FluxUtil
             .withContext(context -> abortCopyFromURLWithResponseAsync(containerName, blob, copyId, timeout, leaseId,
-                requestId, requestPriority, context))
+                requestId, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -10611,9 +9948,6 @@ public final class BlobsImpl {
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -10623,13 +9957,13 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<BlobsAbortCopyFromURLHeaders, Void>> abortCopyFromURLWithResponseAsync(
         String containerName, String blob, String copyId, Integer timeout, String leaseId, String requestId,
-        Integer requestPriority, Context context) {
+        Context context) {
         final String comp = "copy";
         final String copyActionAbortConstant = "abort";
         final String accept = "application/xml";
         return service
             .abortCopyFromURL(this.client.getUrl(), containerName, blob, comp, copyActionAbortConstant, copyId, timeout,
-                leaseId, this.client.getVersion(), requestId, requestPriority, accept, context)
+                leaseId, this.client.getVersion(), requestId, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -10646,9 +9980,6 @@ public final class BlobsImpl {
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -10656,10 +9987,10 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Void> abortCopyFromURLAsync(String containerName, String blob, String copyId, Integer timeout,
-        String leaseId, String requestId, Integer requestPriority) {
-        return abortCopyFromURLWithResponseAsync(containerName, blob, copyId, timeout, leaseId, requestId,
-            requestPriority).onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
-                .flatMap(ignored -> Mono.empty());
+        String leaseId, String requestId) {
+        return abortCopyFromURLWithResponseAsync(containerName, blob, copyId, timeout, leaseId, requestId)
+            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
+            .flatMap(ignored -> Mono.empty());
     }
 
     /**
@@ -10675,9 +10006,6 @@ public final class BlobsImpl {
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -10686,11 +10014,10 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Void> abortCopyFromURLAsync(String containerName, String blob, String copyId, Integer timeout,
-        String leaseId, String requestId, Integer requestPriority, Context context) {
-        return abortCopyFromURLWithResponseAsync(containerName, blob, copyId, timeout, leaseId, requestId,
-            requestPriority, context)
-                .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
-                .flatMap(ignored -> Mono.empty());
+        String leaseId, String requestId, Context context) {
+        return abortCopyFromURLWithResponseAsync(containerName, blob, copyId, timeout, leaseId, requestId, context)
+            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
+            .flatMap(ignored -> Mono.empty());
     }
 
     /**
@@ -10706,9 +10033,6 @@ public final class BlobsImpl {
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -10716,10 +10040,10 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<Void>> abortCopyFromURLNoCustomHeadersWithResponseAsync(String containerName, String blob,
-        String copyId, Integer timeout, String leaseId, String requestId, Integer requestPriority) {
+        String copyId, Integer timeout, String leaseId, String requestId) {
         return FluxUtil
             .withContext(context -> abortCopyFromURLNoCustomHeadersWithResponseAsync(containerName, blob, copyId,
-                timeout, leaseId, requestId, requestPriority, context))
+                timeout, leaseId, requestId, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -10736,9 +10060,6 @@ public final class BlobsImpl {
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -10747,13 +10068,13 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<Void>> abortCopyFromURLNoCustomHeadersWithResponseAsync(String containerName, String blob,
-        String copyId, Integer timeout, String leaseId, String requestId, Integer requestPriority, Context context) {
+        String copyId, Integer timeout, String leaseId, String requestId, Context context) {
         final String comp = "copy";
         final String copyActionAbortConstant = "abort";
         final String accept = "application/xml";
         return service
             .abortCopyFromURLNoCustomHeaders(this.client.getUrl(), containerName, blob, comp, copyActionAbortConstant,
-                copyId, timeout, leaseId, this.client.getVersion(), requestId, requestPriority, accept, context)
+                copyId, timeout, leaseId, this.client.getVersion(), requestId, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -10770,9 +10091,6 @@ public final class BlobsImpl {
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -10781,15 +10099,14 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public ResponseBase<BlobsAbortCopyFromURLHeaders, Void> abortCopyFromURLWithResponse(String containerName,
-        String blob, String copyId, Integer timeout, String leaseId, String requestId, Integer requestPriority,
-        Context context) {
+        String blob, String copyId, Integer timeout, String leaseId, String requestId, Context context) {
         try {
             final String comp = "copy";
             final String copyActionAbortConstant = "abort";
             final String accept = "application/xml";
             return service.abortCopyFromURLSync(this.client.getUrl(), containerName, blob, comp,
-                copyActionAbortConstant, copyId, timeout, leaseId, this.client.getVersion(), requestId, requestPriority,
-                accept, context);
+                copyActionAbortConstant, copyId, timeout, leaseId, this.client.getVersion(), requestId, accept,
+                context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -10808,18 +10125,14 @@ public final class BlobsImpl {
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public void abortCopyFromURL(String containerName, String blob, String copyId, Integer timeout, String leaseId,
-        String requestId, Integer requestPriority) {
-        abortCopyFromURLWithResponse(containerName, blob, copyId, timeout, leaseId, requestId, requestPriority,
-            Context.NONE);
+        String requestId) {
+        abortCopyFromURLWithResponse(containerName, blob, copyId, timeout, leaseId, requestId, Context.NONE);
     }
 
     /**
@@ -10835,9 +10148,6 @@ public final class BlobsImpl {
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -10846,313 +10156,13 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Response<Void> abortCopyFromURLNoCustomHeadersWithResponse(String containerName, String blob, String copyId,
-        Integer timeout, String leaseId, String requestId, Integer requestPriority, Context context) {
+        Integer timeout, String leaseId, String requestId, Context context) {
         try {
             final String comp = "copy";
             final String copyActionAbortConstant = "abort";
             final String accept = "application/xml";
             return service.abortCopyFromURLNoCustomHeadersSync(this.client.getUrl(), containerName, blob, comp,
-                copyActionAbortConstant, copyId, timeout, leaseId, this.client.getVersion(), requestId, requestPriority,
-                accept, context);
-        } catch (BlobStorageExceptionInternal internalException) {
-            throw ModelHelper.mapToBlobStorageException(internalException);
-        }
-    }
-
-    /**
-     * The Set Tier operation sets the tier on a blob. The operation is allowed on a page blob in a premium storage
-     * account and on a block blob in a blob storage account (locally redundant storage only). A premium page blob's
-     * tier determines the allowed size, IOPS, and bandwidth of the blob. A block blob's tier determines
-     * Hot/Cool/Archive storage type. This operation does not update the blob's ETag.
-     *
-     * @param containerName The container name.
-     * @param blob The blob name.
-     * @param tier Indicates the tier to be set on the blob.
-     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
-     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
-     * of a Blob.&lt;/a&gt;.
-     * @param versionId The version id parameter is an opaque DateTime value that, when present, specifies the version
-     * of the blob to operate on. It's for service version 2019-10-10 and newer.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param rehydratePriority Optional: Indicates the priority with which to rehydrate an archived blob.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
-     * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
-     * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return the {@link ResponseBase} on successful completion of {@link Mono}.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<ResponseBase<BlobsSetTierHeaders, Void>> setTierWithResponseAsync(String containerName, String blob,
-        AccessTier tier, String snapshot, String versionId, Integer timeout, RehydratePriority rehydratePriority,
-        String requestId, Integer requestPriority, String leaseId, String ifTags) {
-        return FluxUtil
-            .withContext(context -> setTierWithResponseAsync(containerName, blob, tier, snapshot, versionId, timeout,
-                rehydratePriority, requestId, requestPriority, leaseId, ifTags, context))
-            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
-    }
-
-    /**
-     * The Set Tier operation sets the tier on a blob. The operation is allowed on a page blob in a premium storage
-     * account and on a block blob in a blob storage account (locally redundant storage only). A premium page blob's
-     * tier determines the allowed size, IOPS, and bandwidth of the blob. A block blob's tier determines
-     * Hot/Cool/Archive storage type. This operation does not update the blob's ETag.
-     *
-     * @param containerName The container name.
-     * @param blob The blob name.
-     * @param tier Indicates the tier to be set on the blob.
-     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
-     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
-     * of a Blob.&lt;/a&gt;.
-     * @param versionId The version id parameter is an opaque DateTime value that, when present, specifies the version
-     * of the blob to operate on. It's for service version 2019-10-10 and newer.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param rehydratePriority Optional: Indicates the priority with which to rehydrate an archived blob.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
-     * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
-     * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
-     * @param context The context to associate with this operation.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return the {@link ResponseBase} on successful completion of {@link Mono}.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<ResponseBase<BlobsSetTierHeaders, Void>> setTierWithResponseAsync(String containerName, String blob,
-        AccessTier tier, String snapshot, String versionId, Integer timeout, RehydratePriority rehydratePriority,
-        String requestId, Integer requestPriority, String leaseId, String ifTags, Context context) {
-        final String comp = "tier";
-        final String accept = "application/xml";
-        return service.setTier(this.client.getUrl(), containerName, blob, comp, snapshot, versionId, timeout, tier,
-            rehydratePriority, this.client.getVersion(), requestId, requestPriority, leaseId, ifTags, accept, context)
-            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
-    }
-
-    /**
-     * The Set Tier operation sets the tier on a blob. The operation is allowed on a page blob in a premium storage
-     * account and on a block blob in a blob storage account (locally redundant storage only). A premium page blob's
-     * tier determines the allowed size, IOPS, and bandwidth of the blob. A block blob's tier determines
-     * Hot/Cool/Archive storage type. This operation does not update the blob's ETag.
-     *
-     * @param containerName The container name.
-     * @param blob The blob name.
-     * @param tier Indicates the tier to be set on the blob.
-     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
-     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
-     * of a Blob.&lt;/a&gt;.
-     * @param versionId The version id parameter is an opaque DateTime value that, when present, specifies the version
-     * of the blob to operate on. It's for service version 2019-10-10 and newer.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param rehydratePriority Optional: Indicates the priority with which to rehydrate an archived blob.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
-     * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
-     * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return A {@link Mono} that completes when a successful response is received.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Void> setTierAsync(String containerName, String blob, AccessTier tier, String snapshot,
-        String versionId, Integer timeout, RehydratePriority rehydratePriority, String requestId,
-        Integer requestPriority, String leaseId, String ifTags) {
-        return setTierWithResponseAsync(containerName, blob, tier, snapshot, versionId, timeout, rehydratePriority,
-            requestId, requestPriority, leaseId, ifTags)
-                .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
-                .flatMap(ignored -> Mono.empty());
-    }
-
-    /**
-     * The Set Tier operation sets the tier on a blob. The operation is allowed on a page blob in a premium storage
-     * account and on a block blob in a blob storage account (locally redundant storage only). A premium page blob's
-     * tier determines the allowed size, IOPS, and bandwidth of the blob. A block blob's tier determines
-     * Hot/Cool/Archive storage type. This operation does not update the blob's ETag.
-     *
-     * @param containerName The container name.
-     * @param blob The blob name.
-     * @param tier Indicates the tier to be set on the blob.
-     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
-     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
-     * of a Blob.&lt;/a&gt;.
-     * @param versionId The version id parameter is an opaque DateTime value that, when present, specifies the version
-     * of the blob to operate on. It's for service version 2019-10-10 and newer.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param rehydratePriority Optional: Indicates the priority with which to rehydrate an archived blob.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
-     * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
-     * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
-     * @param context The context to associate with this operation.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return A {@link Mono} that completes when a successful response is received.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Void> setTierAsync(String containerName, String blob, AccessTier tier, String snapshot,
-        String versionId, Integer timeout, RehydratePriority rehydratePriority, String requestId,
-        Integer requestPriority, String leaseId, String ifTags, Context context) {
-        return setTierWithResponseAsync(containerName, blob, tier, snapshot, versionId, timeout, rehydratePriority,
-            requestId, requestPriority, leaseId, ifTags, context)
-                .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
-                .flatMap(ignored -> Mono.empty());
-    }
-
-    /**
-     * The Set Tier operation sets the tier on a blob. The operation is allowed on a page blob in a premium storage
-     * account and on a block blob in a blob storage account (locally redundant storage only). A premium page blob's
-     * tier determines the allowed size, IOPS, and bandwidth of the blob. A block blob's tier determines
-     * Hot/Cool/Archive storage type. This operation does not update the blob's ETag.
-     *
-     * @param containerName The container name.
-     * @param blob The blob name.
-     * @param tier Indicates the tier to be set on the blob.
-     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
-     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
-     * of a Blob.&lt;/a&gt;.
-     * @param versionId The version id parameter is an opaque DateTime value that, when present, specifies the version
-     * of the blob to operate on. It's for service version 2019-10-10 and newer.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param rehydratePriority Optional: Indicates the priority with which to rehydrate an archived blob.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
-     * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
-     * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return the {@link Response} on successful completion of {@link Mono}.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Response<Void>> setTierNoCustomHeadersWithResponseAsync(String containerName, String blob,
-        AccessTier tier, String snapshot, String versionId, Integer timeout, RehydratePriority rehydratePriority,
-        String requestId, Integer requestPriority, String leaseId, String ifTags) {
-        return FluxUtil
-            .withContext(context -> setTierNoCustomHeadersWithResponseAsync(containerName, blob, tier, snapshot,
-                versionId, timeout, rehydratePriority, requestId, requestPriority, leaseId, ifTags, context))
-            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
-    }
-
-    /**
-     * The Set Tier operation sets the tier on a blob. The operation is allowed on a page blob in a premium storage
-     * account and on a block blob in a blob storage account (locally redundant storage only). A premium page blob's
-     * tier determines the allowed size, IOPS, and bandwidth of the blob. A block blob's tier determines
-     * Hot/Cool/Archive storage type. This operation does not update the blob's ETag.
-     *
-     * @param containerName The container name.
-     * @param blob The blob name.
-     * @param tier Indicates the tier to be set on the blob.
-     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
-     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
-     * of a Blob.&lt;/a&gt;.
-     * @param versionId The version id parameter is an opaque DateTime value that, when present, specifies the version
-     * of the blob to operate on. It's for service version 2019-10-10 and newer.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param rehydratePriority Optional: Indicates the priority with which to rehydrate an archived blob.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
-     * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
-     * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
-     * @param context The context to associate with this operation.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return the {@link Response} on successful completion of {@link Mono}.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Response<Void>> setTierNoCustomHeadersWithResponseAsync(String containerName, String blob,
-        AccessTier tier, String snapshot, String versionId, Integer timeout, RehydratePriority rehydratePriority,
-        String requestId, Integer requestPriority, String leaseId, String ifTags, Context context) {
-        final String comp = "tier";
-        final String accept = "application/xml";
-        return service
-            .setTierNoCustomHeaders(this.client.getUrl(), containerName, blob, comp, snapshot, versionId, timeout, tier,
-                rehydratePriority, this.client.getVersion(), requestId, requestPriority, leaseId, ifTags, accept,
-                context)
-            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
-    }
-
-    /**
-     * The Set Tier operation sets the tier on a blob. The operation is allowed on a page blob in a premium storage
-     * account and on a block blob in a blob storage account (locally redundant storage only). A premium page blob's
-     * tier determines the allowed size, IOPS, and bandwidth of the blob. A block blob's tier determines
-     * Hot/Cool/Archive storage type. This operation does not update the blob's ETag.
-     *
-     * @param containerName The container name.
-     * @param blob The blob name.
-     * @param tier Indicates the tier to be set on the blob.
-     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
-     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
-     * of a Blob.&lt;/a&gt;.
-     * @param versionId The version id parameter is an opaque DateTime value that, when present, specifies the version
-     * of the blob to operate on. It's for service version 2019-10-10 and newer.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param rehydratePriority Optional: Indicates the priority with which to rehydrate an archived blob.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
-     * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
-     * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
-     * @param context The context to associate with this operation.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return the {@link ResponseBase}.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public ResponseBase<BlobsSetTierHeaders, Void> setTierWithResponse(String containerName, String blob,
-        AccessTier tier, String snapshot, String versionId, Integer timeout, RehydratePriority rehydratePriority,
-        String requestId, Integer requestPriority, String leaseId, String ifTags, Context context) {
-        try {
-            final String comp = "tier";
-            final String accept = "application/xml";
-            return service.setTierSync(this.client.getUrl(), containerName, blob, comp, snapshot, versionId, timeout,
-                tier, rehydratePriority, this.client.getVersion(), requestId, requestPriority, leaseId, ifTags, accept,
+                copyActionAbortConstant, copyId, timeout, leaseId, this.client.getVersion(), requestId, accept,
                 context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
@@ -11180,21 +10190,21 @@ public final class BlobsImpl {
      * @param rehydratePriority Optional: Indicates the priority with which to rehydrate an archived blob.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return the {@link ResponseBase} on successful completion of {@link Mono}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public void setTier(String containerName, String blob, AccessTier tier, String snapshot, String versionId,
-        Integer timeout, RehydratePriority rehydratePriority, String requestId, Integer requestPriority, String leaseId,
-        String ifTags) {
-        setTierWithResponse(containerName, blob, tier, snapshot, versionId, timeout, rehydratePriority, requestId,
-            requestPriority, leaseId, ifTags, Context.NONE);
+    public Mono<ResponseBase<BlobsSetTierHeaders, Void>> setTierWithResponseAsync(String containerName, String blob,
+        AccessTier tier, String snapshot, String versionId, Integer timeout, RehydratePriority rehydratePriority,
+        String requestId, String leaseId, String ifTags) {
+        return FluxUtil
+            .withContext(context -> setTierWithResponseAsync(containerName, blob, tier, snapshot, versionId, timeout,
+                rehydratePriority, requestId, leaseId, ifTags, context))
+            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
     /**
@@ -11218,9 +10228,280 @@ public final class BlobsImpl {
      * @param rehydratePriority Optional: Indicates the priority with which to rehydrate an archived blob.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
+     * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
+     * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
+     * @param context The context to associate with this operation.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return the {@link ResponseBase} on successful completion of {@link Mono}.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Mono<ResponseBase<BlobsSetTierHeaders, Void>> setTierWithResponseAsync(String containerName, String blob,
+        AccessTier tier, String snapshot, String versionId, Integer timeout, RehydratePriority rehydratePriority,
+        String requestId, String leaseId, String ifTags, Context context) {
+        final String comp = "tier";
+        final String accept = "application/xml";
+        return service
+            .setTier(this.client.getUrl(), containerName, blob, comp, snapshot, versionId, timeout, tier,
+                rehydratePriority, this.client.getVersion(), requestId, leaseId, ifTags, accept, context)
+            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
+    }
+
+    /**
+     * The Set Tier operation sets the tier on a blob. The operation is allowed on a page blob in a premium storage
+     * account and on a block blob in a blob storage account (locally redundant storage only). A premium page blob's
+     * tier determines the allowed size, IOPS, and bandwidth of the blob. A block blob's tier determines
+     * Hot/Cool/Archive storage type. This operation does not update the blob's ETag.
+     *
+     * @param containerName The container name.
+     * @param blob The blob name.
+     * @param tier Indicates the tier to be set on the blob.
+     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
+     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
+     * of a Blob.&lt;/a&gt;.
+     * @param versionId The version id parameter is an opaque DateTime value that, when present, specifies the version
+     * of the blob to operate on. It's for service version 2019-10-10 and newer.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param rehydratePriority Optional: Indicates the priority with which to rehydrate an archived blob.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
+     * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return A {@link Mono} that completes when a successful response is received.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Mono<Void> setTierAsync(String containerName, String blob, AccessTier tier, String snapshot,
+        String versionId, Integer timeout, RehydratePriority rehydratePriority, String requestId, String leaseId,
+        String ifTags) {
+        return setTierWithResponseAsync(containerName, blob, tier, snapshot, versionId, timeout, rehydratePriority,
+            requestId, leaseId, ifTags)
+                .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
+                .flatMap(ignored -> Mono.empty());
+    }
+
+    /**
+     * The Set Tier operation sets the tier on a blob. The operation is allowed on a page blob in a premium storage
+     * account and on a block blob in a blob storage account (locally redundant storage only). A premium page blob's
+     * tier determines the allowed size, IOPS, and bandwidth of the blob. A block blob's tier determines
+     * Hot/Cool/Archive storage type. This operation does not update the blob's ETag.
+     *
+     * @param containerName The container name.
+     * @param blob The blob name.
+     * @param tier Indicates the tier to be set on the blob.
+     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
+     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
+     * of a Blob.&lt;/a&gt;.
+     * @param versionId The version id parameter is an opaque DateTime value that, when present, specifies the version
+     * of the blob to operate on. It's for service version 2019-10-10 and newer.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param rehydratePriority Optional: Indicates the priority with which to rehydrate an archived blob.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
+     * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
+     * @param context The context to associate with this operation.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return A {@link Mono} that completes when a successful response is received.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Mono<Void> setTierAsync(String containerName, String blob, AccessTier tier, String snapshot,
+        String versionId, Integer timeout, RehydratePriority rehydratePriority, String requestId, String leaseId,
+        String ifTags, Context context) {
+        return setTierWithResponseAsync(containerName, blob, tier, snapshot, versionId, timeout, rehydratePriority,
+            requestId, leaseId, ifTags, context)
+                .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
+                .flatMap(ignored -> Mono.empty());
+    }
+
+    /**
+     * The Set Tier operation sets the tier on a blob. The operation is allowed on a page blob in a premium storage
+     * account and on a block blob in a blob storage account (locally redundant storage only). A premium page blob's
+     * tier determines the allowed size, IOPS, and bandwidth of the blob. A block blob's tier determines
+     * Hot/Cool/Archive storage type. This operation does not update the blob's ETag.
+     *
+     * @param containerName The container name.
+     * @param blob The blob name.
+     * @param tier Indicates the tier to be set on the blob.
+     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
+     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
+     * of a Blob.&lt;/a&gt;.
+     * @param versionId The version id parameter is an opaque DateTime value that, when present, specifies the version
+     * of the blob to operate on. It's for service version 2019-10-10 and newer.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param rehydratePriority Optional: Indicates the priority with which to rehydrate an archived blob.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
+     * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return the {@link Response} on successful completion of {@link Mono}.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Mono<Response<Void>> setTierNoCustomHeadersWithResponseAsync(String containerName, String blob,
+        AccessTier tier, String snapshot, String versionId, Integer timeout, RehydratePriority rehydratePriority,
+        String requestId, String leaseId, String ifTags) {
+        return FluxUtil
+            .withContext(context -> setTierNoCustomHeadersWithResponseAsync(containerName, blob, tier, snapshot,
+                versionId, timeout, rehydratePriority, requestId, leaseId, ifTags, context))
+            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
+    }
+
+    /**
+     * The Set Tier operation sets the tier on a blob. The operation is allowed on a page blob in a premium storage
+     * account and on a block blob in a blob storage account (locally redundant storage only). A premium page blob's
+     * tier determines the allowed size, IOPS, and bandwidth of the blob. A block blob's tier determines
+     * Hot/Cool/Archive storage type. This operation does not update the blob's ETag.
+     *
+     * @param containerName The container name.
+     * @param blob The blob name.
+     * @param tier Indicates the tier to be set on the blob.
+     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
+     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
+     * of a Blob.&lt;/a&gt;.
+     * @param versionId The version id parameter is an opaque DateTime value that, when present, specifies the version
+     * of the blob to operate on. It's for service version 2019-10-10 and newer.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param rehydratePriority Optional: Indicates the priority with which to rehydrate an archived blob.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
+     * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
+     * @param context The context to associate with this operation.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return the {@link Response} on successful completion of {@link Mono}.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Mono<Response<Void>> setTierNoCustomHeadersWithResponseAsync(String containerName, String blob,
+        AccessTier tier, String snapshot, String versionId, Integer timeout, RehydratePriority rehydratePriority,
+        String requestId, String leaseId, String ifTags, Context context) {
+        final String comp = "tier";
+        final String accept = "application/xml";
+        return service
+            .setTierNoCustomHeaders(this.client.getUrl(), containerName, blob, comp, snapshot, versionId, timeout, tier,
+                rehydratePriority, this.client.getVersion(), requestId, leaseId, ifTags, accept, context)
+            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
+    }
+
+    /**
+     * The Set Tier operation sets the tier on a blob. The operation is allowed on a page blob in a premium storage
+     * account and on a block blob in a blob storage account (locally redundant storage only). A premium page blob's
+     * tier determines the allowed size, IOPS, and bandwidth of the blob. A block blob's tier determines
+     * Hot/Cool/Archive storage type. This operation does not update the blob's ETag.
+     *
+     * @param containerName The container name.
+     * @param blob The blob name.
+     * @param tier Indicates the tier to be set on the blob.
+     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
+     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
+     * of a Blob.&lt;/a&gt;.
+     * @param versionId The version id parameter is an opaque DateTime value that, when present, specifies the version
+     * of the blob to operate on. It's for service version 2019-10-10 and newer.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param rehydratePriority Optional: Indicates the priority with which to rehydrate an archived blob.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
+     * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
+     * @param context The context to associate with this operation.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return the {@link ResponseBase}.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public ResponseBase<BlobsSetTierHeaders, Void> setTierWithResponse(String containerName, String blob,
+        AccessTier tier, String snapshot, String versionId, Integer timeout, RehydratePriority rehydratePriority,
+        String requestId, String leaseId, String ifTags, Context context) {
+        try {
+            final String comp = "tier";
+            final String accept = "application/xml";
+            return service.setTierSync(this.client.getUrl(), containerName, blob, comp, snapshot, versionId, timeout,
+                tier, rehydratePriority, this.client.getVersion(), requestId, leaseId, ifTags, accept, context);
+        } catch (BlobStorageExceptionInternal internalException) {
+            throw ModelHelper.mapToBlobStorageException(internalException);
+        }
+    }
+
+    /**
+     * The Set Tier operation sets the tier on a blob. The operation is allowed on a page blob in a premium storage
+     * account and on a block blob in a blob storage account (locally redundant storage only). A premium page blob's
+     * tier determines the allowed size, IOPS, and bandwidth of the blob. A block blob's tier determines
+     * Hot/Cool/Archive storage type. This operation does not update the blob's ETag.
+     *
+     * @param containerName The container name.
+     * @param blob The blob name.
+     * @param tier Indicates the tier to be set on the blob.
+     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
+     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
+     * of a Blob.&lt;/a&gt;.
+     * @param versionId The version id parameter is an opaque DateTime value that, when present, specifies the version
+     * of the blob to operate on. It's for service version 2019-10-10 and newer.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param rehydratePriority Optional: Indicates the priority with which to rehydrate an archived blob.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
+     * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public void setTier(String containerName, String blob, AccessTier tier, String snapshot, String versionId,
+        Integer timeout, RehydratePriority rehydratePriority, String requestId, String leaseId, String ifTags) {
+        setTierWithResponse(containerName, blob, tier, snapshot, versionId, timeout, rehydratePriority, requestId,
+            leaseId, ifTags, Context.NONE);
+    }
+
+    /**
+     * The Set Tier operation sets the tier on a blob. The operation is allowed on a page blob in a premium storage
+     * account and on a block blob in a blob storage account (locally redundant storage only). A premium page blob's
+     * tier determines the allowed size, IOPS, and bandwidth of the blob. A block blob's tier determines
+     * Hot/Cool/Archive storage type. This operation does not update the blob's ETag.
+     *
+     * @param containerName The container name.
+     * @param blob The blob name.
+     * @param tier Indicates the tier to be set on the blob.
+     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
+     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
+     * of a Blob.&lt;/a&gt;.
+     * @param versionId The version id parameter is an opaque DateTime value that, when present, specifies the version
+     * of the blob to operate on. It's for service version 2019-10-10 and newer.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param rehydratePriority Optional: Indicates the priority with which to rehydrate an archived blob.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param context The context to associate with this operation.
@@ -11232,13 +10513,13 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Response<Void> setTierNoCustomHeadersWithResponse(String containerName, String blob, AccessTier tier,
         String snapshot, String versionId, Integer timeout, RehydratePriority rehydratePriority, String requestId,
-        Integer requestPriority, String leaseId, String ifTags, Context context) {
+        String leaseId, String ifTags, Context context) {
         try {
             final String comp = "tier";
             final String accept = "application/xml";
             return service.setTierNoCustomHeadersSync(this.client.getUrl(), containerName, blob, comp, snapshot,
-                versionId, timeout, tier, rehydratePriority, this.client.getVersion(), requestId, requestPriority,
-                leaseId, ifTags, accept, context);
+                versionId, timeout, tier, rehydratePriority, this.client.getVersion(), requestId, leaseId, ifTags,
+                accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -11254,9 +10535,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -11264,10 +10542,9 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<BlobsGetAccountInfoHeaders, Void>> getAccountInfoWithResponseAsync(String containerName,
-        String blob, Integer timeout, String requestId, Integer requestPriority) {
+        String blob, Integer timeout, String requestId) {
         return FluxUtil
-            .withContext(context -> getAccountInfoWithResponseAsync(containerName, blob, timeout, requestId,
-                requestPriority, context))
+            .withContext(context -> getAccountInfoWithResponseAsync(containerName, blob, timeout, requestId, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -11281,9 +10558,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -11292,13 +10566,13 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<BlobsGetAccountInfoHeaders, Void>> getAccountInfoWithResponseAsync(String containerName,
-        String blob, Integer timeout, String requestId, Integer requestPriority, Context context) {
+        String blob, Integer timeout, String requestId, Context context) {
         final String restype = "account";
         final String comp = "properties";
         final String accept = "application/xml";
         return service
             .getAccountInfo(this.client.getUrl(), containerName, blob, restype, comp, timeout, this.client.getVersion(),
-                requestId, requestPriority, accept, context)
+                requestId, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -11312,18 +10586,14 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
      * @return A {@link Mono} that completes when a successful response is received.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Void> getAccountInfoAsync(String containerName, String blob, Integer timeout, String requestId,
-        Integer requestPriority) {
-        return getAccountInfoWithResponseAsync(containerName, blob, timeout, requestId, requestPriority)
+    public Mono<Void> getAccountInfoAsync(String containerName, String blob, Integer timeout, String requestId) {
+        return getAccountInfoWithResponseAsync(containerName, blob, timeout, requestId)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
             .flatMap(ignored -> Mono.empty());
     }
@@ -11338,9 +10608,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -11349,8 +10616,8 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Void> getAccountInfoAsync(String containerName, String blob, Integer timeout, String requestId,
-        Integer requestPriority, Context context) {
-        return getAccountInfoWithResponseAsync(containerName, blob, timeout, requestId, requestPriority, context)
+        Context context) {
+        return getAccountInfoWithResponseAsync(containerName, blob, timeout, requestId, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
             .flatMap(ignored -> Mono.empty());
     }
@@ -11365,9 +10632,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -11375,10 +10639,9 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<Void>> getAccountInfoNoCustomHeadersWithResponseAsync(String containerName, String blob,
-        Integer timeout, String requestId, Integer requestPriority) {
-        return FluxUtil
-            .withContext(context -> getAccountInfoNoCustomHeadersWithResponseAsync(containerName, blob, timeout,
-                requestId, requestPriority, context))
+        Integer timeout, String requestId) {
+        return FluxUtil.withContext(
+            context -> getAccountInfoNoCustomHeadersWithResponseAsync(containerName, blob, timeout, requestId, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -11392,9 +10655,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -11403,13 +10663,13 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<Void>> getAccountInfoNoCustomHeadersWithResponseAsync(String containerName, String blob,
-        Integer timeout, String requestId, Integer requestPriority, Context context) {
+        Integer timeout, String requestId, Context context) {
         final String restype = "account";
         final String comp = "properties";
         final String accept = "application/xml";
         return service
             .getAccountInfoNoCustomHeaders(this.client.getUrl(), containerName, blob, restype, comp, timeout,
-                this.client.getVersion(), requestId, requestPriority, accept, context)
+                this.client.getVersion(), requestId, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -11423,9 +10683,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -11434,13 +10691,13 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public ResponseBase<BlobsGetAccountInfoHeaders, Void> getAccountInfoWithResponse(String containerName, String blob,
-        Integer timeout, String requestId, Integer requestPriority, Context context) {
+        Integer timeout, String requestId, Context context) {
         try {
             final String restype = "account";
             final String comp = "properties";
             final String accept = "application/xml";
             return service.getAccountInfoSync(this.client.getUrl(), containerName, blob, restype, comp, timeout,
-                this.client.getVersion(), requestId, requestPriority, accept, context);
+                this.client.getVersion(), requestId, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -11456,17 +10713,13 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public void getAccountInfo(String containerName, String blob, Integer timeout, String requestId,
-        Integer requestPriority) {
-        getAccountInfoWithResponse(containerName, blob, timeout, requestId, requestPriority, Context.NONE);
+    public void getAccountInfo(String containerName, String blob, Integer timeout, String requestId) {
+        getAccountInfoWithResponse(containerName, blob, timeout, requestId, Context.NONE);
     }
 
     /**
@@ -11479,9 +10732,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -11490,13 +10740,13 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Response<Void> getAccountInfoNoCustomHeadersWithResponse(String containerName, String blob, Integer timeout,
-        String requestId, Integer requestPriority, Context context) {
+        String requestId, Context context) {
         try {
             final String restype = "account";
             final String comp = "properties";
             final String accept = "application/xml";
             return service.getAccountInfoNoCustomHeadersSync(this.client.getUrl(), containerName, blob, restype, comp,
-                timeout, this.client.getVersion(), requestId, requestPriority, accept, context);
+                timeout, this.client.getVersion(), requestId, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -11524,9 +10774,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param queryRequest the query request.
      * @param cpkInfo Parameter group.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -11538,11 +10785,11 @@ public final class BlobsImpl {
     public Mono<ResponseBase<BlobsQueryHeaders, Flux<ByteBuffer>>> queryWithResponseAsync(String containerName,
         String blob, String snapshot, Integer timeout, String leaseId, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        Integer requestPriority, QueryRequest queryRequest, CpkInfo cpkInfo) {
+        QueryRequest queryRequest, CpkInfo cpkInfo) {
         return FluxUtil
-            .withContext(context -> queryWithResponseAsync(containerName, blob, snapshot, timeout, leaseId,
-                ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority,
-                queryRequest, cpkInfo, context))
+            .withContext(
+                context -> queryWithResponseAsync(containerName, blob, snapshot, timeout, leaseId, ifModifiedSince,
+                    ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, queryRequest, cpkInfo, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -11568,9 +10815,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param queryRequest the query request.
      * @param cpkInfo Parameter group.
      * @param context The context to associate with this operation.
@@ -11583,7 +10827,7 @@ public final class BlobsImpl {
     public Mono<ResponseBase<BlobsQueryHeaders, Flux<ByteBuffer>>> queryWithResponseAsync(String containerName,
         String blob, String snapshot, Integer timeout, String leaseId, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        Integer requestPriority, QueryRequest queryRequest, CpkInfo cpkInfo, Context context) {
+        QueryRequest queryRequest, CpkInfo cpkInfo, Context context) {
         final String comp = "query";
         final String accept = "application/xml";
         String encryptionKeyInternal = null;
@@ -11605,9 +10849,10 @@ public final class BlobsImpl {
             = ifModifiedSince == null ? null : new DateTimeRfc1123(ifModifiedSince);
         DateTimeRfc1123 ifUnmodifiedSinceConverted
             = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
-        return service.query(this.client.getUrl(), containerName, blob, comp, snapshot, timeout, leaseId, encryptionKey,
-            encryptionKeySha256, encryptionAlgorithm, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch,
-            ifNoneMatch, ifTags, this.client.getVersion(), requestId, requestPriority, queryRequest, accept, context)
+        return service
+            .query(this.client.getUrl(), containerName, blob, comp, snapshot, timeout, leaseId, encryptionKey,
+                encryptionKeySha256, encryptionAlgorithm, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch,
+                ifNoneMatch, ifTags, this.client.getVersion(), requestId, queryRequest, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -11633,9 +10878,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param queryRequest the query request.
      * @param cpkInfo Parameter group.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -11646,10 +10888,9 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Flux<ByteBuffer> queryAsync(String containerName, String blob, String snapshot, Integer timeout,
         String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch, String ifTags, String requestId, Integer requestPriority, QueryRequest queryRequest,
-        CpkInfo cpkInfo) {
+        String ifNoneMatch, String ifTags, String requestId, QueryRequest queryRequest, CpkInfo cpkInfo) {
         return queryWithResponseAsync(containerName, blob, snapshot, timeout, leaseId, ifModifiedSince,
-            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, queryRequest, cpkInfo)
+            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, queryRequest, cpkInfo)
                 .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMapMany(fluxByteBufferResponse -> fluxByteBufferResponse.getValue());
     }
@@ -11676,9 +10917,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param queryRequest the query request.
      * @param cpkInfo Parameter group.
      * @param context The context to associate with this operation.
@@ -11690,10 +10928,10 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Flux<ByteBuffer> queryAsync(String containerName, String blob, String snapshot, Integer timeout,
         String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch, String ifTags, String requestId, Integer requestPriority, QueryRequest queryRequest,
-        CpkInfo cpkInfo, Context context) {
+        String ifNoneMatch, String ifTags, String requestId, QueryRequest queryRequest, CpkInfo cpkInfo,
+        Context context) {
         return queryWithResponseAsync(containerName, blob, snapshot, timeout, leaseId, ifModifiedSince,
-            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, queryRequest, cpkInfo, context)
+            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, queryRequest, cpkInfo, context)
                 .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMapMany(fluxByteBufferResponse -> fluxByteBufferResponse.getValue());
     }
@@ -11720,9 +10958,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param queryRequest the query request.
      * @param cpkInfo Parameter group.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -11734,11 +10969,11 @@ public final class BlobsImpl {
     public Mono<StreamResponse> queryNoCustomHeadersWithResponseAsync(String containerName, String blob,
         String snapshot, Integer timeout, String leaseId, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        Integer requestPriority, QueryRequest queryRequest, CpkInfo cpkInfo) {
+        QueryRequest queryRequest, CpkInfo cpkInfo) {
         return FluxUtil
             .withContext(context -> queryNoCustomHeadersWithResponseAsync(containerName, blob, snapshot, timeout,
-                leaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority,
-                queryRequest, cpkInfo, context))
+                leaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, queryRequest,
+                cpkInfo, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -11764,9 +10999,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param queryRequest the query request.
      * @param cpkInfo Parameter group.
      * @param context The context to associate with this operation.
@@ -11779,7 +11011,7 @@ public final class BlobsImpl {
     public Mono<StreamResponse> queryNoCustomHeadersWithResponseAsync(String containerName, String blob,
         String snapshot, Integer timeout, String leaseId, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        Integer requestPriority, QueryRequest queryRequest, CpkInfo cpkInfo, Context context) {
+        QueryRequest queryRequest, CpkInfo cpkInfo, Context context) {
         final String comp = "query";
         final String accept = "application/xml";
         String encryptionKeyInternal = null;
@@ -11805,7 +11037,7 @@ public final class BlobsImpl {
             .queryNoCustomHeaders(this.client.getUrl(), containerName, blob, comp, snapshot, timeout, leaseId,
                 encryptionKey, encryptionKeySha256, encryptionAlgorithm, ifModifiedSinceConverted,
                 ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags, this.client.getVersion(), requestId,
-                requestPriority, queryRequest, accept, context)
+                queryRequest, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -11831,9 +11063,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param queryRequest the query request.
      * @param cpkInfo Parameter group.
      * @param context The context to associate with this operation.
@@ -11846,7 +11075,7 @@ public final class BlobsImpl {
     public ResponseBase<BlobsQueryHeaders, InputStream> queryWithResponse(String containerName, String blob,
         String snapshot, Integer timeout, String leaseId, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        Integer requestPriority, QueryRequest queryRequest, CpkInfo cpkInfo, Context context) {
+        QueryRequest queryRequest, CpkInfo cpkInfo, Context context) {
         try {
             final String comp = "query";
             final String accept = "application/xml";
@@ -11872,7 +11101,7 @@ public final class BlobsImpl {
             return service.querySync(this.client.getUrl(), containerName, blob, comp, snapshot, timeout, leaseId,
                 encryptionKey, encryptionKeySha256, encryptionAlgorithm, ifModifiedSinceConverted,
                 ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags, this.client.getVersion(), requestId,
-                requestPriority, queryRequest, accept, context);
+                queryRequest, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -11900,9 +11129,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param queryRequest the query request.
      * @param cpkInfo Parameter group.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -11913,11 +11139,11 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public InputStream query(String containerName, String blob, String snapshot, Integer timeout, String leaseId,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String requestId, Integer requestPriority, QueryRequest queryRequest, CpkInfo cpkInfo) {
+        String ifTags, String requestId, QueryRequest queryRequest, CpkInfo cpkInfo) {
         try {
             return queryWithResponse(containerName, blob, snapshot, timeout, leaseId, ifModifiedSince,
-                ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, queryRequest, cpkInfo,
-                Context.NONE).getValue();
+                ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, queryRequest, cpkInfo, Context.NONE)
+                    .getValue();
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -11945,9 +11171,6 @@ public final class BlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param queryRequest the query request.
      * @param cpkInfo Parameter group.
      * @param context The context to associate with this operation.
@@ -11959,8 +11182,8 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Response<InputStream> queryNoCustomHeadersWithResponse(String containerName, String blob, String snapshot,
         Integer timeout, String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince,
-        String ifMatch, String ifNoneMatch, String ifTags, String requestId, Integer requestPriority,
-        QueryRequest queryRequest, CpkInfo cpkInfo, Context context) {
+        String ifMatch, String ifNoneMatch, String ifTags, String requestId, QueryRequest queryRequest, CpkInfo cpkInfo,
+        Context context) {
         try {
             final String comp = "query";
             final String accept = "application/xml";
@@ -11986,7 +11209,7 @@ public final class BlobsImpl {
             return service.queryNoCustomHeadersSync(this.client.getUrl(), containerName, blob, comp, snapshot, timeout,
                 leaseId, encryptionKey, encryptionKeySha256, encryptionAlgorithm, ifModifiedSinceConverted,
                 ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags, this.client.getVersion(), requestId,
-                requestPriority, queryRequest, accept, context);
+                queryRequest, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -12002,9 +11225,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
      * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
@@ -12026,12 +11246,177 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<BlobsGetTagsHeaders, BlobTags>> getTagsWithResponseAsync(String containerName, String blob,
-        Integer timeout, String requestId, Integer requestPriority, String snapshot, String versionId, String ifTags,
-        String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch) {
+        Integer timeout, String requestId, String snapshot, String versionId, String ifTags, String leaseId,
+        OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch) {
+        return FluxUtil
+            .withContext(context -> getTagsWithResponseAsync(containerName, blob, timeout, requestId, snapshot,
+                versionId, ifTags, leaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, context))
+            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
+    }
+
+    /**
+     * The Get Tags operation enables users to get the tags associated with a blob.
+     *
+     * @param containerName The container name.
+     * @param blob The blob name.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
+     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
+     * of a Blob.&lt;/a&gt;.
+     * @param versionId The version id parameter is an opaque DateTime value that, when present, specifies the version
+     * of the blob to operate on. It's for service version 2019-10-10 and newer.
+     * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
+     * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
+     * @param ifModifiedSince Specify this header value to operate only on a blob if it has been modified since the
+     * specified date/time.
+     * @param ifUnmodifiedSince Specify this header value to operate only on a blob if it has not been modified since
+     * the specified date/time.
+     * @param ifMatch Specify an ETag value to operate only on blobs with a matching value.
+     * @param ifNoneMatch Specify an ETag value to operate only on blobs without a matching value.
+     * @param context The context to associate with this operation.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return blob tags along with {@link ResponseBase} on successful completion of {@link Mono}.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Mono<ResponseBase<BlobsGetTagsHeaders, BlobTags>> getTagsWithResponseAsync(String containerName, String blob,
+        Integer timeout, String requestId, String snapshot, String versionId, String ifTags, String leaseId,
+        OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
+        Context context) {
+        final String comp = "tags";
+        final String accept = "application/xml";
+        DateTimeRfc1123 ifModifiedSinceConverted
+            = ifModifiedSince == null ? null : new DateTimeRfc1123(ifModifiedSince);
+        DateTimeRfc1123 ifUnmodifiedSinceConverted
+            = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
+        return service
+            .getTags(this.client.getUrl(), containerName, blob, comp, timeout, this.client.getVersion(), requestId,
+                snapshot, versionId, ifTags, leaseId, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch,
+                ifNoneMatch, accept, context)
+            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
+    }
+
+    /**
+     * The Get Tags operation enables users to get the tags associated with a blob.
+     *
+     * @param containerName The container name.
+     * @param blob The blob name.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
+     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
+     * of a Blob.&lt;/a&gt;.
+     * @param versionId The version id parameter is an opaque DateTime value that, when present, specifies the version
+     * of the blob to operate on. It's for service version 2019-10-10 and newer.
+     * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
+     * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
+     * @param ifModifiedSince Specify this header value to operate only on a blob if it has been modified since the
+     * specified date/time.
+     * @param ifUnmodifiedSince Specify this header value to operate only on a blob if it has not been modified since
+     * the specified date/time.
+     * @param ifMatch Specify an ETag value to operate only on blobs with a matching value.
+     * @param ifNoneMatch Specify an ETag value to operate only on blobs without a matching value.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return blob tags on successful completion of {@link Mono}.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Mono<BlobTags> getTagsAsync(String containerName, String blob, Integer timeout, String requestId,
+        String snapshot, String versionId, String ifTags, String leaseId, OffsetDateTime ifModifiedSince,
+        OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch) {
+        return getTagsWithResponseAsync(containerName, blob, timeout, requestId, snapshot, versionId, ifTags, leaseId,
+            ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch)
+                .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
+                .flatMap(res -> Mono.justOrEmpty(res.getValue()));
+    }
+
+    /**
+     * The Get Tags operation enables users to get the tags associated with a blob.
+     *
+     * @param containerName The container name.
+     * @param blob The blob name.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
+     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
+     * of a Blob.&lt;/a&gt;.
+     * @param versionId The version id parameter is an opaque DateTime value that, when present, specifies the version
+     * of the blob to operate on. It's for service version 2019-10-10 and newer.
+     * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
+     * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
+     * @param ifModifiedSince Specify this header value to operate only on a blob if it has been modified since the
+     * specified date/time.
+     * @param ifUnmodifiedSince Specify this header value to operate only on a blob if it has not been modified since
+     * the specified date/time.
+     * @param ifMatch Specify an ETag value to operate only on blobs with a matching value.
+     * @param ifNoneMatch Specify an ETag value to operate only on blobs without a matching value.
+     * @param context The context to associate with this operation.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return blob tags on successful completion of {@link Mono}.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Mono<BlobTags> getTagsAsync(String containerName, String blob, Integer timeout, String requestId,
+        String snapshot, String versionId, String ifTags, String leaseId, OffsetDateTime ifModifiedSince,
+        OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, Context context) {
+        return getTagsWithResponseAsync(containerName, blob, timeout, requestId, snapshot, versionId, ifTags, leaseId,
+            ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, context)
+                .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
+                .flatMap(res -> Mono.justOrEmpty(res.getValue()));
+    }
+
+    /**
+     * The Get Tags operation enables users to get the tags associated with a blob.
+     *
+     * @param containerName The container name.
+     * @param blob The blob name.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
+     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
+     * of a Blob.&lt;/a&gt;.
+     * @param versionId The version id parameter is an opaque DateTime value that, when present, specifies the version
+     * of the blob to operate on. It's for service version 2019-10-10 and newer.
+     * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
+     * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
+     * @param ifModifiedSince Specify this header value to operate only on a blob if it has been modified since the
+     * specified date/time.
+     * @param ifUnmodifiedSince Specify this header value to operate only on a blob if it has not been modified since
+     * the specified date/time.
+     * @param ifMatch Specify an ETag value to operate only on blobs with a matching value.
+     * @param ifNoneMatch Specify an ETag value to operate only on blobs without a matching value.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return blob tags along with {@link Response} on successful completion of {@link Mono}.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Mono<Response<BlobTags>> getTagsNoCustomHeadersWithResponseAsync(String containerName, String blob,
+        Integer timeout, String requestId, String snapshot, String versionId, String ifTags, String leaseId,
+        OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch) {
         return FluxUtil
             .withContext(
-                context -> getTagsWithResponseAsync(containerName, blob, timeout, requestId, requestPriority, snapshot,
+                context -> getTagsNoCustomHeadersWithResponseAsync(containerName, blob, timeout, requestId, snapshot,
                     versionId, ifTags, leaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
@@ -12046,9 +11431,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
      * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
@@ -12067,194 +11449,13 @@ public final class BlobsImpl {
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return blob tags along with {@link ResponseBase} on successful completion of {@link Mono}.
+     * @return blob tags along with {@link Response} on successful completion of {@link Mono}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<ResponseBase<BlobsGetTagsHeaders, BlobTags>> getTagsWithResponseAsync(String containerName, String blob,
-        Integer timeout, String requestId, Integer requestPriority, String snapshot, String versionId, String ifTags,
-        String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch, Context context) {
-        final String comp = "tags";
-        final String accept = "application/xml";
-        DateTimeRfc1123 ifModifiedSinceConverted
-            = ifModifiedSince == null ? null : new DateTimeRfc1123(ifModifiedSince);
-        DateTimeRfc1123 ifUnmodifiedSinceConverted
-            = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
-        return service
-            .getTags(this.client.getUrl(), containerName, blob, comp, timeout, this.client.getVersion(), requestId,
-                requestPriority, snapshot, versionId, ifTags, leaseId, ifModifiedSinceConverted,
-                ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, accept, context)
-            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
-    }
-
-    /**
-     * The Get Tags operation enables users to get the tags associated with a blob.
-     *
-     * @param containerName The container name.
-     * @param blob The blob name.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
-     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
-     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
-     * of a Blob.&lt;/a&gt;.
-     * @param versionId The version id parameter is an opaque DateTime value that, when present, specifies the version
-     * of the blob to operate on. It's for service version 2019-10-10 and newer.
-     * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
-     * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
-     * @param ifModifiedSince Specify this header value to operate only on a blob if it has been modified since the
-     * specified date/time.
-     * @param ifUnmodifiedSince Specify this header value to operate only on a blob if it has not been modified since
-     * the specified date/time.
-     * @param ifMatch Specify an ETag value to operate only on blobs with a matching value.
-     * @param ifNoneMatch Specify an ETag value to operate only on blobs without a matching value.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return blob tags on successful completion of {@link Mono}.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<BlobTags> getTagsAsync(String containerName, String blob, Integer timeout, String requestId,
-        Integer requestPriority, String snapshot, String versionId, String ifTags, String leaseId,
-        OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch) {
-        return getTagsWithResponseAsync(containerName, blob, timeout, requestId, requestPriority, snapshot, versionId,
-            ifTags, leaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch)
-                .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
-                .flatMap(res -> Mono.justOrEmpty(res.getValue()));
-    }
-
-    /**
-     * The Get Tags operation enables users to get the tags associated with a blob.
-     *
-     * @param containerName The container name.
-     * @param blob The blob name.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
-     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
-     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
-     * of a Blob.&lt;/a&gt;.
-     * @param versionId The version id parameter is an opaque DateTime value that, when present, specifies the version
-     * of the blob to operate on. It's for service version 2019-10-10 and newer.
-     * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
-     * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
-     * @param ifModifiedSince Specify this header value to operate only on a blob if it has been modified since the
-     * specified date/time.
-     * @param ifUnmodifiedSince Specify this header value to operate only on a blob if it has not been modified since
-     * the specified date/time.
-     * @param ifMatch Specify an ETag value to operate only on blobs with a matching value.
-     * @param ifNoneMatch Specify an ETag value to operate only on blobs without a matching value.
-     * @param context The context to associate with this operation.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return blob tags on successful completion of {@link Mono}.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<BlobTags> getTagsAsync(String containerName, String blob, Integer timeout, String requestId,
-        Integer requestPriority, String snapshot, String versionId, String ifTags, String leaseId,
+    public Mono<Response<BlobTags>> getTagsNoCustomHeadersWithResponseAsync(String containerName, String blob,
+        Integer timeout, String requestId, String snapshot, String versionId, String ifTags, String leaseId,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
         Context context) {
-        return getTagsWithResponseAsync(containerName, blob, timeout, requestId, requestPriority, snapshot, versionId,
-            ifTags, leaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, context)
-                .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
-                .flatMap(res -> Mono.justOrEmpty(res.getValue()));
-    }
-
-    /**
-     * The Get Tags operation enables users to get the tags associated with a blob.
-     *
-     * @param containerName The container name.
-     * @param blob The blob name.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
-     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
-     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
-     * of a Blob.&lt;/a&gt;.
-     * @param versionId The version id parameter is an opaque DateTime value that, when present, specifies the version
-     * of the blob to operate on. It's for service version 2019-10-10 and newer.
-     * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
-     * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
-     * @param ifModifiedSince Specify this header value to operate only on a blob if it has been modified since the
-     * specified date/time.
-     * @param ifUnmodifiedSince Specify this header value to operate only on a blob if it has not been modified since
-     * the specified date/time.
-     * @param ifMatch Specify an ETag value to operate only on blobs with a matching value.
-     * @param ifNoneMatch Specify an ETag value to operate only on blobs without a matching value.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return blob tags along with {@link Response} on successful completion of {@link Mono}.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Response<BlobTags>> getTagsNoCustomHeadersWithResponseAsync(String containerName, String blob,
-        Integer timeout, String requestId, Integer requestPriority, String snapshot, String versionId, String ifTags,
-        String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch) {
-        return FluxUtil
-            .withContext(context -> getTagsNoCustomHeadersWithResponseAsync(containerName, blob, timeout, requestId,
-                requestPriority, snapshot, versionId, ifTags, leaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch,
-                ifNoneMatch, context))
-            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
-    }
-
-    /**
-     * The Get Tags operation enables users to get the tags associated with a blob.
-     *
-     * @param containerName The container name.
-     * @param blob The blob name.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
-     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
-     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
-     * of a Blob.&lt;/a&gt;.
-     * @param versionId The version id parameter is an opaque DateTime value that, when present, specifies the version
-     * of the blob to operate on. It's for service version 2019-10-10 and newer.
-     * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
-     * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
-     * @param ifModifiedSince Specify this header value to operate only on a blob if it has been modified since the
-     * specified date/time.
-     * @param ifUnmodifiedSince Specify this header value to operate only on a blob if it has not been modified since
-     * the specified date/time.
-     * @param ifMatch Specify an ETag value to operate only on blobs with a matching value.
-     * @param ifNoneMatch Specify an ETag value to operate only on blobs without a matching value.
-     * @param context The context to associate with this operation.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return blob tags along with {@link Response} on successful completion of {@link Mono}.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Response<BlobTags>> getTagsNoCustomHeadersWithResponseAsync(String containerName, String blob,
-        Integer timeout, String requestId, Integer requestPriority, String snapshot, String versionId, String ifTags,
-        String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch, Context context) {
         final String comp = "tags";
         final String accept = "application/xml";
         DateTimeRfc1123 ifModifiedSinceConverted
@@ -12263,8 +11464,8 @@ public final class BlobsImpl {
             = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
         return service
             .getTagsNoCustomHeaders(this.client.getUrl(), containerName, blob, comp, timeout, this.client.getVersion(),
-                requestId, requestPriority, snapshot, versionId, ifTags, leaseId, ifModifiedSinceConverted,
-                ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, accept, context)
+                requestId, snapshot, versionId, ifTags, leaseId, ifModifiedSinceConverted, ifUnmodifiedSinceConverted,
+                ifMatch, ifNoneMatch, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -12278,9 +11479,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
      * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
@@ -12303,9 +11501,9 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public ResponseBase<BlobsGetTagsHeaders, BlobTags> getTagsWithResponse(String containerName, String blob,
-        Integer timeout, String requestId, Integer requestPriority, String snapshot, String versionId, String ifTags,
-        String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch, Context context) {
+        Integer timeout, String requestId, String snapshot, String versionId, String ifTags, String leaseId,
+        OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
+        Context context) {
         try {
             final String comp = "tags";
             final String accept = "application/xml";
@@ -12314,8 +11512,8 @@ public final class BlobsImpl {
             DateTimeRfc1123 ifUnmodifiedSinceConverted
                 = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
             return service.getTagsSync(this.client.getUrl(), containerName, blob, comp, timeout,
-                this.client.getVersion(), requestId, requestPriority, snapshot, versionId, ifTags, leaseId,
-                ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, accept, context);
+                this.client.getVersion(), requestId, snapshot, versionId, ifTags, leaseId, ifModifiedSinceConverted,
+                ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -12331,9 +11529,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
      * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
@@ -12354,12 +11549,12 @@ public final class BlobsImpl {
      * @return blob tags.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public BlobTags getTags(String containerName, String blob, Integer timeout, String requestId,
-        Integer requestPriority, String snapshot, String versionId, String ifTags, String leaseId,
-        OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch) {
+    public BlobTags getTags(String containerName, String blob, Integer timeout, String requestId, String snapshot,
+        String versionId, String ifTags, String leaseId, OffsetDateTime ifModifiedSince,
+        OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch) {
         try {
-            return getTagsWithResponse(containerName, blob, timeout, requestId, requestPriority, snapshot, versionId,
-                ifTags, leaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, Context.NONE).getValue();
+            return getTagsWithResponse(containerName, blob, timeout, requestId, snapshot, versionId, ifTags, leaseId,
+                ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, Context.NONE).getValue();
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -12375,9 +11570,6 @@ public final class BlobsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
      * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
@@ -12400,7 +11592,7 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Response<BlobTags> getTagsNoCustomHeadersWithResponse(String containerName, String blob, Integer timeout,
-        String requestId, Integer requestPriority, String snapshot, String versionId, String ifTags, String leaseId,
+        String requestId, String snapshot, String versionId, String ifTags, String leaseId,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
         Context context) {
         try {
@@ -12411,8 +11603,8 @@ public final class BlobsImpl {
             DateTimeRfc1123 ifUnmodifiedSinceConverted
                 = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
             return service.getTagsNoCustomHeadersSync(this.client.getUrl(), containerName, blob, comp, timeout,
-                this.client.getVersion(), requestId, requestPriority, snapshot, versionId, ifTags, leaseId,
-                ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, accept, context);
+                this.client.getVersion(), requestId, snapshot, versionId, ifTags, leaseId, ifModifiedSinceConverted,
+                ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -12432,9 +11624,6 @@ public final class BlobsImpl {
      * @param transactionalContentCrc64 Specify the transactional crc64 for the body, to be validated by the service.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param ifModifiedSince Specify this header value to operate only on a blob if it has been modified since the
@@ -12452,12 +11641,12 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<BlobsSetTagsHeaders, Void>> setTagsWithResponseAsync(String containerName, String blob,
         Integer timeout, String versionId, byte[] transactionalContentMD5, byte[] transactionalContentCrc64,
-        String requestId, Integer requestPriority, String ifTags, String leaseId, OffsetDateTime ifModifiedSince,
+        String requestId, String ifTags, String leaseId, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, BlobTags tags) {
         return FluxUtil
             .withContext(context -> setTagsWithResponseAsync(containerName, blob, timeout, versionId,
-                transactionalContentMD5, transactionalContentCrc64, requestId, requestPriority, ifTags, leaseId,
-                ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, tags, context))
+                transactionalContentMD5, transactionalContentCrc64, requestId, ifTags, leaseId, ifModifiedSince,
+                ifUnmodifiedSince, ifMatch, ifNoneMatch, tags, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -12475,9 +11664,6 @@ public final class BlobsImpl {
      * @param transactionalContentCrc64 Specify the transactional crc64 for the body, to be validated by the service.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param ifModifiedSince Specify this header value to operate only on a blob if it has been modified since the
@@ -12496,7 +11682,7 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<BlobsSetTagsHeaders, Void>> setTagsWithResponseAsync(String containerName, String blob,
         Integer timeout, String versionId, byte[] transactionalContentMD5, byte[] transactionalContentCrc64,
-        String requestId, Integer requestPriority, String ifTags, String leaseId, OffsetDateTime ifModifiedSince,
+        String requestId, String ifTags, String leaseId, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, BlobTags tags, Context context) {
         final String comp = "tags";
         final String accept = "application/xml";
@@ -12508,9 +11694,8 @@ public final class BlobsImpl {
             = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
         return service
             .setTags(this.client.getUrl(), containerName, blob, comp, this.client.getVersion(), timeout, versionId,
-                transactionalContentMD5Converted, transactionalContentCrc64Converted, requestId, requestPriority,
-                ifTags, leaseId, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, tags,
-                accept, context)
+                transactionalContentMD5Converted, transactionalContentCrc64Converted, requestId, ifTags, leaseId,
+                ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, tags, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -12528,9 +11713,6 @@ public final class BlobsImpl {
      * @param transactionalContentCrc64 Specify the transactional crc64 for the body, to be validated by the service.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param ifModifiedSince Specify this header value to operate only on a blob if it has been modified since the
@@ -12547,13 +11729,12 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Void> setTagsAsync(String containerName, String blob, Integer timeout, String versionId,
-        byte[] transactionalContentMD5, byte[] transactionalContentCrc64, String requestId, Integer requestPriority,
-        String ifTags, String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
+        byte[] transactionalContentMD5, byte[] transactionalContentCrc64, String requestId, String ifTags,
+        String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
         String ifNoneMatch, BlobTags tags) {
         return setTagsWithResponseAsync(containerName, blob, timeout, versionId, transactionalContentMD5,
-            transactionalContentCrc64, requestId, requestPriority, ifTags, leaseId, ifModifiedSince, ifUnmodifiedSince,
-            ifMatch, ifNoneMatch, tags)
-                .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
+            transactionalContentCrc64, requestId, ifTags, leaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch,
+            ifNoneMatch, tags).onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
 
@@ -12571,9 +11752,6 @@ public final class BlobsImpl {
      * @param transactionalContentCrc64 Specify the transactional crc64 for the body, to be validated by the service.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param ifModifiedSince Specify this header value to operate only on a blob if it has been modified since the
@@ -12591,12 +11769,12 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Void> setTagsAsync(String containerName, String blob, Integer timeout, String versionId,
-        byte[] transactionalContentMD5, byte[] transactionalContentCrc64, String requestId, Integer requestPriority,
-        String ifTags, String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
+        byte[] transactionalContentMD5, byte[] transactionalContentCrc64, String requestId, String ifTags,
+        String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
         String ifNoneMatch, BlobTags tags, Context context) {
         return setTagsWithResponseAsync(containerName, blob, timeout, versionId, transactionalContentMD5,
-            transactionalContentCrc64, requestId, requestPriority, ifTags, leaseId, ifModifiedSince, ifUnmodifiedSince,
-            ifMatch, ifNoneMatch, tags, context)
+            transactionalContentCrc64, requestId, ifTags, leaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch,
+            ifNoneMatch, tags, context)
                 .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
@@ -12615,9 +11793,6 @@ public final class BlobsImpl {
      * @param transactionalContentCrc64 Specify the transactional crc64 for the body, to be validated by the service.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param ifModifiedSince Specify this header value to operate only on a blob if it has been modified since the
@@ -12635,12 +11810,12 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<Void>> setTagsNoCustomHeadersWithResponseAsync(String containerName, String blob,
         Integer timeout, String versionId, byte[] transactionalContentMD5, byte[] transactionalContentCrc64,
-        String requestId, Integer requestPriority, String ifTags, String leaseId, OffsetDateTime ifModifiedSince,
+        String requestId, String ifTags, String leaseId, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, BlobTags tags) {
         return FluxUtil
             .withContext(context -> setTagsNoCustomHeadersWithResponseAsync(containerName, blob, timeout, versionId,
-                transactionalContentMD5, transactionalContentCrc64, requestId, requestPriority, ifTags, leaseId,
-                ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, tags, context))
+                transactionalContentMD5, transactionalContentCrc64, requestId, ifTags, leaseId, ifModifiedSince,
+                ifUnmodifiedSince, ifMatch, ifNoneMatch, tags, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -12658,9 +11833,6 @@ public final class BlobsImpl {
      * @param transactionalContentCrc64 Specify the transactional crc64 for the body, to be validated by the service.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param ifModifiedSince Specify this header value to operate only on a blob if it has been modified since the
@@ -12679,7 +11851,7 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<Void>> setTagsNoCustomHeadersWithResponseAsync(String containerName, String blob,
         Integer timeout, String versionId, byte[] transactionalContentMD5, byte[] transactionalContentCrc64,
-        String requestId, Integer requestPriority, String ifTags, String leaseId, OffsetDateTime ifModifiedSince,
+        String requestId, String ifTags, String leaseId, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, BlobTags tags, Context context) {
         final String comp = "tags";
         final String accept = "application/xml";
@@ -12689,11 +11861,9 @@ public final class BlobsImpl {
             = ifModifiedSince == null ? null : new DateTimeRfc1123(ifModifiedSince);
         DateTimeRfc1123 ifUnmodifiedSinceConverted
             = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
-        return service
-            .setTagsNoCustomHeaders(this.client.getUrl(), containerName, blob, comp, this.client.getVersion(), timeout,
-                versionId, transactionalContentMD5Converted, transactionalContentCrc64Converted, requestId,
-                requestPriority, ifTags, leaseId, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch,
-                ifNoneMatch, tags, accept, context)
+        return service.setTagsNoCustomHeaders(this.client.getUrl(), containerName, blob, comp, this.client.getVersion(),
+            timeout, versionId, transactionalContentMD5Converted, transactionalContentCrc64Converted, requestId, ifTags,
+            leaseId, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, tags, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -12711,9 +11881,6 @@ public final class BlobsImpl {
      * @param transactionalContentCrc64 Specify the transactional crc64 for the body, to be validated by the service.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param ifModifiedSince Specify this header value to operate only on a blob if it has been modified since the
@@ -12732,7 +11899,7 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public ResponseBase<BlobsSetTagsHeaders, Void> setTagsWithResponse(String containerName, String blob,
         Integer timeout, String versionId, byte[] transactionalContentMD5, byte[] transactionalContentCrc64,
-        String requestId, Integer requestPriority, String ifTags, String leaseId, OffsetDateTime ifModifiedSince,
+        String requestId, String ifTags, String leaseId, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, BlobTags tags, Context context) {
         try {
             final String comp = "tags";
@@ -12745,8 +11912,8 @@ public final class BlobsImpl {
                 = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
             return service.setTagsSync(this.client.getUrl(), containerName, blob, comp, this.client.getVersion(),
                 timeout, versionId, transactionalContentMD5Converted, transactionalContentCrc64Converted, requestId,
-                requestPriority, ifTags, leaseId, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch,
-                ifNoneMatch, tags, accept, context);
+                ifTags, leaseId, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, tags,
+                accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -12766,9 +11933,6 @@ public final class BlobsImpl {
      * @param transactionalContentCrc64 Specify the transactional crc64 for the body, to be validated by the service.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param ifModifiedSince Specify this header value to operate only on a blob if it has been modified since the
@@ -12784,12 +11948,11 @@ public final class BlobsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public void setTags(String containerName, String blob, Integer timeout, String versionId,
-        byte[] transactionalContentMD5, byte[] transactionalContentCrc64, String requestId, Integer requestPriority,
-        String ifTags, String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
+        byte[] transactionalContentMD5, byte[] transactionalContentCrc64, String requestId, String ifTags,
+        String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
         String ifNoneMatch, BlobTags tags) {
         setTagsWithResponse(containerName, blob, timeout, versionId, transactionalContentMD5, transactionalContentCrc64,
-            requestId, requestPriority, ifTags, leaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, tags,
-            Context.NONE);
+            requestId, ifTags, leaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, tags, Context.NONE);
     }
 
     /**
@@ -12806,9 +11969,6 @@ public final class BlobsImpl {
      * @param transactionalContentCrc64 Specify the transactional crc64 for the body, to be validated by the service.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
      * @param ifModifiedSince Specify this header value to operate only on a blob if it has been modified since the
@@ -12827,8 +11987,8 @@ public final class BlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Response<Void> setTagsNoCustomHeadersWithResponse(String containerName, String blob, Integer timeout,
         String versionId, byte[] transactionalContentMD5, byte[] transactionalContentCrc64, String requestId,
-        Integer requestPriority, String ifTags, String leaseId, OffsetDateTime ifModifiedSince,
-        OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, BlobTags tags, Context context) {
+        String ifTags, String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
+        String ifNoneMatch, BlobTags tags, Context context) {
         try {
             final String comp = "tags";
             final String accept = "application/xml";
@@ -12840,8 +12000,8 @@ public final class BlobsImpl {
                 = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
             return service.setTagsNoCustomHeadersSync(this.client.getUrl(), containerName, blob, comp,
                 this.client.getVersion(), timeout, versionId, transactionalContentMD5Converted,
-                transactionalContentCrc64Converted, requestId, requestPriority, ifTags, leaseId,
-                ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, tags, accept, context);
+                transactionalContentCrc64Converted, requestId, ifTags, leaseId, ifModifiedSinceConverted,
+                ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, tags, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }

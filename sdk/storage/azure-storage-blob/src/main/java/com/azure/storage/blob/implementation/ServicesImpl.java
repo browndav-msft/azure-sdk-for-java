@@ -96,7 +96,6 @@ public final class ServicesImpl {
             @QueryParam("restype") String restype, @QueryParam("comp") String comp,
             @QueryParam("timeout") Integer timeout, @HeaderParam("x-ms-version") String version,
             @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @BodyParam("application/xml") BlobServiceProperties blobServiceProperties,
             @HeaderParam("Accept") String accept, Context context);
 
@@ -107,7 +106,6 @@ public final class ServicesImpl {
             @QueryParam("restype") String restype, @QueryParam("comp") String comp,
             @QueryParam("timeout") Integer timeout, @HeaderParam("x-ms-version") String version,
             @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @BodyParam("application/xml") BlobServiceProperties blobServiceProperties,
             @HeaderParam("Accept") String accept, Context context);
 
@@ -118,7 +116,6 @@ public final class ServicesImpl {
             @QueryParam("restype") String restype, @QueryParam("comp") String comp,
             @QueryParam("timeout") Integer timeout, @HeaderParam("x-ms-version") String version,
             @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @BodyParam("application/xml") BlobServiceProperties blobServiceProperties,
             @HeaderParam("Accept") String accept, Context context);
 
@@ -129,7 +126,6 @@ public final class ServicesImpl {
             @QueryParam("restype") String restype, @QueryParam("comp") String comp,
             @QueryParam("timeout") Integer timeout, @HeaderParam("x-ms-version") String version,
             @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @BodyParam("application/xml") BlobServiceProperties blobServiceProperties,
             @HeaderParam("Accept") String accept, Context context);
 
@@ -139,8 +135,7 @@ public final class ServicesImpl {
         Mono<ResponseBase<ServicesGetPropertiesHeaders, BlobServiceProperties>> getProperties(
             @HostParam("url") String url, @QueryParam("restype") String restype, @QueryParam("comp") String comp,
             @QueryParam("timeout") Integer timeout, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Get("/")
@@ -149,8 +144,7 @@ public final class ServicesImpl {
         Mono<Response<BlobServiceProperties>> getPropertiesNoCustomHeaders(@HostParam("url") String url,
             @QueryParam("restype") String restype, @QueryParam("comp") String comp,
             @QueryParam("timeout") Integer timeout, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Get("/")
@@ -159,8 +153,7 @@ public final class ServicesImpl {
         ResponseBase<ServicesGetPropertiesHeaders, BlobServiceProperties> getPropertiesSync(
             @HostParam("url") String url, @QueryParam("restype") String restype, @QueryParam("comp") String comp,
             @QueryParam("timeout") Integer timeout, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Get("/")
@@ -169,8 +162,7 @@ public final class ServicesImpl {
         Response<BlobServiceProperties> getPropertiesNoCustomHeadersSync(@HostParam("url") String url,
             @QueryParam("restype") String restype, @QueryParam("comp") String comp,
             @QueryParam("timeout") Integer timeout, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Get("/")
@@ -179,8 +171,7 @@ public final class ServicesImpl {
         Mono<ResponseBase<ServicesGetStatisticsHeaders, BlobServiceStatistics>> getStatistics(
             @HostParam("url") String url, @QueryParam("restype") String restype, @QueryParam("comp") String comp,
             @QueryParam("timeout") Integer timeout, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Get("/")
@@ -189,8 +180,7 @@ public final class ServicesImpl {
         Mono<Response<BlobServiceStatistics>> getStatisticsNoCustomHeaders(@HostParam("url") String url,
             @QueryParam("restype") String restype, @QueryParam("comp") String comp,
             @QueryParam("timeout") Integer timeout, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Get("/")
@@ -199,8 +189,7 @@ public final class ServicesImpl {
         ResponseBase<ServicesGetStatisticsHeaders, BlobServiceStatistics> getStatisticsSync(
             @HostParam("url") String url, @QueryParam("restype") String restype, @QueryParam("comp") String comp,
             @QueryParam("timeout") Integer timeout, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Get("/")
@@ -209,8 +198,7 @@ public final class ServicesImpl {
         Response<BlobServiceStatistics> getStatisticsNoCustomHeadersSync(@HostParam("url") String url,
             @QueryParam("restype") String restype, @QueryParam("comp") String comp,
             @QueryParam("timeout") Integer timeout, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Get("/")
@@ -221,8 +209,7 @@ public final class ServicesImpl {
             @QueryParam("marker") String marker, @QueryParam("maxresults") Integer maxresults,
             @QueryParam("include") String listBlobContainersIncludeType, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
-            Context context);
+            @HeaderParam("Accept") String accept, Context context);
 
         @Get("/")
         @ExpectedResponses({ 200 })
@@ -231,8 +218,7 @@ public final class ServicesImpl {
             @QueryParam("comp") String comp, @QueryParam("prefix") String prefix, @QueryParam("marker") String marker,
             @QueryParam("maxresults") Integer maxresults, @QueryParam("include") String listBlobContainersIncludeType,
             @QueryParam("timeout") Integer timeout, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Get("/")
@@ -243,8 +229,7 @@ public final class ServicesImpl {
             @QueryParam("marker") String marker, @QueryParam("maxresults") Integer maxresults,
             @QueryParam("include") String listBlobContainersIncludeType, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
-            Context context);
+            @HeaderParam("Accept") String accept, Context context);
 
         @Get("/")
         @ExpectedResponses({ 200 })
@@ -253,8 +238,7 @@ public final class ServicesImpl {
             @QueryParam("comp") String comp, @QueryParam("prefix") String prefix, @QueryParam("marker") String marker,
             @QueryParam("maxresults") Integer maxresults, @QueryParam("include") String listBlobContainersIncludeType,
             @QueryParam("timeout") Integer timeout, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Post("/")
@@ -263,9 +247,8 @@ public final class ServicesImpl {
         Mono<ResponseBase<ServicesGetUserDelegationKeyHeaders, UserDelegationKey>> getUserDelegationKey(
             @HostParam("url") String url, @QueryParam("restype") String restype, @QueryParam("comp") String comp,
             @QueryParam("timeout") Integer timeout, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority,
-            @BodyParam("application/xml") KeyInfo keyInfo, @HeaderParam("Accept") String accept, Context context);
+            @HeaderParam("x-ms-client-request-id") String requestId, @BodyParam("application/xml") KeyInfo keyInfo,
+            @HeaderParam("Accept") String accept, Context context);
 
         @Post("/")
         @ExpectedResponses({ 200 })
@@ -273,9 +256,8 @@ public final class ServicesImpl {
         Mono<Response<UserDelegationKey>> getUserDelegationKeyNoCustomHeaders(@HostParam("url") String url,
             @QueryParam("restype") String restype, @QueryParam("comp") String comp,
             @QueryParam("timeout") Integer timeout, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority,
-            @BodyParam("application/xml") KeyInfo keyInfo, @HeaderParam("Accept") String accept, Context context);
+            @HeaderParam("x-ms-client-request-id") String requestId, @BodyParam("application/xml") KeyInfo keyInfo,
+            @HeaderParam("Accept") String accept, Context context);
 
         @Post("/")
         @ExpectedResponses({ 200 })
@@ -283,9 +265,8 @@ public final class ServicesImpl {
         ResponseBase<ServicesGetUserDelegationKeyHeaders, UserDelegationKey> getUserDelegationKeySync(
             @HostParam("url") String url, @QueryParam("restype") String restype, @QueryParam("comp") String comp,
             @QueryParam("timeout") Integer timeout, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority,
-            @BodyParam("application/xml") KeyInfo keyInfo, @HeaderParam("Accept") String accept, Context context);
+            @HeaderParam("x-ms-client-request-id") String requestId, @BodyParam("application/xml") KeyInfo keyInfo,
+            @HeaderParam("Accept") String accept, Context context);
 
         @Post("/")
         @ExpectedResponses({ 200 })
@@ -293,9 +274,8 @@ public final class ServicesImpl {
         Response<UserDelegationKey> getUserDelegationKeyNoCustomHeadersSync(@HostParam("url") String url,
             @QueryParam("restype") String restype, @QueryParam("comp") String comp,
             @QueryParam("timeout") Integer timeout, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority,
-            @BodyParam("application/xml") KeyInfo keyInfo, @HeaderParam("Accept") String accept, Context context);
+            @HeaderParam("x-ms-client-request-id") String requestId, @BodyParam("application/xml") KeyInfo keyInfo,
+            @HeaderParam("Accept") String accept, Context context);
 
         @Get("/")
         @ExpectedResponses({ 200 })
@@ -303,8 +283,7 @@ public final class ServicesImpl {
         Mono<ResponseBase<ServicesGetAccountInfoHeaders, Void>> getAccountInfo(@HostParam("url") String url,
             @QueryParam("restype") String restype, @QueryParam("comp") String comp,
             @QueryParam("timeout") Integer timeout, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Get("/")
@@ -313,8 +292,7 @@ public final class ServicesImpl {
         Mono<Response<Void>> getAccountInfoNoCustomHeaders(@HostParam("url") String url,
             @QueryParam("restype") String restype, @QueryParam("comp") String comp,
             @QueryParam("timeout") Integer timeout, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Get("/")
@@ -323,8 +301,7 @@ public final class ServicesImpl {
         ResponseBase<ServicesGetAccountInfoHeaders, Void> getAccountInfoSync(@HostParam("url") String url,
             @QueryParam("restype") String restype, @QueryParam("comp") String comp,
             @QueryParam("timeout") Integer timeout, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Get("/")
@@ -333,8 +310,7 @@ public final class ServicesImpl {
         Response<Void> getAccountInfoNoCustomHeadersSync(@HostParam("url") String url,
             @QueryParam("restype") String restype, @QueryParam("comp") String comp,
             @QueryParam("timeout") Integer timeout, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
             Context context);
 
         @Post("/")
@@ -344,7 +320,6 @@ public final class ServicesImpl {
             @QueryParam("comp") String comp, @HeaderParam("Content-Length") long contentLength,
             @HeaderParam("Content-Type") String multipartContentType, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @BodyParam("application/xml") Flux<ByteBuffer> body, @HeaderParam("Accept") String accept, Context context);
 
         @Post("/")
@@ -354,7 +329,6 @@ public final class ServicesImpl {
             @HeaderParam("Content-Length") long contentLength, @HeaderParam("Content-Type") String multipartContentType,
             @QueryParam("timeout") Integer timeout, @HeaderParam("x-ms-version") String version,
             @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @BodyParam("application/xml") Flux<ByteBuffer> body, @HeaderParam("Accept") String accept, Context context);
 
         @Post("/")
@@ -364,7 +338,6 @@ public final class ServicesImpl {
             @QueryParam("comp") String comp, @HeaderParam("Content-Length") long contentLength,
             @HeaderParam("Content-Type") String multipartContentType, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @BodyParam("application/xml") BinaryData body, @HeaderParam("Accept") String accept, Context context);
 
         @Post("/")
@@ -373,9 +346,8 @@ public final class ServicesImpl {
         Mono<StreamResponse> submitBatchNoCustomHeaders(@HostParam("url") String url, @QueryParam("comp") String comp,
             @HeaderParam("Content-Length") long contentLength, @HeaderParam("Content-Type") String multipartContentType,
             @QueryParam("timeout") Integer timeout, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority,
-            @BodyParam("application/xml") BinaryData body, @HeaderParam("Accept") String accept, Context context);
+            @HeaderParam("x-ms-client-request-id") String requestId, @BodyParam("application/xml") BinaryData body,
+            @HeaderParam("Accept") String accept, Context context);
 
         @Post("/")
         @ExpectedResponses({ 202 })
@@ -384,7 +356,6 @@ public final class ServicesImpl {
             @QueryParam("comp") String comp, @HeaderParam("Content-Length") long contentLength,
             @HeaderParam("Content-Type") String multipartContentType, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @BodyParam("application/xml") BinaryData body, @HeaderParam("Accept") String accept, Context context);
 
         @Post("/")
@@ -394,7 +365,6 @@ public final class ServicesImpl {
             @QueryParam("comp") String comp, @HeaderParam("Content-Length") long contentLength,
             @HeaderParam("Content-Type") String multipartContentType, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @BodyParam("application/xml") BinaryData body, @HeaderParam("Accept") String accept, Context context);
 
         @Get("/")
@@ -403,9 +373,9 @@ public final class ServicesImpl {
         Mono<ResponseBase<ServicesFilterBlobsHeaders, FilterBlobSegment>> filterBlobs(@HostParam("url") String url,
             @QueryParam("comp") String comp, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("where") String where,
-            @QueryParam("marker") String marker, @QueryParam("maxresults") Integer maxresults,
-            @QueryParam("include") String include, @HeaderParam("Accept") String accept, Context context);
+            @QueryParam("where") String where, @QueryParam("marker") String marker,
+            @QueryParam("maxresults") Integer maxresults, @QueryParam("include") String include,
+            @HeaderParam("Accept") String accept, Context context);
 
         @Get("/")
         @ExpectedResponses({ 200 })
@@ -413,9 +383,9 @@ public final class ServicesImpl {
         Mono<Response<FilterBlobSegment>> filterBlobsNoCustomHeaders(@HostParam("url") String url,
             @QueryParam("comp") String comp, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("where") String where,
-            @QueryParam("marker") String marker, @QueryParam("maxresults") Integer maxresults,
-            @QueryParam("include") String include, @HeaderParam("Accept") String accept, Context context);
+            @QueryParam("where") String where, @QueryParam("marker") String marker,
+            @QueryParam("maxresults") Integer maxresults, @QueryParam("include") String include,
+            @HeaderParam("Accept") String accept, Context context);
 
         @Get("/")
         @ExpectedResponses({ 200 })
@@ -423,9 +393,9 @@ public final class ServicesImpl {
         ResponseBase<ServicesFilterBlobsHeaders, FilterBlobSegment> filterBlobsSync(@HostParam("url") String url,
             @QueryParam("comp") String comp, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("where") String where,
-            @QueryParam("marker") String marker, @QueryParam("maxresults") Integer maxresults,
-            @QueryParam("include") String include, @HeaderParam("Accept") String accept, Context context);
+            @QueryParam("where") String where, @QueryParam("marker") String marker,
+            @QueryParam("maxresults") Integer maxresults, @QueryParam("include") String include,
+            @HeaderParam("Accept") String accept, Context context);
 
         @Get("/")
         @ExpectedResponses({ 200 })
@@ -433,9 +403,9 @@ public final class ServicesImpl {
         Response<FilterBlobSegment> filterBlobsNoCustomHeadersSync(@HostParam("url") String url,
             @QueryParam("comp") String comp, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("where") String where,
-            @QueryParam("marker") String marker, @QueryParam("maxresults") Integer maxresults,
-            @QueryParam("include") String include, @HeaderParam("Accept") String accept, Context context);
+            @QueryParam("where") String where, @QueryParam("marker") String marker,
+            @QueryParam("maxresults") Integer maxresults, @QueryParam("include") String include,
+            @HeaderParam("Accept") String accept, Context context);
 
         @Get("{nextLink}")
         @ExpectedResponses({ 200 })
@@ -443,8 +413,7 @@ public final class ServicesImpl {
         Mono<ResponseBase<ServicesListBlobContainersSegmentNextHeaders, BlobContainersSegment>>
             listBlobContainersSegmentNext(@PathParam(value = "nextLink", encoded = true) String nextLink,
                 @HostParam("url") String url, @HeaderParam("x-ms-version") String version,
-                @HeaderParam("x-ms-client-request-id") String requestId,
-                @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+                @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
                 Context context);
 
         @Get("{nextLink}")
@@ -453,8 +422,7 @@ public final class ServicesImpl {
         Mono<Response<BlobContainersSegment>> listBlobContainersSegmentNextNoCustomHeaders(
             @PathParam(value = "nextLink", encoded = true) String nextLink, @HostParam("url") String url,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
-            Context context);
+            @HeaderParam("Accept") String accept, Context context);
 
         @Get("{nextLink}")
         @ExpectedResponses({ 200 })
@@ -462,8 +430,7 @@ public final class ServicesImpl {
         ResponseBase<ServicesListBlobContainersSegmentNextHeaders, BlobContainersSegment>
             listBlobContainersSegmentNextSync(@PathParam(value = "nextLink", encoded = true) String nextLink,
                 @HostParam("url") String url, @HeaderParam("x-ms-version") String version,
-                @HeaderParam("x-ms-client-request-id") String requestId,
-                @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+                @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
                 Context context);
 
         @Get("{nextLink}")
@@ -472,8 +439,7 @@ public final class ServicesImpl {
         Response<BlobContainersSegment> listBlobContainersSegmentNextNoCustomHeadersSync(
             @PathParam(value = "nextLink", encoded = true) String nextLink, @HostParam("url") String url,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
-            Context context);
+            @HeaderParam("Accept") String accept, Context context);
     }
 
     /**
@@ -486,20 +452,16 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
      * @return the {@link ResponseBase} on successful completion of {@link Mono}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<ResponseBase<ServicesSetPropertiesHeaders, Void>> setPropertiesWithResponseAsync(
-        BlobServiceProperties blobServiceProperties, Integer timeout, String requestId, Integer requestPriority) {
+    public Mono<ResponseBase<ServicesSetPropertiesHeaders, Void>>
+        setPropertiesWithResponseAsync(BlobServiceProperties blobServiceProperties, Integer timeout, String requestId) {
         return FluxUtil
-            .withContext(context -> setPropertiesWithResponseAsync(blobServiceProperties, timeout, requestId,
-                requestPriority, context))
+            .withContext(context -> setPropertiesWithResponseAsync(blobServiceProperties, timeout, requestId, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -513,9 +475,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -524,14 +483,13 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<ServicesSetPropertiesHeaders, Void>> setPropertiesWithResponseAsync(
-        BlobServiceProperties blobServiceProperties, Integer timeout, String requestId, Integer requestPriority,
-        Context context) {
+        BlobServiceProperties blobServiceProperties, Integer timeout, String requestId, Context context) {
         final String restype = "service";
         final String comp = "properties";
         final String accept = "application/xml";
         return service
             .setProperties(this.client.getUrl(), restype, comp, timeout, this.client.getVersion(), requestId,
-                requestPriority, blobServiceProperties, accept, context)
+                blobServiceProperties, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -545,18 +503,15 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
      * @return A {@link Mono} that completes when a successful response is received.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Void> setPropertiesAsync(BlobServiceProperties blobServiceProperties, Integer timeout, String requestId,
-        Integer requestPriority) {
-        return setPropertiesWithResponseAsync(blobServiceProperties, timeout, requestId, requestPriority)
+    public Mono<Void> setPropertiesAsync(BlobServiceProperties blobServiceProperties, Integer timeout,
+        String requestId) {
+        return setPropertiesWithResponseAsync(blobServiceProperties, timeout, requestId)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
             .flatMap(ignored -> Mono.empty());
     }
@@ -571,9 +526,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -582,8 +534,8 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Void> setPropertiesAsync(BlobServiceProperties blobServiceProperties, Integer timeout, String requestId,
-        Integer requestPriority, Context context) {
-        return setPropertiesWithResponseAsync(blobServiceProperties, timeout, requestId, requestPriority, context)
+        Context context) {
+        return setPropertiesWithResponseAsync(blobServiceProperties, timeout, requestId, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
             .flatMap(ignored -> Mono.empty());
     }
@@ -598,9 +550,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -608,10 +557,10 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<Void>> setPropertiesNoCustomHeadersWithResponseAsync(
-        BlobServiceProperties blobServiceProperties, Integer timeout, String requestId, Integer requestPriority) {
+        BlobServiceProperties blobServiceProperties, Integer timeout, String requestId) {
         return FluxUtil
             .withContext(context -> setPropertiesNoCustomHeadersWithResponseAsync(blobServiceProperties, timeout,
-                requestId, requestPriority, context))
+                requestId, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -625,9 +574,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -636,14 +582,13 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<Void>> setPropertiesNoCustomHeadersWithResponseAsync(
-        BlobServiceProperties blobServiceProperties, Integer timeout, String requestId, Integer requestPriority,
-        Context context) {
+        BlobServiceProperties blobServiceProperties, Integer timeout, String requestId, Context context) {
         final String restype = "service";
         final String comp = "properties";
         final String accept = "application/xml";
         return service
             .setPropertiesNoCustomHeaders(this.client.getUrl(), restype, comp, timeout, this.client.getVersion(),
-                requestId, requestPriority, blobServiceProperties, accept, context)
+                requestId, blobServiceProperties, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -657,9 +602,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -668,14 +610,13 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public ResponseBase<ServicesSetPropertiesHeaders, Void> setPropertiesWithResponse(
-        BlobServiceProperties blobServiceProperties, Integer timeout, String requestId, Integer requestPriority,
-        Context context) {
+        BlobServiceProperties blobServiceProperties, Integer timeout, String requestId, Context context) {
         try {
             final String restype = "service";
             final String comp = "properties";
             final String accept = "application/xml";
             return service.setPropertiesSync(this.client.getUrl(), restype, comp, timeout, this.client.getVersion(),
-                requestId, requestPriority, blobServiceProperties, accept, context);
+                requestId, blobServiceProperties, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -691,17 +632,13 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public void setProperties(BlobServiceProperties blobServiceProperties, Integer timeout, String requestId,
-        Integer requestPriority) {
-        setPropertiesWithResponse(blobServiceProperties, timeout, requestId, requestPriority, Context.NONE);
+    public void setProperties(BlobServiceProperties blobServiceProperties, Integer timeout, String requestId) {
+        setPropertiesWithResponse(blobServiceProperties, timeout, requestId, Context.NONE);
     }
 
     /**
@@ -714,9 +651,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -725,13 +659,13 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Response<Void> setPropertiesNoCustomHeadersWithResponse(BlobServiceProperties blobServiceProperties,
-        Integer timeout, String requestId, Integer requestPriority, Context context) {
+        Integer timeout, String requestId, Context context) {
         try {
             final String restype = "service";
             final String comp = "properties";
             final String accept = "application/xml";
             return service.setPropertiesNoCustomHeadersSync(this.client.getUrl(), restype, comp, timeout,
-                this.client.getVersion(), requestId, requestPriority, blobServiceProperties, accept, context);
+                this.client.getVersion(), requestId, blobServiceProperties, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -746,9 +680,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -757,9 +688,8 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<ServicesGetPropertiesHeaders, BlobServiceProperties>>
-        getPropertiesWithResponseAsync(Integer timeout, String requestId, Integer requestPriority) {
-        return FluxUtil
-            .withContext(context -> getPropertiesWithResponseAsync(timeout, requestId, requestPriority, context))
+        getPropertiesWithResponseAsync(Integer timeout, String requestId) {
+        return FluxUtil.withContext(context -> getPropertiesWithResponseAsync(timeout, requestId, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -772,9 +702,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -784,13 +711,13 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<ServicesGetPropertiesHeaders, BlobServiceProperties>>
-        getPropertiesWithResponseAsync(Integer timeout, String requestId, Integer requestPriority, Context context) {
+        getPropertiesWithResponseAsync(Integer timeout, String requestId, Context context) {
         final String restype = "service";
         final String comp = "properties";
         final String accept = "application/xml";
         return service
-            .getProperties(this.client.getUrl(), restype, comp, timeout, this.client.getVersion(), requestId,
-                requestPriority, accept, context)
+            .getProperties(this.client.getUrl(), restype, comp, timeout, this.client.getVersion(), requestId, accept,
+                context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -803,9 +730,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -813,8 +737,8 @@ public final class ServicesImpl {
      * (Cross-Origin Resource Sharing) rules on successful completion of {@link Mono}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<BlobServiceProperties> getPropertiesAsync(Integer timeout, String requestId, Integer requestPriority) {
-        return getPropertiesWithResponseAsync(timeout, requestId, requestPriority)
+    public Mono<BlobServiceProperties> getPropertiesAsync(Integer timeout, String requestId) {
+        return getPropertiesWithResponseAsync(timeout, requestId)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
             .flatMap(res -> Mono.justOrEmpty(res.getValue()));
     }
@@ -828,9 +752,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -839,9 +760,8 @@ public final class ServicesImpl {
      * (Cross-Origin Resource Sharing) rules on successful completion of {@link Mono}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<BlobServiceProperties> getPropertiesAsync(Integer timeout, String requestId, Integer requestPriority,
-        Context context) {
-        return getPropertiesWithResponseAsync(timeout, requestId, requestPriority, context)
+    public Mono<BlobServiceProperties> getPropertiesAsync(Integer timeout, String requestId, Context context) {
+        return getPropertiesWithResponseAsync(timeout, requestId, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
             .flatMap(res -> Mono.justOrEmpty(res.getValue()));
     }
@@ -855,9 +775,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -866,10 +783,9 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<BlobServiceProperties>> getPropertiesNoCustomHeadersWithResponseAsync(Integer timeout,
-        String requestId, Integer requestPriority) {
+        String requestId) {
         return FluxUtil
-            .withContext(
-                context -> getPropertiesNoCustomHeadersWithResponseAsync(timeout, requestId, requestPriority, context))
+            .withContext(context -> getPropertiesNoCustomHeadersWithResponseAsync(timeout, requestId, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -882,9 +798,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -894,13 +807,13 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<BlobServiceProperties>> getPropertiesNoCustomHeadersWithResponseAsync(Integer timeout,
-        String requestId, Integer requestPriority, Context context) {
+        String requestId, Context context) {
         final String restype = "service";
         final String comp = "properties";
         final String accept = "application/xml";
         return service
             .getPropertiesNoCustomHeaders(this.client.getUrl(), restype, comp, timeout, this.client.getVersion(),
-                requestId, requestPriority, accept, context)
+                requestId, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -913,9 +826,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -925,13 +835,13 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public ResponseBase<ServicesGetPropertiesHeaders, BlobServiceProperties> getPropertiesWithResponse(Integer timeout,
-        String requestId, Integer requestPriority, Context context) {
+        String requestId, Context context) {
         try {
             final String restype = "service";
             final String comp = "properties";
             final String accept = "application/xml";
             return service.getPropertiesSync(this.client.getUrl(), restype, comp, timeout, this.client.getVersion(),
-                requestId, requestPriority, accept, context);
+                requestId, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -946,9 +856,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -956,9 +863,9 @@ public final class ServicesImpl {
      * (Cross-Origin Resource Sharing) rules.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public BlobServiceProperties getProperties(Integer timeout, String requestId, Integer requestPriority) {
+    public BlobServiceProperties getProperties(Integer timeout, String requestId) {
         try {
-            return getPropertiesWithResponse(timeout, requestId, requestPriority, Context.NONE).getValue();
+            return getPropertiesWithResponse(timeout, requestId, Context.NONE).getValue();
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -973,9 +880,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -985,13 +889,13 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Response<BlobServiceProperties> getPropertiesNoCustomHeadersWithResponse(Integer timeout, String requestId,
-        Integer requestPriority, Context context) {
+        Context context) {
         try {
             final String restype = "service";
             final String comp = "properties";
             final String accept = "application/xml";
             return service.getPropertiesNoCustomHeadersSync(this.client.getUrl(), restype, comp, timeout,
-                this.client.getVersion(), requestId, requestPriority, accept, context);
+                this.client.getVersion(), requestId, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -1006,9 +910,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -1016,9 +917,8 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<ServicesGetStatisticsHeaders, BlobServiceStatistics>>
-        getStatisticsWithResponseAsync(Integer timeout, String requestId, Integer requestPriority) {
-        return FluxUtil
-            .withContext(context -> getStatisticsWithResponseAsync(timeout, requestId, requestPriority, context))
+        getStatisticsWithResponseAsync(Integer timeout, String requestId) {
+        return FluxUtil.withContext(context -> getStatisticsWithResponseAsync(timeout, requestId, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -1031,9 +931,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -1042,13 +939,13 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<ServicesGetStatisticsHeaders, BlobServiceStatistics>>
-        getStatisticsWithResponseAsync(Integer timeout, String requestId, Integer requestPriority, Context context) {
+        getStatisticsWithResponseAsync(Integer timeout, String requestId, Context context) {
         final String restype = "service";
         final String comp = "stats";
         final String accept = "application/xml";
         return service
-            .getStatistics(this.client.getUrl(), restype, comp, timeout, this.client.getVersion(), requestId,
-                requestPriority, accept, context)
+            .getStatistics(this.client.getUrl(), restype, comp, timeout, this.client.getVersion(), requestId, accept,
+                context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -1061,17 +958,14 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
      * @return stats for the storage service on successful completion of {@link Mono}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<BlobServiceStatistics> getStatisticsAsync(Integer timeout, String requestId, Integer requestPriority) {
-        return getStatisticsWithResponseAsync(timeout, requestId, requestPriority)
+    public Mono<BlobServiceStatistics> getStatisticsAsync(Integer timeout, String requestId) {
+        return getStatisticsWithResponseAsync(timeout, requestId)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
             .flatMap(res -> Mono.justOrEmpty(res.getValue()));
     }
@@ -1085,9 +979,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -1095,9 +986,8 @@ public final class ServicesImpl {
      * @return stats for the storage service on successful completion of {@link Mono}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<BlobServiceStatistics> getStatisticsAsync(Integer timeout, String requestId, Integer requestPriority,
-        Context context) {
-        return getStatisticsWithResponseAsync(timeout, requestId, requestPriority, context)
+    public Mono<BlobServiceStatistics> getStatisticsAsync(Integer timeout, String requestId, Context context) {
+        return getStatisticsWithResponseAsync(timeout, requestId, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
             .flatMap(res -> Mono.justOrEmpty(res.getValue()));
     }
@@ -1111,9 +1001,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -1121,10 +1008,9 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<BlobServiceStatistics>> getStatisticsNoCustomHeadersWithResponseAsync(Integer timeout,
-        String requestId, Integer requestPriority) {
+        String requestId) {
         return FluxUtil
-            .withContext(
-                context -> getStatisticsNoCustomHeadersWithResponseAsync(timeout, requestId, requestPriority, context))
+            .withContext(context -> getStatisticsNoCustomHeadersWithResponseAsync(timeout, requestId, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -1137,9 +1023,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -1148,13 +1031,13 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<BlobServiceStatistics>> getStatisticsNoCustomHeadersWithResponseAsync(Integer timeout,
-        String requestId, Integer requestPriority, Context context) {
+        String requestId, Context context) {
         final String restype = "service";
         final String comp = "stats";
         final String accept = "application/xml";
         return service
             .getStatisticsNoCustomHeaders(this.client.getUrl(), restype, comp, timeout, this.client.getVersion(),
-                requestId, requestPriority, accept, context)
+                requestId, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -1167,9 +1050,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -1178,13 +1058,13 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public ResponseBase<ServicesGetStatisticsHeaders, BlobServiceStatistics> getStatisticsWithResponse(Integer timeout,
-        String requestId, Integer requestPriority, Context context) {
+        String requestId, Context context) {
         try {
             final String restype = "service";
             final String comp = "stats";
             final String accept = "application/xml";
             return service.getStatisticsSync(this.client.getUrl(), restype, comp, timeout, this.client.getVersion(),
-                requestId, requestPriority, accept, context);
+                requestId, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -1199,18 +1079,15 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
      * @return stats for the storage service.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public BlobServiceStatistics getStatistics(Integer timeout, String requestId, Integer requestPriority) {
+    public BlobServiceStatistics getStatistics(Integer timeout, String requestId) {
         try {
-            return getStatisticsWithResponse(timeout, requestId, requestPriority, Context.NONE).getValue();
+            return getStatisticsWithResponse(timeout, requestId, Context.NONE).getValue();
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -1225,9 +1102,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -1236,13 +1110,13 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Response<BlobServiceStatistics> getStatisticsNoCustomHeadersWithResponse(Integer timeout, String requestId,
-        Integer requestPriority, Context context) {
+        Context context) {
         try {
             final String restype = "service";
             final String comp = "stats";
             final String accept = "application/xml";
             return service.getStatisticsNoCustomHeadersSync(this.client.getUrl(), restype, comp, timeout,
-                this.client.getVersion(), requestId, requestPriority, accept, context);
+                this.client.getVersion(), requestId, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -1269,9 +1143,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -1280,7 +1151,7 @@ public final class ServicesImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<PagedResponse<BlobContainerItem>> listBlobContainersSegmentSinglePageAsync(String prefix, String marker,
         Integer maxresults, List<ListBlobContainersIncludeType> listBlobContainersIncludeType, Integer timeout,
-        String requestId, Integer requestPriority) {
+        String requestId) {
         final String comp = "list";
         final String accept = "application/xml";
         String listBlobContainersIncludeTypeConverted = (listBlobContainersIncludeType == null)
@@ -1291,7 +1162,7 @@ public final class ServicesImpl {
         return FluxUtil
             .withContext(context -> service.listBlobContainersSegment(this.client.getUrl(), comp, prefix, marker,
                 maxresults, listBlobContainersIncludeTypeConverted, timeout, this.client.getVersion(), requestId,
-                requestPriority, accept, context))
+                accept, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
             .map(res -> new PagedResponseBase<>(res.getRequest(), res.getStatusCode(), res.getHeaders(),
                 res.getValue().getBlobContainerItems(), res.getValue().getNextMarker(), res.getDeserializedHeaders()));
@@ -1318,9 +1189,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -1330,7 +1198,7 @@ public final class ServicesImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<PagedResponse<BlobContainerItem>> listBlobContainersSegmentSinglePageAsync(String prefix, String marker,
         Integer maxresults, List<ListBlobContainersIncludeType> listBlobContainersIncludeType, Integer timeout,
-        String requestId, Integer requestPriority, Context context) {
+        String requestId, Context context) {
         final String comp = "list";
         final String accept = "application/xml";
         String listBlobContainersIncludeTypeConverted = (listBlobContainersIncludeType == null)
@@ -1340,8 +1208,7 @@ public final class ServicesImpl {
                 .collect(Collectors.joining(","));
         return service
             .listBlobContainersSegment(this.client.getUrl(), comp, prefix, marker, maxresults,
-                listBlobContainersIncludeTypeConverted, timeout, this.client.getVersion(), requestId, requestPriority,
-                accept, context)
+                listBlobContainersIncludeTypeConverted, timeout, this.client.getVersion(), requestId, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
             .map(res -> new PagedResponseBase<>(res.getRequest(), res.getStatusCode(), res.getHeaders(),
                 res.getValue().getBlobContainerItems(), res.getValue().getNextMarker(), res.getDeserializedHeaders()));
@@ -1368,9 +1235,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -1378,12 +1242,10 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.COLLECTION)
     public PagedFlux<BlobContainerItem> listBlobContainersSegmentAsync(String prefix, String marker, Integer maxresults,
-        List<ListBlobContainersIncludeType> listBlobContainersIncludeType, Integer timeout, String requestId,
-        Integer requestPriority) {
-        return new PagedFlux<>(
-            () -> listBlobContainersSegmentSinglePageAsync(prefix, marker, maxresults, listBlobContainersIncludeType,
-                timeout, requestId, requestPriority),
-            nextLink -> listBlobContainersSegmentNextSinglePageAsync(nextLink, requestId, requestPriority));
+        List<ListBlobContainersIncludeType> listBlobContainersIncludeType, Integer timeout, String requestId) {
+        return new PagedFlux<>(() -> listBlobContainersSegmentSinglePageAsync(prefix, marker, maxresults,
+            listBlobContainersIncludeType, timeout, requestId),
+            nextLink -> listBlobContainersSegmentNextSinglePageAsync(nextLink, requestId));
     }
 
     /**
@@ -1407,9 +1269,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -1419,11 +1278,11 @@ public final class ServicesImpl {
     @ServiceMethod(returns = ReturnType.COLLECTION)
     public PagedFlux<BlobContainerItem> listBlobContainersSegmentAsync(String prefix, String marker, Integer maxresults,
         List<ListBlobContainersIncludeType> listBlobContainersIncludeType, Integer timeout, String requestId,
-        Integer requestPriority, Context context) {
+        Context context) {
         return new PagedFlux<>(
             () -> listBlobContainersSegmentSinglePageAsync(prefix, marker, maxresults, listBlobContainersIncludeType,
-                timeout, requestId, requestPriority, context),
-            nextLink -> listBlobContainersSegmentNextSinglePageAsync(nextLink, requestId, requestPriority, context));
+                timeout, requestId, context),
+            nextLink -> listBlobContainersSegmentNextSinglePageAsync(nextLink, requestId, context));
     }
 
     /**
@@ -1447,9 +1306,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -1458,7 +1314,7 @@ public final class ServicesImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<PagedResponse<BlobContainerItem>> listBlobContainersSegmentNoCustomHeadersSinglePageAsync(String prefix,
         String marker, Integer maxresults, List<ListBlobContainersIncludeType> listBlobContainersIncludeType,
-        Integer timeout, String requestId, Integer requestPriority) {
+        Integer timeout, String requestId) {
         final String comp = "list";
         final String accept = "application/xml";
         String listBlobContainersIncludeTypeConverted = (listBlobContainersIncludeType == null)
@@ -1469,7 +1325,7 @@ public final class ServicesImpl {
         return FluxUtil
             .withContext(context -> service.listBlobContainersSegmentNoCustomHeaders(this.client.getUrl(), comp, prefix,
                 marker, maxresults, listBlobContainersIncludeTypeConverted, timeout, this.client.getVersion(),
-                requestId, requestPriority, accept, context))
+                requestId, accept, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
             .map(res -> new PagedResponseBase<>(res.getRequest(), res.getStatusCode(), res.getHeaders(),
                 res.getValue().getBlobContainerItems(), res.getValue().getNextMarker(), null));
@@ -1496,9 +1352,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -1508,7 +1361,7 @@ public final class ServicesImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<PagedResponse<BlobContainerItem>> listBlobContainersSegmentNoCustomHeadersSinglePageAsync(String prefix,
         String marker, Integer maxresults, List<ListBlobContainersIncludeType> listBlobContainersIncludeType,
-        Integer timeout, String requestId, Integer requestPriority, Context context) {
+        Integer timeout, String requestId, Context context) {
         final String comp = "list";
         final String accept = "application/xml";
         String listBlobContainersIncludeTypeConverted = (listBlobContainersIncludeType == null)
@@ -1518,8 +1371,7 @@ public final class ServicesImpl {
                 .collect(Collectors.joining(","));
         return service
             .listBlobContainersSegmentNoCustomHeaders(this.client.getUrl(), comp, prefix, marker, maxresults,
-                listBlobContainersIncludeTypeConverted, timeout, this.client.getVersion(), requestId, requestPriority,
-                accept, context)
+                listBlobContainersIncludeTypeConverted, timeout, this.client.getVersion(), requestId, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
             .map(res -> new PagedResponseBase<>(res.getRequest(), res.getStatusCode(), res.getHeaders(),
                 res.getValue().getBlobContainerItems(), res.getValue().getNextMarker(), null));
@@ -1546,9 +1398,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -1557,11 +1406,11 @@ public final class ServicesImpl {
     @ServiceMethod(returns = ReturnType.COLLECTION)
     public PagedFlux<BlobContainerItem> listBlobContainersSegmentNoCustomHeadersAsync(String prefix, String marker,
         Integer maxresults, List<ListBlobContainersIncludeType> listBlobContainersIncludeType, Integer timeout,
-        String requestId, Integer requestPriority) {
+        String requestId) {
         return new PagedFlux<>(
             () -> listBlobContainersSegmentNoCustomHeadersSinglePageAsync(prefix, marker, maxresults,
-                listBlobContainersIncludeType, timeout, requestId, requestPriority),
-            nextLink -> listBlobContainersSegmentNextSinglePageAsync(nextLink, requestId, requestPriority));
+                listBlobContainersIncludeType, timeout, requestId),
+            nextLink -> listBlobContainersSegmentNextSinglePageAsync(nextLink, requestId));
     }
 
     /**
@@ -1585,9 +1434,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -1597,11 +1443,11 @@ public final class ServicesImpl {
     @ServiceMethod(returns = ReturnType.COLLECTION)
     public PagedFlux<BlobContainerItem> listBlobContainersSegmentNoCustomHeadersAsync(String prefix, String marker,
         Integer maxresults, List<ListBlobContainersIncludeType> listBlobContainersIncludeType, Integer timeout,
-        String requestId, Integer requestPriority, Context context) {
+        String requestId, Context context) {
         return new PagedFlux<>(
             () -> listBlobContainersSegmentNoCustomHeadersSinglePageAsync(prefix, marker, maxresults,
-                listBlobContainersIncludeType, timeout, requestId, requestPriority, context),
-            nextLink -> listBlobContainersSegmentNextSinglePageAsync(nextLink, requestId, requestPriority, context));
+                listBlobContainersIncludeType, timeout, requestId, context),
+            nextLink -> listBlobContainersSegmentNextSinglePageAsync(nextLink, requestId, context));
     }
 
     /**
@@ -1625,9 +1471,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -1636,7 +1479,7 @@ public final class ServicesImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public PagedResponse<BlobContainerItem> listBlobContainersSegmentSinglePage(String prefix, String marker,
         Integer maxresults, List<ListBlobContainersIncludeType> listBlobContainersIncludeType, Integer timeout,
-        String requestId, Integer requestPriority) {
+        String requestId) {
         try {
             final String comp = "list";
             final String accept = "application/xml";
@@ -1647,8 +1490,8 @@ public final class ServicesImpl {
                     .collect(Collectors.joining(","));
             ResponseBase<ServicesListBlobContainersSegmentHeaders, BlobContainersSegment> res
                 = service.listBlobContainersSegmentSync(this.client.getUrl(), comp, prefix, marker, maxresults,
-                    listBlobContainersIncludeTypeConverted, timeout, this.client.getVersion(), requestId,
-                    requestPriority, accept, Context.NONE);
+                    listBlobContainersIncludeTypeConverted, timeout, this.client.getVersion(), requestId, accept,
+                    Context.NONE);
             return new PagedResponseBase<>(res.getRequest(), res.getStatusCode(), res.getHeaders(),
                 res.getValue().getBlobContainerItems(), res.getValue().getNextMarker(), res.getDeserializedHeaders());
         } catch (BlobStorageExceptionInternal internalException) {
@@ -1677,9 +1520,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -1689,7 +1529,7 @@ public final class ServicesImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public PagedResponse<BlobContainerItem> listBlobContainersSegmentSinglePage(String prefix, String marker,
         Integer maxresults, List<ListBlobContainersIncludeType> listBlobContainersIncludeType, Integer timeout,
-        String requestId, Integer requestPriority, Context context) {
+        String requestId, Context context) {
         try {
             final String comp = "list";
             final String accept = "application/xml";
@@ -1700,8 +1540,8 @@ public final class ServicesImpl {
                     .collect(Collectors.joining(","));
             ResponseBase<ServicesListBlobContainersSegmentHeaders, BlobContainersSegment> res
                 = service.listBlobContainersSegmentSync(this.client.getUrl(), comp, prefix, marker, maxresults,
-                    listBlobContainersIncludeTypeConverted, timeout, this.client.getVersion(), requestId,
-                    requestPriority, accept, context);
+                    listBlobContainersIncludeTypeConverted, timeout, this.client.getVersion(), requestId, accept,
+                    context);
             return new PagedResponseBase<>(res.getRequest(), res.getStatusCode(), res.getHeaders(),
                 res.getValue().getBlobContainerItems(), res.getValue().getNextMarker(), res.getDeserializedHeaders());
         } catch (BlobStorageExceptionInternal internalException) {
@@ -1730,9 +1570,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -1740,12 +1577,10 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.COLLECTION)
     public PagedIterable<BlobContainerItem> listBlobContainersSegment(String prefix, String marker, Integer maxresults,
-        List<ListBlobContainersIncludeType> listBlobContainersIncludeType, Integer timeout, String requestId,
-        Integer requestPriority) {
-        return new PagedIterable<>(
-            () -> listBlobContainersSegmentSinglePage(prefix, marker, maxresults, listBlobContainersIncludeType,
-                timeout, requestId, requestPriority),
-            nextLink -> listBlobContainersSegmentNextSinglePage(nextLink, requestId, requestPriority));
+        List<ListBlobContainersIncludeType> listBlobContainersIncludeType, Integer timeout, String requestId) {
+        return new PagedIterable<>(() -> listBlobContainersSegmentSinglePage(prefix, marker, maxresults,
+            listBlobContainersIncludeType, timeout, requestId),
+            nextLink -> listBlobContainersSegmentNextSinglePage(nextLink, requestId));
     }
 
     /**
@@ -1769,9 +1604,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -1781,11 +1613,11 @@ public final class ServicesImpl {
     @ServiceMethod(returns = ReturnType.COLLECTION)
     public PagedIterable<BlobContainerItem> listBlobContainersSegment(String prefix, String marker, Integer maxresults,
         List<ListBlobContainersIncludeType> listBlobContainersIncludeType, Integer timeout, String requestId,
-        Integer requestPriority, Context context) {
+        Context context) {
         return new PagedIterable<>(
             () -> listBlobContainersSegmentSinglePage(prefix, marker, maxresults, listBlobContainersIncludeType,
-                timeout, requestId, requestPriority, context),
-            nextLink -> listBlobContainersSegmentNextSinglePage(nextLink, requestId, requestPriority, context));
+                timeout, requestId, context),
+            nextLink -> listBlobContainersSegmentNextSinglePage(nextLink, requestId, context));
     }
 
     /**
@@ -1809,9 +1641,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -1820,7 +1649,7 @@ public final class ServicesImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public PagedResponse<BlobContainerItem> listBlobContainersSegmentNoCustomHeadersSinglePage(String prefix,
         String marker, Integer maxresults, List<ListBlobContainersIncludeType> listBlobContainersIncludeType,
-        Integer timeout, String requestId, Integer requestPriority) {
+        Integer timeout, String requestId) {
         try {
             final String comp = "list";
             final String accept = "application/xml";
@@ -1831,7 +1660,7 @@ public final class ServicesImpl {
                     .collect(Collectors.joining(","));
             Response<BlobContainersSegment> res = service.listBlobContainersSegmentNoCustomHeadersSync(
                 this.client.getUrl(), comp, prefix, marker, maxresults, listBlobContainersIncludeTypeConverted, timeout,
-                this.client.getVersion(), requestId, requestPriority, accept, Context.NONE);
+                this.client.getVersion(), requestId, accept, Context.NONE);
             return new PagedResponseBase<>(res.getRequest(), res.getStatusCode(), res.getHeaders(),
                 res.getValue().getBlobContainerItems(), res.getValue().getNextMarker(), null);
         } catch (BlobStorageExceptionInternal internalException) {
@@ -1860,9 +1689,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -1872,7 +1698,7 @@ public final class ServicesImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public PagedResponse<BlobContainerItem> listBlobContainersSegmentNoCustomHeadersSinglePage(String prefix,
         String marker, Integer maxresults, List<ListBlobContainersIncludeType> listBlobContainersIncludeType,
-        Integer timeout, String requestId, Integer requestPriority, Context context) {
+        Integer timeout, String requestId, Context context) {
         try {
             final String comp = "list";
             final String accept = "application/xml";
@@ -1883,7 +1709,7 @@ public final class ServicesImpl {
                     .collect(Collectors.joining(","));
             Response<BlobContainersSegment> res = service.listBlobContainersSegmentNoCustomHeadersSync(
                 this.client.getUrl(), comp, prefix, marker, maxresults, listBlobContainersIncludeTypeConverted, timeout,
-                this.client.getVersion(), requestId, requestPriority, accept, context);
+                this.client.getVersion(), requestId, accept, context);
             return new PagedResponseBase<>(res.getRequest(), res.getStatusCode(), res.getHeaders(),
                 res.getValue().getBlobContainerItems(), res.getValue().getNextMarker(), null);
         } catch (BlobStorageExceptionInternal internalException) {
@@ -1912,9 +1738,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -1923,11 +1746,11 @@ public final class ServicesImpl {
     @ServiceMethod(returns = ReturnType.COLLECTION)
     public PagedIterable<BlobContainerItem> listBlobContainersSegmentNoCustomHeaders(String prefix, String marker,
         Integer maxresults, List<ListBlobContainersIncludeType> listBlobContainersIncludeType, Integer timeout,
-        String requestId, Integer requestPriority) {
+        String requestId) {
         return new PagedIterable<>(
             () -> listBlobContainersSegmentNoCustomHeadersSinglePage(prefix, marker, maxresults,
-                listBlobContainersIncludeType, timeout, requestId, requestPriority),
-            nextLink -> listBlobContainersSegmentNextSinglePage(nextLink, requestId, requestPriority));
+                listBlobContainersIncludeType, timeout, requestId),
+            nextLink -> listBlobContainersSegmentNextSinglePage(nextLink, requestId));
     }
 
     /**
@@ -1951,9 +1774,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -1963,11 +1783,11 @@ public final class ServicesImpl {
     @ServiceMethod(returns = ReturnType.COLLECTION)
     public PagedIterable<BlobContainerItem> listBlobContainersSegmentNoCustomHeaders(String prefix, String marker,
         Integer maxresults, List<ListBlobContainersIncludeType> listBlobContainersIncludeType, Integer timeout,
-        String requestId, Integer requestPriority, Context context) {
+        String requestId, Context context) {
         return new PagedIterable<>(
             () -> listBlobContainersSegmentNoCustomHeadersSinglePage(prefix, marker, maxresults,
-                listBlobContainersIncludeType, timeout, requestId, requestPriority, context),
-            nextLink -> listBlobContainersSegmentNextSinglePage(nextLink, requestId, requestPriority, context));
+                listBlobContainersIncludeType, timeout, requestId, context),
+            nextLink -> listBlobContainersSegmentNextSinglePage(nextLink, requestId, context));
     }
 
     /**
@@ -1980,9 +1800,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -1990,11 +1807,9 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<ServicesGetUserDelegationKeyHeaders, UserDelegationKey>>
-        getUserDelegationKeyWithResponseAsync(KeyInfo keyInfo, Integer timeout, String requestId,
-            Integer requestPriority) {
+        getUserDelegationKeyWithResponseAsync(KeyInfo keyInfo, Integer timeout, String requestId) {
         return FluxUtil
-            .withContext(
-                context -> getUserDelegationKeyWithResponseAsync(keyInfo, timeout, requestId, requestPriority, context))
+            .withContext(context -> getUserDelegationKeyWithResponseAsync(keyInfo, timeout, requestId, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -2008,9 +1823,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -2019,14 +1831,13 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<ServicesGetUserDelegationKeyHeaders, UserDelegationKey>>
-        getUserDelegationKeyWithResponseAsync(KeyInfo keyInfo, Integer timeout, String requestId,
-            Integer requestPriority, Context context) {
+        getUserDelegationKeyWithResponseAsync(KeyInfo keyInfo, Integer timeout, String requestId, Context context) {
         final String restype = "service";
         final String comp = "userdelegationkey";
         final String accept = "application/xml";
         return service
             .getUserDelegationKey(this.client.getUrl(), restype, comp, timeout, this.client.getVersion(), requestId,
-                requestPriority, keyInfo, accept, context)
+                keyInfo, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -2040,18 +1851,14 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
      * @return a user delegation key on successful completion of {@link Mono}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<UserDelegationKey> getUserDelegationKeyAsync(KeyInfo keyInfo, Integer timeout, String requestId,
-        Integer requestPriority) {
-        return getUserDelegationKeyWithResponseAsync(keyInfo, timeout, requestId, requestPriority)
+    public Mono<UserDelegationKey> getUserDelegationKeyAsync(KeyInfo keyInfo, Integer timeout, String requestId) {
+        return getUserDelegationKeyWithResponseAsync(keyInfo, timeout, requestId)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
             .flatMap(res -> Mono.justOrEmpty(res.getValue()));
     }
@@ -2066,9 +1873,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -2077,8 +1881,8 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<UserDelegationKey> getUserDelegationKeyAsync(KeyInfo keyInfo, Integer timeout, String requestId,
-        Integer requestPriority, Context context) {
-        return getUserDelegationKeyWithResponseAsync(keyInfo, timeout, requestId, requestPriority, context)
+        Context context) {
+        return getUserDelegationKeyWithResponseAsync(keyInfo, timeout, requestId, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
             .flatMap(res -> Mono.justOrEmpty(res.getValue()));
     }
@@ -2093,9 +1897,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -2103,10 +1904,10 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<UserDelegationKey>> getUserDelegationKeyNoCustomHeadersWithResponseAsync(KeyInfo keyInfo,
-        Integer timeout, String requestId, Integer requestPriority) {
+        Integer timeout, String requestId) {
         return FluxUtil
-            .withContext(context -> getUserDelegationKeyNoCustomHeadersWithResponseAsync(keyInfo, timeout, requestId,
-                requestPriority, context))
+            .withContext(
+                context -> getUserDelegationKeyNoCustomHeadersWithResponseAsync(keyInfo, timeout, requestId, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -2120,9 +1921,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -2131,13 +1929,13 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<UserDelegationKey>> getUserDelegationKeyNoCustomHeadersWithResponseAsync(KeyInfo keyInfo,
-        Integer timeout, String requestId, Integer requestPriority, Context context) {
+        Integer timeout, String requestId, Context context) {
         final String restype = "service";
         final String comp = "userdelegationkey";
         final String accept = "application/xml";
         return service
             .getUserDelegationKeyNoCustomHeaders(this.client.getUrl(), restype, comp, timeout, this.client.getVersion(),
-                requestId, requestPriority, keyInfo, accept, context)
+                requestId, keyInfo, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -2151,9 +1949,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -2161,14 +1956,14 @@ public final class ServicesImpl {
      * @return a user delegation key along with {@link ResponseBase}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public ResponseBase<ServicesGetUserDelegationKeyHeaders, UserDelegationKey> getUserDelegationKeyWithResponse(
-        KeyInfo keyInfo, Integer timeout, String requestId, Integer requestPriority, Context context) {
+    public ResponseBase<ServicesGetUserDelegationKeyHeaders, UserDelegationKey>
+        getUserDelegationKeyWithResponse(KeyInfo keyInfo, Integer timeout, String requestId, Context context) {
         try {
             final String restype = "service";
             final String comp = "userdelegationkey";
             final String accept = "application/xml";
             return service.getUserDelegationKeySync(this.client.getUrl(), restype, comp, timeout,
-                this.client.getVersion(), requestId, requestPriority, keyInfo, accept, context);
+                this.client.getVersion(), requestId, keyInfo, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -2184,20 +1979,15 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
      * @return a user delegation key.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public UserDelegationKey getUserDelegationKey(KeyInfo keyInfo, Integer timeout, String requestId,
-        Integer requestPriority) {
+    public UserDelegationKey getUserDelegationKey(KeyInfo keyInfo, Integer timeout, String requestId) {
         try {
-            return getUserDelegationKeyWithResponse(keyInfo, timeout, requestId, requestPriority, Context.NONE)
-                .getValue();
+            return getUserDelegationKeyWithResponse(keyInfo, timeout, requestId, Context.NONE).getValue();
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -2213,9 +2003,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -2224,13 +2011,13 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Response<UserDelegationKey> getUserDelegationKeyNoCustomHeadersWithResponse(KeyInfo keyInfo, Integer timeout,
-        String requestId, Integer requestPriority, Context context) {
+        String requestId, Context context) {
         try {
             final String restype = "service";
             final String comp = "userdelegationkey";
             final String accept = "application/xml";
             return service.getUserDelegationKeyNoCustomHeadersSync(this.client.getUrl(), restype, comp, timeout,
-                this.client.getVersion(), requestId, requestPriority, keyInfo, accept, context);
+                this.client.getVersion(), requestId, keyInfo, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -2244,9 +2031,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -2254,9 +2038,8 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<ServicesGetAccountInfoHeaders, Void>> getAccountInfoWithResponseAsync(Integer timeout,
-        String requestId, Integer requestPriority) {
-        return FluxUtil
-            .withContext(context -> getAccountInfoWithResponseAsync(timeout, requestId, requestPriority, context))
+        String requestId) {
+        return FluxUtil.withContext(context -> getAccountInfoWithResponseAsync(timeout, requestId, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -2268,9 +2051,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -2279,13 +2059,13 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<ServicesGetAccountInfoHeaders, Void>> getAccountInfoWithResponseAsync(Integer timeout,
-        String requestId, Integer requestPriority, Context context) {
+        String requestId, Context context) {
         final String restype = "account";
         final String comp = "properties";
         final String accept = "application/xml";
         return service
-            .getAccountInfo(this.client.getUrl(), restype, comp, timeout, this.client.getVersion(), requestId,
-                requestPriority, accept, context)
+            .getAccountInfo(this.client.getUrl(), restype, comp, timeout, this.client.getVersion(), requestId, accept,
+                context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -2297,17 +2077,14 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
      * @return A {@link Mono} that completes when a successful response is received.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Void> getAccountInfoAsync(Integer timeout, String requestId, Integer requestPriority) {
-        return getAccountInfoWithResponseAsync(timeout, requestId, requestPriority)
+    public Mono<Void> getAccountInfoAsync(Integer timeout, String requestId) {
+        return getAccountInfoWithResponseAsync(timeout, requestId)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
             .flatMap(ignored -> Mono.empty());
     }
@@ -2320,9 +2097,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -2330,8 +2104,8 @@ public final class ServicesImpl {
      * @return A {@link Mono} that completes when a successful response is received.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Void> getAccountInfoAsync(Integer timeout, String requestId, Integer requestPriority, Context context) {
-        return getAccountInfoWithResponseAsync(timeout, requestId, requestPriority, context)
+    public Mono<Void> getAccountInfoAsync(Integer timeout, String requestId, Context context) {
+        return getAccountInfoWithResponseAsync(timeout, requestId, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
             .flatMap(ignored -> Mono.empty());
     }
@@ -2344,20 +2118,15 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
      * @return the {@link Response} on successful completion of {@link Mono}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Response<Void>> getAccountInfoNoCustomHeadersWithResponseAsync(Integer timeout, String requestId,
-        Integer requestPriority) {
+    public Mono<Response<Void>> getAccountInfoNoCustomHeadersWithResponseAsync(Integer timeout, String requestId) {
         return FluxUtil
-            .withContext(
-                context -> getAccountInfoNoCustomHeadersWithResponseAsync(timeout, requestId, requestPriority, context))
+            .withContext(context -> getAccountInfoNoCustomHeadersWithResponseAsync(timeout, requestId, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -2369,9 +2138,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -2380,13 +2146,13 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<Void>> getAccountInfoNoCustomHeadersWithResponseAsync(Integer timeout, String requestId,
-        Integer requestPriority, Context context) {
+        Context context) {
         final String restype = "account";
         final String comp = "properties";
         final String accept = "application/xml";
         return service
             .getAccountInfoNoCustomHeaders(this.client.getUrl(), restype, comp, timeout, this.client.getVersion(),
-                requestId, requestPriority, accept, context)
+                requestId, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -2398,9 +2164,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -2409,13 +2172,13 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public ResponseBase<ServicesGetAccountInfoHeaders, Void> getAccountInfoWithResponse(Integer timeout,
-        String requestId, Integer requestPriority, Context context) {
+        String requestId, Context context) {
         try {
             final String restype = "account";
             final String comp = "properties";
             final String accept = "application/xml";
             return service.getAccountInfoSync(this.client.getUrl(), restype, comp, timeout, this.client.getVersion(),
-                requestId, requestPriority, accept, context);
+                requestId, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -2429,16 +2192,13 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public void getAccountInfo(Integer timeout, String requestId, Integer requestPriority) {
-        getAccountInfoWithResponse(timeout, requestId, requestPriority, Context.NONE);
+    public void getAccountInfo(Integer timeout, String requestId) {
+        getAccountInfoWithResponse(timeout, requestId, Context.NONE);
     }
 
     /**
@@ -2449,9 +2209,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -2460,13 +2217,13 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Response<Void> getAccountInfoNoCustomHeadersWithResponse(Integer timeout, String requestId,
-        Integer requestPriority, Context context) {
+        Context context) {
         try {
             final String restype = "account";
             final String comp = "properties";
             final String accept = "application/xml";
             return service.getAccountInfoNoCustomHeadersSync(this.client.getUrl(), restype, comp, timeout,
-                this.client.getVersion(), requestId, requestPriority, accept, context);
+                this.client.getVersion(), requestId, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -2484,9 +2241,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -2494,11 +2248,10 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<ServicesSubmitBatchHeaders, Flux<ByteBuffer>>> submitBatchWithResponseAsync(
-        long contentLength, String multipartContentType, Flux<ByteBuffer> body, Integer timeout, String requestId,
-        Integer requestPriority) {
+        long contentLength, String multipartContentType, Flux<ByteBuffer> body, Integer timeout, String requestId) {
         return FluxUtil
             .withContext(context -> submitBatchWithResponseAsync(contentLength, multipartContentType, body, timeout,
-                requestId, requestPriority, context))
+                requestId, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -2514,9 +2267,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -2526,133 +2276,12 @@ public final class ServicesImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<ServicesSubmitBatchHeaders, Flux<ByteBuffer>>> submitBatchWithResponseAsync(
         long contentLength, String multipartContentType, Flux<ByteBuffer> body, Integer timeout, String requestId,
-        Integer requestPriority, Context context) {
-        final String comp = "batch";
-        final String accept = "application/xml";
-        return service
-            .submitBatch(this.client.getUrl(), comp, contentLength, multipartContentType, timeout,
-                this.client.getVersion(), requestId, requestPriority, body, accept, context)
-            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
-    }
-
-    /**
-     * The Batch operation allows multiple API calls to be embedded into a single HTTP request.
-     *
-     * @param contentLength The length of the request.
-     * @param multipartContentType Required. The value of this header must be multipart/mixed with a batch boundary.
-     * Example header value: multipart/mixed; boundary=batch_&lt;GUID&gt;.
-     * @param body Initial data.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return the response.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public Flux<ByteBuffer> submitBatchAsync(long contentLength, String multipartContentType, Flux<ByteBuffer> body,
-        Integer timeout, String requestId, Integer requestPriority) {
-        return submitBatchWithResponseAsync(contentLength, multipartContentType, body, timeout, requestId,
-            requestPriority).onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
-                .flatMapMany(fluxByteBufferResponse -> fluxByteBufferResponse.getValue());
-    }
-
-    /**
-     * The Batch operation allows multiple API calls to be embedded into a single HTTP request.
-     *
-     * @param contentLength The length of the request.
-     * @param multipartContentType Required. The value of this header must be multipart/mixed with a batch boundary.
-     * Example header value: multipart/mixed; boundary=batch_&lt;GUID&gt;.
-     * @param body Initial data.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
-     * @param context The context to associate with this operation.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return the response.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public Flux<ByteBuffer> submitBatchAsync(long contentLength, String multipartContentType, Flux<ByteBuffer> body,
-        Integer timeout, String requestId, Integer requestPriority, Context context) {
-        return submitBatchWithResponseAsync(contentLength, multipartContentType, body, timeout, requestId,
-            requestPriority, context)
-                .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
-                .flatMapMany(fluxByteBufferResponse -> fluxByteBufferResponse.getValue());
-    }
-
-    /**
-     * The Batch operation allows multiple API calls to be embedded into a single HTTP request.
-     *
-     * @param contentLength The length of the request.
-     * @param multipartContentType Required. The value of this header must be multipart/mixed with a batch boundary.
-     * Example header value: multipart/mixed; boundary=batch_&lt;GUID&gt;.
-     * @param body Initial data.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return the response body on successful completion of {@link Mono}.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<StreamResponse> submitBatchNoCustomHeadersWithResponseAsync(long contentLength,
-        String multipartContentType, Flux<ByteBuffer> body, Integer timeout, String requestId,
-        Integer requestPriority) {
-        return FluxUtil
-            .withContext(context -> submitBatchNoCustomHeadersWithResponseAsync(contentLength, multipartContentType,
-                body, timeout, requestId, requestPriority, context))
-            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
-    }
-
-    /**
-     * The Batch operation allows multiple API calls to be embedded into a single HTTP request.
-     *
-     * @param contentLength The length of the request.
-     * @param multipartContentType Required. The value of this header must be multipart/mixed with a batch boundary.
-     * Example header value: multipart/mixed; boundary=batch_&lt;GUID&gt;.
-     * @param body Initial data.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
-     * @param context The context to associate with this operation.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return the response body on successful completion of {@link Mono}.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<StreamResponse> submitBatchNoCustomHeadersWithResponseAsync(long contentLength,
-        String multipartContentType, Flux<ByteBuffer> body, Integer timeout, String requestId, Integer requestPriority,
         Context context) {
         final String comp = "batch";
         final String accept = "application/xml";
         return service
-            .submitBatchNoCustomHeaders(this.client.getUrl(), comp, contentLength, multipartContentType, timeout,
-                this.client.getVersion(), requestId, requestPriority, body, accept, context)
+            .submitBatch(this.client.getUrl(), comp, contentLength, multipartContentType, timeout,
+                this.client.getVersion(), requestId, body, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -2668,9 +2297,112 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return the response.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Flux<ByteBuffer> submitBatchAsync(long contentLength, String multipartContentType, Flux<ByteBuffer> body,
+        Integer timeout, String requestId) {
+        return submitBatchWithResponseAsync(contentLength, multipartContentType, body, timeout, requestId)
+            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
+            .flatMapMany(fluxByteBufferResponse -> fluxByteBufferResponse.getValue());
+    }
+
+    /**
+     * The Batch operation allows multiple API calls to be embedded into a single HTTP request.
+     *
+     * @param contentLength The length of the request.
+     * @param multipartContentType Required. The value of this header must be multipart/mixed with a batch boundary.
+     * Example header value: multipart/mixed; boundary=batch_&lt;GUID&gt;.
+     * @param body Initial data.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @param context The context to associate with this operation.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return the response.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Flux<ByteBuffer> submitBatchAsync(long contentLength, String multipartContentType, Flux<ByteBuffer> body,
+        Integer timeout, String requestId, Context context) {
+        return submitBatchWithResponseAsync(contentLength, multipartContentType, body, timeout, requestId, context)
+            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
+            .flatMapMany(fluxByteBufferResponse -> fluxByteBufferResponse.getValue());
+    }
+
+    /**
+     * The Batch operation allows multiple API calls to be embedded into a single HTTP request.
+     *
+     * @param contentLength The length of the request.
+     * @param multipartContentType Required. The value of this header must be multipart/mixed with a batch boundary.
+     * Example header value: multipart/mixed; boundary=batch_&lt;GUID&gt;.
+     * @param body Initial data.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return the response body on successful completion of {@link Mono}.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Mono<StreamResponse> submitBatchNoCustomHeadersWithResponseAsync(long contentLength,
+        String multipartContentType, Flux<ByteBuffer> body, Integer timeout, String requestId) {
+        return FluxUtil
+            .withContext(context -> submitBatchNoCustomHeadersWithResponseAsync(contentLength, multipartContentType,
+                body, timeout, requestId, context))
+            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
+    }
+
+    /**
+     * The Batch operation allows multiple API calls to be embedded into a single HTTP request.
+     *
+     * @param contentLength The length of the request.
+     * @param multipartContentType Required. The value of this header must be multipart/mixed with a batch boundary.
+     * Example header value: multipart/mixed; boundary=batch_&lt;GUID&gt;.
+     * @param body Initial data.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @param context The context to associate with this operation.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return the response body on successful completion of {@link Mono}.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Mono<StreamResponse> submitBatchNoCustomHeadersWithResponseAsync(long contentLength,
+        String multipartContentType, Flux<ByteBuffer> body, Integer timeout, String requestId, Context context) {
+        final String comp = "batch";
+        final String accept = "application/xml";
+        return service
+            .submitBatchNoCustomHeaders(this.client.getUrl(), comp, contentLength, multipartContentType, timeout,
+                this.client.getVersion(), requestId, body, accept, context)
+            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
+    }
+
+    /**
+     * The Batch operation allows multiple API calls to be embedded into a single HTTP request.
+     *
+     * @param contentLength The length of the request.
+     * @param multipartContentType Required. The value of this header must be multipart/mixed with a batch boundary.
+     * Example header value: multipart/mixed; boundary=batch_&lt;GUID&gt;.
+     * @param body Initial data.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -2678,11 +2410,10 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<ServicesSubmitBatchHeaders, Flux<ByteBuffer>>> submitBatchWithResponseAsync(
-        long contentLength, String multipartContentType, BinaryData body, Integer timeout, String requestId,
-        Integer requestPriority) {
+        long contentLength, String multipartContentType, BinaryData body, Integer timeout, String requestId) {
         return FluxUtil
             .withContext(context -> submitBatchWithResponseAsync(contentLength, multipartContentType, body, timeout,
-                requestId, requestPriority, context))
+                requestId, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -2698,9 +2429,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -2710,132 +2438,12 @@ public final class ServicesImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<ServicesSubmitBatchHeaders, Flux<ByteBuffer>>> submitBatchWithResponseAsync(
         long contentLength, String multipartContentType, BinaryData body, Integer timeout, String requestId,
-        Integer requestPriority, Context context) {
-        final String comp = "batch";
-        final String accept = "application/xml";
-        return service
-            .submitBatch(this.client.getUrl(), comp, contentLength, multipartContentType, timeout,
-                this.client.getVersion(), requestId, requestPriority, body, accept, context)
-            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
-    }
-
-    /**
-     * The Batch operation allows multiple API calls to be embedded into a single HTTP request.
-     *
-     * @param contentLength The length of the request.
-     * @param multipartContentType Required. The value of this header must be multipart/mixed with a batch boundary.
-     * Example header value: multipart/mixed; boundary=batch_&lt;GUID&gt;.
-     * @param body Initial data.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return the response.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public Flux<ByteBuffer> submitBatchAsync(long contentLength, String multipartContentType, BinaryData body,
-        Integer timeout, String requestId, Integer requestPriority) {
-        return submitBatchWithResponseAsync(contentLength, multipartContentType, body, timeout, requestId,
-            requestPriority).onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
-                .flatMapMany(fluxByteBufferResponse -> fluxByteBufferResponse.getValue());
-    }
-
-    /**
-     * The Batch operation allows multiple API calls to be embedded into a single HTTP request.
-     *
-     * @param contentLength The length of the request.
-     * @param multipartContentType Required. The value of this header must be multipart/mixed with a batch boundary.
-     * Example header value: multipart/mixed; boundary=batch_&lt;GUID&gt;.
-     * @param body Initial data.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
-     * @param context The context to associate with this operation.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return the response.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public Flux<ByteBuffer> submitBatchAsync(long contentLength, String multipartContentType, BinaryData body,
-        Integer timeout, String requestId, Integer requestPriority, Context context) {
-        return submitBatchWithResponseAsync(contentLength, multipartContentType, body, timeout, requestId,
-            requestPriority, context)
-                .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
-                .flatMapMany(fluxByteBufferResponse -> fluxByteBufferResponse.getValue());
-    }
-
-    /**
-     * The Batch operation allows multiple API calls to be embedded into a single HTTP request.
-     *
-     * @param contentLength The length of the request.
-     * @param multipartContentType Required. The value of this header must be multipart/mixed with a batch boundary.
-     * Example header value: multipart/mixed; boundary=batch_&lt;GUID&gt;.
-     * @param body Initial data.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return the response body on successful completion of {@link Mono}.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<StreamResponse> submitBatchNoCustomHeadersWithResponseAsync(long contentLength,
-        String multipartContentType, BinaryData body, Integer timeout, String requestId, Integer requestPriority) {
-        return FluxUtil
-            .withContext(context -> submitBatchNoCustomHeadersWithResponseAsync(contentLength, multipartContentType,
-                body, timeout, requestId, requestPriority, context))
-            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
-    }
-
-    /**
-     * The Batch operation allows multiple API calls to be embedded into a single HTTP request.
-     *
-     * @param contentLength The length of the request.
-     * @param multipartContentType Required. The value of this header must be multipart/mixed with a batch boundary.
-     * Example header value: multipart/mixed; boundary=batch_&lt;GUID&gt;.
-     * @param body Initial data.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
-     * @param context The context to associate with this operation.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return the response body on successful completion of {@link Mono}.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<StreamResponse> submitBatchNoCustomHeadersWithResponseAsync(long contentLength,
-        String multipartContentType, BinaryData body, Integer timeout, String requestId, Integer requestPriority,
         Context context) {
         final String comp = "batch";
         final String accept = "application/xml";
         return service
-            .submitBatchNoCustomHeaders(this.client.getUrl(), comp, contentLength, multipartContentType, timeout,
-                this.client.getVersion(), requestId, requestPriority, body, accept, context)
+            .submitBatch(this.client.getUrl(), comp, contentLength, multipartContentType, timeout,
+                this.client.getVersion(), requestId, body, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -2851,9 +2459,112 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return the response.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Flux<ByteBuffer> submitBatchAsync(long contentLength, String multipartContentType, BinaryData body,
+        Integer timeout, String requestId) {
+        return submitBatchWithResponseAsync(contentLength, multipartContentType, body, timeout, requestId)
+            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
+            .flatMapMany(fluxByteBufferResponse -> fluxByteBufferResponse.getValue());
+    }
+
+    /**
+     * The Batch operation allows multiple API calls to be embedded into a single HTTP request.
+     *
+     * @param contentLength The length of the request.
+     * @param multipartContentType Required. The value of this header must be multipart/mixed with a batch boundary.
+     * Example header value: multipart/mixed; boundary=batch_&lt;GUID&gt;.
+     * @param body Initial data.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @param context The context to associate with this operation.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return the response.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Flux<ByteBuffer> submitBatchAsync(long contentLength, String multipartContentType, BinaryData body,
+        Integer timeout, String requestId, Context context) {
+        return submitBatchWithResponseAsync(contentLength, multipartContentType, body, timeout, requestId, context)
+            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
+            .flatMapMany(fluxByteBufferResponse -> fluxByteBufferResponse.getValue());
+    }
+
+    /**
+     * The Batch operation allows multiple API calls to be embedded into a single HTTP request.
+     *
+     * @param contentLength The length of the request.
+     * @param multipartContentType Required. The value of this header must be multipart/mixed with a batch boundary.
+     * Example header value: multipart/mixed; boundary=batch_&lt;GUID&gt;.
+     * @param body Initial data.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return the response body on successful completion of {@link Mono}.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Mono<StreamResponse> submitBatchNoCustomHeadersWithResponseAsync(long contentLength,
+        String multipartContentType, BinaryData body, Integer timeout, String requestId) {
+        return FluxUtil
+            .withContext(context -> submitBatchNoCustomHeadersWithResponseAsync(contentLength, multipartContentType,
+                body, timeout, requestId, context))
+            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
+    }
+
+    /**
+     * The Batch operation allows multiple API calls to be embedded into a single HTTP request.
+     *
+     * @param contentLength The length of the request.
+     * @param multipartContentType Required. The value of this header must be multipart/mixed with a batch boundary.
+     * Example header value: multipart/mixed; boundary=batch_&lt;GUID&gt;.
+     * @param body Initial data.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @param context The context to associate with this operation.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return the response body on successful completion of {@link Mono}.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Mono<StreamResponse> submitBatchNoCustomHeadersWithResponseAsync(long contentLength,
+        String multipartContentType, BinaryData body, Integer timeout, String requestId, Context context) {
+        final String comp = "batch";
+        final String accept = "application/xml";
+        return service
+            .submitBatchNoCustomHeaders(this.client.getUrl(), comp, contentLength, multipartContentType, timeout,
+                this.client.getVersion(), requestId, body, accept, context)
+            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
+    }
+
+    /**
+     * The Batch operation allows multiple API calls to be embedded into a single HTTP request.
+     *
+     * @param contentLength The length of the request.
+     * @param multipartContentType Required. The value of this header must be multipart/mixed with a batch boundary.
+     * Example header value: multipart/mixed; boundary=batch_&lt;GUID&gt;.
+     * @param body Initial data.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -2862,13 +2573,12 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public ResponseBase<ServicesSubmitBatchHeaders, InputStream> submitBatchWithResponse(long contentLength,
-        String multipartContentType, BinaryData body, Integer timeout, String requestId, Integer requestPriority,
-        Context context) {
+        String multipartContentType, BinaryData body, Integer timeout, String requestId, Context context) {
         try {
             final String comp = "batch";
             final String accept = "application/xml";
             return service.submitBatchSync(this.client.getUrl(), comp, contentLength, multipartContentType, timeout,
-                this.client.getVersion(), requestId, requestPriority, body, accept, context);
+                this.client.getVersion(), requestId, body, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -2886,9 +2596,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -2896,10 +2603,10 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public InputStream submitBatch(long contentLength, String multipartContentType, BinaryData body, Integer timeout,
-        String requestId, Integer requestPriority) {
+        String requestId) {
         try {
-            return submitBatchWithResponse(contentLength, multipartContentType, body, timeout, requestId,
-                requestPriority, Context.NONE).getValue();
+            return submitBatchWithResponse(contentLength, multipartContentType, body, timeout, requestId, Context.NONE)
+                .getValue();
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -2917,9 +2624,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -2928,13 +2632,12 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Response<InputStream> submitBatchNoCustomHeadersWithResponse(long contentLength, String multipartContentType,
-        BinaryData body, Integer timeout, String requestId, Integer requestPriority, Context context) {
+        BinaryData body, Integer timeout, String requestId, Context context) {
         try {
             final String comp = "batch";
             final String accept = "application/xml";
             return service.submitBatchNoCustomHeadersSync(this.client.getUrl(), comp, contentLength,
-                multipartContentType, timeout, this.client.getVersion(), requestId, requestPriority, body, accept,
-                context);
+                multipartContentType, timeout, this.client.getVersion(), requestId, body, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -2950,9 +2653,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param where Filters the results to return only to return only blobs whose tags match the specified expression.
      * @param marker A string value that identifies the portion of the list of containers to be returned with the next
      * listing operation. The operation returns the NextMarker value within the response body if the listing operation
@@ -2973,10 +2673,163 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<ServicesFilterBlobsHeaders, FilterBlobSegment>> filterBlobsWithResponseAsync(
-        Integer timeout, String requestId, Integer requestPriority, String where, String marker, Integer maxresults,
+        Integer timeout, String requestId, String where, String marker, Integer maxresults,
         List<FilterBlobsIncludeItem> include) {
+        return FluxUtil.withContext(
+            context -> filterBlobsWithResponseAsync(timeout, requestId, where, marker, maxresults, include, context))
+            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
+    }
+
+    /**
+     * The Filter Blobs operation enables callers to list blobs across all containers whose tags match a given search
+     * expression. Filter blobs searches across all containers within a storage account but can be scoped within the
+     * expression to a single container.
+     *
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @param where Filters the results to return only to return only blobs whose tags match the specified expression.
+     * @param marker A string value that identifies the portion of the list of containers to be returned with the next
+     * listing operation. The operation returns the NextMarker value within the response body if the listing operation
+     * did not return all containers remaining to be listed with the current page. The NextMarker value can be used as
+     * the value for the marker parameter in a subsequent call to request the next page of list items. The marker value
+     * is opaque to the client.
+     * @param maxresults Specifies the maximum number of containers to return. If the request does not specify
+     * maxresults, or specifies a value greater than 5000, the server will return up to 5000 items. Note that if the
+     * listing operation crosses a partition boundary, then the service will return a continuation token for retrieving
+     * the remainder of the results. For this reason, it is possible that the service will return fewer results than
+     * specified by maxresults, or than the default of 5000.
+     * @param include Include this parameter to specify one or more datasets to include in the response.
+     * @param context The context to associate with this operation.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return the result of a Filter Blobs API call along with {@link ResponseBase} on successful completion of
+     * {@link Mono}.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Mono<ResponseBase<ServicesFilterBlobsHeaders, FilterBlobSegment>> filterBlobsWithResponseAsync(
+        Integer timeout, String requestId, String where, String marker, Integer maxresults,
+        List<FilterBlobsIncludeItem> include, Context context) {
+        final String comp = "blobs";
+        final String accept = "application/xml";
+        String includeConverted = (include == null)
+            ? null
+            : include.stream()
+                .map(paramItemValue -> Objects.toString(paramItemValue, ""))
+                .collect(Collectors.joining(","));
+        return service
+            .filterBlobs(this.client.getUrl(), comp, timeout, this.client.getVersion(), requestId, where, marker,
+                maxresults, includeConverted, accept, context)
+            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
+    }
+
+    /**
+     * The Filter Blobs operation enables callers to list blobs across all containers whose tags match a given search
+     * expression. Filter blobs searches across all containers within a storage account but can be scoped within the
+     * expression to a single container.
+     *
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @param where Filters the results to return only to return only blobs whose tags match the specified expression.
+     * @param marker A string value that identifies the portion of the list of containers to be returned with the next
+     * listing operation. The operation returns the NextMarker value within the response body if the listing operation
+     * did not return all containers remaining to be listed with the current page. The NextMarker value can be used as
+     * the value for the marker parameter in a subsequent call to request the next page of list items. The marker value
+     * is opaque to the client.
+     * @param maxresults Specifies the maximum number of containers to return. If the request does not specify
+     * maxresults, or specifies a value greater than 5000, the server will return up to 5000 items. Note that if the
+     * listing operation crosses a partition boundary, then the service will return a continuation token for retrieving
+     * the remainder of the results. For this reason, it is possible that the service will return fewer results than
+     * specified by maxresults, or than the default of 5000.
+     * @param include Include this parameter to specify one or more datasets to include in the response.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return the result of a Filter Blobs API call on successful completion of {@link Mono}.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Mono<FilterBlobSegment> filterBlobsAsync(Integer timeout, String requestId, String where, String marker,
+        Integer maxresults, List<FilterBlobsIncludeItem> include) {
+        return filterBlobsWithResponseAsync(timeout, requestId, where, marker, maxresults, include)
+            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
+            .flatMap(res -> Mono.justOrEmpty(res.getValue()));
+    }
+
+    /**
+     * The Filter Blobs operation enables callers to list blobs across all containers whose tags match a given search
+     * expression. Filter blobs searches across all containers within a storage account but can be scoped within the
+     * expression to a single container.
+     *
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @param where Filters the results to return only to return only blobs whose tags match the specified expression.
+     * @param marker A string value that identifies the portion of the list of containers to be returned with the next
+     * listing operation. The operation returns the NextMarker value within the response body if the listing operation
+     * did not return all containers remaining to be listed with the current page. The NextMarker value can be used as
+     * the value for the marker parameter in a subsequent call to request the next page of list items. The marker value
+     * is opaque to the client.
+     * @param maxresults Specifies the maximum number of containers to return. If the request does not specify
+     * maxresults, or specifies a value greater than 5000, the server will return up to 5000 items. Note that if the
+     * listing operation crosses a partition boundary, then the service will return a continuation token for retrieving
+     * the remainder of the results. For this reason, it is possible that the service will return fewer results than
+     * specified by maxresults, or than the default of 5000.
+     * @param include Include this parameter to specify one or more datasets to include in the response.
+     * @param context The context to associate with this operation.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return the result of a Filter Blobs API call on successful completion of {@link Mono}.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Mono<FilterBlobSegment> filterBlobsAsync(Integer timeout, String requestId, String where, String marker,
+        Integer maxresults, List<FilterBlobsIncludeItem> include, Context context) {
+        return filterBlobsWithResponseAsync(timeout, requestId, where, marker, maxresults, include, context)
+            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
+            .flatMap(res -> Mono.justOrEmpty(res.getValue()));
+    }
+
+    /**
+     * The Filter Blobs operation enables callers to list blobs across all containers whose tags match a given search
+     * expression. Filter blobs searches across all containers within a storage account but can be scoped within the
+     * expression to a single container.
+     *
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @param where Filters the results to return only to return only blobs whose tags match the specified expression.
+     * @param marker A string value that identifies the portion of the list of containers to be returned with the next
+     * listing operation. The operation returns the NextMarker value within the response body if the listing operation
+     * did not return all containers remaining to be listed with the current page. The NextMarker value can be used as
+     * the value for the marker parameter in a subsequent call to request the next page of list items. The marker value
+     * is opaque to the client.
+     * @param maxresults Specifies the maximum number of containers to return. If the request does not specify
+     * maxresults, or specifies a value greater than 5000, the server will return up to 5000 items. Note that if the
+     * listing operation crosses a partition boundary, then the service will return a continuation token for retrieving
+     * the remainder of the results. For this reason, it is possible that the service will return fewer results than
+     * specified by maxresults, or than the default of 5000.
+     * @param include Include this parameter to specify one or more datasets to include in the response.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return the result of a Filter Blobs API call along with {@link Response} on successful completion of
+     * {@link Mono}.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Mono<Response<FilterBlobSegment>> filterBlobsNoCustomHeadersWithResponseAsync(Integer timeout,
+        String requestId, String where, String marker, Integer maxresults, List<FilterBlobsIncludeItem> include) {
         return FluxUtil
-            .withContext(context -> filterBlobsWithResponseAsync(timeout, requestId, requestPriority, where, marker,
+            .withContext(context -> filterBlobsNoCustomHeadersWithResponseAsync(timeout, requestId, where, marker,
                 maxresults, include, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
@@ -2991,176 +2844,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
-     * @param where Filters the results to return only to return only blobs whose tags match the specified expression.
-     * @param marker A string value that identifies the portion of the list of containers to be returned with the next
-     * listing operation. The operation returns the NextMarker value within the response body if the listing operation
-     * did not return all containers remaining to be listed with the current page. The NextMarker value can be used as
-     * the value for the marker parameter in a subsequent call to request the next page of list items. The marker value
-     * is opaque to the client.
-     * @param maxresults Specifies the maximum number of containers to return. If the request does not specify
-     * maxresults, or specifies a value greater than 5000, the server will return up to 5000 items. Note that if the
-     * listing operation crosses a partition boundary, then the service will return a continuation token for retrieving
-     * the remainder of the results. For this reason, it is possible that the service will return fewer results than
-     * specified by maxresults, or than the default of 5000.
-     * @param include Include this parameter to specify one or more datasets to include in the response.
-     * @param context The context to associate with this operation.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return the result of a Filter Blobs API call along with {@link ResponseBase} on successful completion of
-     * {@link Mono}.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<ResponseBase<ServicesFilterBlobsHeaders, FilterBlobSegment>> filterBlobsWithResponseAsync(
-        Integer timeout, String requestId, Integer requestPriority, String where, String marker, Integer maxresults,
-        List<FilterBlobsIncludeItem> include, Context context) {
-        final String comp = "blobs";
-        final String accept = "application/xml";
-        String includeConverted = (include == null)
-            ? null
-            : include.stream()
-                .map(paramItemValue -> Objects.toString(paramItemValue, ""))
-                .collect(Collectors.joining(","));
-        return service
-            .filterBlobs(this.client.getUrl(), comp, timeout, this.client.getVersion(), requestId, requestPriority,
-                where, marker, maxresults, includeConverted, accept, context)
-            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
-    }
-
-    /**
-     * The Filter Blobs operation enables callers to list blobs across all containers whose tags match a given search
-     * expression. Filter blobs searches across all containers within a storage account but can be scoped within the
-     * expression to a single container.
-     *
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
-     * @param where Filters the results to return only to return only blobs whose tags match the specified expression.
-     * @param marker A string value that identifies the portion of the list of containers to be returned with the next
-     * listing operation. The operation returns the NextMarker value within the response body if the listing operation
-     * did not return all containers remaining to be listed with the current page. The NextMarker value can be used as
-     * the value for the marker parameter in a subsequent call to request the next page of list items. The marker value
-     * is opaque to the client.
-     * @param maxresults Specifies the maximum number of containers to return. If the request does not specify
-     * maxresults, or specifies a value greater than 5000, the server will return up to 5000 items. Note that if the
-     * listing operation crosses a partition boundary, then the service will return a continuation token for retrieving
-     * the remainder of the results. For this reason, it is possible that the service will return fewer results than
-     * specified by maxresults, or than the default of 5000.
-     * @param include Include this parameter to specify one or more datasets to include in the response.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return the result of a Filter Blobs API call on successful completion of {@link Mono}.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<FilterBlobSegment> filterBlobsAsync(Integer timeout, String requestId, Integer requestPriority,
-        String where, String marker, Integer maxresults, List<FilterBlobsIncludeItem> include) {
-        return filterBlobsWithResponseAsync(timeout, requestId, requestPriority, where, marker, maxresults, include)
-            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
-            .flatMap(res -> Mono.justOrEmpty(res.getValue()));
-    }
-
-    /**
-     * The Filter Blobs operation enables callers to list blobs across all containers whose tags match a given search
-     * expression. Filter blobs searches across all containers within a storage account but can be scoped within the
-     * expression to a single container.
-     *
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
-     * @param where Filters the results to return only to return only blobs whose tags match the specified expression.
-     * @param marker A string value that identifies the portion of the list of containers to be returned with the next
-     * listing operation. The operation returns the NextMarker value within the response body if the listing operation
-     * did not return all containers remaining to be listed with the current page. The NextMarker value can be used as
-     * the value for the marker parameter in a subsequent call to request the next page of list items. The marker value
-     * is opaque to the client.
-     * @param maxresults Specifies the maximum number of containers to return. If the request does not specify
-     * maxresults, or specifies a value greater than 5000, the server will return up to 5000 items. Note that if the
-     * listing operation crosses a partition boundary, then the service will return a continuation token for retrieving
-     * the remainder of the results. For this reason, it is possible that the service will return fewer results than
-     * specified by maxresults, or than the default of 5000.
-     * @param include Include this parameter to specify one or more datasets to include in the response.
-     * @param context The context to associate with this operation.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return the result of a Filter Blobs API call on successful completion of {@link Mono}.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<FilterBlobSegment> filterBlobsAsync(Integer timeout, String requestId, Integer requestPriority,
-        String where, String marker, Integer maxresults, List<FilterBlobsIncludeItem> include, Context context) {
-        return filterBlobsWithResponseAsync(timeout, requestId, requestPriority, where, marker, maxresults, include,
-            context).onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
-                .flatMap(res -> Mono.justOrEmpty(res.getValue()));
-    }
-
-    /**
-     * The Filter Blobs operation enables callers to list blobs across all containers whose tags match a given search
-     * expression. Filter blobs searches across all containers within a storage account but can be scoped within the
-     * expression to a single container.
-     *
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
-     * @param where Filters the results to return only to return only blobs whose tags match the specified expression.
-     * @param marker A string value that identifies the portion of the list of containers to be returned with the next
-     * listing operation. The operation returns the NextMarker value within the response body if the listing operation
-     * did not return all containers remaining to be listed with the current page. The NextMarker value can be used as
-     * the value for the marker parameter in a subsequent call to request the next page of list items. The marker value
-     * is opaque to the client.
-     * @param maxresults Specifies the maximum number of containers to return. If the request does not specify
-     * maxresults, or specifies a value greater than 5000, the server will return up to 5000 items. Note that if the
-     * listing operation crosses a partition boundary, then the service will return a continuation token for retrieving
-     * the remainder of the results. For this reason, it is possible that the service will return fewer results than
-     * specified by maxresults, or than the default of 5000.
-     * @param include Include this parameter to specify one or more datasets to include in the response.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return the result of a Filter Blobs API call along with {@link Response} on successful completion of
-     * {@link Mono}.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Response<FilterBlobSegment>> filterBlobsNoCustomHeadersWithResponseAsync(Integer timeout,
-        String requestId, Integer requestPriority, String where, String marker, Integer maxresults,
-        List<FilterBlobsIncludeItem> include) {
-        return FluxUtil
-            .withContext(context -> filterBlobsNoCustomHeadersWithResponseAsync(timeout, requestId, requestPriority,
-                where, marker, maxresults, include, context))
-            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
-    }
-
-    /**
-     * The Filter Blobs operation enables callers to list blobs across all containers whose tags match a given search
-     * expression. Filter blobs searches across all containers within a storage account but can be scoped within the
-     * expression to a single container.
-     *
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param where Filters the results to return only to return only blobs whose tags match the specified expression.
      * @param marker A string value that identifies the portion of the list of containers to be returned with the next
      * listing operation. The operation returns the NextMarker value within the response body if the listing operation
@@ -3182,8 +2865,8 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<FilterBlobSegment>> filterBlobsNoCustomHeadersWithResponseAsync(Integer timeout,
-        String requestId, Integer requestPriority, String where, String marker, Integer maxresults,
-        List<FilterBlobsIncludeItem> include, Context context) {
+        String requestId, String where, String marker, Integer maxresults, List<FilterBlobsIncludeItem> include,
+        Context context) {
         final String comp = "blobs";
         final String accept = "application/xml";
         String includeConverted = (include == null)
@@ -3192,8 +2875,8 @@ public final class ServicesImpl {
                 .map(paramItemValue -> Objects.toString(paramItemValue, ""))
                 .collect(Collectors.joining(","));
         return service
-            .filterBlobsNoCustomHeaders(this.client.getUrl(), comp, timeout, this.client.getVersion(), requestId,
-                requestPriority, where, marker, maxresults, includeConverted, accept, context)
+            .filterBlobsNoCustomHeaders(this.client.getUrl(), comp, timeout, this.client.getVersion(), requestId, where,
+                marker, maxresults, includeConverted, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -3207,9 +2890,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param where Filters the results to return only to return only blobs whose tags match the specified expression.
      * @param marker A string value that identifies the portion of the list of containers to be returned with the next
      * listing operation. The operation returns the NextMarker value within the response body if the listing operation
@@ -3230,8 +2910,8 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public ResponseBase<ServicesFilterBlobsHeaders, FilterBlobSegment> filterBlobsWithResponse(Integer timeout,
-        String requestId, Integer requestPriority, String where, String marker, Integer maxresults,
-        List<FilterBlobsIncludeItem> include, Context context) {
+        String requestId, String where, String marker, Integer maxresults, List<FilterBlobsIncludeItem> include,
+        Context context) {
         try {
             final String comp = "blobs";
             final String accept = "application/xml";
@@ -3241,7 +2921,7 @@ public final class ServicesImpl {
                     .map(paramItemValue -> Objects.toString(paramItemValue, ""))
                     .collect(Collectors.joining(","));
             return service.filterBlobsSync(this.client.getUrl(), comp, timeout, this.client.getVersion(), requestId,
-                requestPriority, where, marker, maxresults, includeConverted, accept, context);
+                where, marker, maxresults, includeConverted, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -3257,9 +2937,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param where Filters the results to return only to return only blobs whose tags match the specified expression.
      * @param marker A string value that identifies the portion of the list of containers to be returned with the next
      * listing operation. The operation returns the NextMarker value within the response body if the listing operation
@@ -3278,11 +2955,11 @@ public final class ServicesImpl {
      * @return the result of a Filter Blobs API call.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public FilterBlobSegment filterBlobs(Integer timeout, String requestId, Integer requestPriority, String where,
-        String marker, Integer maxresults, List<FilterBlobsIncludeItem> include) {
+    public FilterBlobSegment filterBlobs(Integer timeout, String requestId, String where, String marker,
+        Integer maxresults, List<FilterBlobsIncludeItem> include) {
         try {
-            return filterBlobsWithResponse(timeout, requestId, requestPriority, where, marker, maxresults, include,
-                Context.NONE).getValue();
+            return filterBlobsWithResponse(timeout, requestId, where, marker, maxresults, include, Context.NONE)
+                .getValue();
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -3298,9 +2975,6 @@ public final class ServicesImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param where Filters the results to return only to return only blobs whose tags match the specified expression.
      * @param marker A string value that identifies the portion of the list of containers to be returned with the next
      * listing operation. The operation returns the NextMarker value within the response body if the listing operation
@@ -3321,8 +2995,7 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Response<FilterBlobSegment> filterBlobsNoCustomHeadersWithResponse(Integer timeout, String requestId,
-        Integer requestPriority, String where, String marker, Integer maxresults, List<FilterBlobsIncludeItem> include,
-        Context context) {
+        String where, String marker, Integer maxresults, List<FilterBlobsIncludeItem> include, Context context) {
         try {
             final String comp = "blobs";
             final String accept = "application/xml";
@@ -3332,7 +3005,7 @@ public final class ServicesImpl {
                     .map(paramItemValue -> Objects.toString(paramItemValue, ""))
                     .collect(Collectors.joining(","));
             return service.filterBlobsNoCustomHeadersSync(this.client.getUrl(), comp, timeout, this.client.getVersion(),
-                requestId, requestPriority, where, marker, maxresults, includeConverted, accept, context);
+                requestId, where, marker, maxresults, includeConverted, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -3344,9 +3017,6 @@ public final class ServicesImpl {
      * @param nextLink The URL to get the next list of items.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -3354,11 +3024,11 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<PagedResponse<BlobContainerItem>> listBlobContainersSegmentNextSinglePageAsync(String nextLink,
-        String requestId, Integer requestPriority) {
+        String requestId) {
         final String accept = "application/xml";
         return FluxUtil
             .withContext(context -> service.listBlobContainersSegmentNext(nextLink, this.client.getUrl(),
-                this.client.getVersion(), requestId, requestPriority, accept, context))
+                this.client.getVersion(), requestId, accept, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
             .map(res -> new PagedResponseBase<>(res.getRequest(), res.getStatusCode(), res.getHeaders(),
                 res.getValue().getBlobContainerItems(), res.getValue().getNextMarker(), res.getDeserializedHeaders()));
@@ -3370,9 +3040,6 @@ public final class ServicesImpl {
      * @param nextLink The URL to get the next list of items.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -3381,11 +3048,11 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<PagedResponse<BlobContainerItem>> listBlobContainersSegmentNextSinglePageAsync(String nextLink,
-        String requestId, Integer requestPriority, Context context) {
+        String requestId, Context context) {
         final String accept = "application/xml";
         return service
-            .listBlobContainersSegmentNext(nextLink, this.client.getUrl(), this.client.getVersion(), requestId,
-                requestPriority, accept, context)
+            .listBlobContainersSegmentNext(nextLink, this.client.getUrl(), this.client.getVersion(), requestId, accept,
+                context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
             .map(res -> new PagedResponseBase<>(res.getRequest(), res.getStatusCode(), res.getHeaders(),
                 res.getValue().getBlobContainerItems(), res.getValue().getNextMarker(), res.getDeserializedHeaders()));
@@ -3397,21 +3064,18 @@ public final class ServicesImpl {
      * @param nextLink The URL to get the next list of items.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
      * @return an enumeration of containers along with {@link PagedResponse} on successful completion of {@link Mono}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<PagedResponse<BlobContainerItem>> listBlobContainersSegmentNextNoCustomHeadersSinglePageAsync(
-        String nextLink, String requestId, Integer requestPriority) {
+    public Mono<PagedResponse<BlobContainerItem>>
+        listBlobContainersSegmentNextNoCustomHeadersSinglePageAsync(String nextLink, String requestId) {
         final String accept = "application/xml";
         return FluxUtil
             .withContext(context -> service.listBlobContainersSegmentNextNoCustomHeaders(nextLink, this.client.getUrl(),
-                this.client.getVersion(), requestId, requestPriority, accept, context))
+                this.client.getVersion(), requestId, accept, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
             .map(res -> new PagedResponseBase<>(res.getRequest(), res.getStatusCode(), res.getHeaders(),
                 res.getValue().getBlobContainerItems(), res.getValue().getNextMarker(), null));
@@ -3423,9 +3087,6 @@ public final class ServicesImpl {
      * @param nextLink The URL to get the next list of items.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -3434,11 +3095,11 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<PagedResponse<BlobContainerItem>> listBlobContainersSegmentNextNoCustomHeadersSinglePageAsync(
-        String nextLink, String requestId, Integer requestPriority, Context context) {
+        String nextLink, String requestId, Context context) {
         final String accept = "application/xml";
         return service
             .listBlobContainersSegmentNextNoCustomHeaders(nextLink, this.client.getUrl(), this.client.getVersion(),
-                requestId, requestPriority, accept, context)
+                requestId, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
             .map(res -> new PagedResponseBase<>(res.getRequest(), res.getStatusCode(), res.getHeaders(),
                 res.getValue().getBlobContainerItems(), res.getValue().getNextMarker(), null));
@@ -3450,22 +3111,18 @@ public final class ServicesImpl {
      * @param nextLink The URL to get the next list of items.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
      * @return an enumeration of containers along with {@link PagedResponse}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public PagedResponse<BlobContainerItem> listBlobContainersSegmentNextSinglePage(String nextLink, String requestId,
-        Integer requestPriority) {
+    public PagedResponse<BlobContainerItem> listBlobContainersSegmentNextSinglePage(String nextLink, String requestId) {
         try {
             final String accept = "application/xml";
             ResponseBase<ServicesListBlobContainersSegmentNextHeaders, BlobContainersSegment> res
                 = service.listBlobContainersSegmentNextSync(nextLink, this.client.getUrl(), this.client.getVersion(),
-                    requestId, requestPriority, accept, Context.NONE);
+                    requestId, accept, Context.NONE);
             return new PagedResponseBase<>(res.getRequest(), res.getStatusCode(), res.getHeaders(),
                 res.getValue().getBlobContainerItems(), res.getValue().getNextMarker(), res.getDeserializedHeaders());
         } catch (BlobStorageExceptionInternal internalException) {
@@ -3479,9 +3136,6 @@ public final class ServicesImpl {
      * @param nextLink The URL to get the next list of items.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -3490,12 +3144,12 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public PagedResponse<BlobContainerItem> listBlobContainersSegmentNextSinglePage(String nextLink, String requestId,
-        Integer requestPriority, Context context) {
+        Context context) {
         try {
             final String accept = "application/xml";
             ResponseBase<ServicesListBlobContainersSegmentNextHeaders, BlobContainersSegment> res
                 = service.listBlobContainersSegmentNextSync(nextLink, this.client.getUrl(), this.client.getVersion(),
-                    requestId, requestPriority, accept, context);
+                    requestId, accept, context);
             return new PagedResponseBase<>(res.getRequest(), res.getStatusCode(), res.getHeaders(),
                 res.getValue().getBlobContainerItems(), res.getValue().getNextMarker(), res.getDeserializedHeaders());
         } catch (BlobStorageExceptionInternal internalException) {
@@ -3509,9 +3163,6 @@ public final class ServicesImpl {
      * @param nextLink The URL to get the next list of items.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -3519,11 +3170,11 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public PagedResponse<BlobContainerItem> listBlobContainersSegmentNextNoCustomHeadersSinglePage(String nextLink,
-        String requestId, Integer requestPriority) {
+        String requestId) {
         try {
             final String accept = "application/xml";
             Response<BlobContainersSegment> res = service.listBlobContainersSegmentNextNoCustomHeadersSync(nextLink,
-                this.client.getUrl(), this.client.getVersion(), requestId, requestPriority, accept, Context.NONE);
+                this.client.getUrl(), this.client.getVersion(), requestId, accept, Context.NONE);
             return new PagedResponseBase<>(res.getRequest(), res.getStatusCode(), res.getHeaders(),
                 res.getValue().getBlobContainerItems(), res.getValue().getNextMarker(), null);
         } catch (BlobStorageExceptionInternal internalException) {
@@ -3537,9 +3188,6 @@ public final class ServicesImpl {
      * @param nextLink The URL to get the next list of items.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
-     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
-     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -3548,11 +3196,11 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public PagedResponse<BlobContainerItem> listBlobContainersSegmentNextNoCustomHeadersSinglePage(String nextLink,
-        String requestId, Integer requestPriority, Context context) {
+        String requestId, Context context) {
         try {
             final String accept = "application/xml";
             Response<BlobContainersSegment> res = service.listBlobContainersSegmentNextNoCustomHeadersSync(nextLink,
-                this.client.getUrl(), this.client.getVersion(), requestId, requestPriority, accept, context);
+                this.client.getUrl(), this.client.getVersion(), requestId, accept, context);
             return new PagedResponseBase<>(res.getRequest(), res.getStatusCode(), res.getHeaders(),
                 res.getValue().getBlobContainerItems(), res.getValue().getNextMarker(), null);
         } catch (BlobStorageExceptionInternal internalException) {
