@@ -40,6 +40,7 @@ import com.azure.storage.common.implementation.connectionstring.StorageConnectio
 import com.azure.storage.common.implementation.connectionstring.StorageEndpoint;
 import com.azure.storage.common.policy.ExpectContinueOptions;
 import com.azure.storage.common.policy.RequestRetryOptions;
+import com.azure.storage.common.policy.RequestPriorityPolicy;
 import com.azure.storage.common.policy.StorageSharedKeyCredentialPolicy;
 
 import java.net.MalformedURLException;
@@ -544,6 +545,21 @@ public final class BlobServiceClientBuilder implements TokenCredentialTrait<Blob
     @Override
     public BlobServiceClientBuilder clientOptions(ClientOptions clientOptions) {
         this.clientOptions = Objects.requireNonNull(clientOptions, "'clientOptions' cannot be null.");
+        return this;
+    }
+
+    /**
+     * Sets the default request priority for all requests made by clients built from this builder.
+     * {@code 0} is the highest priority, {@code 3} is the service default, and {@code 7} is the lowest priority.
+     * Out-of-range values are sent to the service and handled using the service default.
+     * @param defaultRequestPriority The default request priority, or {@code null} to omit the header.
+     * @return the updated BlobServiceClientBuilder object.
+     */
+    public BlobServiceClientBuilder defaultRequestPriority(Integer defaultRequestPriority) {
+        perCallPolicies.removeIf(policy -> policy instanceof RequestPriorityPolicy);
+        if (defaultRequestPriority != null) {
+            perCallPolicies.add(new RequestPriorityPolicy(defaultRequestPriority));
+        }
         return this;
     }
 

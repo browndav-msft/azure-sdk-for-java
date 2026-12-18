@@ -247,6 +247,11 @@ public final class Constants {
 
         public static final String CLIENT_REQUEST_ID = "x-ms-client-request-id";
 
+        /** The request priority header used by Blob and Data Lake requests. */
+        public static final String REQUEST_PRIORITY = "x-ms-request-priority";
+
+        public static final HttpHeaderName REQUEST_PRIORITY_HEADER_NAME = HttpHeaderName.fromString(REQUEST_PRIORITY);
+
         public static final String ENCRYPTION_KEY = "x-ms-encryption-key";
 
         public static final String ENCRYPTION_KEY_SHA256 = "x-ms-encryption-key-sha256";

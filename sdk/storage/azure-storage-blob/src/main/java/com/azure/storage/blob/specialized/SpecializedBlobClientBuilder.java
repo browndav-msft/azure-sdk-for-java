@@ -43,6 +43,7 @@ import com.azure.storage.common.implementation.connectionstring.StorageConnectio
 import com.azure.storage.common.implementation.connectionstring.StorageEndpoint;
 import com.azure.storage.common.policy.ExpectContinueOptions;
 import com.azure.storage.common.policy.RequestRetryOptions;
+import com.azure.storage.common.policy.RequestPriorityPolicy;
 import reactor.core.publisher.Flux;
 
 import java.io.InputStream;
@@ -721,6 +722,21 @@ public final class SpecializedBlobClientBuilder implements TokenCredentialTrait<
     @Override
     public SpecializedBlobClientBuilder retryOptions(RetryOptions retryOptions) {
         this.coreRetryOptions = retryOptions;
+        return this;
+    }
+
+    /**
+     * Sets the default request priority for all requests made by clients built from this builder.
+     * {@code 0} is the highest priority, {@code 3} is the service default, and {@code 7} is the lowest priority.
+     * Out-of-range values are sent to the service and handled using the service default.
+     * @param defaultRequestPriority The default request priority, or {@code null} to omit the header.
+     * @return the updated SpecializedBlobClientBuilder object.
+     */
+    public SpecializedBlobClientBuilder defaultRequestPriority(Integer defaultRequestPriority) {
+        perCallPolicies.removeIf(policy -> policy instanceof RequestPriorityPolicy);
+        if (defaultRequestPriority != null) {
+            perCallPolicies.add(new RequestPriorityPolicy(defaultRequestPriority));
+        }
         return this;
     }
 

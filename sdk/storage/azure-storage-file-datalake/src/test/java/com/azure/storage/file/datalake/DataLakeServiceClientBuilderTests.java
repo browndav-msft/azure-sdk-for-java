@@ -147,4 +147,24 @@ public class DataLakeServiceClientBuilderTests {
 
         return false;
     }
+
+    @Test
+    public void defaultRequestPriorityFlowsAcrossDerivedDataLakeClients() {
+        DataLakeServiceClient service = new DataLakeServiceClientBuilder().endpoint(ENDPOINT)
+            .httpClient(new NoOpHttpClient())
+            .credential(new StorageSharedKeyCredential("account", "accountKey"))
+            .defaultRequestPriority(5)
+            .buildClient();
+
+        assertTrue(hasPolicyOfType(service.getHttpPipeline(), "RequestPriorityPolicy"));
+
+        DataLakeFileSystemClient fileSystem = service.getFileSystemClient("filesystem");
+        assertTrue(hasPolicyOfType(fileSystem.getHttpPipeline(), "RequestPriorityPolicy"));
+
+        DataLakeFileClient file = fileSystem.getFileClient("file");
+        assertTrue(hasPolicyOfType(file.getHttpPipeline(), "RequestPriorityPolicy"));
+
+        DataLakeDirectoryClient directory = fileSystem.getDirectoryClient("directory");
+        assertTrue(hasPolicyOfType(directory.getHttpPipeline(), "RequestPriorityPolicy"));
+    }
 }
