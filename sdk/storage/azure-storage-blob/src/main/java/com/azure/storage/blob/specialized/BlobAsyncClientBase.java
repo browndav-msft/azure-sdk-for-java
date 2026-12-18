@@ -782,7 +782,7 @@ public class BlobAsyncClientBase {
                 sourceModifiedRequestConditions.getIfNoneMatch(), sourceModifiedRequestConditions.getTagsConditions(),
                 destinationRequestConditions.getIfModifiedSince(), destinationRequestConditions.getIfUnmodifiedSince(),
                 destinationRequestConditions.getIfMatch(), destinationRequestConditions.getIfNoneMatch(),
-                destinationRequestConditions.getTagsConditions(), destinationRequestConditions.getLeaseId(), null,
+                destinationRequestConditions.getTagsConditions(), destinationRequestConditions.getLeaseId(), null, null,
                 ModelHelper.tagsToString(tags), sealBlob, immutabilityPolicy.getExpiryTime(),
                 immutabilityPolicy.getPolicyMode(), legalHold, context)).map(response -> {
                     final BlobsStartCopyFromURLHeaders headers = response.getDeserializedHeaders();
@@ -876,7 +876,7 @@ public class BlobAsyncClientBase {
     Mono<Response<Void>> abortCopyFromUrlWithResponse(String copyId, String leaseId, Context context) {
         return this.azureBlobStorage.getBlobs()
             .abortCopyFromURLNoCustomHeadersWithResponseAsync(containerName, blobName, copyId, null, leaseId, null,
-                context);
+                null, context);
     }
 
     /**
@@ -1016,7 +1016,7 @@ public class BlobAsyncClientBase {
                 sourceModifiedRequestConditions.getIfNoneMatch(), destRequestConditions.getIfModifiedSince(),
                 destRequestConditions.getIfUnmodifiedSince(), destRequestConditions.getIfMatch(),
                 destRequestConditions.getIfNoneMatch(), destRequestConditions.getTagsConditions(),
-                destRequestConditions.getLeaseId(), null, null, ModelHelper.tagsToString(options.getTags()),
+                destRequestConditions.getLeaseId(), null, null, null, ModelHelper.tagsToString(options.getTags()),
                 immutabilityPolicy.getExpiryTime(), immutabilityPolicy.getPolicyMode(), options.hasLegalHold(),
                 sourceAuth, options.getCopySourceTagsMode(), options.getSourceShareTokenIntent(), this.encryptionScope,
                 context)
@@ -1362,8 +1362,8 @@ public class BlobAsyncClientBase {
             .downloadNoCustomHeadersWithResponseAsync(containerName, blobName, snapshot, versionId, null,
                 range.toHeaderValue(), requestConditions.getLeaseId(), getMD5, null, null,
                 requestConditions.getIfModifiedSince(), requestConditions.getIfUnmodifiedSince(), eTag,
-                requestConditions.getIfNoneMatch(), requestConditions.getTagsConditions(), null, customerProvidedKey,
-                context);
+                requestConditions.getIfNoneMatch(), requestConditions.getTagsConditions(), null, null,
+                customerProvidedKey, context);
     }
 
     /**
@@ -1747,7 +1747,7 @@ public class BlobAsyncClientBase {
             .deleteNoCustomHeadersWithResponseAsync(containerName, blobName, snapshot, versionId, null,
                 requestConditions.getLeaseId(), deleteBlobSnapshotOptions, requestConditions.getIfModifiedSince(),
                 requestConditions.getIfUnmodifiedSince(), requestConditions.getIfMatch(),
-                requestConditions.getIfNoneMatch(), requestConditions.getTagsConditions(), null, null,
+                requestConditions.getIfNoneMatch(), requestConditions.getTagsConditions(), null, null, null,
                 requestConditions.getAccessTierIfModifiedSince(), requestConditions.getAccessTierIfUnmodifiedSince(),
                 context);
     }
@@ -1895,8 +1895,8 @@ public class BlobAsyncClientBase {
             .getPropertiesWithResponseAsync(containerName, blobName, snapshot, versionId, null,
                 requestConditions.getLeaseId(), requestConditions.getIfModifiedSince(),
                 requestConditions.getIfUnmodifiedSince(), requestConditions.getIfMatch(),
-                requestConditions.getIfNoneMatch(), requestConditions.getTagsConditions(), null, customerProvidedKey,
-                context)
+                requestConditions.getIfNoneMatch(), requestConditions.getTagsConditions(), null, null,
+                customerProvidedKey, context)
             .map(rb -> new SimpleResponse<>(rb, BlobPropertiesConstructorProxy
                 .create(new BlobPropertiesInternalGetProperties(rb.getDeserializedHeaders()))));
     }
@@ -1906,7 +1906,7 @@ public class BlobAsyncClientBase {
 
         return this.azureBlobStorage.getBlobs()
             .getPropertiesNoCustomHeadersWithResponseAsync(containerName, blobName, snapshot, versionId, null, null,
-                null, null, null, null, null, null, customerProvidedKey, context);
+                null, null, null, null, null, null, null, customerProvidedKey, context);
     }
 
     /**
@@ -2027,7 +2027,8 @@ public class BlobAsyncClientBase {
             .getLayoutWithResponseAsync(containerName, blobName, snapshot, versionId, marker, pageSize, null,
                 range.toHeaderValue(), requestConditions.getLeaseId(), requestConditions.getTagsConditions(),
                 requestConditions.getIfModifiedSince(), requestConditions.getIfUnmodifiedSince(),
-                requestConditions.getIfMatch(), requestConditions.getIfNoneMatch(), null, customerProvidedKey, context)
+                requestConditions.getIfMatch(), requestConditions.getIfNoneMatch(), null, null, customerProvidedKey,
+                context)
             .map(BlobAsyncClientBase::toLayoutPagedResponse);
     }
 
@@ -2108,7 +2109,8 @@ public class BlobAsyncClientBase {
             .setHttpHeadersNoCustomHeadersWithResponseAsync(containerName, blobName, null,
                 requestConditions.getLeaseId(), requestConditions.getIfModifiedSince(),
                 requestConditions.getIfUnmodifiedSince(), requestConditions.getIfMatch(),
-                requestConditions.getIfNoneMatch(), requestConditions.getTagsConditions(), null, headers, context);
+                requestConditions.getIfNoneMatch(), requestConditions.getTagsConditions(), null, null, headers,
+                context);
     }
 
     /**
@@ -2177,8 +2179,8 @@ public class BlobAsyncClientBase {
             .setMetadataNoCustomHeadersWithResponseAsync(containerName, blobName, null, metadata,
                 requestConditions.getLeaseId(), requestConditions.getIfModifiedSince(),
                 requestConditions.getIfUnmodifiedSince(), requestConditions.getIfMatch(),
-                requestConditions.getIfNoneMatch(), requestConditions.getTagsConditions(), null, customerProvidedKey,
-                encryptionScope, context);
+                requestConditions.getIfNoneMatch(), requestConditions.getTagsConditions(), null, null,
+                customerProvidedKey, encryptionScope, context);
     }
 
     /**
@@ -2235,7 +2237,7 @@ public class BlobAsyncClientBase {
         BlobRequestConditions requestConditions
             = (options.getRequestConditions() == null) ? new BlobRequestConditions() : options.getRequestConditions();
         return this.azureBlobStorage.getBlobs()
-            .getTagsWithResponseAsync(containerName, blobName, null, null, snapshot, versionId,
+            .getTagsWithResponseAsync(containerName, blobName, null, null, null, snapshot, versionId,
                 requestConditions.getTagsConditions(), requestConditions.getLeaseId(),
                 requestConditions.getIfModifiedSince(), requestConditions.getIfUnmodifiedSince(),
                 requestConditions.getIfMatch(), requestConditions.getIfNoneMatch(), context)
@@ -2316,7 +2318,7 @@ public class BlobAsyncClientBase {
         }
         BlobTags t = new BlobTags().setBlobTagSet(tagList);
         return this.azureBlobStorage.getBlobs()
-            .setTagsNoCustomHeadersWithResponseAsync(containerName, blobName, null, versionId, null, null, null,
+            .setTagsNoCustomHeadersWithResponseAsync(containerName, blobName, null, versionId, null, null, null, null,
                 requestConditions.getTagsConditions(), requestConditions.getLeaseId(),
                 requestConditions.getIfModifiedSince(), requestConditions.getIfUnmodifiedSince(),
                 requestConditions.getIfMatch(), requestConditions.getIfNoneMatch(), t, context);
@@ -2388,7 +2390,7 @@ public class BlobAsyncClientBase {
             .createSnapshotWithResponseAsync(containerName, blobName, null, metadata,
                 requestConditions.getIfModifiedSince(), requestConditions.getIfUnmodifiedSince(),
                 requestConditions.getIfMatch(), requestConditions.getIfNoneMatch(),
-                requestConditions.getTagsConditions(), requestConditions.getLeaseId(), null, customerProvidedKey,
+                requestConditions.getTagsConditions(), requestConditions.getLeaseId(), null, null, customerProvidedKey,
                 encryptionScope, context)
             .map(rb -> new SimpleResponse<>(rb, this.getSnapshotClient(rb.getDeserializedHeaders().getXMsSnapshot())));
     }
@@ -2494,7 +2496,7 @@ public class BlobAsyncClientBase {
 
         return this.azureBlobStorage.getBlobs()
             .setTierNoCustomHeadersWithResponseAsync(containerName, blobName, options.getTier(), snapshot, versionId,
-                null, options.getPriority(), null, options.getLeaseId(), options.getTagsConditions(), context);
+                null, options.getPriority(), null, null, options.getLeaseId(), options.getTagsConditions(), context);
     }
 
     /**
@@ -2546,7 +2548,7 @@ public class BlobAsyncClientBase {
 
     Mono<Response<Void>> undeleteWithResponse(Context context) {
         return this.azureBlobStorage.getBlobs()
-            .undeleteNoCustomHeadersWithResponseAsync(containerName, blobName, null, null, context);
+            .undeleteNoCustomHeadersWithResponseAsync(containerName, blobName, null, null, null, context);
     }
 
     /**
@@ -2599,7 +2601,7 @@ public class BlobAsyncClientBase {
 
     Mono<Response<StorageAccountInfo>> getAccountInfoWithResponse(Context context) {
         return this.azureBlobStorage.getBlobs()
-            .getAccountInfoWithResponseAsync(containerName, blobName, null, null, context)
+            .getAccountInfoWithResponseAsync(containerName, blobName, null, null, null, context)
             .map(rb -> {
                 BlobsGetAccountInfoHeaders hd = rb.getDeserializedHeaders();
                 return new SimpleResponse<>(rb,
@@ -2877,7 +2879,7 @@ public class BlobAsyncClientBase {
             .queryWithResponseAsync(containerName, blobName, getSnapshotId(), null, requestConditions.getLeaseId(),
                 requestConditions.getIfModifiedSince(), requestConditions.getIfUnmodifiedSince(),
                 requestConditions.getIfMatch(), requestConditions.getIfNoneMatch(),
-                requestConditions.getTagsConditions(), null, qr, getCustomerProvidedKey(), context)
+                requestConditions.getTagsConditions(), null, null, qr, getCustomerProvidedKey(), context)
             .map(response -> new BlobQueryAsyncResponse(response.getRequest(), response.getStatusCode(),
                 response.getHeaders(),
                 /* Parse the avro reactive stream. */
@@ -2966,7 +2968,7 @@ public class BlobAsyncClientBase {
             "setImmutabilityPolicy(WithResponse)", "requestConditions");
 
         return this.azureBlobStorage.getBlobs()
-            .setImmutabilityPolicyWithResponseAsync(containerName, blobName, null, null,
+            .setImmutabilityPolicyWithResponseAsync(containerName, blobName, null, null, null,
                 finalRequestConditions.getIfUnmodifiedSince(), finalImmutabilityPolicy.getExpiryTime(),
                 finalImmutabilityPolicy.getPolicyMode(), snapshot, versionId, context)
             .map(response -> {
@@ -3027,8 +3029,8 @@ public class BlobAsyncClientBase {
     Mono<Response<Void>> deleteImmutabilityPolicyWithResponse(Context context) {
         context = context == null ? Context.NONE : context;
         return this.azureBlobStorage.getBlobs()
-            .deleteImmutabilityPolicyNoCustomHeadersWithResponseAsync(containerName, blobName, null, null, snapshot,
-                versionId, context);
+            .deleteImmutabilityPolicyNoCustomHeadersWithResponseAsync(containerName, blobName, null, null, null,
+                snapshot, versionId, context);
     }
 
     /**
@@ -3082,7 +3084,8 @@ public class BlobAsyncClientBase {
     Mono<Response<BlobLegalHoldResult>> setLegalHoldWithResponse(boolean legalHold, Context context) {
         context = context == null ? Context.NONE : context;
         return this.azureBlobStorage.getBlobs()
-            .setLegalHoldWithResponseAsync(containerName, blobName, legalHold, null, null, snapshot, versionId, context)
+            .setLegalHoldWithResponseAsync(containerName, blobName, legalHold, null, null, null, snapshot, versionId,
+                context)
             .map(response -> new SimpleResponse<>(response,
                 new InternalBlobLegalHoldResult(response.getDeserializedHeaders().isXMsLegalHold())));
     }

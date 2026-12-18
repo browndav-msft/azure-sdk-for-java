@@ -468,7 +468,7 @@ public class DataLakePathAsyncClient {
 
         context = context == null ? Context.NONE : context;
         return this.dataLakeStorage.getPaths()
-            .createWithResponseAsync(null, null, pathResourceType, null, null, null, options.getSourceLeaseId(),
+            .createWithResponseAsync(null, null, null, pathResourceType, null, null, null, options.getSourceLeaseId(),
                 ModelHelper.buildMetadataString(options.getMetadata()), options.getPermissions(), options.getUmask(),
                 options.getOwner(), options.getGroup(), acl, options.getProposedLeaseId(), leaseDuration, expiryOptions,
                 expiresOnString, options.getEncryptionContext(), options.getPathHttpHeaders(), lac, mac, null,
@@ -600,13 +600,13 @@ public class DataLakePathAsyncClient {
 
         Context finalContext = context == null ? Context.NONE : context;
         return this.dataLakeStorage.getPaths()
-            .deleteNoCustomHeadersWithResponseAsync(null, null, recursive, null, paginated, lac, mac, context)
+            .deleteNoCustomHeadersWithResponseAsync(null, null, null, recursive, null, paginated, lac, mac, context)
             .expand(resp -> {
                 String continuation = resp.getHeaders().getValue(Transforms.X_MS_CONTINUATION);
                 if (continuation != null && !continuation.isEmpty()) {
                     return this.dataLakeStorage.getPaths()
-                        .deleteNoCustomHeadersWithResponseAsync(null, null, recursive, continuation, paginated, lac,
-                            mac, finalContext);
+                        .deleteNoCustomHeadersWithResponseAsync(null, null, null, recursive, continuation, paginated,
+                            lac, mac, finalContext);
                 } else {
                     return Mono.empty();
                 }
@@ -977,7 +977,8 @@ public class DataLakePathAsyncClient {
             .setIfUnmodifiedSince(requestConditions.getIfUnmodifiedSince());
 
         return this.dataLakeStorage.getPaths()
-            .getPropertiesWithResponseAsync(null, null, PathGetPropertiesAction.GET_STATUS, false, lac, mac, context)
+            .getPropertiesWithResponseAsync(null, null, null, PathGetPropertiesAction.GET_STATUS, false, lac, mac,
+                context)
             .map(response -> new SimpleResponse<>(response, ModelHelper.getSystemPropertiesResponse(response)));
     }
 
@@ -1189,7 +1190,7 @@ public class DataLakePathAsyncClient {
         context = context == null ? Context.NONE : context;
         return this.dataLakeStorage.getPaths()
             .setAccessControlWithResponseAsync(null, owner, group, permissionsString, accessControlListString, null,
-                lac, mac, context)
+                null, lac, mac, context)
             .map(response -> new SimpleResponse<>(response, new PathInfo(response.getDeserializedHeaders().getETag(),
                 response.getDeserializedHeaders().getLastModified())));
     }
@@ -1482,7 +1483,7 @@ public class DataLakePathAsyncClient {
 
         return this.dataLakeStorage.getPaths()
             .setAccessControlRecursiveWithResponseAsync(mode, null, continuationToken, continueOnFailure, batchSize,
-                accessControlList, null, contextFinal)
+                accessControlList, null, null, contextFinal)
             .onErrorMap(e -> {
                 if (e instanceof DataLakeStorageException) {
                     return LOGGER.logExceptionAsError(
@@ -1593,7 +1594,7 @@ public class DataLakePathAsyncClient {
         // If we're not finished, issue another request
         return this.dataLakeStorage.getPaths()
             .setAccessControlRecursiveWithResponseAsync(mode, null, effectiveNextToken, continueOnFailure, batchSize,
-                accessControlStr, null, context)
+                accessControlStr, null, null, context)
             .onErrorMap(e -> {
                 if (e instanceof DataLakeStorageException) {
                     return LOGGER.logExceptionAsError(
@@ -1680,7 +1681,7 @@ public class DataLakePathAsyncClient {
 
         context = context == null ? Context.NONE : context;
         return this.dataLakeStorage.getPaths()
-            .getPropertiesWithResponseAsync(null, null, PathGetPropertiesAction.GET_ACCESS_CONTROL,
+            .getPropertiesWithResponseAsync(null, null, null, PathGetPropertiesAction.GET_ACCESS_CONTROL,
                 userPrincipalNameReturned, lac, mac, context)
             .map(response -> new SimpleResponse<>(response,
                 new PathAccessControl(PathAccessControlEntry.parseList(response.getDeserializedHeaders().getXMsAcl()),
@@ -1742,7 +1743,7 @@ public class DataLakePathAsyncClient {
         renameSource = signature != null ? renameSource + "?" + signature : renameSource;
 
         return dataLakePathAsyncClient.dataLakeStorage.getPaths()
-            .createWithResponseAsync(null /* request id */, null /* timeout */, null /* pathResourceType */,
+            .createWithResponseAsync(null /* request id */, null, null /* timeout */, null /* pathResourceType */,
                 null /* continuation */, PathRenameMode.LEGACY, renameSource, sourceRequestConditions.getLeaseId(),
                 null /* properties */, null /* permissions */, null /* umask */, null /* owner */, null /* group */,
                 null /* acl */, null /* proposedLeaseId */, null /* leaseDuration */, null /* expiryOptions */,

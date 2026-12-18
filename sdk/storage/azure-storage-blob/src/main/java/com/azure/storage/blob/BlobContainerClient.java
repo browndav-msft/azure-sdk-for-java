@@ -431,7 +431,7 @@ public final class BlobContainerClient {
         Duration timeout, Context context) {
         Context finalContext = context == null ? Context.NONE : context;
         Callable<Response<Void>> operation = () -> this.azureBlobStorage.getContainers()
-            .createNoCustomHeadersWithResponse(containerName, null, metadata, accessType, null,
+            .createNoCustomHeadersWithResponse(containerName, null, metadata, accessType, null, null,
                 blobContainerEncryptionScope, finalContext);
         return sendRequest(operation, timeout, BlobStorageException.class);
     }
@@ -588,7 +588,7 @@ public final class BlobContainerClient {
 
         Callable<Response<Void>> operation = () -> this.azureBlobStorage.getContainers()
             .deleteNoCustomHeadersWithResponse(containerName, null, finalRequestConditions.getLeaseId(),
-                finalRequestConditions.getIfModifiedSince(), finalRequestConditions.getIfUnmodifiedSince(), null,
+                finalRequestConditions.getIfModifiedSince(), finalRequestConditions.getIfUnmodifiedSince(), null, null,
                 finalContext);
 
         return sendRequest(operation, timeout, BlobStorageException.class);
@@ -726,7 +726,7 @@ public final class BlobContainerClient {
         Context finalContext = context == null ? Context.NONE : context;
         Callable<ResponseBase<ContainersGetPropertiesHeaders, Void>> operation
             = () -> this.azureBlobStorage.getContainers()
-                .getPropertiesWithResponse(containerName, null, leaseId, null, finalContext);
+                .getPropertiesWithResponse(containerName, null, leaseId, null, null, finalContext);
         ResponseBase<ContainersGetPropertiesHeaders, Void> response
             = sendRequest(operation, timeout, BlobStorageException.class);
         ContainersGetPropertiesHeaders hd = response.getDeserializedHeaders();
@@ -802,7 +802,7 @@ public final class BlobContainerClient {
         }
         Callable<Response<Void>> operation = () -> azureBlobStorage.getContainers()
             .setMetadataWithResponse(containerName, null, finalRequestConditions.getLeaseId(), metadata,
-                finalRequestConditions.getIfModifiedSince(), null, finalContext);
+                finalRequestConditions.getIfModifiedSince(), null, null, finalContext);
         return sendRequest(operation, timeout, BlobStorageException.class);
     }
 
@@ -866,7 +866,7 @@ public final class BlobContainerClient {
         Context finalContext = context == null ? Context.NONE : context;
         Callable<ResponseBase<ContainersGetAccessPolicyHeaders, BlobSignedIdentifierWrapper>> operation
             = () -> this.azureBlobStorage.getContainers()
-                .getAccessPolicyWithResponse(containerName, null, leaseId, null, finalContext);
+                .getAccessPolicyWithResponse(containerName, null, leaseId, null, null, finalContext);
         ResponseBase<ContainersGetAccessPolicyHeaders, BlobSignedIdentifierWrapper> response
             = sendRequest(operation, timeout, BlobStorageException.class);
         return new SimpleResponse<>(response, new BlobContainerAccessPolicies(
@@ -970,7 +970,7 @@ public final class BlobContainerClient {
         Callable<Response<Void>> operation = () -> this.azureBlobStorage.getContainers()
             .setAccessPolicyNoCustomHeadersWithResponse(containerName, null, finalRequestConditions.getLeaseId(),
                 accessType, finalRequestConditions.getIfModifiedSince(), finalRequestConditions.getIfUnmodifiedSince(),
-                null, finalIdentifiers, finalContext);
+                null, null, finalIdentifiers, finalContext);
         return sendRequest(operation, timeout, BlobStorageException.class);
     }
 
@@ -1100,7 +1100,7 @@ public final class BlobContainerClient {
                     = () -> this.azureBlobStorage.getContainers()
                         .listBlobFlatSegmentApacheArrowWithResponse(containerName, finalOptions.getPrefix(), nextMarker,
                             finalOptions.getMaxResultsPerPage(), include, null, finalOptions.getStartFrom(),
-                            finalOptions.getEndBefore(), null, Context.NONE);
+                            finalOptions.getEndBefore(), null, null, Context.NONE);
                 ResponseBase<ContainersListBlobFlatSegmentApacheArrowHeaders, InputStream> response
                     = StorageImplUtils.sendRequest(operation, timeout, BlobStorageException.class);
 
@@ -1151,7 +1151,7 @@ public final class BlobContainerClient {
                 Callable<ResponseBase<ContainersListBlobFlatSegmentHeaders, ListBlobsFlatSegmentResponse>> operation
                     = () -> this.azureBlobStorage.getContainers()
                         .listBlobFlatSegmentWithResponse(containerName, finalOptions.getPrefix(), nextMarker,
-                            finalOptions.getMaxResultsPerPage(), include, finalOptions.getStartFrom(), null, null,
+                            finalOptions.getMaxResultsPerPage(), include, finalOptions.getStartFrom(), null, null, null,
                             Context.NONE);
                 ResponseBase<ContainersListBlobFlatSegmentHeaders, ListBlobsFlatSegmentResponse> response
                     = StorageImplUtils.sendRequest(operation, timeout, BlobStorageException.class);
@@ -1295,7 +1295,7 @@ public final class BlobContainerClient {
                 = () -> azureBlobStorage.getContainers()
                     .listBlobHierarchySegmentApacheArrowWithResponse(containerName, delimiter, options.getPrefix(),
                         marker, options.getMaxResultsPerPage(), include, null, options.getStartFrom(),
-                        options.getEndBefore(), null, Context.NONE);
+                        options.getEndBefore(), null, null, Context.NONE);
             ResponseBase<ContainersListBlobHierarchySegmentApacheArrowHeaders, InputStream> response
                 = StorageImplUtils.sendRequest(operation, timeout, BlobStorageException.class);
 
@@ -1346,7 +1346,8 @@ public final class BlobContainerClient {
             Callable<ResponseBase<ContainersListBlobHierarchySegmentHeaders, ListBlobsHierarchySegmentResponse>> operation
                 = () -> azureBlobStorage.getContainers()
                     .listBlobHierarchySegmentWithResponse(containerName, delimiter, options.getPrefix(), marker,
-                        options.getMaxResultsPerPage(), include, options.getStartFrom(), null, null, Context.NONE);
+                        options.getMaxResultsPerPage(), include, options.getStartFrom(), null, null, null,
+                        Context.NONE);
 
             ResponseBase<ContainersListBlobHierarchySegmentHeaders, ListBlobsHierarchySegmentResponse> response
                 = StorageImplUtils.sendRequest(operation, timeout, BlobStorageException.class);
@@ -1426,7 +1427,7 @@ public final class BlobContainerClient {
         Duration timeout, Context context) {
         Callable<ResponseBase<ContainersFilterBlobsHeaders, FilterBlobSegment>> operation
             = () -> this.azureBlobStorage.getContainers()
-                .filterBlobsWithResponse(containerName, null, null, options.getQuery(), marker,
+                .filterBlobsWithResponse(containerName, null, null, null, options.getQuery(), marker,
                     options.getMaxResultsPerPage(), null, context);
 
         ResponseBase<ContainersFilterBlobsHeaders, FilterBlobSegment> response
@@ -1486,7 +1487,7 @@ public final class BlobContainerClient {
         Context finalContext = context == null ? Context.NONE : context;
         Callable<ResponseBase<ContainersGetAccountInfoHeaders, Void>> operation
             = () -> this.azureBlobStorage.getContainers()
-                .getAccountInfoWithResponse(containerName, null, null, finalContext);
+                .getAccountInfoWithResponse(containerName, null, null, null, finalContext);
         ResponseBase<ContainersGetAccountInfoHeaders, Void> response
             = sendRequest(operation, timeout, BlobStorageException.class);
         ContainersGetAccountInfoHeaders hd = response.getDeserializedHeaders();

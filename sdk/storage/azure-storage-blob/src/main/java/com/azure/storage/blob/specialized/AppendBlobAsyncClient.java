@@ -303,7 +303,7 @@ public final class AppendBlobAsyncClient extends BlobAsyncClientBase {
             .createWithResponseAsync(containerName, blobName, 0, null, options.getMetadata(),
                 requestConditions.getLeaseId(), requestConditions.getIfModifiedSince(),
                 requestConditions.getIfUnmodifiedSince(), requestConditions.getIfMatch(),
-                requestConditions.getIfNoneMatch(), requestConditions.getTagsConditions(), null,
+                requestConditions.getIfNoneMatch(), requestConditions.getTagsConditions(), null, null,
                 ModelHelper.tagsToString(options.getTags()), immutabilityPolicy.getExpiryTime(),
                 immutabilityPolicy.getPolicyMode(), options.hasLegalHold(), options.getHeaders(),
                 getCustomerProvidedKey(), encryptionScope, context)
@@ -544,8 +544,8 @@ public final class AppendBlobAsyncClient extends BlobAsyncClientBase {
                 requestConditions.getLeaseId(), requestConditions.getMaxSize(), requestConditions.getAppendPosition(),
                 requestConditions.getIfModifiedSince(), requestConditions.getIfUnmodifiedSince(),
                 requestConditions.getIfMatch(), requestConditions.getIfNoneMatch(),
-                requestConditions.getTagsConditions(), null, null, null, getCustomerProvidedKey(), encryptionScope,
-                context)
+                requestConditions.getTagsConditions(), null, null, null, null, getCustomerProvidedKey(),
+                encryptionScope, context)
             .map(rb -> {
                 AppendBlobsAppendBlockHeaders hd = rb.getDeserializedHeaders();
                 AppendBlobItem item
@@ -692,7 +692,7 @@ public final class AppendBlobAsyncClient extends BlobAsyncClientBase {
                 destRequestConditions.getIfUnmodifiedSince(), destRequestConditions.getIfMatch(),
                 destRequestConditions.getIfNoneMatch(), destRequestConditions.getTagsConditions(),
                 sourceRequestConditions.getIfModifiedSince(), sourceRequestConditions.getIfUnmodifiedSince(),
-                sourceRequestConditions.getIfMatch(), sourceRequestConditions.getIfNoneMatch(), null, sourceAuth,
+                sourceRequestConditions.getIfMatch(), sourceRequestConditions.getIfNoneMatch(), null, null, sourceAuth,
                 options.getSourceShareTokenIntent(), sourceCpkKey, sourceCpkKeySha256, sourceCpkAlgorithm,
                 getCustomerProvidedKey(), encryptionScope, context)
             .map(rb -> {
@@ -758,10 +758,10 @@ public final class AppendBlobAsyncClient extends BlobAsyncClientBase {
         context = context == null ? Context.NONE : context;
 
         return this.azureBlobStorage.getAppendBlobs()
-            .sealNoCustomHeadersWithResponseAsync(containerName, blobName, null, null, requestConditions.getLeaseId(),
-                requestConditions.getIfModifiedSince(), requestConditions.getIfUnmodifiedSince(),
-                requestConditions.getIfMatch(), requestConditions.getIfNoneMatch(),
-                requestConditions.getAppendPosition(), context);
+            .sealNoCustomHeadersWithResponseAsync(containerName, blobName, null, null, null,
+                requestConditions.getLeaseId(), requestConditions.getIfModifiedSince(),
+                requestConditions.getIfUnmodifiedSince(), requestConditions.getIfMatch(),
+                requestConditions.getIfNoneMatch(), requestConditions.getAppendPosition(), context);
     }
 
     /**

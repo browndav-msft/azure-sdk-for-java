@@ -447,7 +447,7 @@ public final class BlockBlobAsyncClient extends BlobAsyncClientBase {
                 options.getMetadata(), requestConditions.getLeaseId(), options.getTier(),
                 requestConditions.getIfModifiedSince(), requestConditions.getIfUnmodifiedSince(),
                 requestConditions.getIfMatch(), requestConditions.getIfNoneMatch(),
-                requestConditions.getTagsConditions(), null, ModelHelper.tagsToString(options.getTags()),
+                requestConditions.getTagsConditions(), null, null, ModelHelper.tagsToString(options.getTags()),
                 immutabilityPolicy.getExpiryTime(), immutabilityPolicy.getPolicyMode(), options.isLegalHold(), null,
                 null, null, options.getHeaders(), getCustomerProvidedKey(), encryptionScope, finalContext)
             .map(rb -> {
@@ -603,7 +603,7 @@ public final class BlockBlobAsyncClient extends BlobAsyncClientBase {
                 destinationRequestConditions.getIfMatch(), destinationRequestConditions.getIfNoneMatch(),
                 destinationRequestConditions.getTagsConditions(), sourceRequestConditions.getIfModifiedSince(),
                 sourceRequestConditions.getIfUnmodifiedSince(), sourceRequestConditions.getIfMatch(),
-                sourceRequestConditions.getIfNoneMatch(), sourceRequestConditions.getTagsConditions(), null,
+                sourceRequestConditions.getIfNoneMatch(), sourceRequestConditions.getTagsConditions(), null, null,
                 options.getContentMd5(), ModelHelper.tagsToString(options.getTags()),
                 options.isCopySourceBlobProperties(), sourceAuth, options.getCopySourceTagsMode(),
                 options.getSourceShareTokenIntent(), sourceCpkKey, sourceCpkKeySha256, sourceCpkAlgorithm,
@@ -768,7 +768,7 @@ public final class BlockBlobAsyncClient extends BlobAsyncClientBase {
         return this.azureBlobStorage.getBlockBlobs()
             .stageBlockNoCustomHeadersWithResponseAsync(containerName, blobName, options.getBase64BlockId(),
                 options.getData().getLength(), options.getData(), options.getContentMd5(), null, null,
-                options.getLeaseId(), null, null, null, getCustomerProvidedKey(), encryptionScope, context);
+                options.getLeaseId(), null, null, null, null, getCustomerProvidedKey(), encryptionScope, context);
 
     }
 
@@ -905,7 +905,7 @@ public final class BlockBlobAsyncClient extends BlobAsyncClientBase {
                 options.getSourceUrl(), sourceRange.toHeaderValue(), options.getSourceContentMd5(), null, null,
                 options.getLeaseId(), sourceRequestConditions.getIfModifiedSince(),
                 sourceRequestConditions.getIfUnmodifiedSince(), sourceRequestConditions.getIfMatch(),
-                sourceRequestConditions.getIfNoneMatch(), null, sourceAuth, options.getSourceShareTokenIntent(),
+                sourceRequestConditions.getIfNoneMatch(), null, null, sourceAuth, options.getSourceShareTokenIntent(),
                 sourceCpkKey, sourceCpkKeySha256, sourceCpkAlgorithm, getCustomerProvidedKey(), encryptionScope,
                 context);
     }
@@ -1010,7 +1010,7 @@ public final class BlockBlobAsyncClient extends BlobAsyncClientBase {
 
         return this.azureBlobStorage.getBlockBlobs()
             .getBlockListWithResponseAsync(containerName, blobName, options.getType(), getSnapshotId(), null,
-                options.getLeaseId(), options.getIfTagsMatch(), null, context)
+                options.getLeaseId(), options.getIfTagsMatch(), null, null, context)
             .map(response -> new SimpleResponse<>(response, response.getValue()));
     }
 
@@ -1176,7 +1176,7 @@ public final class BlockBlobAsyncClient extends BlobAsyncClientBase {
                 new BlockLookupList().setLatest(options.getBase64BlockIds()), null, null, null, options.getMetadata(),
                 requestConditions.getLeaseId(), options.getTier(), requestConditions.getIfModifiedSince(),
                 requestConditions.getIfUnmodifiedSince(), requestConditions.getIfMatch(),
-                requestConditions.getIfNoneMatch(), requestConditions.getTagsConditions(), null,
+                requestConditions.getIfNoneMatch(), requestConditions.getTagsConditions(), null, null,
                 ModelHelper.tagsToString(options.getTags()), immutabilityPolicy.getExpiryTime(),
                 immutabilityPolicy.getPolicyMode(), options.isLegalHold(), options.getHeaders(),
                 getCustomerProvidedKey(), encryptionScope, context)

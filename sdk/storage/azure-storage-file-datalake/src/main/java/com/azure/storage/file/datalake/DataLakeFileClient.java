@@ -1734,7 +1734,7 @@ public class DataLakeFileClient extends DataLakePathClient {
         }
 
         Callable<ResponseBase<PathsSetExpiryHeaders, Void>> operation = () -> this.blobDataLakeStorage.getPaths()
-            .setExpiryWithResponse(pathExpiryOptions, null, null, expiresOn, finalContext);
+            .setExpiryWithResponse(pathExpiryOptions, null, null, null, expiresOn, finalContext);
 
         ResponseBase<PathsSetExpiryHeaders, Void> response
             = StorageImplUtils.sendRequest(operation, timeout, DataLakeStorageException.class);

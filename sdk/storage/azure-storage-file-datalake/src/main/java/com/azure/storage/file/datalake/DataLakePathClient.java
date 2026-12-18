@@ -440,7 +440,7 @@ public class DataLakePathClient {
         Context finalContext = context == null ? Context.NONE : context;
 
         Callable<ResponseBase<PathsCreateHeaders, Void>> operation = () -> this.dataLakeStorage.getPaths()
-            .createWithResponse(null, null, pathResourceType, null, null, null, finalOptions.getSourceLeaseId(),
+            .createWithResponse(null, null, null, pathResourceType, null, null, null, finalOptions.getSourceLeaseId(),
                 ModelHelper.buildMetadataString(finalOptions.getMetadata()), finalOptions.getPermissions(),
                 finalOptions.getUmask(), finalOptions.getOwner(), finalOptions.getGroup(), acl,
                 finalOptions.getProposedLeaseId(), leaseDuration, expiryOptions, finalExpiresOnString,
@@ -658,7 +658,7 @@ public class DataLakePathClient {
             ResponseBase<PathsDeleteHeaders, Void> lastResponse;
             do {
                 lastResponse = this.dataLakeStorage.getPaths()
-                    .deleteWithResponse(null, null, recursive, continuation, paginated, lac, mac, finalContext);
+                    .deleteWithResponse(null, null, null, recursive, continuation, paginated, lac, mac, finalContext);
                 continuation = lastResponse.getHeaders().getValue(Transforms.X_MS_CONTINUATION);
             } while (continuation != null && !continuation.isEmpty());
 
@@ -878,8 +878,8 @@ public class DataLakePathClient {
         Context finalContext = context == null ? Context.NONE : context;
 
         Callable<ResponseBase<PathsSetAccessControlHeaders, Void>> operation = () -> this.dataLakeStorage.getPaths()
-            .setAccessControlWithResponse(null, owner, group, permissionsString, accessControlListString, null, lac,
-                mac, finalContext);
+            .setAccessControlWithResponse(null, owner, group, permissionsString, accessControlListString, null, null,
+                lac, mac, finalContext);
         ResponseBase<PathsSetAccessControlHeaders, Void> response
             = sendRequest(operation, timeout, DataLakeStorageException.class);
 
@@ -1378,7 +1378,7 @@ public class DataLakePathClient {
 
         Context finalContext = context == null ? Context.NONE : context;
         Callable<ResponseBase<PathsGetPropertiesHeaders, Void>> operation = () -> this.dataLakeStorage.getPaths()
-            .getPropertiesWithResponse(null, null, PathGetPropertiesAction.GET_ACCESS_CONTROL,
+            .getPropertiesWithResponse(null, null, null, PathGetPropertiesAction.GET_ACCESS_CONTROL,
                 userPrincipalNameReturned, lac, mac, finalContext);
         ResponseBase<PathsGetPropertiesHeaders, Void> response
             = sendRequest(operation, timeout, DataLakeStorageException.class);
@@ -1427,7 +1427,7 @@ public class DataLakePathClient {
         String finalRenameSource = signature != null ? renameSource + "?" + signature : renameSource;
 
         Callable<ResponseBase<PathsCreateHeaders, Void>> operation = () -> dataLakePathClient.dataLakeStorage.getPaths()
-            .createWithResponse(null /* request id */, null /* timeout */, null /* pathResourceType */,
+            .createWithResponse(null /* request id */, null, null /* timeout */, null /* pathResourceType */,
                 null /* continuation */, PathRenameMode.LEGACY, finalRenameSource,
                 finalSourceRequestConditions.getLeaseId(), null /* properties */, null /* permissions */,
                 null /* umask */, null /* owner */, null /* group */, null /* acl */, null /* proposedLeaseId */,
@@ -1636,7 +1636,8 @@ public class DataLakePathClient {
             .setIfUnmodifiedSince(requestConditions.getIfUnmodifiedSince());
 
         Callable<ResponseBase<PathsGetPropertiesHeaders, Void>> operation = () -> this.dataLakeStorage.getPaths()
-            .getPropertiesWithResponse(null, null, PathGetPropertiesAction.GET_STATUS, false, lac, mac, finalContext);
+            .getPropertiesWithResponse(null, null, null, PathGetPropertiesAction.GET_STATUS, false, lac, mac,
+                finalContext);
 
         ResponseBase<PathsGetPropertiesHeaders, Void> response
             = sendRequest(operation, timeout, DataLakeStorageException.class);

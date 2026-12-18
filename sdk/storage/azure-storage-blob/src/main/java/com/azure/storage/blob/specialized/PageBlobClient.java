@@ -384,7 +384,7 @@ public final class PageBlobClient extends BlobClientBase {
                 requestConditions.getLeaseId(), requestConditions.getIfModifiedSince(),
                 requestConditions.getIfUnmodifiedSince(), requestConditions.getIfMatch(),
                 requestConditions.getIfNoneMatch(), requestConditions.getTagsConditions(), options.getSequenceNumber(),
-                null, ModelHelper.tagsToString(options.getTags()), immutabilityPolicy.getExpiryTime(),
+                null, null, ModelHelper.tagsToString(options.getTags()), immutabilityPolicy.getExpiryTime(),
                 immutabilityPolicy.getPolicyMode(), options.isLegalHold(), options.getHeaders(),
                 getCustomerProvidedKey(), encryptionScope, finalContext);
 
@@ -826,7 +826,7 @@ public final class PageBlobClient extends BlobClientBase {
                 finalPageBlobRequestConditions.getIfModifiedSince(),
                 finalPageBlobRequestConditions.getIfUnmodifiedSince(), finalPageBlobRequestConditions.getIfMatch(),
                 finalPageBlobRequestConditions.getIfNoneMatch(), finalPageBlobRequestConditions.getTagsConditions(),
-                null, getCustomerProvidedKey(), encryptionScope, finalContext);
+                null, null, getCustomerProvidedKey(), encryptionScope, finalContext);
         ResponseBase<PageBlobsClearPagesHeaders, Void> response
             = sendRequest(operation, timeout, BlobStorageException.class);
         PageBlobsClearPagesHeaders hd = response.getDeserializedHeaders();
@@ -907,7 +907,7 @@ public final class PageBlobClient extends BlobClientBase {
                     finalBlobRange.toHeaderValue(), finalRequestConditions.getLeaseId(),
                     finalRequestConditions.getIfModifiedSince(), finalRequestConditions.getIfUnmodifiedSince(),
                     finalRequestConditions.getIfMatch(), finalRequestConditions.getIfNoneMatch(),
-                    finalRequestConditions.getTagsConditions(), null, null, null, finalContext);
+                    finalRequestConditions.getTagsConditions(), null, null, null, null, finalContext);
         ResponseBase<PageBlobsGetPageRangesHeaders, PageList> response
             = sendRequest(operation, timeout, BlobStorageException.class);
         return new SimpleResponse<>(response.getRequest(), response.getStatusCode(), response.getHeaders(),
@@ -985,13 +985,13 @@ public final class PageBlobClient extends BlobClientBase {
             Integer finalPageSize = pageSize == null ? options.getMaxResultsPerPage() : pageSize;
 
             // Call the synchronous service method
-            Callable<ResponseBase<PageBlobsGetPageRangesHeaders, PageList>> operation
-                = () -> this.azureBlobStorage.getPageBlobs()
-                    .getPageRangesWithResponse(containerName, blobName, getSnapshotId(), null,
-                        options.getRange().toHeaderValue(), requestConditions.getLeaseId(),
-                        requestConditions.getIfModifiedSince(), requestConditions.getIfUnmodifiedSince(),
-                        requestConditions.getIfMatch(), requestConditions.getIfNoneMatch(),
-                        requestConditions.getTagsConditions(), null, continuationToken, finalPageSize, finalContext);
+            Callable<ResponseBase<PageBlobsGetPageRangesHeaders, PageList>> operation = () -> this.azureBlobStorage
+                .getPageBlobs()
+                .getPageRangesWithResponse(containerName, blobName, getSnapshotId(), null,
+                    options.getRange().toHeaderValue(), requestConditions.getLeaseId(),
+                    requestConditions.getIfModifiedSince(), requestConditions.getIfUnmodifiedSince(),
+                    requestConditions.getIfMatch(), requestConditions.getIfNoneMatch(),
+                    requestConditions.getTagsConditions(), null, null, continuationToken, finalPageSize, finalContext);
 
             ResponseBase<PageBlobsGetPageRangesHeaders, PageList> response
                 = sendRequest(operation, timeout, BlobStorageException.class);
@@ -1108,7 +1108,7 @@ public final class PageBlobClient extends BlobClientBase {
                     finalBlobRange.toHeaderValue(), finalRequestConditions.getLeaseId(),
                     finalRequestConditions.getIfModifiedSince(), finalRequestConditions.getIfUnmodifiedSince(),
                     finalRequestConditions.getIfMatch(), finalRequestConditions.getIfNoneMatch(),
-                    finalRequestConditions.getTagsConditions(), null, null, null, finalContext);
+                    finalRequestConditions.getTagsConditions(), null, null, null, null, finalContext);
         ResponseBase<PageBlobsGetPageRangesDiffHeaders, PageList> response
             = sendRequest(operation, timeout, BlobStorageException.class);
         return new SimpleResponse<>(response.getRequest(), response.getStatusCode(), response.getHeaders(),
@@ -1199,7 +1199,7 @@ public final class PageBlobClient extends BlobClientBase {
                         options.getPreviousSnapshot(), null, options.getRange().toHeaderValue(),
                         requestConditions.getLeaseId(), requestConditions.getIfModifiedSince(),
                         requestConditions.getIfUnmodifiedSince(), requestConditions.getIfMatch(),
-                        requestConditions.getIfNoneMatch(), requestConditions.getTagsConditions(), null,
+                        requestConditions.getIfNoneMatch(), requestConditions.getTagsConditions(), null, null,
                         continuationToken, finalPageSize, finalContext);
 
             ResponseBase<PageBlobsGetPageRangesDiffHeaders, PageList> response
@@ -1304,7 +1304,7 @@ public final class PageBlobClient extends BlobClientBase {
                     finalBlobRange.toHeaderValue(), finalRequestConditions.getLeaseId(),
                     finalRequestConditions.getIfModifiedSince(), finalRequestConditions.getIfUnmodifiedSince(),
                     finalRequestConditions.getIfMatch(), finalRequestConditions.getIfNoneMatch(),
-                    finalRequestConditions.getTagsConditions(), null, null, null, finalContext);
+                    finalRequestConditions.getTagsConditions(), null, null, null, null, finalContext);
         ResponseBase<PageBlobsGetPageRangesDiffHeaders, PageList> response
             = sendRequest(operation, timeout, BlobStorageException.class);
         return new SimpleResponse<>(response.getRequest(), response.getStatusCode(), response.getHeaders(),
@@ -1374,7 +1374,7 @@ public final class PageBlobClient extends BlobClientBase {
             .resizeWithResponse(containerName, blobName, size, null, finalRequestConditions.getLeaseId(),
                 finalRequestConditions.getIfModifiedSince(), finalRequestConditions.getIfUnmodifiedSince(),
                 finalRequestConditions.getIfMatch(), finalRequestConditions.getIfNoneMatch(),
-                finalRequestConditions.getTagsConditions(), null, getCustomerProvidedKey(), encryptionScope,
+                finalRequestConditions.getTagsConditions(), null, null, getCustomerProvidedKey(), encryptionScope,
                 finalContext);
         ResponseBase<PageBlobsResizeHeaders, Void> response
             = sendRequest(operation, timeout, BlobStorageException.class);
@@ -1455,7 +1455,7 @@ public final class PageBlobClient extends BlobClientBase {
                     finalRequestConditions.getLeaseId(), finalRequestConditions.getIfModifiedSince(),
                     finalRequestConditions.getIfUnmodifiedSince(), finalRequestConditions.getIfMatch(),
                     finalRequestConditions.getIfNoneMatch(), finalRequestConditions.getTagsConditions(),
-                    finalSequenceNumber, null, finalContext);
+                    finalSequenceNumber, null, null, finalContext);
 
         ResponseBase<PageBlobsUpdateSequenceNumberHeaders, Void> response
             = sendRequest(operation, timeout, BlobStorageException.class);
@@ -1634,7 +1634,7 @@ public final class PageBlobClient extends BlobClientBase {
                 .copyIncrementalWithResponse(containerName, blobName, builder.toString(), null,
                     modifiedRequestConditions.getIfModifiedSince(), modifiedRequestConditions.getIfUnmodifiedSince(),
                     modifiedRequestConditions.getIfMatch(), modifiedRequestConditions.getIfNoneMatch(),
-                    modifiedRequestConditions.getTagsConditions(), null, finalContext);
+                    modifiedRequestConditions.getTagsConditions(), null, null, finalContext);
         ResponseBase<PageBlobsCopyIncrementalHeaders, Void> response
             = sendRequest(operation, timeout, BlobStorageException.class);
         return new SimpleResponse<>(response, response.getDeserializedHeaders().getXMsCopyStatus());
