@@ -102,8 +102,7 @@ public final class PathsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         Mono<ResponseBase<PathsCreateHeaders, Void>> create(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @PathParam("path") String path,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @QueryParam("resource") PathResourceType resource,
             @QueryParam("continuation") String continuation, @QueryParam("mode") PathRenameMode mode,
             @HeaderParam("x-ms-cache-control") String cacheControl,
@@ -138,8 +137,7 @@ public final class PathsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         Mono<Response<Void>> createNoCustomHeaders(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @PathParam("path") String path,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @QueryParam("resource") PathResourceType resource,
             @QueryParam("continuation") String continuation, @QueryParam("mode") PathRenameMode mode,
             @HeaderParam("x-ms-cache-control") String cacheControl,
@@ -174,8 +172,7 @@ public final class PathsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         ResponseBase<PathsCreateHeaders, Void> createSync(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @PathParam("path") String path,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @QueryParam("resource") PathResourceType resource,
             @QueryParam("continuation") String continuation, @QueryParam("mode") PathRenameMode mode,
             @HeaderParam("x-ms-cache-control") String cacheControl,
@@ -210,8 +207,7 @@ public final class PathsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         Response<Void> createNoCustomHeadersSync(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @PathParam("path") String path,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @QueryParam("resource") PathResourceType resource,
             @QueryParam("continuation") String continuation, @QueryParam("mode") PathRenameMode mode,
             @HeaderParam("x-ms-cache-control") String cacheControl,
@@ -246,8 +242,7 @@ public final class PathsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         Mono<ResponseBase<PathsUpdateHeaders, SetAccessControlRecursiveResponse>> update(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @PathParam("path") String path,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @QueryParam("action") PathUpdateAction action,
             @QueryParam("maxRecords") Integer maxRecords, @QueryParam("continuation") String continuation,
             @QueryParam("mode") PathSetAccessControlRecursiveMode mode, @QueryParam("forceFlag") Boolean forceFlag,
@@ -275,8 +270,7 @@ public final class PathsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         Mono<Response<SetAccessControlRecursiveResponse>> updateNoCustomHeaders(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @PathParam("path") String path,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @QueryParam("action") PathUpdateAction action,
             @QueryParam("maxRecords") Integer maxRecords, @QueryParam("continuation") String continuation,
             @QueryParam("mode") PathSetAccessControlRecursiveMode mode, @QueryParam("forceFlag") Boolean forceFlag,
@@ -304,8 +298,7 @@ public final class PathsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         Mono<ResponseBase<PathsUpdateHeaders, SetAccessControlRecursiveResponse>> update(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @PathParam("path") String path,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @QueryParam("action") PathUpdateAction action,
             @QueryParam("maxRecords") Integer maxRecords, @QueryParam("continuation") String continuation,
             @QueryParam("mode") PathSetAccessControlRecursiveMode mode, @QueryParam("forceFlag") Boolean forceFlag,
@@ -333,8 +326,7 @@ public final class PathsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         Mono<Response<SetAccessControlRecursiveResponse>> updateNoCustomHeaders(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @PathParam("path") String path,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @QueryParam("action") PathUpdateAction action,
             @QueryParam("maxRecords") Integer maxRecords, @QueryParam("continuation") String continuation,
             @QueryParam("mode") PathSetAccessControlRecursiveMode mode, @QueryParam("forceFlag") Boolean forceFlag,
@@ -362,8 +354,7 @@ public final class PathsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         ResponseBase<PathsUpdateHeaders, SetAccessControlRecursiveResponse> updateSync(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @PathParam("path") String path,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @QueryParam("action") PathUpdateAction action,
             @QueryParam("maxRecords") Integer maxRecords, @QueryParam("continuation") String continuation,
             @QueryParam("mode") PathSetAccessControlRecursiveMode mode, @QueryParam("forceFlag") Boolean forceFlag,
@@ -391,8 +382,7 @@ public final class PathsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         Response<SetAccessControlRecursiveResponse> updateNoCustomHeadersSync(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @PathParam("path") String path,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @QueryParam("action") PathUpdateAction action,
             @QueryParam("maxRecords") Integer maxRecords, @QueryParam("continuation") String continuation,
             @QueryParam("mode") PathSetAccessControlRecursiveMode mode, @QueryParam("forceFlag") Boolean forceFlag,
@@ -420,8 +410,7 @@ public final class PathsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         Mono<ResponseBase<PathsLeaseHeaders, Void>> lease(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @PathParam("path") String path,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version,
             @HeaderParam("x-ms-lease-action") PathLeaseAction xMsLeaseAction,
             @HeaderParam("x-ms-lease-duration") Integer xMsLeaseDuration,
@@ -437,8 +426,7 @@ public final class PathsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         Mono<Response<Void>> leaseNoCustomHeaders(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @PathParam("path") String path,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version,
             @HeaderParam("x-ms-lease-action") PathLeaseAction xMsLeaseAction,
             @HeaderParam("x-ms-lease-duration") Integer xMsLeaseDuration,
@@ -454,8 +442,7 @@ public final class PathsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         ResponseBase<PathsLeaseHeaders, Void> leaseSync(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @PathParam("path") String path,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version,
             @HeaderParam("x-ms-lease-action") PathLeaseAction xMsLeaseAction,
             @HeaderParam("x-ms-lease-duration") Integer xMsLeaseDuration,
@@ -471,8 +458,7 @@ public final class PathsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         Response<Void> leaseNoCustomHeadersSync(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @PathParam("path") String path,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version,
             @HeaderParam("x-ms-lease-action") PathLeaseAction xMsLeaseAction,
             @HeaderParam("x-ms-lease-duration") Integer xMsLeaseDuration,
@@ -488,8 +474,7 @@ public final class PathsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         Mono<ResponseBase<PathsReadHeaders, Flux<ByteBuffer>>> read(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @PathParam("path") String path,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("Range") String range,
             @HeaderParam("x-ms-lease-id") String leaseId,
             @HeaderParam("x-ms-range-get-content-md5") Boolean xMsRangeGetContentMd5,
@@ -506,8 +491,7 @@ public final class PathsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         Mono<StreamResponse> readNoCustomHeaders(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @PathParam("path") String path,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("Range") String range,
             @HeaderParam("x-ms-lease-id") String leaseId,
             @HeaderParam("x-ms-range-get-content-md5") Boolean xMsRangeGetContentMd5,
@@ -524,8 +508,7 @@ public final class PathsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         ResponseBase<PathsReadHeaders, InputStream> readSync(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @PathParam("path") String path,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("Range") String range,
             @HeaderParam("x-ms-lease-id") String leaseId,
             @HeaderParam("x-ms-range-get-content-md5") Boolean xMsRangeGetContentMd5,
@@ -542,8 +525,7 @@ public final class PathsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         Response<InputStream> readNoCustomHeadersSync(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @PathParam("path") String path,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("Range") String range,
             @HeaderParam("x-ms-lease-id") String leaseId,
             @HeaderParam("x-ms-range-get-content-md5") Boolean xMsRangeGetContentMd5,
@@ -560,8 +542,7 @@ public final class PathsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         Mono<ResponseBase<PathsGetPropertiesHeaders, Void>> getProperties(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @PathParam("path") String path,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @QueryParam("action") PathGetPropertiesAction action,
             @QueryParam("upn") Boolean upn, @HeaderParam("x-ms-lease-id") String leaseId,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
@@ -574,8 +555,7 @@ public final class PathsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         Mono<Response<Void>> getPropertiesNoCustomHeaders(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @PathParam("path") String path,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @QueryParam("action") PathGetPropertiesAction action,
             @QueryParam("upn") Boolean upn, @HeaderParam("x-ms-lease-id") String leaseId,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
@@ -588,8 +568,7 @@ public final class PathsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         ResponseBase<PathsGetPropertiesHeaders, Void> getPropertiesSync(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @PathParam("path") String path,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @QueryParam("action") PathGetPropertiesAction action,
             @QueryParam("upn") Boolean upn, @HeaderParam("x-ms-lease-id") String leaseId,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
@@ -602,8 +581,7 @@ public final class PathsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         Response<Void> getPropertiesNoCustomHeadersSync(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @PathParam("path") String path,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @QueryParam("action") PathGetPropertiesAction action,
             @QueryParam("upn") Boolean upn, @HeaderParam("x-ms-lease-id") String leaseId,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
@@ -616,8 +594,7 @@ public final class PathsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         Mono<ResponseBase<PathsDeleteHeaders, Void>> delete(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @PathParam("path") String path,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @QueryParam("recursive") Boolean recursive,
             @QueryParam("continuation") String continuation, @HeaderParam("x-ms-lease-id") String leaseId,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
@@ -630,8 +607,7 @@ public final class PathsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         Mono<Response<Void>> deleteNoCustomHeaders(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @PathParam("path") String path,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @QueryParam("recursive") Boolean recursive,
             @QueryParam("continuation") String continuation, @HeaderParam("x-ms-lease-id") String leaseId,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
@@ -644,8 +620,7 @@ public final class PathsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         ResponseBase<PathsDeleteHeaders, Void> deleteSync(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @PathParam("path") String path,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @QueryParam("recursive") Boolean recursive,
             @QueryParam("continuation") String continuation, @HeaderParam("x-ms-lease-id") String leaseId,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
@@ -658,8 +633,7 @@ public final class PathsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         Response<Void> deleteNoCustomHeadersSync(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @PathParam("path") String path,
-            @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @QueryParam("recursive") Boolean recursive,
             @QueryParam("continuation") String continuation, @HeaderParam("x-ms-lease-id") String leaseId,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
@@ -1091,8 +1065,6 @@ public final class PathsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -1149,16 +1121,16 @@ public final class PathsImpl {
      * @return the {@link ResponseBase} on successful completion of {@link Mono}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<ResponseBase<PathsCreateHeaders, Void>> createWithResponseAsync(String requestId,
-        Integer requestPriority, Integer timeout, PathResourceType resource, String continuation, PathRenameMode mode,
-        String renameSource, String sourceLeaseId, String properties, String permissions, String umask, String owner,
-        String group, String acl, String proposedLeaseId, Long leaseDuration, PathExpiryOptions expiryOptions,
-        String expiresOn, String encryptionContext, PathHttpHeaders pathHttpHeaders,
-        LeaseAccessConditions leaseAccessConditions, ModifiedAccessConditions modifiedAccessConditions,
+    public Mono<ResponseBase<PathsCreateHeaders, Void>> createWithResponseAsync(String requestId, Integer timeout,
+        PathResourceType resource, String continuation, PathRenameMode mode, String renameSource, String sourceLeaseId,
+        String properties, String permissions, String umask, String owner, String group, String acl,
+        String proposedLeaseId, Long leaseDuration, PathExpiryOptions expiryOptions, String expiresOn,
+        String encryptionContext, PathHttpHeaders pathHttpHeaders, LeaseAccessConditions leaseAccessConditions,
+        ModifiedAccessConditions modifiedAccessConditions,
         SourceModifiedAccessConditions sourceModifiedAccessConditions, CpkInfo cpkInfo) {
         return FluxUtil
-            .withContext(context -> createWithResponseAsync(requestId, requestPriority, timeout, resource, continuation,
-                mode, renameSource, sourceLeaseId, properties, permissions, umask, owner, group, acl, proposedLeaseId,
+            .withContext(context -> createWithResponseAsync(requestId, timeout, resource, continuation, mode,
+                renameSource, sourceLeaseId, properties, permissions, umask, owner, group, acl, proposedLeaseId,
                 leaseDuration, expiryOptions, expiresOn, encryptionContext, pathHttpHeaders, leaseAccessConditions,
                 modifiedAccessConditions, sourceModifiedAccessConditions, cpkInfo, context))
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
@@ -1175,8 +1147,6 @@ public final class PathsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -1234,12 +1204,12 @@ public final class PathsImpl {
      * @return the {@link ResponseBase} on successful completion of {@link Mono}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<ResponseBase<PathsCreateHeaders, Void>> createWithResponseAsync(String requestId,
-        Integer requestPriority, Integer timeout, PathResourceType resource, String continuation, PathRenameMode mode,
-        String renameSource, String sourceLeaseId, String properties, String permissions, String umask, String owner,
-        String group, String acl, String proposedLeaseId, Long leaseDuration, PathExpiryOptions expiryOptions,
-        String expiresOn, String encryptionContext, PathHttpHeaders pathHttpHeaders,
-        LeaseAccessConditions leaseAccessConditions, ModifiedAccessConditions modifiedAccessConditions,
+    public Mono<ResponseBase<PathsCreateHeaders, Void>> createWithResponseAsync(String requestId, Integer timeout,
+        PathResourceType resource, String continuation, PathRenameMode mode, String renameSource, String sourceLeaseId,
+        String properties, String permissions, String umask, String owner, String group, String acl,
+        String proposedLeaseId, Long leaseDuration, PathExpiryOptions expiryOptions, String expiresOn,
+        String encryptionContext, PathHttpHeaders pathHttpHeaders, LeaseAccessConditions leaseAccessConditions,
+        ModifiedAccessConditions modifiedAccessConditions,
         SourceModifiedAccessConditions sourceModifiedAccessConditions, CpkInfo cpkInfo, Context context) {
         final String accept = "application/json";
         String cacheControlInternal = null;
@@ -1336,13 +1306,13 @@ public final class PathsImpl {
         DateTimeRfc1123 sourceIfUnmodifiedSinceConverted
             = sourceIfUnmodifiedSince == null ? null : new DateTimeRfc1123(sourceIfUnmodifiedSince);
         return service
-            .create(this.client.getUrl(), this.client.getFileSystem(), this.client.getPath(), requestId,
-                requestPriority, timeout, this.client.getVersion(), resource, continuation, mode, cacheControl,
-                contentEncoding, contentLanguage, contentDisposition, contentType, renameSource, leaseId, sourceLeaseId,
-                properties, permissions, umask, ifMatch, ifNoneMatch, ifModifiedSinceConverted,
-                ifUnmodifiedSinceConverted, sourceIfMatch, sourceIfNoneMatch, sourceIfModifiedSinceConverted,
-                sourceIfUnmodifiedSinceConverted, encryptionKey, encryptionKeySha256, encryptionAlgorithm, owner, group,
-                acl, proposedLeaseId, leaseDuration, expiryOptions, expiresOn, encryptionContext, accept, context)
+            .create(this.client.getUrl(), this.client.getFileSystem(), this.client.getPath(), requestId, timeout,
+                this.client.getVersion(), resource, continuation, mode, cacheControl, contentEncoding, contentLanguage,
+                contentDisposition, contentType, renameSource, leaseId, sourceLeaseId, properties, permissions, umask,
+                ifMatch, ifNoneMatch, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, sourceIfMatch,
+                sourceIfNoneMatch, sourceIfModifiedSinceConverted, sourceIfUnmodifiedSinceConverted, encryptionKey,
+                encryptionKeySha256, encryptionAlgorithm, owner, group, acl, proposedLeaseId, leaseDuration,
+                expiryOptions, expiresOn, encryptionContext, accept, context)
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
 
@@ -1357,8 +1327,6 @@ public final class PathsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -1415,17 +1383,16 @@ public final class PathsImpl {
      * @return A {@link Mono} that completes when a successful response is received.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Void> createAsync(String requestId, Integer requestPriority, Integer timeout, PathResourceType resource,
-        String continuation, PathRenameMode mode, String renameSource, String sourceLeaseId, String properties,
-        String permissions, String umask, String owner, String group, String acl, String proposedLeaseId,
-        Long leaseDuration, PathExpiryOptions expiryOptions, String expiresOn, String encryptionContext,
-        PathHttpHeaders pathHttpHeaders, LeaseAccessConditions leaseAccessConditions,
-        ModifiedAccessConditions modifiedAccessConditions,
+    public Mono<Void> createAsync(String requestId, Integer timeout, PathResourceType resource, String continuation,
+        PathRenameMode mode, String renameSource, String sourceLeaseId, String properties, String permissions,
+        String umask, String owner, String group, String acl, String proposedLeaseId, Long leaseDuration,
+        PathExpiryOptions expiryOptions, String expiresOn, String encryptionContext, PathHttpHeaders pathHttpHeaders,
+        LeaseAccessConditions leaseAccessConditions, ModifiedAccessConditions modifiedAccessConditions,
         SourceModifiedAccessConditions sourceModifiedAccessConditions, CpkInfo cpkInfo) {
-        return createWithResponseAsync(requestId, requestPriority, timeout, resource, continuation, mode, renameSource,
-            sourceLeaseId, properties, permissions, umask, owner, group, acl, proposedLeaseId, leaseDuration,
-            expiryOptions, expiresOn, encryptionContext, pathHttpHeaders, leaseAccessConditions,
-            modifiedAccessConditions, sourceModifiedAccessConditions, cpkInfo)
+        return createWithResponseAsync(requestId, timeout, resource, continuation, mode, renameSource, sourceLeaseId,
+            properties, permissions, umask, owner, group, acl, proposedLeaseId, leaseDuration, expiryOptions, expiresOn,
+            encryptionContext, pathHttpHeaders, leaseAccessConditions, modifiedAccessConditions,
+            sourceModifiedAccessConditions, cpkInfo)
                 .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
@@ -1441,8 +1408,6 @@ public final class PathsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -1500,17 +1465,16 @@ public final class PathsImpl {
      * @return A {@link Mono} that completes when a successful response is received.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Void> createAsync(String requestId, Integer requestPriority, Integer timeout, PathResourceType resource,
-        String continuation, PathRenameMode mode, String renameSource, String sourceLeaseId, String properties,
-        String permissions, String umask, String owner, String group, String acl, String proposedLeaseId,
-        Long leaseDuration, PathExpiryOptions expiryOptions, String expiresOn, String encryptionContext,
-        PathHttpHeaders pathHttpHeaders, LeaseAccessConditions leaseAccessConditions,
-        ModifiedAccessConditions modifiedAccessConditions,
+    public Mono<Void> createAsync(String requestId, Integer timeout, PathResourceType resource, String continuation,
+        PathRenameMode mode, String renameSource, String sourceLeaseId, String properties, String permissions,
+        String umask, String owner, String group, String acl, String proposedLeaseId, Long leaseDuration,
+        PathExpiryOptions expiryOptions, String expiresOn, String encryptionContext, PathHttpHeaders pathHttpHeaders,
+        LeaseAccessConditions leaseAccessConditions, ModifiedAccessConditions modifiedAccessConditions,
         SourceModifiedAccessConditions sourceModifiedAccessConditions, CpkInfo cpkInfo, Context context) {
-        return createWithResponseAsync(requestId, requestPriority, timeout, resource, continuation, mode, renameSource,
-            sourceLeaseId, properties, permissions, umask, owner, group, acl, proposedLeaseId, leaseDuration,
-            expiryOptions, expiresOn, encryptionContext, pathHttpHeaders, leaseAccessConditions,
-            modifiedAccessConditions, sourceModifiedAccessConditions, cpkInfo, context)
+        return createWithResponseAsync(requestId, timeout, resource, continuation, mode, renameSource, sourceLeaseId,
+            properties, permissions, umask, owner, group, acl, proposedLeaseId, leaseDuration, expiryOptions, expiresOn,
+            encryptionContext, pathHttpHeaders, leaseAccessConditions, modifiedAccessConditions,
+            sourceModifiedAccessConditions, cpkInfo, context)
                 .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
@@ -1526,8 +1490,6 @@ public final class PathsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -1584,18 +1546,18 @@ public final class PathsImpl {
      * @return the {@link Response} on successful completion of {@link Mono}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Response<Void>> createNoCustomHeadersWithResponseAsync(String requestId, Integer requestPriority,
-        Integer timeout, PathResourceType resource, String continuation, PathRenameMode mode, String renameSource,
-        String sourceLeaseId, String properties, String permissions, String umask, String owner, String group,
-        String acl, String proposedLeaseId, Long leaseDuration, PathExpiryOptions expiryOptions, String expiresOn,
+    public Mono<Response<Void>> createNoCustomHeadersWithResponseAsync(String requestId, Integer timeout,
+        PathResourceType resource, String continuation, PathRenameMode mode, String renameSource, String sourceLeaseId,
+        String properties, String permissions, String umask, String owner, String group, String acl,
+        String proposedLeaseId, Long leaseDuration, PathExpiryOptions expiryOptions, String expiresOn,
         String encryptionContext, PathHttpHeaders pathHttpHeaders, LeaseAccessConditions leaseAccessConditions,
         ModifiedAccessConditions modifiedAccessConditions,
         SourceModifiedAccessConditions sourceModifiedAccessConditions, CpkInfo cpkInfo) {
         return FluxUtil
-            .withContext(context -> createNoCustomHeadersWithResponseAsync(requestId, requestPriority, timeout,
-                resource, continuation, mode, renameSource, sourceLeaseId, properties, permissions, umask, owner, group,
-                acl, proposedLeaseId, leaseDuration, expiryOptions, expiresOn, encryptionContext, pathHttpHeaders,
-                leaseAccessConditions, modifiedAccessConditions, sourceModifiedAccessConditions, cpkInfo, context))
+            .withContext(context -> createNoCustomHeadersWithResponseAsync(requestId, timeout, resource, continuation,
+                mode, renameSource, sourceLeaseId, properties, permissions, umask, owner, group, acl, proposedLeaseId,
+                leaseDuration, expiryOptions, expiresOn, encryptionContext, pathHttpHeaders, leaseAccessConditions,
+                modifiedAccessConditions, sourceModifiedAccessConditions, cpkInfo, context))
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
 
@@ -1610,8 +1572,6 @@ public final class PathsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -1669,10 +1629,10 @@ public final class PathsImpl {
      * @return the {@link Response} on successful completion of {@link Mono}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Response<Void>> createNoCustomHeadersWithResponseAsync(String requestId, Integer requestPriority,
-        Integer timeout, PathResourceType resource, String continuation, PathRenameMode mode, String renameSource,
-        String sourceLeaseId, String properties, String permissions, String umask, String owner, String group,
-        String acl, String proposedLeaseId, Long leaseDuration, PathExpiryOptions expiryOptions, String expiresOn,
+    public Mono<Response<Void>> createNoCustomHeadersWithResponseAsync(String requestId, Integer timeout,
+        PathResourceType resource, String continuation, PathRenameMode mode, String renameSource, String sourceLeaseId,
+        String properties, String permissions, String umask, String owner, String group, String acl,
+        String proposedLeaseId, Long leaseDuration, PathExpiryOptions expiryOptions, String expiresOn,
         String encryptionContext, PathHttpHeaders pathHttpHeaders, LeaseAccessConditions leaseAccessConditions,
         ModifiedAccessConditions modifiedAccessConditions,
         SourceModifiedAccessConditions sourceModifiedAccessConditions, CpkInfo cpkInfo, Context context) {
@@ -1772,12 +1732,12 @@ public final class PathsImpl {
             = sourceIfUnmodifiedSince == null ? null : new DateTimeRfc1123(sourceIfUnmodifiedSince);
         return service
             .createNoCustomHeaders(this.client.getUrl(), this.client.getFileSystem(), this.client.getPath(), requestId,
-                requestPriority, timeout, this.client.getVersion(), resource, continuation, mode, cacheControl,
-                contentEncoding, contentLanguage, contentDisposition, contentType, renameSource, leaseId, sourceLeaseId,
-                properties, permissions, umask, ifMatch, ifNoneMatch, ifModifiedSinceConverted,
-                ifUnmodifiedSinceConverted, sourceIfMatch, sourceIfNoneMatch, sourceIfModifiedSinceConverted,
-                sourceIfUnmodifiedSinceConverted, encryptionKey, encryptionKeySha256, encryptionAlgorithm, owner, group,
-                acl, proposedLeaseId, leaseDuration, expiryOptions, expiresOn, encryptionContext, accept, context)
+                timeout, this.client.getVersion(), resource, continuation, mode, cacheControl, contentEncoding,
+                contentLanguage, contentDisposition, contentType, renameSource, leaseId, sourceLeaseId, properties,
+                permissions, umask, ifMatch, ifNoneMatch, ifModifiedSinceConverted, ifUnmodifiedSinceConverted,
+                sourceIfMatch, sourceIfNoneMatch, sourceIfModifiedSinceConverted, sourceIfUnmodifiedSinceConverted,
+                encryptionKey, encryptionKeySha256, encryptionAlgorithm, owner, group, acl, proposedLeaseId,
+                leaseDuration, expiryOptions, expiresOn, encryptionContext, accept, context)
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
 
@@ -1792,8 +1752,6 @@ public final class PathsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -1851,10 +1809,10 @@ public final class PathsImpl {
      * @return the {@link ResponseBase}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public ResponseBase<PathsCreateHeaders, Void> createWithResponse(String requestId, Integer requestPriority,
-        Integer timeout, PathResourceType resource, String continuation, PathRenameMode mode, String renameSource,
-        String sourceLeaseId, String properties, String permissions, String umask, String owner, String group,
-        String acl, String proposedLeaseId, Long leaseDuration, PathExpiryOptions expiryOptions, String expiresOn,
+    public ResponseBase<PathsCreateHeaders, Void> createWithResponse(String requestId, Integer timeout,
+        PathResourceType resource, String continuation, PathRenameMode mode, String renameSource, String sourceLeaseId,
+        String properties, String permissions, String umask, String owner, String group, String acl,
+        String proposedLeaseId, Long leaseDuration, PathExpiryOptions expiryOptions, String expiresOn,
         String encryptionContext, PathHttpHeaders pathHttpHeaders, LeaseAccessConditions leaseAccessConditions,
         ModifiedAccessConditions modifiedAccessConditions,
         SourceModifiedAccessConditions sourceModifiedAccessConditions, CpkInfo cpkInfo, Context context) {
@@ -1954,9 +1912,9 @@ public final class PathsImpl {
             DateTimeRfc1123 sourceIfUnmodifiedSinceConverted
                 = sourceIfUnmodifiedSince == null ? null : new DateTimeRfc1123(sourceIfUnmodifiedSince);
             return service.createSync(this.client.getUrl(), this.client.getFileSystem(), this.client.getPath(),
-                requestId, requestPriority, timeout, this.client.getVersion(), resource, continuation, mode,
-                cacheControl, contentEncoding, contentLanguage, contentDisposition, contentType, renameSource, leaseId,
-                sourceLeaseId, properties, permissions, umask, ifMatch, ifNoneMatch, ifModifiedSinceConverted,
+                requestId, timeout, this.client.getVersion(), resource, continuation, mode, cacheControl,
+                contentEncoding, contentLanguage, contentDisposition, contentType, renameSource, leaseId, sourceLeaseId,
+                properties, permissions, umask, ifMatch, ifNoneMatch, ifModifiedSinceConverted,
                 ifUnmodifiedSinceConverted, sourceIfMatch, sourceIfNoneMatch, sourceIfModifiedSinceConverted,
                 sourceIfUnmodifiedSinceConverted, encryptionKey, encryptionKeySha256, encryptionAlgorithm, owner, group,
                 acl, proposedLeaseId, leaseDuration, expiryOptions, expiresOn, encryptionContext, accept, context);
@@ -1976,8 +1934,6 @@ public final class PathsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -2033,17 +1989,16 @@ public final class PathsImpl {
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public void create(String requestId, Integer requestPriority, Integer timeout, PathResourceType resource,
-        String continuation, PathRenameMode mode, String renameSource, String sourceLeaseId, String properties,
-        String permissions, String umask, String owner, String group, String acl, String proposedLeaseId,
-        Long leaseDuration, PathExpiryOptions expiryOptions, String expiresOn, String encryptionContext,
-        PathHttpHeaders pathHttpHeaders, LeaseAccessConditions leaseAccessConditions,
-        ModifiedAccessConditions modifiedAccessConditions,
+    public void create(String requestId, Integer timeout, PathResourceType resource, String continuation,
+        PathRenameMode mode, String renameSource, String sourceLeaseId, String properties, String permissions,
+        String umask, String owner, String group, String acl, String proposedLeaseId, Long leaseDuration,
+        PathExpiryOptions expiryOptions, String expiresOn, String encryptionContext, PathHttpHeaders pathHttpHeaders,
+        LeaseAccessConditions leaseAccessConditions, ModifiedAccessConditions modifiedAccessConditions,
         SourceModifiedAccessConditions sourceModifiedAccessConditions, CpkInfo cpkInfo) {
-        createWithResponse(requestId, requestPriority, timeout, resource, continuation, mode, renameSource,
-            sourceLeaseId, properties, permissions, umask, owner, group, acl, proposedLeaseId, leaseDuration,
-            expiryOptions, expiresOn, encryptionContext, pathHttpHeaders, leaseAccessConditions,
-            modifiedAccessConditions, sourceModifiedAccessConditions, cpkInfo, Context.NONE);
+        createWithResponse(requestId, timeout, resource, continuation, mode, renameSource, sourceLeaseId, properties,
+            permissions, umask, owner, group, acl, proposedLeaseId, leaseDuration, expiryOptions, expiresOn,
+            encryptionContext, pathHttpHeaders, leaseAccessConditions, modifiedAccessConditions,
+            sourceModifiedAccessConditions, cpkInfo, Context.NONE);
     }
 
     /**
@@ -2057,8 +2012,6 @@ public final class PathsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -2116,7 +2069,7 @@ public final class PathsImpl {
      * @return the {@link Response}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Response<Void> createNoCustomHeadersWithResponse(String requestId, Integer requestPriority, Integer timeout,
+    public Response<Void> createNoCustomHeadersWithResponse(String requestId, Integer timeout,
         PathResourceType resource, String continuation, PathRenameMode mode, String renameSource, String sourceLeaseId,
         String properties, String permissions, String umask, String owner, String group, String acl,
         String proposedLeaseId, Long leaseDuration, PathExpiryOptions expiryOptions, String expiresOn,
@@ -2219,13 +2172,12 @@ public final class PathsImpl {
             DateTimeRfc1123 sourceIfUnmodifiedSinceConverted
                 = sourceIfUnmodifiedSince == null ? null : new DateTimeRfc1123(sourceIfUnmodifiedSince);
             return service.createNoCustomHeadersSync(this.client.getUrl(), this.client.getFileSystem(),
-                this.client.getPath(), requestId, requestPriority, timeout, this.client.getVersion(), resource,
-                continuation, mode, cacheControl, contentEncoding, contentLanguage, contentDisposition, contentType,
-                renameSource, leaseId, sourceLeaseId, properties, permissions, umask, ifMatch, ifNoneMatch,
-                ifModifiedSinceConverted, ifUnmodifiedSinceConverted, sourceIfMatch, sourceIfNoneMatch,
-                sourceIfModifiedSinceConverted, sourceIfUnmodifiedSinceConverted, encryptionKey, encryptionKeySha256,
-                encryptionAlgorithm, owner, group, acl, proposedLeaseId, leaseDuration, expiryOptions, expiresOn,
-                encryptionContext, accept, context);
+                this.client.getPath(), requestId, timeout, this.client.getVersion(), resource, continuation, mode,
+                cacheControl, contentEncoding, contentLanguage, contentDisposition, contentType, renameSource, leaseId,
+                sourceLeaseId, properties, permissions, umask, ifMatch, ifNoneMatch, ifModifiedSinceConverted,
+                ifUnmodifiedSinceConverted, sourceIfMatch, sourceIfNoneMatch, sourceIfModifiedSinceConverted,
+                sourceIfUnmodifiedSinceConverted, encryptionKey, encryptionKeySha256, encryptionAlgorithm, owner, group,
+                acl, proposedLeaseId, leaseDuration, expiryOptions, expiresOn, encryptionContext, accept, context);
         } catch (DataLakeStorageExceptionInternal internalException) {
             throw ModelHelper.mapToDataLakeStorageException(internalException);
         }
@@ -2252,8 +2204,6 @@ public final class PathsImpl {
      * @param body Initial data.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -2318,15 +2268,15 @@ public final class PathsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<PathsUpdateHeaders, SetAccessControlRecursiveResponse>> updateWithResponseAsync(
         PathUpdateAction action, PathSetAccessControlRecursiveMode mode, Flux<ByteBuffer> body, String requestId,
-        Integer requestPriority, Integer timeout, Integer maxRecords, String continuation, Boolean forceFlag,
-        Long position, Boolean retainUncommittedData, Boolean close, Long contentLength, String properties,
-        String owner, String group, String permissions, String acl, String structuredBodyType,
-        Long structuredContentLength, PathHttpHeaders pathHttpHeaders, LeaseAccessConditions leaseAccessConditions,
+        Integer timeout, Integer maxRecords, String continuation, Boolean forceFlag, Long position,
+        Boolean retainUncommittedData, Boolean close, Long contentLength, String properties, String owner, String group,
+        String permissions, String acl, String structuredBodyType, Long structuredContentLength,
+        PathHttpHeaders pathHttpHeaders, LeaseAccessConditions leaseAccessConditions,
         ModifiedAccessConditions modifiedAccessConditions) {
         return FluxUtil
-            .withContext(context -> updateWithResponseAsync(action, mode, body, requestId, requestPriority, timeout,
-                maxRecords, continuation, forceFlag, position, retainUncommittedData, close, contentLength, properties,
-                owner, group, permissions, acl, structuredBodyType, structuredContentLength, pathHttpHeaders,
+            .withContext(context -> updateWithResponseAsync(action, mode, body, requestId, timeout, maxRecords,
+                continuation, forceFlag, position, retainUncommittedData, close, contentLength, properties, owner,
+                group, permissions, acl, structuredBodyType, structuredContentLength, pathHttpHeaders,
                 leaseAccessConditions, modifiedAccessConditions, context))
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
@@ -2352,8 +2302,6 @@ public final class PathsImpl {
      * @param body Initial data.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -2419,10 +2367,10 @@ public final class PathsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<PathsUpdateHeaders, SetAccessControlRecursiveResponse>> updateWithResponseAsync(
         PathUpdateAction action, PathSetAccessControlRecursiveMode mode, Flux<ByteBuffer> body, String requestId,
-        Integer requestPriority, Integer timeout, Integer maxRecords, String continuation, Boolean forceFlag,
-        Long position, Boolean retainUncommittedData, Boolean close, Long contentLength, String properties,
-        String owner, String group, String permissions, String acl, String structuredBodyType,
-        Long structuredContentLength, PathHttpHeaders pathHttpHeaders, LeaseAccessConditions leaseAccessConditions,
+        Integer timeout, Integer maxRecords, String continuation, Boolean forceFlag, Long position,
+        Boolean retainUncommittedData, Boolean close, Long contentLength, String properties, String owner, String group,
+        String permissions, String acl, String structuredBodyType, Long structuredContentLength,
+        PathHttpHeaders pathHttpHeaders, LeaseAccessConditions leaseAccessConditions,
         ModifiedAccessConditions modifiedAccessConditions, Context context) {
         final String accept = "application/json";
         byte[] contentMd5Internal = null;
@@ -2486,12 +2434,12 @@ public final class PathsImpl {
         DateTimeRfc1123 ifUnmodifiedSinceConverted
             = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
         return service
-            .update(this.client.getUrl(), this.client.getFileSystem(), this.client.getPath(), requestId,
-                requestPriority, timeout, this.client.getVersion(), action, maxRecords, continuation, mode, forceFlag,
-                position, retainUncommittedData, close, contentLength, contentMd5Converted, leaseId, cacheControl,
-                contentType, contentDisposition, contentEncoding, contentLanguage, properties, owner, group,
-                permissions, acl, ifMatch, ifNoneMatch, ifModifiedSinceConverted, ifUnmodifiedSinceConverted,
-                structuredBodyType, structuredContentLength, body, accept, context)
+            .update(this.client.getUrl(), this.client.getFileSystem(), this.client.getPath(), requestId, timeout,
+                this.client.getVersion(), action, maxRecords, continuation, mode, forceFlag, position,
+                retainUncommittedData, close, contentLength, contentMd5Converted, leaseId, cacheControl, contentType,
+                contentDisposition, contentEncoding, contentLanguage, properties, owner, group, permissions, acl,
+                ifMatch, ifNoneMatch, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, structuredBodyType,
+                structuredContentLength, body, accept, context)
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
 
@@ -2516,8 +2464,6 @@ public final class PathsImpl {
      * @param body Initial data.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -2581,15 +2527,14 @@ public final class PathsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<SetAccessControlRecursiveResponse> updateAsync(PathUpdateAction action,
-        PathSetAccessControlRecursiveMode mode, Flux<ByteBuffer> body, String requestId, Integer requestPriority,
-        Integer timeout, Integer maxRecords, String continuation, Boolean forceFlag, Long position,
-        Boolean retainUncommittedData, Boolean close, Long contentLength, String properties, String owner, String group,
-        String permissions, String acl, String structuredBodyType, Long structuredContentLength,
-        PathHttpHeaders pathHttpHeaders, LeaseAccessConditions leaseAccessConditions,
-        ModifiedAccessConditions modifiedAccessConditions) {
-        return updateWithResponseAsync(action, mode, body, requestId, requestPriority, timeout, maxRecords,
-            continuation, forceFlag, position, retainUncommittedData, close, contentLength, properties, owner, group,
-            permissions, acl, structuredBodyType, structuredContentLength, pathHttpHeaders, leaseAccessConditions,
+        PathSetAccessControlRecursiveMode mode, Flux<ByteBuffer> body, String requestId, Integer timeout,
+        Integer maxRecords, String continuation, Boolean forceFlag, Long position, Boolean retainUncommittedData,
+        Boolean close, Long contentLength, String properties, String owner, String group, String permissions,
+        String acl, String structuredBodyType, Long structuredContentLength, PathHttpHeaders pathHttpHeaders,
+        LeaseAccessConditions leaseAccessConditions, ModifiedAccessConditions modifiedAccessConditions) {
+        return updateWithResponseAsync(action, mode, body, requestId, timeout, maxRecords, continuation, forceFlag,
+            position, retainUncommittedData, close, contentLength, properties, owner, group, permissions, acl,
+            structuredBodyType, structuredContentLength, pathHttpHeaders, leaseAccessConditions,
             modifiedAccessConditions)
                 .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException)
                 .flatMap(res -> Mono.justOrEmpty(res.getValue()));
@@ -2616,8 +2561,6 @@ public final class PathsImpl {
      * @param body Initial data.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -2682,15 +2625,15 @@ public final class PathsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<SetAccessControlRecursiveResponse> updateAsync(PathUpdateAction action,
-        PathSetAccessControlRecursiveMode mode, Flux<ByteBuffer> body, String requestId, Integer requestPriority,
-        Integer timeout, Integer maxRecords, String continuation, Boolean forceFlag, Long position,
-        Boolean retainUncommittedData, Boolean close, Long contentLength, String properties, String owner, String group,
-        String permissions, String acl, String structuredBodyType, Long structuredContentLength,
-        PathHttpHeaders pathHttpHeaders, LeaseAccessConditions leaseAccessConditions,
-        ModifiedAccessConditions modifiedAccessConditions, Context context) {
-        return updateWithResponseAsync(action, mode, body, requestId, requestPriority, timeout, maxRecords,
-            continuation, forceFlag, position, retainUncommittedData, close, contentLength, properties, owner, group,
-            permissions, acl, structuredBodyType, structuredContentLength, pathHttpHeaders, leaseAccessConditions,
+        PathSetAccessControlRecursiveMode mode, Flux<ByteBuffer> body, String requestId, Integer timeout,
+        Integer maxRecords, String continuation, Boolean forceFlag, Long position, Boolean retainUncommittedData,
+        Boolean close, Long contentLength, String properties, String owner, String group, String permissions,
+        String acl, String structuredBodyType, Long structuredContentLength, PathHttpHeaders pathHttpHeaders,
+        LeaseAccessConditions leaseAccessConditions, ModifiedAccessConditions modifiedAccessConditions,
+        Context context) {
+        return updateWithResponseAsync(action, mode, body, requestId, timeout, maxRecords, continuation, forceFlag,
+            position, retainUncommittedData, close, contentLength, properties, owner, group, permissions, acl,
+            structuredBodyType, structuredContentLength, pathHttpHeaders, leaseAccessConditions,
             modifiedAccessConditions, context)
                 .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException)
                 .flatMap(res -> Mono.justOrEmpty(res.getValue()));
@@ -2717,8 +2660,6 @@ public final class PathsImpl {
      * @param body Initial data.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -2783,16 +2724,16 @@ public final class PathsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<SetAccessControlRecursiveResponse>> updateNoCustomHeadersWithResponseAsync(
         PathUpdateAction action, PathSetAccessControlRecursiveMode mode, Flux<ByteBuffer> body, String requestId,
-        Integer requestPriority, Integer timeout, Integer maxRecords, String continuation, Boolean forceFlag,
-        Long position, Boolean retainUncommittedData, Boolean close, Long contentLength, String properties,
-        String owner, String group, String permissions, String acl, String structuredBodyType,
-        Long structuredContentLength, PathHttpHeaders pathHttpHeaders, LeaseAccessConditions leaseAccessConditions,
+        Integer timeout, Integer maxRecords, String continuation, Boolean forceFlag, Long position,
+        Boolean retainUncommittedData, Boolean close, Long contentLength, String properties, String owner, String group,
+        String permissions, String acl, String structuredBodyType, Long structuredContentLength,
+        PathHttpHeaders pathHttpHeaders, LeaseAccessConditions leaseAccessConditions,
         ModifiedAccessConditions modifiedAccessConditions) {
         return FluxUtil
-            .withContext(context -> updateNoCustomHeadersWithResponseAsync(action, mode, body, requestId,
-                requestPriority, timeout, maxRecords, continuation, forceFlag, position, retainUncommittedData, close,
-                contentLength, properties, owner, group, permissions, acl, structuredBodyType, structuredContentLength,
-                pathHttpHeaders, leaseAccessConditions, modifiedAccessConditions, context))
+            .withContext(context -> updateNoCustomHeadersWithResponseAsync(action, mode, body, requestId, timeout,
+                maxRecords, continuation, forceFlag, position, retainUncommittedData, close, contentLength, properties,
+                owner, group, permissions, acl, structuredBodyType, structuredContentLength, pathHttpHeaders,
+                leaseAccessConditions, modifiedAccessConditions, context))
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
 
@@ -2817,8 +2758,6 @@ public final class PathsImpl {
      * @param body Initial data.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -2884,10 +2823,10 @@ public final class PathsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<SetAccessControlRecursiveResponse>> updateNoCustomHeadersWithResponseAsync(
         PathUpdateAction action, PathSetAccessControlRecursiveMode mode, Flux<ByteBuffer> body, String requestId,
-        Integer requestPriority, Integer timeout, Integer maxRecords, String continuation, Boolean forceFlag,
-        Long position, Boolean retainUncommittedData, Boolean close, Long contentLength, String properties,
-        String owner, String group, String permissions, String acl, String structuredBodyType,
-        Long structuredContentLength, PathHttpHeaders pathHttpHeaders, LeaseAccessConditions leaseAccessConditions,
+        Integer timeout, Integer maxRecords, String continuation, Boolean forceFlag, Long position,
+        Boolean retainUncommittedData, Boolean close, Long contentLength, String properties, String owner, String group,
+        String permissions, String acl, String structuredBodyType, Long structuredContentLength,
+        PathHttpHeaders pathHttpHeaders, LeaseAccessConditions leaseAccessConditions,
         ModifiedAccessConditions modifiedAccessConditions, Context context) {
         final String accept = "application/json";
         byte[] contentMd5Internal = null;
@@ -2952,11 +2891,11 @@ public final class PathsImpl {
             = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
         return service
             .updateNoCustomHeaders(this.client.getUrl(), this.client.getFileSystem(), this.client.getPath(), requestId,
-                requestPriority, timeout, this.client.getVersion(), action, maxRecords, continuation, mode, forceFlag,
-                position, retainUncommittedData, close, contentLength, contentMd5Converted, leaseId, cacheControl,
-                contentType, contentDisposition, contentEncoding, contentLanguage, properties, owner, group,
-                permissions, acl, ifMatch, ifNoneMatch, ifModifiedSinceConverted, ifUnmodifiedSinceConverted,
-                structuredBodyType, structuredContentLength, body, accept, context)
+                timeout, this.client.getVersion(), action, maxRecords, continuation, mode, forceFlag, position,
+                retainUncommittedData, close, contentLength, contentMd5Converted, leaseId, cacheControl, contentType,
+                contentDisposition, contentEncoding, contentLanguage, properties, owner, group, permissions, acl,
+                ifMatch, ifNoneMatch, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, structuredBodyType,
+                structuredContentLength, body, accept, context)
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
 
@@ -2981,8 +2920,6 @@ public final class PathsImpl {
      * @param body Initial data.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -3047,15 +2984,15 @@ public final class PathsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<PathsUpdateHeaders, SetAccessControlRecursiveResponse>> updateWithResponseAsync(
         PathUpdateAction action, PathSetAccessControlRecursiveMode mode, BinaryData body, String requestId,
-        Integer requestPriority, Integer timeout, Integer maxRecords, String continuation, Boolean forceFlag,
-        Long position, Boolean retainUncommittedData, Boolean close, Long contentLength, String properties,
-        String owner, String group, String permissions, String acl, String structuredBodyType,
-        Long structuredContentLength, PathHttpHeaders pathHttpHeaders, LeaseAccessConditions leaseAccessConditions,
+        Integer timeout, Integer maxRecords, String continuation, Boolean forceFlag, Long position,
+        Boolean retainUncommittedData, Boolean close, Long contentLength, String properties, String owner, String group,
+        String permissions, String acl, String structuredBodyType, Long structuredContentLength,
+        PathHttpHeaders pathHttpHeaders, LeaseAccessConditions leaseAccessConditions,
         ModifiedAccessConditions modifiedAccessConditions) {
         return FluxUtil
-            .withContext(context -> updateWithResponseAsync(action, mode, body, requestId, requestPriority, timeout,
-                maxRecords, continuation, forceFlag, position, retainUncommittedData, close, contentLength, properties,
-                owner, group, permissions, acl, structuredBodyType, structuredContentLength, pathHttpHeaders,
+            .withContext(context -> updateWithResponseAsync(action, mode, body, requestId, timeout, maxRecords,
+                continuation, forceFlag, position, retainUncommittedData, close, contentLength, properties, owner,
+                group, permissions, acl, structuredBodyType, structuredContentLength, pathHttpHeaders,
                 leaseAccessConditions, modifiedAccessConditions, context))
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
@@ -3081,8 +3018,6 @@ public final class PathsImpl {
      * @param body Initial data.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -3148,10 +3083,10 @@ public final class PathsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<PathsUpdateHeaders, SetAccessControlRecursiveResponse>> updateWithResponseAsync(
         PathUpdateAction action, PathSetAccessControlRecursiveMode mode, BinaryData body, String requestId,
-        Integer requestPriority, Integer timeout, Integer maxRecords, String continuation, Boolean forceFlag,
-        Long position, Boolean retainUncommittedData, Boolean close, Long contentLength, String properties,
-        String owner, String group, String permissions, String acl, String structuredBodyType,
-        Long structuredContentLength, PathHttpHeaders pathHttpHeaders, LeaseAccessConditions leaseAccessConditions,
+        Integer timeout, Integer maxRecords, String continuation, Boolean forceFlag, Long position,
+        Boolean retainUncommittedData, Boolean close, Long contentLength, String properties, String owner, String group,
+        String permissions, String acl, String structuredBodyType, Long structuredContentLength,
+        PathHttpHeaders pathHttpHeaders, LeaseAccessConditions leaseAccessConditions,
         ModifiedAccessConditions modifiedAccessConditions, Context context) {
         final String accept = "application/json";
         byte[] contentMd5Internal = null;
@@ -3215,12 +3150,12 @@ public final class PathsImpl {
         DateTimeRfc1123 ifUnmodifiedSinceConverted
             = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
         return service
-            .update(this.client.getUrl(), this.client.getFileSystem(), this.client.getPath(), requestId,
-                requestPriority, timeout, this.client.getVersion(), action, maxRecords, continuation, mode, forceFlag,
-                position, retainUncommittedData, close, contentLength, contentMd5Converted, leaseId, cacheControl,
-                contentType, contentDisposition, contentEncoding, contentLanguage, properties, owner, group,
-                permissions, acl, ifMatch, ifNoneMatch, ifModifiedSinceConverted, ifUnmodifiedSinceConverted,
-                structuredBodyType, structuredContentLength, body, accept, context)
+            .update(this.client.getUrl(), this.client.getFileSystem(), this.client.getPath(), requestId, timeout,
+                this.client.getVersion(), action, maxRecords, continuation, mode, forceFlag, position,
+                retainUncommittedData, close, contentLength, contentMd5Converted, leaseId, cacheControl, contentType,
+                contentDisposition, contentEncoding, contentLanguage, properties, owner, group, permissions, acl,
+                ifMatch, ifNoneMatch, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, structuredBodyType,
+                structuredContentLength, body, accept, context)
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
 
@@ -3245,8 +3180,6 @@ public final class PathsImpl {
      * @param body Initial data.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -3310,15 +3243,14 @@ public final class PathsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<SetAccessControlRecursiveResponse> updateAsync(PathUpdateAction action,
-        PathSetAccessControlRecursiveMode mode, BinaryData body, String requestId, Integer requestPriority,
-        Integer timeout, Integer maxRecords, String continuation, Boolean forceFlag, Long position,
-        Boolean retainUncommittedData, Boolean close, Long contentLength, String properties, String owner, String group,
-        String permissions, String acl, String structuredBodyType, Long structuredContentLength,
-        PathHttpHeaders pathHttpHeaders, LeaseAccessConditions leaseAccessConditions,
-        ModifiedAccessConditions modifiedAccessConditions) {
-        return updateWithResponseAsync(action, mode, body, requestId, requestPriority, timeout, maxRecords,
-            continuation, forceFlag, position, retainUncommittedData, close, contentLength, properties, owner, group,
-            permissions, acl, structuredBodyType, structuredContentLength, pathHttpHeaders, leaseAccessConditions,
+        PathSetAccessControlRecursiveMode mode, BinaryData body, String requestId, Integer timeout, Integer maxRecords,
+        String continuation, Boolean forceFlag, Long position, Boolean retainUncommittedData, Boolean close,
+        Long contentLength, String properties, String owner, String group, String permissions, String acl,
+        String structuredBodyType, Long structuredContentLength, PathHttpHeaders pathHttpHeaders,
+        LeaseAccessConditions leaseAccessConditions, ModifiedAccessConditions modifiedAccessConditions) {
+        return updateWithResponseAsync(action, mode, body, requestId, timeout, maxRecords, continuation, forceFlag,
+            position, retainUncommittedData, close, contentLength, properties, owner, group, permissions, acl,
+            structuredBodyType, structuredContentLength, pathHttpHeaders, leaseAccessConditions,
             modifiedAccessConditions)
                 .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException)
                 .flatMap(res -> Mono.justOrEmpty(res.getValue()));
@@ -3345,8 +3277,6 @@ public final class PathsImpl {
      * @param body Initial data.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -3411,15 +3341,15 @@ public final class PathsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<SetAccessControlRecursiveResponse> updateAsync(PathUpdateAction action,
-        PathSetAccessControlRecursiveMode mode, BinaryData body, String requestId, Integer requestPriority,
-        Integer timeout, Integer maxRecords, String continuation, Boolean forceFlag, Long position,
-        Boolean retainUncommittedData, Boolean close, Long contentLength, String properties, String owner, String group,
-        String permissions, String acl, String structuredBodyType, Long structuredContentLength,
-        PathHttpHeaders pathHttpHeaders, LeaseAccessConditions leaseAccessConditions,
-        ModifiedAccessConditions modifiedAccessConditions, Context context) {
-        return updateWithResponseAsync(action, mode, body, requestId, requestPriority, timeout, maxRecords,
-            continuation, forceFlag, position, retainUncommittedData, close, contentLength, properties, owner, group,
-            permissions, acl, structuredBodyType, structuredContentLength, pathHttpHeaders, leaseAccessConditions,
+        PathSetAccessControlRecursiveMode mode, BinaryData body, String requestId, Integer timeout, Integer maxRecords,
+        String continuation, Boolean forceFlag, Long position, Boolean retainUncommittedData, Boolean close,
+        Long contentLength, String properties, String owner, String group, String permissions, String acl,
+        String structuredBodyType, Long structuredContentLength, PathHttpHeaders pathHttpHeaders,
+        LeaseAccessConditions leaseAccessConditions, ModifiedAccessConditions modifiedAccessConditions,
+        Context context) {
+        return updateWithResponseAsync(action, mode, body, requestId, timeout, maxRecords, continuation, forceFlag,
+            position, retainUncommittedData, close, contentLength, properties, owner, group, permissions, acl,
+            structuredBodyType, structuredContentLength, pathHttpHeaders, leaseAccessConditions,
             modifiedAccessConditions, context)
                 .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException)
                 .flatMap(res -> Mono.justOrEmpty(res.getValue()));
@@ -3446,8 +3376,6 @@ public final class PathsImpl {
      * @param body Initial data.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -3512,16 +3440,16 @@ public final class PathsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<SetAccessControlRecursiveResponse>> updateNoCustomHeadersWithResponseAsync(
         PathUpdateAction action, PathSetAccessControlRecursiveMode mode, BinaryData body, String requestId,
-        Integer requestPriority, Integer timeout, Integer maxRecords, String continuation, Boolean forceFlag,
-        Long position, Boolean retainUncommittedData, Boolean close, Long contentLength, String properties,
-        String owner, String group, String permissions, String acl, String structuredBodyType,
-        Long structuredContentLength, PathHttpHeaders pathHttpHeaders, LeaseAccessConditions leaseAccessConditions,
+        Integer timeout, Integer maxRecords, String continuation, Boolean forceFlag, Long position,
+        Boolean retainUncommittedData, Boolean close, Long contentLength, String properties, String owner, String group,
+        String permissions, String acl, String structuredBodyType, Long structuredContentLength,
+        PathHttpHeaders pathHttpHeaders, LeaseAccessConditions leaseAccessConditions,
         ModifiedAccessConditions modifiedAccessConditions) {
         return FluxUtil
-            .withContext(context -> updateNoCustomHeadersWithResponseAsync(action, mode, body, requestId,
-                requestPriority, timeout, maxRecords, continuation, forceFlag, position, retainUncommittedData, close,
-                contentLength, properties, owner, group, permissions, acl, structuredBodyType, structuredContentLength,
-                pathHttpHeaders, leaseAccessConditions, modifiedAccessConditions, context))
+            .withContext(context -> updateNoCustomHeadersWithResponseAsync(action, mode, body, requestId, timeout,
+                maxRecords, continuation, forceFlag, position, retainUncommittedData, close, contentLength, properties,
+                owner, group, permissions, acl, structuredBodyType, structuredContentLength, pathHttpHeaders,
+                leaseAccessConditions, modifiedAccessConditions, context))
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
 
@@ -3546,8 +3474,6 @@ public final class PathsImpl {
      * @param body Initial data.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -3613,10 +3539,10 @@ public final class PathsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<SetAccessControlRecursiveResponse>> updateNoCustomHeadersWithResponseAsync(
         PathUpdateAction action, PathSetAccessControlRecursiveMode mode, BinaryData body, String requestId,
-        Integer requestPriority, Integer timeout, Integer maxRecords, String continuation, Boolean forceFlag,
-        Long position, Boolean retainUncommittedData, Boolean close, Long contentLength, String properties,
-        String owner, String group, String permissions, String acl, String structuredBodyType,
-        Long structuredContentLength, PathHttpHeaders pathHttpHeaders, LeaseAccessConditions leaseAccessConditions,
+        Integer timeout, Integer maxRecords, String continuation, Boolean forceFlag, Long position,
+        Boolean retainUncommittedData, Boolean close, Long contentLength, String properties, String owner, String group,
+        String permissions, String acl, String structuredBodyType, Long structuredContentLength,
+        PathHttpHeaders pathHttpHeaders, LeaseAccessConditions leaseAccessConditions,
         ModifiedAccessConditions modifiedAccessConditions, Context context) {
         final String accept = "application/json";
         byte[] contentMd5Internal = null;
@@ -3681,11 +3607,11 @@ public final class PathsImpl {
             = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
         return service
             .updateNoCustomHeaders(this.client.getUrl(), this.client.getFileSystem(), this.client.getPath(), requestId,
-                requestPriority, timeout, this.client.getVersion(), action, maxRecords, continuation, mode, forceFlag,
-                position, retainUncommittedData, close, contentLength, contentMd5Converted, leaseId, cacheControl,
-                contentType, contentDisposition, contentEncoding, contentLanguage, properties, owner, group,
-                permissions, acl, ifMatch, ifNoneMatch, ifModifiedSinceConverted, ifUnmodifiedSinceConverted,
-                structuredBodyType, structuredContentLength, body, accept, context)
+                timeout, this.client.getVersion(), action, maxRecords, continuation, mode, forceFlag, position,
+                retainUncommittedData, close, contentLength, contentMd5Converted, leaseId, cacheControl, contentType,
+                contentDisposition, contentEncoding, contentLanguage, properties, owner, group, permissions, acl,
+                ifMatch, ifNoneMatch, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, structuredBodyType,
+                structuredContentLength, body, accept, context)
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
 
@@ -3710,8 +3636,6 @@ public final class PathsImpl {
      * @param body Initial data.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -3777,273 +3701,6 @@ public final class PathsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public ResponseBase<PathsUpdateHeaders, SetAccessControlRecursiveResponse> updateWithResponse(
         PathUpdateAction action, PathSetAccessControlRecursiveMode mode, BinaryData body, String requestId,
-        Integer requestPriority, Integer timeout, Integer maxRecords, String continuation, Boolean forceFlag,
-        Long position, Boolean retainUncommittedData, Boolean close, Long contentLength, String properties,
-        String owner, String group, String permissions, String acl, String structuredBodyType,
-        Long structuredContentLength, PathHttpHeaders pathHttpHeaders, LeaseAccessConditions leaseAccessConditions,
-        ModifiedAccessConditions modifiedAccessConditions, Context context) {
-        try {
-            final String accept = "application/json";
-            byte[] contentMd5Internal = null;
-            if (pathHttpHeaders != null) {
-                contentMd5Internal = pathHttpHeaders.getContentMd5();
-            }
-            byte[] contentMd5 = contentMd5Internal;
-            String leaseIdInternal = null;
-            if (leaseAccessConditions != null) {
-                leaseIdInternal = leaseAccessConditions.getLeaseId();
-            }
-            String leaseId = leaseIdInternal;
-            String cacheControlInternal = null;
-            if (pathHttpHeaders != null) {
-                cacheControlInternal = pathHttpHeaders.getCacheControl();
-            }
-            String cacheControl = cacheControlInternal;
-            String contentTypeInternal = null;
-            if (pathHttpHeaders != null) {
-                contentTypeInternal = pathHttpHeaders.getContentType();
-            }
-            String contentType = contentTypeInternal;
-            String contentDispositionInternal = null;
-            if (pathHttpHeaders != null) {
-                contentDispositionInternal = pathHttpHeaders.getContentDisposition();
-            }
-            String contentDisposition = contentDispositionInternal;
-            String contentEncodingInternal = null;
-            if (pathHttpHeaders != null) {
-                contentEncodingInternal = pathHttpHeaders.getContentEncoding();
-            }
-            String contentEncoding = contentEncodingInternal;
-            String contentLanguageInternal = null;
-            if (pathHttpHeaders != null) {
-                contentLanguageInternal = pathHttpHeaders.getContentLanguage();
-            }
-            String contentLanguage = contentLanguageInternal;
-            String ifMatchInternal = null;
-            if (modifiedAccessConditions != null) {
-                ifMatchInternal = modifiedAccessConditions.getIfMatch();
-            }
-            String ifMatch = ifMatchInternal;
-            String ifNoneMatchInternal = null;
-            if (modifiedAccessConditions != null) {
-                ifNoneMatchInternal = modifiedAccessConditions.getIfNoneMatch();
-            }
-            String ifNoneMatch = ifNoneMatchInternal;
-            OffsetDateTime ifModifiedSinceInternal = null;
-            if (modifiedAccessConditions != null) {
-                ifModifiedSinceInternal = modifiedAccessConditions.getIfModifiedSince();
-            }
-            OffsetDateTime ifModifiedSince = ifModifiedSinceInternal;
-            OffsetDateTime ifUnmodifiedSinceInternal = null;
-            if (modifiedAccessConditions != null) {
-                ifUnmodifiedSinceInternal = modifiedAccessConditions.getIfUnmodifiedSince();
-            }
-            OffsetDateTime ifUnmodifiedSince = ifUnmodifiedSinceInternal;
-            String contentMd5Converted = Base64Util.encodeToString(contentMd5);
-            DateTimeRfc1123 ifModifiedSinceConverted
-                = ifModifiedSince == null ? null : new DateTimeRfc1123(ifModifiedSince);
-            DateTimeRfc1123 ifUnmodifiedSinceConverted
-                = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
-            return service.updateSync(this.client.getUrl(), this.client.getFileSystem(), this.client.getPath(),
-                requestId, requestPriority, timeout, this.client.getVersion(), action, maxRecords, continuation, mode,
-                forceFlag, position, retainUncommittedData, close, contentLength, contentMd5Converted, leaseId,
-                cacheControl, contentType, contentDisposition, contentEncoding, contentLanguage, properties, owner,
-                group, permissions, acl, ifMatch, ifNoneMatch, ifModifiedSinceConverted, ifUnmodifiedSinceConverted,
-                structuredBodyType, structuredContentLength, body, accept, context);
-        } catch (DataLakeStorageExceptionInternal internalException) {
-            throw ModelHelper.mapToDataLakeStorageException(internalException);
-        }
-    }
-
-    /**
-     * Append Data | Flush Data | Set Properties | Set Access Control
-     *
-     * Uploads data to be appended to a file, flushes (writes) previously uploaded data to a file, sets properties for a
-     * file or directory, or sets access control for a file or directory. Data can only be appended to a file.
-     * Concurrent writes to the same file using multiple clients are not supported. This operation supports conditional
-     * HTTP requests. For more information, see [Specifying Conditional Headers for Blob Service
-     * Operations](https://learn.microsoft.com/rest/api/storageservices/specifying-conditional-headers-for-blob-service-operations).
-     *
-     * @param action The action must be "append" to upload data to be appended to a file, "flush" to flush previously
-     * uploaded data to a file, "setProperties" to set the properties of a file or directory, "setAccessControl" to set
-     * the owner, group, permissions, or access control list for a file or directory, or "setAccessControlRecursive" to
-     * set the access control list for a directory recursively. Note that Hierarchical Namespace must be enabled for the
-     * account in order to use access control. Also note that the Access Control List (ACL) includes permissions for the
-     * owner, owning group, and others, so the x-ms-permissions and x-ms-acl request headers are mutually exclusive.
-     * @param mode Mode "set" sets POSIX access control rights on files and directories, "modify" modifies one or more
-     * POSIX access control rights that pre-exist on files and directories, "remove" removes one or more POSIX access
-     * control rights that were present earlier on files and directories.
-     * @param body Initial data.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param maxRecords Optional. Valid for "SetAccessControlRecursive" operation. It specifies the maximum number of
-     * files or directories on which the acl change will be applied. If omitted or greater than 2,000, the request will
-     * process up to 2,000 items.
-     * @param continuation Optional. The number of paths processed with each invocation is limited. If the number of
-     * paths to be processed exceeds this limit, a continuation token is returned in the response header
-     * x-ms-continuation. When a continuation token is returned in the response, it must be percent-encoded and
-     * specified in a subsequent invocation of setAccessControlRecursive operation.
-     * @param forceFlag Optional. Valid for "SetAccessControlRecursive" operation. If set to false, the operation will
-     * terminate quickly on encountering user errors (4XX). If true, the operation will ignore user errors and proceed
-     * with the operation on other sub-entities of the directory. Continuation token will only be returned when
-     * forceFlag is true in case of user errors. If not set the default value is false for this.
-     * @param position This parameter allows the caller to upload data in parallel and control the order in which it is
-     * appended to the file. It is required when uploading data to be appended to the file and when flushing previously
-     * uploaded data to the file. The value must be the position where the data is to be appended. Uploaded data is not
-     * immediately flushed, or written, to the file. To flush, the previously uploaded data must be contiguous, the
-     * position parameter must be specified and equal to the length of the file after all data has been written, and
-     * there must not be a request entity body included with the request.
-     * @param retainUncommittedData Valid only for flush operations. If "true", uncommitted data is retained after the
-     * flush operation completes; otherwise, the uncommitted data is deleted after the flush operation. The default is
-     * false. Data at offsets less than the specified position are written to the file when flush succeeds, but this
-     * optional parameter allows data after the flush position to be retained for a future flush operation.
-     * @param close Azure Storage Events allow applications to receive notifications when files change. When Azure
-     * Storage Events are enabled, a file changed event is raised. This event has a property indicating whether this is
-     * the final change to distinguish the difference between an intermediate flush to a file stream and the final close
-     * of a file stream. The close query parameter is valid only when the action is "flush" and change notifications are
-     * enabled. If the value of close is "true" and the flush operation completes successfully, the service raises a
-     * file change notification with a property indicating that this is the final update (the file stream has been
-     * closed). If "false" a change notification is raised indicating the file has changed. The default is false. This
-     * query parameter is set to true by the Hadoop ABFS driver to indicate that the file stream has been closed.".
-     * @param contentLength Required for "Append Data" and "Flush Data". Must be 0 for "Flush Data". Must be the length
-     * of the request content in bytes for "Append Data".
-     * @param properties Optional. User-defined properties to be stored with the filesystem, in the format of a
-     * comma-separated list of name and value pairs "n1=v1, n2=v2, ...", where each value is a base64 encoded string.
-     * Note that the string may only contain ASCII characters in the ISO-8859-1 character set. If the filesystem exists,
-     * any properties not included in the list will be removed. All properties are removed if the header is omitted. To
-     * merge new and existing properties, first get all existing properties and the current E-Tag, then make a
-     * conditional request with the E-Tag and include values for all properties.
-     * @param owner Optional. The owner of the blob or directory.
-     * @param group Optional. The owning group of the blob or directory.
-     * @param permissions Optional and only valid if Hierarchical Namespace is enabled for the account. Sets POSIX
-     * access permissions for the file owner, the file owning group, and others. Each class may be granted read, write,
-     * or execute permission. The sticky bit is also supported. Both symbolic (rwxrw-rw-) and 4-digit octal notation
-     * (e.g. 0766) are supported.
-     * @param acl Sets POSIX access control rights on files and directories. The value is a comma-separated list of
-     * access control entries. Each access control entry (ACE) consists of a scope, a type, a user or group identifier,
-     * and permissions in the format "[scope:][type]:[id]:[permissions]".
-     * @param structuredBodyType Required if the request body is a structured message. Specifies the message schema
-     * version and properties.
-     * @param structuredContentLength Required if the request body is a structured message. Specifies the length of the
-     * blob/file content inside the message body. Will always be smaller than Content-Length.
-     * @param pathHttpHeaders Parameter group.
-     * @param leaseAccessConditions Parameter group.
-     * @param modifiedAccessConditions Parameter group.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws DataLakeStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return the response.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public SetAccessControlRecursiveResponse update(PathUpdateAction action, PathSetAccessControlRecursiveMode mode,
-        BinaryData body, String requestId, Integer requestPriority, Integer timeout, Integer maxRecords,
-        String continuation, Boolean forceFlag, Long position, Boolean retainUncommittedData, Boolean close,
-        Long contentLength, String properties, String owner, String group, String permissions, String acl,
-        String structuredBodyType, Long structuredContentLength, PathHttpHeaders pathHttpHeaders,
-        LeaseAccessConditions leaseAccessConditions, ModifiedAccessConditions modifiedAccessConditions) {
-        try {
-            return updateWithResponse(action, mode, body, requestId, requestPriority, timeout, maxRecords, continuation,
-                forceFlag, position, retainUncommittedData, close, contentLength, properties, owner, group, permissions,
-                acl, structuredBodyType, structuredContentLength, pathHttpHeaders, leaseAccessConditions,
-                modifiedAccessConditions, Context.NONE).getValue();
-        } catch (DataLakeStorageExceptionInternal internalException) {
-            throw ModelHelper.mapToDataLakeStorageException(internalException);
-        }
-    }
-
-    /**
-     * Append Data | Flush Data | Set Properties | Set Access Control
-     *
-     * Uploads data to be appended to a file, flushes (writes) previously uploaded data to a file, sets properties for a
-     * file or directory, or sets access control for a file or directory. Data can only be appended to a file.
-     * Concurrent writes to the same file using multiple clients are not supported. This operation supports conditional
-     * HTTP requests. For more information, see [Specifying Conditional Headers for Blob Service
-     * Operations](https://learn.microsoft.com/rest/api/storageservices/specifying-conditional-headers-for-blob-service-operations).
-     *
-     * @param action The action must be "append" to upload data to be appended to a file, "flush" to flush previously
-     * uploaded data to a file, "setProperties" to set the properties of a file or directory, "setAccessControl" to set
-     * the owner, group, permissions, or access control list for a file or directory, or "setAccessControlRecursive" to
-     * set the access control list for a directory recursively. Note that Hierarchical Namespace must be enabled for the
-     * account in order to use access control. Also note that the Access Control List (ACL) includes permissions for the
-     * owner, owning group, and others, so the x-ms-permissions and x-ms-acl request headers are mutually exclusive.
-     * @param mode Mode "set" sets POSIX access control rights on files and directories, "modify" modifies one or more
-     * POSIX access control rights that pre-exist on files and directories, "remove" removes one or more POSIX access
-     * control rights that were present earlier on files and directories.
-     * @param body Initial data.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param maxRecords Optional. Valid for "SetAccessControlRecursive" operation. It specifies the maximum number of
-     * files or directories on which the acl change will be applied. If omitted or greater than 2,000, the request will
-     * process up to 2,000 items.
-     * @param continuation Optional. The number of paths processed with each invocation is limited. If the number of
-     * paths to be processed exceeds this limit, a continuation token is returned in the response header
-     * x-ms-continuation. When a continuation token is returned in the response, it must be percent-encoded and
-     * specified in a subsequent invocation of setAccessControlRecursive operation.
-     * @param forceFlag Optional. Valid for "SetAccessControlRecursive" operation. If set to false, the operation will
-     * terminate quickly on encountering user errors (4XX). If true, the operation will ignore user errors and proceed
-     * with the operation on other sub-entities of the directory. Continuation token will only be returned when
-     * forceFlag is true in case of user errors. If not set the default value is false for this.
-     * @param position This parameter allows the caller to upload data in parallel and control the order in which it is
-     * appended to the file. It is required when uploading data to be appended to the file and when flushing previously
-     * uploaded data to the file. The value must be the position where the data is to be appended. Uploaded data is not
-     * immediately flushed, or written, to the file. To flush, the previously uploaded data must be contiguous, the
-     * position parameter must be specified and equal to the length of the file after all data has been written, and
-     * there must not be a request entity body included with the request.
-     * @param retainUncommittedData Valid only for flush operations. If "true", uncommitted data is retained after the
-     * flush operation completes; otherwise, the uncommitted data is deleted after the flush operation. The default is
-     * false. Data at offsets less than the specified position are written to the file when flush succeeds, but this
-     * optional parameter allows data after the flush position to be retained for a future flush operation.
-     * @param close Azure Storage Events allow applications to receive notifications when files change. When Azure
-     * Storage Events are enabled, a file changed event is raised. This event has a property indicating whether this is
-     * the final change to distinguish the difference between an intermediate flush to a file stream and the final close
-     * of a file stream. The close query parameter is valid only when the action is "flush" and change notifications are
-     * enabled. If the value of close is "true" and the flush operation completes successfully, the service raises a
-     * file change notification with a property indicating that this is the final update (the file stream has been
-     * closed). If "false" a change notification is raised indicating the file has changed. The default is false. This
-     * query parameter is set to true by the Hadoop ABFS driver to indicate that the file stream has been closed.".
-     * @param contentLength Required for "Append Data" and "Flush Data". Must be 0 for "Flush Data". Must be the length
-     * of the request content in bytes for "Append Data".
-     * @param properties Optional. User-defined properties to be stored with the filesystem, in the format of a
-     * comma-separated list of name and value pairs "n1=v1, n2=v2, ...", where each value is a base64 encoded string.
-     * Note that the string may only contain ASCII characters in the ISO-8859-1 character set. If the filesystem exists,
-     * any properties not included in the list will be removed. All properties are removed if the header is omitted. To
-     * merge new and existing properties, first get all existing properties and the current E-Tag, then make a
-     * conditional request with the E-Tag and include values for all properties.
-     * @param owner Optional. The owner of the blob or directory.
-     * @param group Optional. The owning group of the blob or directory.
-     * @param permissions Optional and only valid if Hierarchical Namespace is enabled for the account. Sets POSIX
-     * access permissions for the file owner, the file owning group, and others. Each class may be granted read, write,
-     * or execute permission. The sticky bit is also supported. Both symbolic (rwxrw-rw-) and 4-digit octal notation
-     * (e.g. 0766) are supported.
-     * @param acl Sets POSIX access control rights on files and directories. The value is a comma-separated list of
-     * access control entries. Each access control entry (ACE) consists of a scope, a type, a user or group identifier,
-     * and permissions in the format "[scope:][type]:[id]:[permissions]".
-     * @param structuredBodyType Required if the request body is a structured message. Specifies the message schema
-     * version and properties.
-     * @param structuredContentLength Required if the request body is a structured message. Specifies the length of the
-     * blob/file content inside the message body. Will always be smaller than Content-Length.
-     * @param pathHttpHeaders Parameter group.
-     * @param leaseAccessConditions Parameter group.
-     * @param modifiedAccessConditions Parameter group.
-     * @param context The context to associate with this operation.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws DataLakeStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return the response body along with {@link Response}.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public Response<SetAccessControlRecursiveResponse> updateNoCustomHeadersWithResponse(PathUpdateAction action,
-        PathSetAccessControlRecursiveMode mode, BinaryData body, String requestId, Integer requestPriority,
         Integer timeout, Integer maxRecords, String continuation, Boolean forceFlag, Long position,
         Boolean retainUncommittedData, Boolean close, Long contentLength, String properties, String owner, String group,
         String permissions, String acl, String structuredBodyType, Long structuredContentLength,
@@ -4111,13 +3768,275 @@ public final class PathsImpl {
                 = ifModifiedSince == null ? null : new DateTimeRfc1123(ifModifiedSince);
             DateTimeRfc1123 ifUnmodifiedSinceConverted
                 = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
+            return service.updateSync(this.client.getUrl(), this.client.getFileSystem(), this.client.getPath(),
+                requestId, timeout, this.client.getVersion(), action, maxRecords, continuation, mode, forceFlag,
+                position, retainUncommittedData, close, contentLength, contentMd5Converted, leaseId, cacheControl,
+                contentType, contentDisposition, contentEncoding, contentLanguage, properties, owner, group,
+                permissions, acl, ifMatch, ifNoneMatch, ifModifiedSinceConverted, ifUnmodifiedSinceConverted,
+                structuredBodyType, structuredContentLength, body, accept, context);
+        } catch (DataLakeStorageExceptionInternal internalException) {
+            throw ModelHelper.mapToDataLakeStorageException(internalException);
+        }
+    }
+
+    /**
+     * Append Data | Flush Data | Set Properties | Set Access Control
+     *
+     * Uploads data to be appended to a file, flushes (writes) previously uploaded data to a file, sets properties for a
+     * file or directory, or sets access control for a file or directory. Data can only be appended to a file.
+     * Concurrent writes to the same file using multiple clients are not supported. This operation supports conditional
+     * HTTP requests. For more information, see [Specifying Conditional Headers for Blob Service
+     * Operations](https://learn.microsoft.com/rest/api/storageservices/specifying-conditional-headers-for-blob-service-operations).
+     *
+     * @param action The action must be "append" to upload data to be appended to a file, "flush" to flush previously
+     * uploaded data to a file, "setProperties" to set the properties of a file or directory, "setAccessControl" to set
+     * the owner, group, permissions, or access control list for a file or directory, or "setAccessControlRecursive" to
+     * set the access control list for a directory recursively. Note that Hierarchical Namespace must be enabled for the
+     * account in order to use access control. Also note that the Access Control List (ACL) includes permissions for the
+     * owner, owning group, and others, so the x-ms-permissions and x-ms-acl request headers are mutually exclusive.
+     * @param mode Mode "set" sets POSIX access control rights on files and directories, "modify" modifies one or more
+     * POSIX access control rights that pre-exist on files and directories, "remove" removes one or more POSIX access
+     * control rights that were present earlier on files and directories.
+     * @param body Initial data.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param maxRecords Optional. Valid for "SetAccessControlRecursive" operation. It specifies the maximum number of
+     * files or directories on which the acl change will be applied. If omitted or greater than 2,000, the request will
+     * process up to 2,000 items.
+     * @param continuation Optional. The number of paths processed with each invocation is limited. If the number of
+     * paths to be processed exceeds this limit, a continuation token is returned in the response header
+     * x-ms-continuation. When a continuation token is returned in the response, it must be percent-encoded and
+     * specified in a subsequent invocation of setAccessControlRecursive operation.
+     * @param forceFlag Optional. Valid for "SetAccessControlRecursive" operation. If set to false, the operation will
+     * terminate quickly on encountering user errors (4XX). If true, the operation will ignore user errors and proceed
+     * with the operation on other sub-entities of the directory. Continuation token will only be returned when
+     * forceFlag is true in case of user errors. If not set the default value is false for this.
+     * @param position This parameter allows the caller to upload data in parallel and control the order in which it is
+     * appended to the file. It is required when uploading data to be appended to the file and when flushing previously
+     * uploaded data to the file. The value must be the position where the data is to be appended. Uploaded data is not
+     * immediately flushed, or written, to the file. To flush, the previously uploaded data must be contiguous, the
+     * position parameter must be specified and equal to the length of the file after all data has been written, and
+     * there must not be a request entity body included with the request.
+     * @param retainUncommittedData Valid only for flush operations. If "true", uncommitted data is retained after the
+     * flush operation completes; otherwise, the uncommitted data is deleted after the flush operation. The default is
+     * false. Data at offsets less than the specified position are written to the file when flush succeeds, but this
+     * optional parameter allows data after the flush position to be retained for a future flush operation.
+     * @param close Azure Storage Events allow applications to receive notifications when files change. When Azure
+     * Storage Events are enabled, a file changed event is raised. This event has a property indicating whether this is
+     * the final change to distinguish the difference between an intermediate flush to a file stream and the final close
+     * of a file stream. The close query parameter is valid only when the action is "flush" and change notifications are
+     * enabled. If the value of close is "true" and the flush operation completes successfully, the service raises a
+     * file change notification with a property indicating that this is the final update (the file stream has been
+     * closed). If "false" a change notification is raised indicating the file has changed. The default is false. This
+     * query parameter is set to true by the Hadoop ABFS driver to indicate that the file stream has been closed.".
+     * @param contentLength Required for "Append Data" and "Flush Data". Must be 0 for "Flush Data". Must be the length
+     * of the request content in bytes for "Append Data".
+     * @param properties Optional. User-defined properties to be stored with the filesystem, in the format of a
+     * comma-separated list of name and value pairs "n1=v1, n2=v2, ...", where each value is a base64 encoded string.
+     * Note that the string may only contain ASCII characters in the ISO-8859-1 character set. If the filesystem exists,
+     * any properties not included in the list will be removed. All properties are removed if the header is omitted. To
+     * merge new and existing properties, first get all existing properties and the current E-Tag, then make a
+     * conditional request with the E-Tag and include values for all properties.
+     * @param owner Optional. The owner of the blob or directory.
+     * @param group Optional. The owning group of the blob or directory.
+     * @param permissions Optional and only valid if Hierarchical Namespace is enabled for the account. Sets POSIX
+     * access permissions for the file owner, the file owning group, and others. Each class may be granted read, write,
+     * or execute permission. The sticky bit is also supported. Both symbolic (rwxrw-rw-) and 4-digit octal notation
+     * (e.g. 0766) are supported.
+     * @param acl Sets POSIX access control rights on files and directories. The value is a comma-separated list of
+     * access control entries. Each access control entry (ACE) consists of a scope, a type, a user or group identifier,
+     * and permissions in the format "[scope:][type]:[id]:[permissions]".
+     * @param structuredBodyType Required if the request body is a structured message. Specifies the message schema
+     * version and properties.
+     * @param structuredContentLength Required if the request body is a structured message. Specifies the length of the
+     * blob/file content inside the message body. Will always be smaller than Content-Length.
+     * @param pathHttpHeaders Parameter group.
+     * @param leaseAccessConditions Parameter group.
+     * @param modifiedAccessConditions Parameter group.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws DataLakeStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return the response.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public SetAccessControlRecursiveResponse update(PathUpdateAction action, PathSetAccessControlRecursiveMode mode,
+        BinaryData body, String requestId, Integer timeout, Integer maxRecords, String continuation, Boolean forceFlag,
+        Long position, Boolean retainUncommittedData, Boolean close, Long contentLength, String properties,
+        String owner, String group, String permissions, String acl, String structuredBodyType,
+        Long structuredContentLength, PathHttpHeaders pathHttpHeaders, LeaseAccessConditions leaseAccessConditions,
+        ModifiedAccessConditions modifiedAccessConditions) {
+        try {
+            return updateWithResponse(action, mode, body, requestId, timeout, maxRecords, continuation, forceFlag,
+                position, retainUncommittedData, close, contentLength, properties, owner, group, permissions, acl,
+                structuredBodyType, structuredContentLength, pathHttpHeaders, leaseAccessConditions,
+                modifiedAccessConditions, Context.NONE).getValue();
+        } catch (DataLakeStorageExceptionInternal internalException) {
+            throw ModelHelper.mapToDataLakeStorageException(internalException);
+        }
+    }
+
+    /**
+     * Append Data | Flush Data | Set Properties | Set Access Control
+     *
+     * Uploads data to be appended to a file, flushes (writes) previously uploaded data to a file, sets properties for a
+     * file or directory, or sets access control for a file or directory. Data can only be appended to a file.
+     * Concurrent writes to the same file using multiple clients are not supported. This operation supports conditional
+     * HTTP requests. For more information, see [Specifying Conditional Headers for Blob Service
+     * Operations](https://learn.microsoft.com/rest/api/storageservices/specifying-conditional-headers-for-blob-service-operations).
+     *
+     * @param action The action must be "append" to upload data to be appended to a file, "flush" to flush previously
+     * uploaded data to a file, "setProperties" to set the properties of a file or directory, "setAccessControl" to set
+     * the owner, group, permissions, or access control list for a file or directory, or "setAccessControlRecursive" to
+     * set the access control list for a directory recursively. Note that Hierarchical Namespace must be enabled for the
+     * account in order to use access control. Also note that the Access Control List (ACL) includes permissions for the
+     * owner, owning group, and others, so the x-ms-permissions and x-ms-acl request headers are mutually exclusive.
+     * @param mode Mode "set" sets POSIX access control rights on files and directories, "modify" modifies one or more
+     * POSIX access control rights that pre-exist on files and directories, "remove" removes one or more POSIX access
+     * control rights that were present earlier on files and directories.
+     * @param body Initial data.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param maxRecords Optional. Valid for "SetAccessControlRecursive" operation. It specifies the maximum number of
+     * files or directories on which the acl change will be applied. If omitted or greater than 2,000, the request will
+     * process up to 2,000 items.
+     * @param continuation Optional. The number of paths processed with each invocation is limited. If the number of
+     * paths to be processed exceeds this limit, a continuation token is returned in the response header
+     * x-ms-continuation. When a continuation token is returned in the response, it must be percent-encoded and
+     * specified in a subsequent invocation of setAccessControlRecursive operation.
+     * @param forceFlag Optional. Valid for "SetAccessControlRecursive" operation. If set to false, the operation will
+     * terminate quickly on encountering user errors (4XX). If true, the operation will ignore user errors and proceed
+     * with the operation on other sub-entities of the directory. Continuation token will only be returned when
+     * forceFlag is true in case of user errors. If not set the default value is false for this.
+     * @param position This parameter allows the caller to upload data in parallel and control the order in which it is
+     * appended to the file. It is required when uploading data to be appended to the file and when flushing previously
+     * uploaded data to the file. The value must be the position where the data is to be appended. Uploaded data is not
+     * immediately flushed, or written, to the file. To flush, the previously uploaded data must be contiguous, the
+     * position parameter must be specified and equal to the length of the file after all data has been written, and
+     * there must not be a request entity body included with the request.
+     * @param retainUncommittedData Valid only for flush operations. If "true", uncommitted data is retained after the
+     * flush operation completes; otherwise, the uncommitted data is deleted after the flush operation. The default is
+     * false. Data at offsets less than the specified position are written to the file when flush succeeds, but this
+     * optional parameter allows data after the flush position to be retained for a future flush operation.
+     * @param close Azure Storage Events allow applications to receive notifications when files change. When Azure
+     * Storage Events are enabled, a file changed event is raised. This event has a property indicating whether this is
+     * the final change to distinguish the difference between an intermediate flush to a file stream and the final close
+     * of a file stream. The close query parameter is valid only when the action is "flush" and change notifications are
+     * enabled. If the value of close is "true" and the flush operation completes successfully, the service raises a
+     * file change notification with a property indicating that this is the final update (the file stream has been
+     * closed). If "false" a change notification is raised indicating the file has changed. The default is false. This
+     * query parameter is set to true by the Hadoop ABFS driver to indicate that the file stream has been closed.".
+     * @param contentLength Required for "Append Data" and "Flush Data". Must be 0 for "Flush Data". Must be the length
+     * of the request content in bytes for "Append Data".
+     * @param properties Optional. User-defined properties to be stored with the filesystem, in the format of a
+     * comma-separated list of name and value pairs "n1=v1, n2=v2, ...", where each value is a base64 encoded string.
+     * Note that the string may only contain ASCII characters in the ISO-8859-1 character set. If the filesystem exists,
+     * any properties not included in the list will be removed. All properties are removed if the header is omitted. To
+     * merge new and existing properties, first get all existing properties and the current E-Tag, then make a
+     * conditional request with the E-Tag and include values for all properties.
+     * @param owner Optional. The owner of the blob or directory.
+     * @param group Optional. The owning group of the blob or directory.
+     * @param permissions Optional and only valid if Hierarchical Namespace is enabled for the account. Sets POSIX
+     * access permissions for the file owner, the file owning group, and others. Each class may be granted read, write,
+     * or execute permission. The sticky bit is also supported. Both symbolic (rwxrw-rw-) and 4-digit octal notation
+     * (e.g. 0766) are supported.
+     * @param acl Sets POSIX access control rights on files and directories. The value is a comma-separated list of
+     * access control entries. Each access control entry (ACE) consists of a scope, a type, a user or group identifier,
+     * and permissions in the format "[scope:][type]:[id]:[permissions]".
+     * @param structuredBodyType Required if the request body is a structured message. Specifies the message schema
+     * version and properties.
+     * @param structuredContentLength Required if the request body is a structured message. Specifies the length of the
+     * blob/file content inside the message body. Will always be smaller than Content-Length.
+     * @param pathHttpHeaders Parameter group.
+     * @param leaseAccessConditions Parameter group.
+     * @param modifiedAccessConditions Parameter group.
+     * @param context The context to associate with this operation.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws DataLakeStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return the response body along with {@link Response}.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Response<SetAccessControlRecursiveResponse> updateNoCustomHeadersWithResponse(PathUpdateAction action,
+        PathSetAccessControlRecursiveMode mode, BinaryData body, String requestId, Integer timeout, Integer maxRecords,
+        String continuation, Boolean forceFlag, Long position, Boolean retainUncommittedData, Boolean close,
+        Long contentLength, String properties, String owner, String group, String permissions, String acl,
+        String structuredBodyType, Long structuredContentLength, PathHttpHeaders pathHttpHeaders,
+        LeaseAccessConditions leaseAccessConditions, ModifiedAccessConditions modifiedAccessConditions,
+        Context context) {
+        try {
+            final String accept = "application/json";
+            byte[] contentMd5Internal = null;
+            if (pathHttpHeaders != null) {
+                contentMd5Internal = pathHttpHeaders.getContentMd5();
+            }
+            byte[] contentMd5 = contentMd5Internal;
+            String leaseIdInternal = null;
+            if (leaseAccessConditions != null) {
+                leaseIdInternal = leaseAccessConditions.getLeaseId();
+            }
+            String leaseId = leaseIdInternal;
+            String cacheControlInternal = null;
+            if (pathHttpHeaders != null) {
+                cacheControlInternal = pathHttpHeaders.getCacheControl();
+            }
+            String cacheControl = cacheControlInternal;
+            String contentTypeInternal = null;
+            if (pathHttpHeaders != null) {
+                contentTypeInternal = pathHttpHeaders.getContentType();
+            }
+            String contentType = contentTypeInternal;
+            String contentDispositionInternal = null;
+            if (pathHttpHeaders != null) {
+                contentDispositionInternal = pathHttpHeaders.getContentDisposition();
+            }
+            String contentDisposition = contentDispositionInternal;
+            String contentEncodingInternal = null;
+            if (pathHttpHeaders != null) {
+                contentEncodingInternal = pathHttpHeaders.getContentEncoding();
+            }
+            String contentEncoding = contentEncodingInternal;
+            String contentLanguageInternal = null;
+            if (pathHttpHeaders != null) {
+                contentLanguageInternal = pathHttpHeaders.getContentLanguage();
+            }
+            String contentLanguage = contentLanguageInternal;
+            String ifMatchInternal = null;
+            if (modifiedAccessConditions != null) {
+                ifMatchInternal = modifiedAccessConditions.getIfMatch();
+            }
+            String ifMatch = ifMatchInternal;
+            String ifNoneMatchInternal = null;
+            if (modifiedAccessConditions != null) {
+                ifNoneMatchInternal = modifiedAccessConditions.getIfNoneMatch();
+            }
+            String ifNoneMatch = ifNoneMatchInternal;
+            OffsetDateTime ifModifiedSinceInternal = null;
+            if (modifiedAccessConditions != null) {
+                ifModifiedSinceInternal = modifiedAccessConditions.getIfModifiedSince();
+            }
+            OffsetDateTime ifModifiedSince = ifModifiedSinceInternal;
+            OffsetDateTime ifUnmodifiedSinceInternal = null;
+            if (modifiedAccessConditions != null) {
+                ifUnmodifiedSinceInternal = modifiedAccessConditions.getIfUnmodifiedSince();
+            }
+            OffsetDateTime ifUnmodifiedSince = ifUnmodifiedSinceInternal;
+            String contentMd5Converted = Base64Util.encodeToString(contentMd5);
+            DateTimeRfc1123 ifModifiedSinceConverted
+                = ifModifiedSince == null ? null : new DateTimeRfc1123(ifModifiedSince);
+            DateTimeRfc1123 ifUnmodifiedSinceConverted
+                = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
             return service.updateNoCustomHeadersSync(this.client.getUrl(), this.client.getFileSystem(),
-                this.client.getPath(), requestId, requestPriority, timeout, this.client.getVersion(), action,
-                maxRecords, continuation, mode, forceFlag, position, retainUncommittedData, close, contentLength,
-                contentMd5Converted, leaseId, cacheControl, contentType, contentDisposition, contentEncoding,
-                contentLanguage, properties, owner, group, permissions, acl, ifMatch, ifNoneMatch,
-                ifModifiedSinceConverted, ifUnmodifiedSinceConverted, structuredBodyType, structuredContentLength, body,
-                accept, context);
+                this.client.getPath(), requestId, timeout, this.client.getVersion(), action, maxRecords, continuation,
+                mode, forceFlag, position, retainUncommittedData, close, contentLength, contentMd5Converted, leaseId,
+                cacheControl, contentType, contentDisposition, contentEncoding, contentLanguage, properties, owner,
+                group, permissions, acl, ifMatch, ifNoneMatch, ifModifiedSinceConverted, ifUnmodifiedSinceConverted,
+                structuredBodyType, structuredContentLength, body, accept, context);
         } catch (DataLakeStorageExceptionInternal internalException) {
             throw ModelHelper.mapToDataLakeStorageException(internalException);
         }
@@ -4140,8 +4059,6 @@ public final class PathsImpl {
      * "release" and specify the "x-ms-lease-id" to release a lease.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -4159,11 +4076,11 @@ public final class PathsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<PathsLeaseHeaders, Void>> leaseWithResponseAsync(PathLeaseAction xMsLeaseAction,
-        String requestId, Integer requestPriority, Integer timeout, Integer xMsLeaseBreakPeriod, String proposedLeaseId,
+        String requestId, Integer timeout, Integer xMsLeaseBreakPeriod, String proposedLeaseId,
         LeaseAccessConditions leaseAccessConditions, ModifiedAccessConditions modifiedAccessConditions) {
         return FluxUtil
-            .withContext(context -> leaseWithResponseAsync(xMsLeaseAction, requestId, requestPriority, timeout,
-                xMsLeaseBreakPeriod, proposedLeaseId, leaseAccessConditions, modifiedAccessConditions, context))
+            .withContext(context -> leaseWithResponseAsync(xMsLeaseAction, requestId, timeout, xMsLeaseBreakPeriod,
+                proposedLeaseId, leaseAccessConditions, modifiedAccessConditions, context))
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
 
@@ -4184,8 +4101,6 @@ public final class PathsImpl {
      * "release" and specify the "x-ms-lease-id" to release a lease.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -4204,7 +4119,7 @@ public final class PathsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<PathsLeaseHeaders, Void>> leaseWithResponseAsync(PathLeaseAction xMsLeaseAction,
-        String requestId, Integer requestPriority, Integer timeout, Integer xMsLeaseBreakPeriod, String proposedLeaseId,
+        String requestId, Integer timeout, Integer xMsLeaseBreakPeriod, String proposedLeaseId,
         LeaseAccessConditions leaseAccessConditions, ModifiedAccessConditions modifiedAccessConditions,
         Context context) {
         final String accept = "application/json";
@@ -4238,10 +4153,10 @@ public final class PathsImpl {
         DateTimeRfc1123 ifUnmodifiedSinceConverted
             = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
         return service
-            .lease(this.client.getUrl(), this.client.getFileSystem(), this.client.getPath(), requestId, requestPriority,
-                timeout, this.client.getVersion(), xMsLeaseAction, this.client.getXMsLeaseDuration(),
-                xMsLeaseBreakPeriod, leaseId, proposedLeaseId, ifMatch, ifNoneMatch, ifModifiedSinceConverted,
-                ifUnmodifiedSinceConverted, accept, context)
+            .lease(this.client.getUrl(), this.client.getFileSystem(), this.client.getPath(), requestId, timeout,
+                this.client.getVersion(), xMsLeaseAction, this.client.getXMsLeaseDuration(), xMsLeaseBreakPeriod,
+                leaseId, proposedLeaseId, ifMatch, ifNoneMatch, ifModifiedSinceConverted, ifUnmodifiedSinceConverted,
+                accept, context)
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
 
@@ -4262,8 +4177,6 @@ public final class PathsImpl {
      * "release" and specify the "x-ms-lease-id" to release a lease.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -4280,11 +4193,11 @@ public final class PathsImpl {
      * @return A {@link Mono} that completes when a successful response is received.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Void> leaseAsync(PathLeaseAction xMsLeaseAction, String requestId, Integer requestPriority,
-        Integer timeout, Integer xMsLeaseBreakPeriod, String proposedLeaseId,
-        LeaseAccessConditions leaseAccessConditions, ModifiedAccessConditions modifiedAccessConditions) {
-        return leaseWithResponseAsync(xMsLeaseAction, requestId, requestPriority, timeout, xMsLeaseBreakPeriod,
-            proposedLeaseId, leaseAccessConditions, modifiedAccessConditions)
+    public Mono<Void> leaseAsync(PathLeaseAction xMsLeaseAction, String requestId, Integer timeout,
+        Integer xMsLeaseBreakPeriod, String proposedLeaseId, LeaseAccessConditions leaseAccessConditions,
+        ModifiedAccessConditions modifiedAccessConditions) {
+        return leaseWithResponseAsync(xMsLeaseAction, requestId, timeout, xMsLeaseBreakPeriod, proposedLeaseId,
+            leaseAccessConditions, modifiedAccessConditions)
                 .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
@@ -4306,8 +4219,6 @@ public final class PathsImpl {
      * "release" and specify the "x-ms-lease-id" to release a lease.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -4325,12 +4236,11 @@ public final class PathsImpl {
      * @return A {@link Mono} that completes when a successful response is received.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Void> leaseAsync(PathLeaseAction xMsLeaseAction, String requestId, Integer requestPriority,
-        Integer timeout, Integer xMsLeaseBreakPeriod, String proposedLeaseId,
-        LeaseAccessConditions leaseAccessConditions, ModifiedAccessConditions modifiedAccessConditions,
-        Context context) {
-        return leaseWithResponseAsync(xMsLeaseAction, requestId, requestPriority, timeout, xMsLeaseBreakPeriod,
-            proposedLeaseId, leaseAccessConditions, modifiedAccessConditions, context)
+    public Mono<Void> leaseAsync(PathLeaseAction xMsLeaseAction, String requestId, Integer timeout,
+        Integer xMsLeaseBreakPeriod, String proposedLeaseId, LeaseAccessConditions leaseAccessConditions,
+        ModifiedAccessConditions modifiedAccessConditions, Context context) {
+        return leaseWithResponseAsync(xMsLeaseAction, requestId, timeout, xMsLeaseBreakPeriod, proposedLeaseId,
+            leaseAccessConditions, modifiedAccessConditions, context)
                 .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
@@ -4352,8 +4262,6 @@ public final class PathsImpl {
      * "release" and specify the "x-ms-lease-id" to release a lease.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -4371,12 +4279,11 @@ public final class PathsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<Void>> leaseNoCustomHeadersWithResponseAsync(PathLeaseAction xMsLeaseAction, String requestId,
-        Integer requestPriority, Integer timeout, Integer xMsLeaseBreakPeriod, String proposedLeaseId,
+        Integer timeout, Integer xMsLeaseBreakPeriod, String proposedLeaseId,
         LeaseAccessConditions leaseAccessConditions, ModifiedAccessConditions modifiedAccessConditions) {
         return FluxUtil
-            .withContext(
-                context -> leaseNoCustomHeadersWithResponseAsync(xMsLeaseAction, requestId, requestPriority, timeout,
-                    xMsLeaseBreakPeriod, proposedLeaseId, leaseAccessConditions, modifiedAccessConditions, context))
+            .withContext(context -> leaseNoCustomHeadersWithResponseAsync(xMsLeaseAction, requestId, timeout,
+                xMsLeaseBreakPeriod, proposedLeaseId, leaseAccessConditions, modifiedAccessConditions, context))
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
 
@@ -4397,8 +4304,6 @@ public final class PathsImpl {
      * "release" and specify the "x-ms-lease-id" to release a lease.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -4417,7 +4322,7 @@ public final class PathsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<Void>> leaseNoCustomHeadersWithResponseAsync(PathLeaseAction xMsLeaseAction, String requestId,
-        Integer requestPriority, Integer timeout, Integer xMsLeaseBreakPeriod, String proposedLeaseId,
+        Integer timeout, Integer xMsLeaseBreakPeriod, String proposedLeaseId,
         LeaseAccessConditions leaseAccessConditions, ModifiedAccessConditions modifiedAccessConditions,
         Context context) {
         final String accept = "application/json";
@@ -4452,7 +4357,7 @@ public final class PathsImpl {
             = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
         return service
             .leaseNoCustomHeaders(this.client.getUrl(), this.client.getFileSystem(), this.client.getPath(), requestId,
-                requestPriority, timeout, this.client.getVersion(), xMsLeaseAction, this.client.getXMsLeaseDuration(),
+                timeout, this.client.getVersion(), xMsLeaseAction, this.client.getXMsLeaseDuration(),
                 xMsLeaseBreakPeriod, leaseId, proposedLeaseId, ifMatch, ifNoneMatch, ifModifiedSinceConverted,
                 ifUnmodifiedSinceConverted, accept, context)
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
@@ -4475,8 +4380,6 @@ public final class PathsImpl {
      * "release" and specify the "x-ms-lease-id" to release a lease.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -4495,7 +4398,7 @@ public final class PathsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public ResponseBase<PathsLeaseHeaders, Void> leaseWithResponse(PathLeaseAction xMsLeaseAction, String requestId,
-        Integer requestPriority, Integer timeout, Integer xMsLeaseBreakPeriod, String proposedLeaseId,
+        Integer timeout, Integer xMsLeaseBreakPeriod, String proposedLeaseId,
         LeaseAccessConditions leaseAccessConditions, ModifiedAccessConditions modifiedAccessConditions,
         Context context) {
         try {
@@ -4530,9 +4433,9 @@ public final class PathsImpl {
             DateTimeRfc1123 ifUnmodifiedSinceConverted
                 = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
             return service.leaseSync(this.client.getUrl(), this.client.getFileSystem(), this.client.getPath(),
-                requestId, requestPriority, timeout, this.client.getVersion(), xMsLeaseAction,
-                this.client.getXMsLeaseDuration(), xMsLeaseBreakPeriod, leaseId, proposedLeaseId, ifMatch, ifNoneMatch,
-                ifModifiedSinceConverted, ifUnmodifiedSinceConverted, accept, context);
+                requestId, timeout, this.client.getVersion(), xMsLeaseAction, this.client.getXMsLeaseDuration(),
+                xMsLeaseBreakPeriod, leaseId, proposedLeaseId, ifMatch, ifNoneMatch, ifModifiedSinceConverted,
+                ifUnmodifiedSinceConverted, accept, context);
         } catch (DataLakeStorageExceptionInternal internalException) {
             throw ModelHelper.mapToDataLakeStorageException(internalException);
         }
@@ -4555,8 +4458,6 @@ public final class PathsImpl {
      * "release" and specify the "x-ms-lease-id" to release a lease.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -4572,10 +4473,10 @@ public final class PathsImpl {
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public void lease(PathLeaseAction xMsLeaseAction, String requestId, Integer requestPriority, Integer timeout,
-        Integer xMsLeaseBreakPeriod, String proposedLeaseId, LeaseAccessConditions leaseAccessConditions,
+    public void lease(PathLeaseAction xMsLeaseAction, String requestId, Integer timeout, Integer xMsLeaseBreakPeriod,
+        String proposedLeaseId, LeaseAccessConditions leaseAccessConditions,
         ModifiedAccessConditions modifiedAccessConditions) {
-        leaseWithResponse(xMsLeaseAction, requestId, requestPriority, timeout, xMsLeaseBreakPeriod, proposedLeaseId,
+        leaseWithResponse(xMsLeaseAction, requestId, timeout, xMsLeaseBreakPeriod, proposedLeaseId,
             leaseAccessConditions, modifiedAccessConditions, Context.NONE);
     }
 
@@ -4596,8 +4497,6 @@ public final class PathsImpl {
      * "release" and specify the "x-ms-lease-id" to release a lease.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -4616,7 +4515,7 @@ public final class PathsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Response<Void> leaseNoCustomHeadersWithResponse(PathLeaseAction xMsLeaseAction, String requestId,
-        Integer requestPriority, Integer timeout, Integer xMsLeaseBreakPeriod, String proposedLeaseId,
+        Integer timeout, Integer xMsLeaseBreakPeriod, String proposedLeaseId,
         LeaseAccessConditions leaseAccessConditions, ModifiedAccessConditions modifiedAccessConditions,
         Context context) {
         try {
@@ -4651,7 +4550,7 @@ public final class PathsImpl {
             DateTimeRfc1123 ifUnmodifiedSinceConverted
                 = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
             return service.leaseNoCustomHeadersSync(this.client.getUrl(), this.client.getFileSystem(),
-                this.client.getPath(), requestId, requestPriority, timeout, this.client.getVersion(), xMsLeaseAction,
+                this.client.getPath(), requestId, timeout, this.client.getVersion(), xMsLeaseAction,
                 this.client.getXMsLeaseDuration(), xMsLeaseBreakPeriod, leaseId, proposedLeaseId, ifMatch, ifNoneMatch,
                 ifModifiedSinceConverted, ifUnmodifiedSinceConverted, accept, context);
         } catch (DataLakeStorageExceptionInternal internalException) {
@@ -4668,8 +4567,6 @@ public final class PathsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -4689,12 +4586,11 @@ public final class PathsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<PathsReadHeaders, Flux<ByteBuffer>>> readWithResponseAsync(String requestId,
-        Integer requestPriority, Integer timeout, String range, Boolean xMsRangeGetContentMd5,
-        LeaseAccessConditions leaseAccessConditions, ModifiedAccessConditions modifiedAccessConditions,
-        CpkInfo cpkInfo) {
+        Integer timeout, String range, Boolean xMsRangeGetContentMd5, LeaseAccessConditions leaseAccessConditions,
+        ModifiedAccessConditions modifiedAccessConditions, CpkInfo cpkInfo) {
         return FluxUtil
-            .withContext(context -> readWithResponseAsync(requestId, requestPriority, timeout, range,
-                xMsRangeGetContentMd5, leaseAccessConditions, modifiedAccessConditions, cpkInfo, context))
+            .withContext(context -> readWithResponseAsync(requestId, timeout, range, xMsRangeGetContentMd5,
+                leaseAccessConditions, modifiedAccessConditions, cpkInfo, context))
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
 
@@ -4707,8 +4603,6 @@ public final class PathsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -4729,9 +4623,8 @@ public final class PathsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<PathsReadHeaders, Flux<ByteBuffer>>> readWithResponseAsync(String requestId,
-        Integer requestPriority, Integer timeout, String range, Boolean xMsRangeGetContentMd5,
-        LeaseAccessConditions leaseAccessConditions, ModifiedAccessConditions modifiedAccessConditions, CpkInfo cpkInfo,
-        Context context) {
+        Integer timeout, String range, Boolean xMsRangeGetContentMd5, LeaseAccessConditions leaseAccessConditions,
+        ModifiedAccessConditions modifiedAccessConditions, CpkInfo cpkInfo, Context context) {
         final String accept = "application/json";
         String leaseIdInternal = null;
         if (leaseAccessConditions != null) {
@@ -4778,8 +4671,8 @@ public final class PathsImpl {
         DateTimeRfc1123 ifUnmodifiedSinceConverted
             = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
         return service
-            .read(this.client.getUrl(), this.client.getFileSystem(), this.client.getPath(), requestId, requestPriority,
-                timeout, this.client.getVersion(), range, leaseId, xMsRangeGetContentMd5, ifMatch, ifNoneMatch,
+            .read(this.client.getUrl(), this.client.getFileSystem(), this.client.getPath(), requestId, timeout,
+                this.client.getVersion(), range, leaseId, xMsRangeGetContentMd5, ifMatch, ifNoneMatch,
                 ifModifiedSinceConverted, ifUnmodifiedSinceConverted, encryptionKey, encryptionKeySha256,
                 encryptionAlgorithm, accept, context)
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
@@ -4794,8 +4687,6 @@ public final class PathsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -4814,11 +4705,11 @@ public final class PathsImpl {
      * @return the response.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Flux<ByteBuffer> readAsync(String requestId, Integer requestPriority, Integer timeout, String range,
-        Boolean xMsRangeGetContentMd5, LeaseAccessConditions leaseAccessConditions,
-        ModifiedAccessConditions modifiedAccessConditions, CpkInfo cpkInfo) {
-        return readWithResponseAsync(requestId, requestPriority, timeout, range, xMsRangeGetContentMd5,
-            leaseAccessConditions, modifiedAccessConditions, cpkInfo)
+    public Flux<ByteBuffer> readAsync(String requestId, Integer timeout, String range, Boolean xMsRangeGetContentMd5,
+        LeaseAccessConditions leaseAccessConditions, ModifiedAccessConditions modifiedAccessConditions,
+        CpkInfo cpkInfo) {
+        return readWithResponseAsync(requestId, timeout, range, xMsRangeGetContentMd5, leaseAccessConditions,
+            modifiedAccessConditions, cpkInfo)
                 .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException)
                 .flatMapMany(fluxByteBufferResponse -> fluxByteBufferResponse.getValue());
     }
@@ -4832,8 +4723,6 @@ public final class PathsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -4853,11 +4742,11 @@ public final class PathsImpl {
      * @return the response.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Flux<ByteBuffer> readAsync(String requestId, Integer requestPriority, Integer timeout, String range,
-        Boolean xMsRangeGetContentMd5, LeaseAccessConditions leaseAccessConditions,
-        ModifiedAccessConditions modifiedAccessConditions, CpkInfo cpkInfo, Context context) {
-        return readWithResponseAsync(requestId, requestPriority, timeout, range, xMsRangeGetContentMd5,
-            leaseAccessConditions, modifiedAccessConditions, cpkInfo, context)
+    public Flux<ByteBuffer> readAsync(String requestId, Integer timeout, String range, Boolean xMsRangeGetContentMd5,
+        LeaseAccessConditions leaseAccessConditions, ModifiedAccessConditions modifiedAccessConditions, CpkInfo cpkInfo,
+        Context context) {
+        return readWithResponseAsync(requestId, timeout, range, xMsRangeGetContentMd5, leaseAccessConditions,
+            modifiedAccessConditions, cpkInfo, context)
                 .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException)
                 .flatMapMany(fluxByteBufferResponse -> fluxByteBufferResponse.getValue());
     }
@@ -4871,8 +4760,6 @@ public final class PathsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -4891,11 +4778,11 @@ public final class PathsImpl {
      * @return the response body on successful completion of {@link Mono}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<StreamResponse> readNoCustomHeadersWithResponseAsync(String requestId, Integer requestPriority,
-        Integer timeout, String range, Boolean xMsRangeGetContentMd5, LeaseAccessConditions leaseAccessConditions,
+    public Mono<StreamResponse> readNoCustomHeadersWithResponseAsync(String requestId, Integer timeout, String range,
+        Boolean xMsRangeGetContentMd5, LeaseAccessConditions leaseAccessConditions,
         ModifiedAccessConditions modifiedAccessConditions, CpkInfo cpkInfo) {
         return FluxUtil
-            .withContext(context -> readNoCustomHeadersWithResponseAsync(requestId, requestPriority, timeout, range,
+            .withContext(context -> readNoCustomHeadersWithResponseAsync(requestId, timeout, range,
                 xMsRangeGetContentMd5, leaseAccessConditions, modifiedAccessConditions, cpkInfo, context))
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
@@ -4909,8 +4796,6 @@ public final class PathsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -4930,8 +4815,8 @@ public final class PathsImpl {
      * @return the response body on successful completion of {@link Mono}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<StreamResponse> readNoCustomHeadersWithResponseAsync(String requestId, Integer requestPriority,
-        Integer timeout, String range, Boolean xMsRangeGetContentMd5, LeaseAccessConditions leaseAccessConditions,
+    public Mono<StreamResponse> readNoCustomHeadersWithResponseAsync(String requestId, Integer timeout, String range,
+        Boolean xMsRangeGetContentMd5, LeaseAccessConditions leaseAccessConditions,
         ModifiedAccessConditions modifiedAccessConditions, CpkInfo cpkInfo, Context context) {
         final String accept = "application/json";
         String leaseIdInternal = null;
@@ -4980,8 +4865,8 @@ public final class PathsImpl {
             = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
         return service
             .readNoCustomHeaders(this.client.getUrl(), this.client.getFileSystem(), this.client.getPath(), requestId,
-                requestPriority, timeout, this.client.getVersion(), range, leaseId, xMsRangeGetContentMd5, ifMatch,
-                ifNoneMatch, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, encryptionKey, encryptionKeySha256,
+                timeout, this.client.getVersion(), range, leaseId, xMsRangeGetContentMd5, ifMatch, ifNoneMatch,
+                ifModifiedSinceConverted, ifUnmodifiedSinceConverted, encryptionKey, encryptionKeySha256,
                 encryptionAlgorithm, accept, context)
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
@@ -4995,8 +4880,6 @@ public final class PathsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -5016,8 +4899,8 @@ public final class PathsImpl {
      * @return the response body along with {@link ResponseBase}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public ResponseBase<PathsReadHeaders, InputStream> readWithResponse(String requestId, Integer requestPriority,
-        Integer timeout, String range, Boolean xMsRangeGetContentMd5, LeaseAccessConditions leaseAccessConditions,
+    public ResponseBase<PathsReadHeaders, InputStream> readWithResponse(String requestId, Integer timeout, String range,
+        Boolean xMsRangeGetContentMd5, LeaseAccessConditions leaseAccessConditions,
         ModifiedAccessConditions modifiedAccessConditions, CpkInfo cpkInfo, Context context) {
         try {
             final String accept = "application/json";
@@ -5066,8 +4949,8 @@ public final class PathsImpl {
             DateTimeRfc1123 ifUnmodifiedSinceConverted
                 = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
             return service.readSync(this.client.getUrl(), this.client.getFileSystem(), this.client.getPath(), requestId,
-                requestPriority, timeout, this.client.getVersion(), range, leaseId, xMsRangeGetContentMd5, ifMatch,
-                ifNoneMatch, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, encryptionKey, encryptionKeySha256,
+                timeout, this.client.getVersion(), range, leaseId, xMsRangeGetContentMd5, ifMatch, ifNoneMatch,
+                ifModifiedSinceConverted, ifUnmodifiedSinceConverted, encryptionKey, encryptionKeySha256,
                 encryptionAlgorithm, accept, context);
         } catch (DataLakeStorageExceptionInternal internalException) {
             throw ModelHelper.mapToDataLakeStorageException(internalException);
@@ -5083,8 +4966,6 @@ public final class PathsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -5103,12 +4984,12 @@ public final class PathsImpl {
      * @return the response.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public InputStream read(String requestId, Integer requestPriority, Integer timeout, String range,
-        Boolean xMsRangeGetContentMd5, LeaseAccessConditions leaseAccessConditions,
-        ModifiedAccessConditions modifiedAccessConditions, CpkInfo cpkInfo) {
+    public InputStream read(String requestId, Integer timeout, String range, Boolean xMsRangeGetContentMd5,
+        LeaseAccessConditions leaseAccessConditions, ModifiedAccessConditions modifiedAccessConditions,
+        CpkInfo cpkInfo) {
         try {
-            return readWithResponse(requestId, requestPriority, timeout, range, xMsRangeGetContentMd5,
-                leaseAccessConditions, modifiedAccessConditions, cpkInfo, Context.NONE).getValue();
+            return readWithResponse(requestId, timeout, range, xMsRangeGetContentMd5, leaseAccessConditions,
+                modifiedAccessConditions, cpkInfo, Context.NONE).getValue();
         } catch (DataLakeStorageExceptionInternal internalException) {
             throw ModelHelper.mapToDataLakeStorageException(internalException);
         }
@@ -5123,8 +5004,6 @@ public final class PathsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -5144,8 +5023,8 @@ public final class PathsImpl {
      * @return the response body along with {@link Response}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Response<InputStream> readNoCustomHeadersWithResponse(String requestId, Integer requestPriority,
-        Integer timeout, String range, Boolean xMsRangeGetContentMd5, LeaseAccessConditions leaseAccessConditions,
+    public Response<InputStream> readNoCustomHeadersWithResponse(String requestId, Integer timeout, String range,
+        Boolean xMsRangeGetContentMd5, LeaseAccessConditions leaseAccessConditions,
         ModifiedAccessConditions modifiedAccessConditions, CpkInfo cpkInfo, Context context) {
         try {
             final String accept = "application/json";
@@ -5194,7 +5073,7 @@ public final class PathsImpl {
             DateTimeRfc1123 ifUnmodifiedSinceConverted
                 = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
             return service.readNoCustomHeadersSync(this.client.getUrl(), this.client.getFileSystem(),
-                this.client.getPath(), requestId, requestPriority, timeout, this.client.getVersion(), range, leaseId,
+                this.client.getPath(), requestId, timeout, this.client.getVersion(), range, leaseId,
                 xMsRangeGetContentMd5, ifMatch, ifNoneMatch, ifModifiedSinceConverted, ifUnmodifiedSinceConverted,
                 encryptionKey, encryptionKeySha256, encryptionAlgorithm, accept, context);
         } catch (DataLakeStorageExceptionInternal internalException) {
@@ -5212,8 +5091,6 @@ public final class PathsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -5235,10 +5112,10 @@ public final class PathsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<PathsGetPropertiesHeaders, Void>> getPropertiesWithResponseAsync(String requestId,
-        Integer requestPriority, Integer timeout, PathGetPropertiesAction action, Boolean upn,
-        LeaseAccessConditions leaseAccessConditions, ModifiedAccessConditions modifiedAccessConditions) {
+        Integer timeout, PathGetPropertiesAction action, Boolean upn, LeaseAccessConditions leaseAccessConditions,
+        ModifiedAccessConditions modifiedAccessConditions) {
         return FluxUtil
-            .withContext(context -> getPropertiesWithResponseAsync(requestId, requestPriority, timeout, action, upn,
+            .withContext(context -> getPropertiesWithResponseAsync(requestId, timeout, action, upn,
                 leaseAccessConditions, modifiedAccessConditions, context))
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
@@ -5253,8 +5130,6 @@ public final class PathsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -5277,9 +5152,8 @@ public final class PathsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<PathsGetPropertiesHeaders, Void>> getPropertiesWithResponseAsync(String requestId,
-        Integer requestPriority, Integer timeout, PathGetPropertiesAction action, Boolean upn,
-        LeaseAccessConditions leaseAccessConditions, ModifiedAccessConditions modifiedAccessConditions,
-        Context context) {
+        Integer timeout, PathGetPropertiesAction action, Boolean upn, LeaseAccessConditions leaseAccessConditions,
+        ModifiedAccessConditions modifiedAccessConditions, Context context) {
         final String accept = "application/json";
         String leaseIdInternal = null;
         if (leaseAccessConditions != null) {
@@ -5311,9 +5185,9 @@ public final class PathsImpl {
         DateTimeRfc1123 ifUnmodifiedSinceConverted
             = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
         return service
-            .getProperties(this.client.getUrl(), this.client.getFileSystem(), this.client.getPath(), requestId,
-                requestPriority, timeout, this.client.getVersion(), action, upn, leaseId, ifMatch, ifNoneMatch,
-                ifModifiedSinceConverted, ifUnmodifiedSinceConverted, accept, context)
+            .getProperties(this.client.getUrl(), this.client.getFileSystem(), this.client.getPath(), requestId, timeout,
+                this.client.getVersion(), action, upn, leaseId, ifMatch, ifNoneMatch, ifModifiedSinceConverted,
+                ifUnmodifiedSinceConverted, accept, context)
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
 
@@ -5327,8 +5201,6 @@ public final class PathsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -5349,10 +5221,9 @@ public final class PathsImpl {
      * {@link Mono}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Void> getPropertiesAsync(String requestId, Integer requestPriority, Integer timeout,
-        PathGetPropertiesAction action, Boolean upn, LeaseAccessConditions leaseAccessConditions,
-        ModifiedAccessConditions modifiedAccessConditions) {
-        return getPropertiesWithResponseAsync(requestId, requestPriority, timeout, action, upn, leaseAccessConditions,
+    public Mono<Void> getPropertiesAsync(String requestId, Integer timeout, PathGetPropertiesAction action, Boolean upn,
+        LeaseAccessConditions leaseAccessConditions, ModifiedAccessConditions modifiedAccessConditions) {
+        return getPropertiesWithResponseAsync(requestId, timeout, action, upn, leaseAccessConditions,
             modifiedAccessConditions)
                 .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException)
                 .flatMap(ignored -> Mono.empty());
@@ -5368,8 +5239,6 @@ public final class PathsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -5391,10 +5260,10 @@ public final class PathsImpl {
      * {@link Mono}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Void> getPropertiesAsync(String requestId, Integer requestPriority, Integer timeout,
-        PathGetPropertiesAction action, Boolean upn, LeaseAccessConditions leaseAccessConditions,
-        ModifiedAccessConditions modifiedAccessConditions, Context context) {
-        return getPropertiesWithResponseAsync(requestId, requestPriority, timeout, action, upn, leaseAccessConditions,
+    public Mono<Void> getPropertiesAsync(String requestId, Integer timeout, PathGetPropertiesAction action, Boolean upn,
+        LeaseAccessConditions leaseAccessConditions, ModifiedAccessConditions modifiedAccessConditions,
+        Context context) {
+        return getPropertiesWithResponseAsync(requestId, timeout, action, upn, leaseAccessConditions,
             modifiedAccessConditions, context)
                 .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException)
                 .flatMap(ignored -> Mono.empty());
@@ -5410,8 +5279,6 @@ public final class PathsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -5432,12 +5299,12 @@ public final class PathsImpl {
      * successful completion of {@link Mono}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Response<Void>> getPropertiesNoCustomHeadersWithResponseAsync(String requestId, Integer requestPriority,
-        Integer timeout, PathGetPropertiesAction action, Boolean upn, LeaseAccessConditions leaseAccessConditions,
+    public Mono<Response<Void>> getPropertiesNoCustomHeadersWithResponseAsync(String requestId, Integer timeout,
+        PathGetPropertiesAction action, Boolean upn, LeaseAccessConditions leaseAccessConditions,
         ModifiedAccessConditions modifiedAccessConditions) {
         return FluxUtil
-            .withContext(context -> getPropertiesNoCustomHeadersWithResponseAsync(requestId, requestPriority, timeout,
-                action, upn, leaseAccessConditions, modifiedAccessConditions, context))
+            .withContext(context -> getPropertiesNoCustomHeadersWithResponseAsync(requestId, timeout, action, upn,
+                leaseAccessConditions, modifiedAccessConditions, context))
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
 
@@ -5451,8 +5318,6 @@ public final class PathsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -5474,8 +5339,8 @@ public final class PathsImpl {
      * successful completion of {@link Mono}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Response<Void>> getPropertiesNoCustomHeadersWithResponseAsync(String requestId, Integer requestPriority,
-        Integer timeout, PathGetPropertiesAction action, Boolean upn, LeaseAccessConditions leaseAccessConditions,
+    public Mono<Response<Void>> getPropertiesNoCustomHeadersWithResponseAsync(String requestId, Integer timeout,
+        PathGetPropertiesAction action, Boolean upn, LeaseAccessConditions leaseAccessConditions,
         ModifiedAccessConditions modifiedAccessConditions, Context context) {
         final String accept = "application/json";
         String leaseIdInternal = null;
@@ -5509,8 +5374,8 @@ public final class PathsImpl {
             = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
         return service
             .getPropertiesNoCustomHeaders(this.client.getUrl(), this.client.getFileSystem(), this.client.getPath(),
-                requestId, requestPriority, timeout, this.client.getVersion(), action, upn, leaseId, ifMatch,
-                ifNoneMatch, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, accept, context)
+                requestId, timeout, this.client.getVersion(), action, upn, leaseId, ifMatch, ifNoneMatch,
+                ifModifiedSinceConverted, ifUnmodifiedSinceConverted, accept, context)
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
 
@@ -5524,8 +5389,6 @@ public final class PathsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -5546,10 +5409,9 @@ public final class PathsImpl {
      * @return properties returns all system and user defined properties for a path along with {@link ResponseBase}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public ResponseBase<PathsGetPropertiesHeaders, Void> getPropertiesWithResponse(String requestId,
-        Integer requestPriority, Integer timeout, PathGetPropertiesAction action, Boolean upn,
-        LeaseAccessConditions leaseAccessConditions, ModifiedAccessConditions modifiedAccessConditions,
-        Context context) {
+    public ResponseBase<PathsGetPropertiesHeaders, Void> getPropertiesWithResponse(String requestId, Integer timeout,
+        PathGetPropertiesAction action, Boolean upn, LeaseAccessConditions leaseAccessConditions,
+        ModifiedAccessConditions modifiedAccessConditions, Context context) {
         try {
             final String accept = "application/json";
             String leaseIdInternal = null;
@@ -5582,8 +5444,8 @@ public final class PathsImpl {
             DateTimeRfc1123 ifUnmodifiedSinceConverted
                 = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
             return service.getPropertiesSync(this.client.getUrl(), this.client.getFileSystem(), this.client.getPath(),
-                requestId, requestPriority, timeout, this.client.getVersion(), action, upn, leaseId, ifMatch,
-                ifNoneMatch, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, accept, context);
+                requestId, timeout, this.client.getVersion(), action, upn, leaseId, ifMatch, ifNoneMatch,
+                ifModifiedSinceConverted, ifUnmodifiedSinceConverted, accept, context);
         } catch (DataLakeStorageExceptionInternal internalException) {
             throw ModelHelper.mapToDataLakeStorageException(internalException);
         }
@@ -5599,8 +5461,6 @@ public final class PathsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -5619,11 +5479,10 @@ public final class PathsImpl {
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public void getProperties(String requestId, Integer requestPriority, Integer timeout,
-        PathGetPropertiesAction action, Boolean upn, LeaseAccessConditions leaseAccessConditions,
-        ModifiedAccessConditions modifiedAccessConditions) {
-        getPropertiesWithResponse(requestId, requestPriority, timeout, action, upn, leaseAccessConditions,
-            modifiedAccessConditions, Context.NONE);
+    public void getProperties(String requestId, Integer timeout, PathGetPropertiesAction action, Boolean upn,
+        LeaseAccessConditions leaseAccessConditions, ModifiedAccessConditions modifiedAccessConditions) {
+        getPropertiesWithResponse(requestId, timeout, action, upn, leaseAccessConditions, modifiedAccessConditions,
+            Context.NONE);
     }
 
     /**
@@ -5636,8 +5495,6 @@ public final class PathsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -5658,8 +5515,8 @@ public final class PathsImpl {
      * @return properties returns all system and user defined properties for a path along with {@link Response}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Response<Void> getPropertiesNoCustomHeadersWithResponse(String requestId, Integer requestPriority,
-        Integer timeout, PathGetPropertiesAction action, Boolean upn, LeaseAccessConditions leaseAccessConditions,
+    public Response<Void> getPropertiesNoCustomHeadersWithResponse(String requestId, Integer timeout,
+        PathGetPropertiesAction action, Boolean upn, LeaseAccessConditions leaseAccessConditions,
         ModifiedAccessConditions modifiedAccessConditions, Context context) {
         try {
             final String accept = "application/json";
@@ -5693,8 +5550,8 @@ public final class PathsImpl {
             DateTimeRfc1123 ifUnmodifiedSinceConverted
                 = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
             return service.getPropertiesNoCustomHeadersSync(this.client.getUrl(), this.client.getFileSystem(),
-                this.client.getPath(), requestId, requestPriority, timeout, this.client.getVersion(), action, upn,
-                leaseId, ifMatch, ifNoneMatch, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, accept, context);
+                this.client.getPath(), requestId, timeout, this.client.getVersion(), action, upn, leaseId, ifMatch,
+                ifNoneMatch, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, accept, context);
         } catch (DataLakeStorageExceptionInternal internalException) {
             throw ModelHelper.mapToDataLakeStorageException(internalException);
         }
@@ -5709,8 +5566,6 @@ public final class PathsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -5731,12 +5586,12 @@ public final class PathsImpl {
      * @return the {@link ResponseBase} on successful completion of {@link Mono}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<ResponseBase<PathsDeleteHeaders, Void>> deleteWithResponseAsync(String requestId,
-        Integer requestPriority, Integer timeout, Boolean recursive, String continuation, Boolean paginated,
-        LeaseAccessConditions leaseAccessConditions, ModifiedAccessConditions modifiedAccessConditions) {
+    public Mono<ResponseBase<PathsDeleteHeaders, Void>> deleteWithResponseAsync(String requestId, Integer timeout,
+        Boolean recursive, String continuation, Boolean paginated, LeaseAccessConditions leaseAccessConditions,
+        ModifiedAccessConditions modifiedAccessConditions) {
         return FluxUtil
-            .withContext(context -> deleteWithResponseAsync(requestId, requestPriority, timeout, recursive,
-                continuation, paginated, leaseAccessConditions, modifiedAccessConditions, context))
+            .withContext(context -> deleteWithResponseAsync(requestId, timeout, recursive, continuation, paginated,
+                leaseAccessConditions, modifiedAccessConditions, context))
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
 
@@ -5749,8 +5604,6 @@ public final class PathsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -5772,10 +5625,9 @@ public final class PathsImpl {
      * @return the {@link ResponseBase} on successful completion of {@link Mono}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<ResponseBase<PathsDeleteHeaders, Void>> deleteWithResponseAsync(String requestId,
-        Integer requestPriority, Integer timeout, Boolean recursive, String continuation, Boolean paginated,
-        LeaseAccessConditions leaseAccessConditions, ModifiedAccessConditions modifiedAccessConditions,
-        Context context) {
+    public Mono<ResponseBase<PathsDeleteHeaders, Void>> deleteWithResponseAsync(String requestId, Integer timeout,
+        Boolean recursive, String continuation, Boolean paginated, LeaseAccessConditions leaseAccessConditions,
+        ModifiedAccessConditions modifiedAccessConditions, Context context) {
         final String accept = "application/json";
         String leaseIdInternal = null;
         if (leaseAccessConditions != null) {
@@ -5807,9 +5659,9 @@ public final class PathsImpl {
         DateTimeRfc1123 ifUnmodifiedSinceConverted
             = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
         return service
-            .delete(this.client.getUrl(), this.client.getFileSystem(), this.client.getPath(), requestId,
-                requestPriority, timeout, this.client.getVersion(), recursive, continuation, leaseId, ifMatch,
-                ifNoneMatch, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, paginated, accept, context)
+            .delete(this.client.getUrl(), this.client.getFileSystem(), this.client.getPath(), requestId, timeout,
+                this.client.getVersion(), recursive, continuation, leaseId, ifMatch, ifNoneMatch,
+                ifModifiedSinceConverted, ifUnmodifiedSinceConverted, paginated, accept, context)
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
 
@@ -5822,8 +5674,6 @@ public final class PathsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -5844,11 +5694,11 @@ public final class PathsImpl {
      * @return A {@link Mono} that completes when a successful response is received.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Void> deleteAsync(String requestId, Integer requestPriority, Integer timeout, Boolean recursive,
-        String continuation, Boolean paginated, LeaseAccessConditions leaseAccessConditions,
+    public Mono<Void> deleteAsync(String requestId, Integer timeout, Boolean recursive, String continuation,
+        Boolean paginated, LeaseAccessConditions leaseAccessConditions,
         ModifiedAccessConditions modifiedAccessConditions) {
-        return deleteWithResponseAsync(requestId, requestPriority, timeout, recursive, continuation, paginated,
-            leaseAccessConditions, modifiedAccessConditions)
+        return deleteWithResponseAsync(requestId, timeout, recursive, continuation, paginated, leaseAccessConditions,
+            modifiedAccessConditions)
                 .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
@@ -5862,8 +5712,6 @@ public final class PathsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -5885,11 +5733,11 @@ public final class PathsImpl {
      * @return A {@link Mono} that completes when a successful response is received.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Void> deleteAsync(String requestId, Integer requestPriority, Integer timeout, Boolean recursive,
-        String continuation, Boolean paginated, LeaseAccessConditions leaseAccessConditions,
+    public Mono<Void> deleteAsync(String requestId, Integer timeout, Boolean recursive, String continuation,
+        Boolean paginated, LeaseAccessConditions leaseAccessConditions,
         ModifiedAccessConditions modifiedAccessConditions, Context context) {
-        return deleteWithResponseAsync(requestId, requestPriority, timeout, recursive, continuation, paginated,
-            leaseAccessConditions, modifiedAccessConditions, context)
+        return deleteWithResponseAsync(requestId, timeout, recursive, continuation, paginated, leaseAccessConditions,
+            modifiedAccessConditions, context)
                 .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
@@ -5903,8 +5751,6 @@ public final class PathsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -5925,12 +5771,12 @@ public final class PathsImpl {
      * @return the {@link Response} on successful completion of {@link Mono}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Response<Void>> deleteNoCustomHeadersWithResponseAsync(String requestId, Integer requestPriority,
-        Integer timeout, Boolean recursive, String continuation, Boolean paginated,
-        LeaseAccessConditions leaseAccessConditions, ModifiedAccessConditions modifiedAccessConditions) {
+    public Mono<Response<Void>> deleteNoCustomHeadersWithResponseAsync(String requestId, Integer timeout,
+        Boolean recursive, String continuation, Boolean paginated, LeaseAccessConditions leaseAccessConditions,
+        ModifiedAccessConditions modifiedAccessConditions) {
         return FluxUtil
-            .withContext(context -> deleteNoCustomHeadersWithResponseAsync(requestId, requestPriority, timeout,
-                recursive, continuation, paginated, leaseAccessConditions, modifiedAccessConditions, context))
+            .withContext(context -> deleteNoCustomHeadersWithResponseAsync(requestId, timeout, recursive, continuation,
+                paginated, leaseAccessConditions, modifiedAccessConditions, context))
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
 
@@ -5943,8 +5789,6 @@ public final class PathsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -5966,10 +5810,9 @@ public final class PathsImpl {
      * @return the {@link Response} on successful completion of {@link Mono}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Response<Void>> deleteNoCustomHeadersWithResponseAsync(String requestId, Integer requestPriority,
-        Integer timeout, Boolean recursive, String continuation, Boolean paginated,
-        LeaseAccessConditions leaseAccessConditions, ModifiedAccessConditions modifiedAccessConditions,
-        Context context) {
+    public Mono<Response<Void>> deleteNoCustomHeadersWithResponseAsync(String requestId, Integer timeout,
+        Boolean recursive, String continuation, Boolean paginated, LeaseAccessConditions leaseAccessConditions,
+        ModifiedAccessConditions modifiedAccessConditions, Context context) {
         final String accept = "application/json";
         String leaseIdInternal = null;
         if (leaseAccessConditions != null) {
@@ -6002,8 +5845,8 @@ public final class PathsImpl {
             = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
         return service
             .deleteNoCustomHeaders(this.client.getUrl(), this.client.getFileSystem(), this.client.getPath(), requestId,
-                requestPriority, timeout, this.client.getVersion(), recursive, continuation, leaseId, ifMatch,
-                ifNoneMatch, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, paginated, accept, context)
+                timeout, this.client.getVersion(), recursive, continuation, leaseId, ifMatch, ifNoneMatch,
+                ifModifiedSinceConverted, ifUnmodifiedSinceConverted, paginated, accept, context)
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
 
@@ -6016,8 +5859,6 @@ public final class PathsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -6039,119 +5880,7 @@ public final class PathsImpl {
      * @return the {@link ResponseBase}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public ResponseBase<PathsDeleteHeaders, Void> deleteWithResponse(String requestId, Integer requestPriority,
-        Integer timeout, Boolean recursive, String continuation, Boolean paginated,
-        LeaseAccessConditions leaseAccessConditions, ModifiedAccessConditions modifiedAccessConditions,
-        Context context) {
-        try {
-            final String accept = "application/json";
-            String leaseIdInternal = null;
-            if (leaseAccessConditions != null) {
-                leaseIdInternal = leaseAccessConditions.getLeaseId();
-            }
-            String leaseId = leaseIdInternal;
-            String ifMatchInternal = null;
-            if (modifiedAccessConditions != null) {
-                ifMatchInternal = modifiedAccessConditions.getIfMatch();
-            }
-            String ifMatch = ifMatchInternal;
-            String ifNoneMatchInternal = null;
-            if (modifiedAccessConditions != null) {
-                ifNoneMatchInternal = modifiedAccessConditions.getIfNoneMatch();
-            }
-            String ifNoneMatch = ifNoneMatchInternal;
-            OffsetDateTime ifModifiedSinceInternal = null;
-            if (modifiedAccessConditions != null) {
-                ifModifiedSinceInternal = modifiedAccessConditions.getIfModifiedSince();
-            }
-            OffsetDateTime ifModifiedSince = ifModifiedSinceInternal;
-            OffsetDateTime ifUnmodifiedSinceInternal = null;
-            if (modifiedAccessConditions != null) {
-                ifUnmodifiedSinceInternal = modifiedAccessConditions.getIfUnmodifiedSince();
-            }
-            OffsetDateTime ifUnmodifiedSince = ifUnmodifiedSinceInternal;
-            DateTimeRfc1123 ifModifiedSinceConverted
-                = ifModifiedSince == null ? null : new DateTimeRfc1123(ifModifiedSince);
-            DateTimeRfc1123 ifUnmodifiedSinceConverted
-                = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
-            return service.deleteSync(this.client.getUrl(), this.client.getFileSystem(), this.client.getPath(),
-                requestId, requestPriority, timeout, this.client.getVersion(), recursive, continuation, leaseId,
-                ifMatch, ifNoneMatch, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, paginated, accept, context);
-        } catch (DataLakeStorageExceptionInternal internalException) {
-            throw ModelHelper.mapToDataLakeStorageException(internalException);
-        }
-    }
-
-    /**
-     * Delete File | Delete Directory
-     *
-     * Delete the file or directory. This operation supports conditional HTTP requests. For more information, see
-     * [Specifying Conditional Headers for Blob Service
-     * Operations](https://learn.microsoft.com/rest/api/storageservices/specifying-conditional-headers-for-blob-service-operations).
-     *
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param recursive Required.
-     * @param continuation Optional. When deleting a directory, the number of paths that are deleted with each
-     * invocation is limited. If the number of paths to be deleted exceeds this limit, a continuation token is returned
-     * in this response header. When a continuation token is returned in the response, it must be specified in a
-     * subsequent invocation of the delete operation to continue deleting the directory.
-     * @param paginated If true, paginated behavior will be seen. Pagination is for the recursive ACL checks as a POSIX
-     * requirement in the server and Delete in an atomic operation once the ACL checks are completed. If false or
-     * missing, normal default behavior will kick in, which may timeout in case of very large directories due to
-     * recursive ACL checks. This new parameter is introduced for backward compatibility.
-     * @param leaseAccessConditions Parameter group.
-     * @param modifiedAccessConditions Parameter group.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws DataLakeStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public void delete(String requestId, Integer requestPriority, Integer timeout, Boolean recursive,
-        String continuation, Boolean paginated, LeaseAccessConditions leaseAccessConditions,
-        ModifiedAccessConditions modifiedAccessConditions) {
-        deleteWithResponse(requestId, requestPriority, timeout, recursive, continuation, paginated,
-            leaseAccessConditions, modifiedAccessConditions, Context.NONE);
-    }
-
-    /**
-     * Delete File | Delete Directory
-     *
-     * Delete the file or directory. This operation supports conditional HTTP requests. For more information, see
-     * [Specifying Conditional Headers for Blob Service
-     * Operations](https://learn.microsoft.com/rest/api/storageservices/specifying-conditional-headers-for-blob-service-operations).
-     *
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
-     * cause the request to fail; the service uses priority 3 instead.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param recursive Required.
-     * @param continuation Optional. When deleting a directory, the number of paths that are deleted with each
-     * invocation is limited. If the number of paths to be deleted exceeds this limit, a continuation token is returned
-     * in this response header. When a continuation token is returned in the response, it must be specified in a
-     * subsequent invocation of the delete operation to continue deleting the directory.
-     * @param paginated If true, paginated behavior will be seen. Pagination is for the recursive ACL checks as a POSIX
-     * requirement in the server and Delete in an atomic operation once the ACL checks are completed. If false or
-     * missing, normal default behavior will kick in, which may timeout in case of very large directories due to
-     * recursive ACL checks. This new parameter is introduced for backward compatibility.
-     * @param leaseAccessConditions Parameter group.
-     * @param modifiedAccessConditions Parameter group.
-     * @param context The context to associate with this operation.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws DataLakeStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return the {@link Response}.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public Response<Void> deleteNoCustomHeadersWithResponse(String requestId, Integer requestPriority, Integer timeout,
+    public ResponseBase<PathsDeleteHeaders, Void> deleteWithResponse(String requestId, Integer timeout,
         Boolean recursive, String continuation, Boolean paginated, LeaseAccessConditions leaseAccessConditions,
         ModifiedAccessConditions modifiedAccessConditions, Context context) {
         try {
@@ -6185,10 +5914,115 @@ public final class PathsImpl {
                 = ifModifiedSince == null ? null : new DateTimeRfc1123(ifModifiedSince);
             DateTimeRfc1123 ifUnmodifiedSinceConverted
                 = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
+            return service.deleteSync(this.client.getUrl(), this.client.getFileSystem(), this.client.getPath(),
+                requestId, timeout, this.client.getVersion(), recursive, continuation, leaseId, ifMatch, ifNoneMatch,
+                ifModifiedSinceConverted, ifUnmodifiedSinceConverted, paginated, accept, context);
+        } catch (DataLakeStorageExceptionInternal internalException) {
+            throw ModelHelper.mapToDataLakeStorageException(internalException);
+        }
+    }
+
+    /**
+     * Delete File | Delete Directory
+     *
+     * Delete the file or directory. This operation supports conditional HTTP requests. For more information, see
+     * [Specifying Conditional Headers for Blob Service
+     * Operations](https://learn.microsoft.com/rest/api/storageservices/specifying-conditional-headers-for-blob-service-operations).
+     *
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param recursive Required.
+     * @param continuation Optional. When deleting a directory, the number of paths that are deleted with each
+     * invocation is limited. If the number of paths to be deleted exceeds this limit, a continuation token is returned
+     * in this response header. When a continuation token is returned in the response, it must be specified in a
+     * subsequent invocation of the delete operation to continue deleting the directory.
+     * @param paginated If true, paginated behavior will be seen. Pagination is for the recursive ACL checks as a POSIX
+     * requirement in the server and Delete in an atomic operation once the ACL checks are completed. If false or
+     * missing, normal default behavior will kick in, which may timeout in case of very large directories due to
+     * recursive ACL checks. This new parameter is introduced for backward compatibility.
+     * @param leaseAccessConditions Parameter group.
+     * @param modifiedAccessConditions Parameter group.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws DataLakeStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public void delete(String requestId, Integer timeout, Boolean recursive, String continuation, Boolean paginated,
+        LeaseAccessConditions leaseAccessConditions, ModifiedAccessConditions modifiedAccessConditions) {
+        deleteWithResponse(requestId, timeout, recursive, continuation, paginated, leaseAccessConditions,
+            modifiedAccessConditions, Context.NONE);
+    }
+
+    /**
+     * Delete File | Delete Directory
+     *
+     * Delete the file or directory. This operation supports conditional HTTP requests. For more information, see
+     * [Specifying Conditional Headers for Blob Service
+     * Operations](https://learn.microsoft.com/rest/api/storageservices/specifying-conditional-headers-for-blob-service-operations).
+     *
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param recursive Required.
+     * @param continuation Optional. When deleting a directory, the number of paths that are deleted with each
+     * invocation is limited. If the number of paths to be deleted exceeds this limit, a continuation token is returned
+     * in this response header. When a continuation token is returned in the response, it must be specified in a
+     * subsequent invocation of the delete operation to continue deleting the directory.
+     * @param paginated If true, paginated behavior will be seen. Pagination is for the recursive ACL checks as a POSIX
+     * requirement in the server and Delete in an atomic operation once the ACL checks are completed. If false or
+     * missing, normal default behavior will kick in, which may timeout in case of very large directories due to
+     * recursive ACL checks. This new parameter is introduced for backward compatibility.
+     * @param leaseAccessConditions Parameter group.
+     * @param modifiedAccessConditions Parameter group.
+     * @param context The context to associate with this operation.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws DataLakeStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return the {@link Response}.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Response<Void> deleteNoCustomHeadersWithResponse(String requestId, Integer timeout, Boolean recursive,
+        String continuation, Boolean paginated, LeaseAccessConditions leaseAccessConditions,
+        ModifiedAccessConditions modifiedAccessConditions, Context context) {
+        try {
+            final String accept = "application/json";
+            String leaseIdInternal = null;
+            if (leaseAccessConditions != null) {
+                leaseIdInternal = leaseAccessConditions.getLeaseId();
+            }
+            String leaseId = leaseIdInternal;
+            String ifMatchInternal = null;
+            if (modifiedAccessConditions != null) {
+                ifMatchInternal = modifiedAccessConditions.getIfMatch();
+            }
+            String ifMatch = ifMatchInternal;
+            String ifNoneMatchInternal = null;
+            if (modifiedAccessConditions != null) {
+                ifNoneMatchInternal = modifiedAccessConditions.getIfNoneMatch();
+            }
+            String ifNoneMatch = ifNoneMatchInternal;
+            OffsetDateTime ifModifiedSinceInternal = null;
+            if (modifiedAccessConditions != null) {
+                ifModifiedSinceInternal = modifiedAccessConditions.getIfModifiedSince();
+            }
+            OffsetDateTime ifModifiedSince = ifModifiedSinceInternal;
+            OffsetDateTime ifUnmodifiedSinceInternal = null;
+            if (modifiedAccessConditions != null) {
+                ifUnmodifiedSinceInternal = modifiedAccessConditions.getIfUnmodifiedSince();
+            }
+            OffsetDateTime ifUnmodifiedSince = ifUnmodifiedSinceInternal;
+            DateTimeRfc1123 ifModifiedSinceConverted
+                = ifModifiedSince == null ? null : new DateTimeRfc1123(ifModifiedSince);
+            DateTimeRfc1123 ifUnmodifiedSinceConverted
+                = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
             return service.deleteNoCustomHeadersSync(this.client.getUrl(), this.client.getFileSystem(),
-                this.client.getPath(), requestId, requestPriority, timeout, this.client.getVersion(), recursive,
-                continuation, leaseId, ifMatch, ifNoneMatch, ifModifiedSinceConverted, ifUnmodifiedSinceConverted,
-                paginated, accept, context);
+                this.client.getPath(), requestId, timeout, this.client.getVersion(), recursive, continuation, leaseId,
+                ifMatch, ifNoneMatch, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, paginated, accept, context);
         } catch (DataLakeStorageExceptionInternal internalException) {
             throw ModelHelper.mapToDataLakeStorageException(internalException);
         }
