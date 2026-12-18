@@ -55,6 +55,12 @@ public final class PageBlobsUploadPagesFromURLHeaders {
     private String xMsRequestId;
 
     /*
+     * The x-ms-request-priority property.
+     */
+    @Generated
+    private Integer xMsRequestPriority;
+
+    /*
      * The x-ms-version property.
      */
     @Generated
@@ -89,6 +95,8 @@ public final class PageBlobsUploadPagesFromURLHeaders {
     private static final HttpHeaderName X_MS_BLOB_SEQUENCE_NUMBER
         = HttpHeaderName.fromString("x-ms-blob-sequence-number");
 
+    private static final HttpHeaderName X_MS_REQUEST_PRIORITY = HttpHeaderName.fromString("x-ms-request-priority");
+
     private static final HttpHeaderName X_MS_VERSION = HttpHeaderName.fromString("x-ms-version");
 
     private static final HttpHeaderName X_MS_REQUEST_SERVER_ENCRYPTED
@@ -102,7 +110,7 @@ public final class PageBlobsUploadPagesFromURLHeaders {
     // HttpHeaders containing the raw property values.
     /**
      * Creates an instance of PageBlobsUploadPagesFromURLHeaders class.
-     * 
+     *
      * @param rawHeaders The raw HttpHeaders that will be used to create the property values.
      */
     public PageBlobsUploadPagesFromURLHeaders(HttpHeaders rawHeaders) {
@@ -132,6 +140,12 @@ public final class PageBlobsUploadPagesFromURLHeaders {
             this.xMsBlobSequenceNumber = null;
         }
         this.xMsRequestId = rawHeaders.getValue(HttpHeaderName.X_MS_REQUEST_ID);
+        String xMsRequestPriority = rawHeaders.getValue(X_MS_REQUEST_PRIORITY);
+        if (xMsRequestPriority != null) {
+            this.xMsRequestPriority = Integer.parseInt(xMsRequestPriority);
+        } else {
+            this.xMsRequestPriority = null;
+        }
         this.xMsVersion = rawHeaders.getValue(X_MS_VERSION);
         String date = rawHeaders.getValue(HttpHeaderName.DATE);
         if (date != null) {
@@ -151,7 +165,7 @@ public final class PageBlobsUploadPagesFromURLHeaders {
 
     /**
      * Get the eTag property: The ETag property.
-     * 
+     *
      * @return the eTag value.
      */
     @Generated
@@ -161,7 +175,7 @@ public final class PageBlobsUploadPagesFromURLHeaders {
 
     /**
      * Set the eTag property: The ETag property.
-     * 
+     *
      * @param eTag the eTag value to set.
      * @return the PageBlobsUploadPagesFromURLHeaders object itself.
      */
@@ -173,7 +187,7 @@ public final class PageBlobsUploadPagesFromURLHeaders {
 
     /**
      * Get the lastModified property: The Last-Modified property.
-     * 
+     *
      * @return the lastModified value.
      */
     @Generated
@@ -186,7 +200,7 @@ public final class PageBlobsUploadPagesFromURLHeaders {
 
     /**
      * Set the lastModified property: The Last-Modified property.
-     * 
+     *
      * @param lastModified the lastModified value to set.
      * @return the PageBlobsUploadPagesFromURLHeaders object itself.
      */
@@ -202,7 +216,7 @@ public final class PageBlobsUploadPagesFromURLHeaders {
 
     /**
      * Get the contentMD5 property: The Content-MD5 property.
-     * 
+     *
      * @return the contentMD5 value.
      */
     @Generated
@@ -212,7 +226,7 @@ public final class PageBlobsUploadPagesFromURLHeaders {
 
     /**
      * Set the contentMD5 property: The Content-MD5 property.
-     * 
+     *
      * @param contentMD5 the contentMD5 value to set.
      * @return the PageBlobsUploadPagesFromURLHeaders object itself.
      */
@@ -224,7 +238,7 @@ public final class PageBlobsUploadPagesFromURLHeaders {
 
     /**
      * Get the xMsContentCrc64 property: The x-ms-content-crc64 property.
-     * 
+     *
      * @return the xMsContentCrc64 value.
      */
     @Generated
@@ -234,7 +248,7 @@ public final class PageBlobsUploadPagesFromURLHeaders {
 
     /**
      * Set the xMsContentCrc64 property: The x-ms-content-crc64 property.
-     * 
+     *
      * @param xMsContentCrc64 the xMsContentCrc64 value to set.
      * @return the PageBlobsUploadPagesFromURLHeaders object itself.
      */
@@ -246,7 +260,7 @@ public final class PageBlobsUploadPagesFromURLHeaders {
 
     /**
      * Get the xMsBlobSequenceNumber property: The x-ms-blob-sequence-number property.
-     * 
+     *
      * @return the xMsBlobSequenceNumber value.
      */
     @Generated
@@ -256,7 +270,7 @@ public final class PageBlobsUploadPagesFromURLHeaders {
 
     /**
      * Set the xMsBlobSequenceNumber property: The x-ms-blob-sequence-number property.
-     * 
+     *
      * @param xMsBlobSequenceNumber the xMsBlobSequenceNumber value to set.
      * @return the PageBlobsUploadPagesFromURLHeaders object itself.
      */
@@ -268,7 +282,7 @@ public final class PageBlobsUploadPagesFromURLHeaders {
 
     /**
      * Get the xMsRequestId property: The x-ms-request-id property.
-     * 
+     *
      * @return the xMsRequestId value.
      */
     @Generated
@@ -278,7 +292,7 @@ public final class PageBlobsUploadPagesFromURLHeaders {
 
     /**
      * Set the xMsRequestId property: The x-ms-request-id property.
-     * 
+     *
      * @param xMsRequestId the xMsRequestId value to set.
      * @return the PageBlobsUploadPagesFromURLHeaders object itself.
      */
@@ -289,8 +303,30 @@ public final class PageBlobsUploadPagesFromURLHeaders {
     }
 
     /**
+     * Get the xMsRequestPriority property: The x-ms-request-priority property.
+     *
+     * @return the xMsRequestPriority value.
+     */
+    @Generated
+    public Integer getXMsRequestPriority() {
+        return this.xMsRequestPriority;
+    }
+
+    /**
+     * Set the xMsRequestPriority property: The x-ms-request-priority property.
+     *
+     * @param xMsRequestPriority the xMsRequestPriority value to set.
+     * @return the PageBlobsUploadPagesFromURLHeaders object itself.
+     */
+    @Generated
+    public PageBlobsUploadPagesFromURLHeaders setXMsRequestPriority(Integer xMsRequestPriority) {
+        this.xMsRequestPriority = xMsRequestPriority;
+        return this;
+    }
+
+    /**
      * Get the xMsVersion property: The x-ms-version property.
-     * 
+     *
      * @return the xMsVersion value.
      */
     @Generated
@@ -300,7 +336,7 @@ public final class PageBlobsUploadPagesFromURLHeaders {
 
     /**
      * Set the xMsVersion property: The x-ms-version property.
-     * 
+     *
      * @param xMsVersion the xMsVersion value to set.
      * @return the PageBlobsUploadPagesFromURLHeaders object itself.
      */
@@ -312,7 +348,7 @@ public final class PageBlobsUploadPagesFromURLHeaders {
 
     /**
      * Get the date property: The Date property.
-     * 
+     *
      * @return the date value.
      */
     @Generated
@@ -325,7 +361,7 @@ public final class PageBlobsUploadPagesFromURLHeaders {
 
     /**
      * Set the date property: The Date property.
-     * 
+     *
      * @param date the date value to set.
      * @return the PageBlobsUploadPagesFromURLHeaders object itself.
      */
@@ -341,7 +377,7 @@ public final class PageBlobsUploadPagesFromURLHeaders {
 
     /**
      * Get the xMsRequestServerEncrypted property: The x-ms-request-server-encrypted property.
-     * 
+     *
      * @return the xMsRequestServerEncrypted value.
      */
     @Generated
@@ -351,7 +387,7 @@ public final class PageBlobsUploadPagesFromURLHeaders {
 
     /**
      * Set the xMsRequestServerEncrypted property: The x-ms-request-server-encrypted property.
-     * 
+     *
      * @param xMsRequestServerEncrypted the xMsRequestServerEncrypted value to set.
      * @return the PageBlobsUploadPagesFromURLHeaders object itself.
      */
@@ -363,7 +399,7 @@ public final class PageBlobsUploadPagesFromURLHeaders {
 
     /**
      * Get the xMsEncryptionKeySha256 property: The x-ms-encryption-key-sha256 property.
-     * 
+     *
      * @return the xMsEncryptionKeySha256 value.
      */
     @Generated
@@ -373,7 +409,7 @@ public final class PageBlobsUploadPagesFromURLHeaders {
 
     /**
      * Set the xMsEncryptionKeySha256 property: The x-ms-encryption-key-sha256 property.
-     * 
+     *
      * @param xMsEncryptionKeySha256 the xMsEncryptionKeySha256 value to set.
      * @return the PageBlobsUploadPagesFromURLHeaders object itself.
      */
@@ -385,7 +421,7 @@ public final class PageBlobsUploadPagesFromURLHeaders {
 
     /**
      * Get the xMsEncryptionScope property: The x-ms-encryption-scope property.
-     * 
+     *
      * @return the xMsEncryptionScope value.
      */
     @Generated
@@ -395,7 +431,7 @@ public final class PageBlobsUploadPagesFromURLHeaders {
 
     /**
      * Set the xMsEncryptionScope property: The x-ms-encryption-scope property.
-     * 
+     *
      * @param xMsEncryptionScope the xMsEncryptionScope value to set.
      * @return the PageBlobsUploadPagesFromURLHeaders object itself.
      */

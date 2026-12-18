@@ -49,6 +49,12 @@ public final class AppendBlobsCreateHeaders {
     private String xMsRequestId;
 
     /*
+     * The x-ms-request-priority property.
+     */
+    @Generated
+    private Integer xMsRequestPriority;
+
+    /*
      * The x-ms-version property.
      */
     @Generated
@@ -84,6 +90,8 @@ public final class AppendBlobsCreateHeaders {
     @Generated
     private String xMsEncryptionScope;
 
+    private static final HttpHeaderName X_MS_REQUEST_PRIORITY = HttpHeaderName.fromString("x-ms-request-priority");
+
     private static final HttpHeaderName X_MS_VERSION = HttpHeaderName.fromString("x-ms-version");
 
     private static final HttpHeaderName X_MS_VERSION_ID = HttpHeaderName.fromString("x-ms-version-id");
@@ -99,7 +107,7 @@ public final class AppendBlobsCreateHeaders {
     // HttpHeaders containing the raw property values.
     /**
      * Creates an instance of AppendBlobsCreateHeaders class.
-     * 
+     *
      * @param rawHeaders The raw HttpHeaders that will be used to create the property values.
      */
     public AppendBlobsCreateHeaders(HttpHeaders rawHeaders) {
@@ -118,6 +126,12 @@ public final class AppendBlobsCreateHeaders {
         }
         this.xMsClientRequestId = rawHeaders.getValue(HttpHeaderName.X_MS_CLIENT_REQUEST_ID);
         this.xMsRequestId = rawHeaders.getValue(HttpHeaderName.X_MS_REQUEST_ID);
+        String xMsRequestPriority = rawHeaders.getValue(X_MS_REQUEST_PRIORITY);
+        if (xMsRequestPriority != null) {
+            this.xMsRequestPriority = Integer.parseInt(xMsRequestPriority);
+        } else {
+            this.xMsRequestPriority = null;
+        }
         this.xMsVersion = rawHeaders.getValue(X_MS_VERSION);
         this.xMsVersionId = rawHeaders.getValue(X_MS_VERSION_ID);
         String date = rawHeaders.getValue(HttpHeaderName.DATE);
@@ -138,7 +152,7 @@ public final class AppendBlobsCreateHeaders {
 
     /**
      * Get the eTag property: The ETag property.
-     * 
+     *
      * @return the eTag value.
      */
     @Generated
@@ -148,7 +162,7 @@ public final class AppendBlobsCreateHeaders {
 
     /**
      * Set the eTag property: The ETag property.
-     * 
+     *
      * @param eTag the eTag value to set.
      * @return the AppendBlobsCreateHeaders object itself.
      */
@@ -160,7 +174,7 @@ public final class AppendBlobsCreateHeaders {
 
     /**
      * Get the lastModified property: The Last-Modified property.
-     * 
+     *
      * @return the lastModified value.
      */
     @Generated
@@ -173,7 +187,7 @@ public final class AppendBlobsCreateHeaders {
 
     /**
      * Set the lastModified property: The Last-Modified property.
-     * 
+     *
      * @param lastModified the lastModified value to set.
      * @return the AppendBlobsCreateHeaders object itself.
      */
@@ -189,7 +203,7 @@ public final class AppendBlobsCreateHeaders {
 
     /**
      * Get the contentMD5 property: The Content-MD5 property.
-     * 
+     *
      * @return the contentMD5 value.
      */
     @Generated
@@ -199,7 +213,7 @@ public final class AppendBlobsCreateHeaders {
 
     /**
      * Set the contentMD5 property: The Content-MD5 property.
-     * 
+     *
      * @param contentMD5 the contentMD5 value to set.
      * @return the AppendBlobsCreateHeaders object itself.
      */
@@ -211,7 +225,7 @@ public final class AppendBlobsCreateHeaders {
 
     /**
      * Get the xMsClientRequestId property: The x-ms-client-request-id property.
-     * 
+     *
      * @return the xMsClientRequestId value.
      */
     @Generated
@@ -221,7 +235,7 @@ public final class AppendBlobsCreateHeaders {
 
     /**
      * Set the xMsClientRequestId property: The x-ms-client-request-id property.
-     * 
+     *
      * @param xMsClientRequestId the xMsClientRequestId value to set.
      * @return the AppendBlobsCreateHeaders object itself.
      */
@@ -233,7 +247,7 @@ public final class AppendBlobsCreateHeaders {
 
     /**
      * Get the xMsRequestId property: The x-ms-request-id property.
-     * 
+     *
      * @return the xMsRequestId value.
      */
     @Generated
@@ -243,7 +257,7 @@ public final class AppendBlobsCreateHeaders {
 
     /**
      * Set the xMsRequestId property: The x-ms-request-id property.
-     * 
+     *
      * @param xMsRequestId the xMsRequestId value to set.
      * @return the AppendBlobsCreateHeaders object itself.
      */
@@ -254,8 +268,30 @@ public final class AppendBlobsCreateHeaders {
     }
 
     /**
+     * Get the xMsRequestPriority property: The x-ms-request-priority property.
+     *
+     * @return the xMsRequestPriority value.
+     */
+    @Generated
+    public Integer getXMsRequestPriority() {
+        return this.xMsRequestPriority;
+    }
+
+    /**
+     * Set the xMsRequestPriority property: The x-ms-request-priority property.
+     *
+     * @param xMsRequestPriority the xMsRequestPriority value to set.
+     * @return the AppendBlobsCreateHeaders object itself.
+     */
+    @Generated
+    public AppendBlobsCreateHeaders setXMsRequestPriority(Integer xMsRequestPriority) {
+        this.xMsRequestPriority = xMsRequestPriority;
+        return this;
+    }
+
+    /**
      * Get the xMsVersion property: The x-ms-version property.
-     * 
+     *
      * @return the xMsVersion value.
      */
     @Generated
@@ -265,7 +301,7 @@ public final class AppendBlobsCreateHeaders {
 
     /**
      * Set the xMsVersion property: The x-ms-version property.
-     * 
+     *
      * @param xMsVersion the xMsVersion value to set.
      * @return the AppendBlobsCreateHeaders object itself.
      */
@@ -277,7 +313,7 @@ public final class AppendBlobsCreateHeaders {
 
     /**
      * Get the xMsVersionId property: The x-ms-version-id property.
-     * 
+     *
      * @return the xMsVersionId value.
      */
     @Generated
@@ -287,7 +323,7 @@ public final class AppendBlobsCreateHeaders {
 
     /**
      * Set the xMsVersionId property: The x-ms-version-id property.
-     * 
+     *
      * @param xMsVersionId the xMsVersionId value to set.
      * @return the AppendBlobsCreateHeaders object itself.
      */
@@ -299,7 +335,7 @@ public final class AppendBlobsCreateHeaders {
 
     /**
      * Get the date property: The Date property.
-     * 
+     *
      * @return the date value.
      */
     @Generated
@@ -312,7 +348,7 @@ public final class AppendBlobsCreateHeaders {
 
     /**
      * Set the date property: The Date property.
-     * 
+     *
      * @param date the date value to set.
      * @return the AppendBlobsCreateHeaders object itself.
      */
@@ -328,7 +364,7 @@ public final class AppendBlobsCreateHeaders {
 
     /**
      * Get the xMsRequestServerEncrypted property: The x-ms-request-server-encrypted property.
-     * 
+     *
      * @return the xMsRequestServerEncrypted value.
      */
     @Generated
@@ -338,7 +374,7 @@ public final class AppendBlobsCreateHeaders {
 
     /**
      * Set the xMsRequestServerEncrypted property: The x-ms-request-server-encrypted property.
-     * 
+     *
      * @param xMsRequestServerEncrypted the xMsRequestServerEncrypted value to set.
      * @return the AppendBlobsCreateHeaders object itself.
      */
@@ -350,7 +386,7 @@ public final class AppendBlobsCreateHeaders {
 
     /**
      * Get the xMsEncryptionKeySha256 property: The x-ms-encryption-key-sha256 property.
-     * 
+     *
      * @return the xMsEncryptionKeySha256 value.
      */
     @Generated
@@ -360,7 +396,7 @@ public final class AppendBlobsCreateHeaders {
 
     /**
      * Set the xMsEncryptionKeySha256 property: The x-ms-encryption-key-sha256 property.
-     * 
+     *
      * @param xMsEncryptionKeySha256 the xMsEncryptionKeySha256 value to set.
      * @return the AppendBlobsCreateHeaders object itself.
      */
@@ -372,7 +408,7 @@ public final class AppendBlobsCreateHeaders {
 
     /**
      * Get the xMsEncryptionScope property: The x-ms-encryption-scope property.
-     * 
+     *
      * @return the xMsEncryptionScope value.
      */
     @Generated
@@ -382,7 +418,7 @@ public final class AppendBlobsCreateHeaders {
 
     /**
      * Set the xMsEncryptionScope property: The x-ms-encryption-scope property.
-     * 
+     *
      * @param xMsEncryptionScope the xMsEncryptionScope value to set.
      * @return the AppendBlobsCreateHeaders object itself.
      */

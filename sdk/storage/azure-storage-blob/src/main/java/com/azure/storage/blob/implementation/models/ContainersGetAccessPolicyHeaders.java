@@ -48,6 +48,12 @@ public final class ContainersGetAccessPolicyHeaders {
     private String xMsRequestId;
 
     /*
+     * The x-ms-request-priority property.
+     */
+    @Generated
+    private Integer xMsRequestPriority;
+
+    /*
      * The x-ms-version property.
      */
     @Generated
@@ -61,12 +67,14 @@ public final class ContainersGetAccessPolicyHeaders {
 
     private static final HttpHeaderName X_MS_BLOB_PUBLIC_ACCESS = HttpHeaderName.fromString("x-ms-blob-public-access");
 
+    private static final HttpHeaderName X_MS_REQUEST_PRIORITY = HttpHeaderName.fromString("x-ms-request-priority");
+
     private static final HttpHeaderName X_MS_VERSION = HttpHeaderName.fromString("x-ms-version");
 
     // HttpHeaders containing the raw property values.
     /**
      * Creates an instance of ContainersGetAccessPolicyHeaders class.
-     * 
+     *
      * @param rawHeaders The raw HttpHeaders that will be used to create the property values.
      */
     public ContainersGetAccessPolicyHeaders(HttpHeaders rawHeaders) {
@@ -85,6 +93,12 @@ public final class ContainersGetAccessPolicyHeaders {
         }
         this.xMsClientRequestId = rawHeaders.getValue(HttpHeaderName.X_MS_CLIENT_REQUEST_ID);
         this.xMsRequestId = rawHeaders.getValue(HttpHeaderName.X_MS_REQUEST_ID);
+        String xMsRequestPriority = rawHeaders.getValue(X_MS_REQUEST_PRIORITY);
+        if (xMsRequestPriority != null) {
+            this.xMsRequestPriority = Integer.parseInt(xMsRequestPriority);
+        } else {
+            this.xMsRequestPriority = null;
+        }
         this.xMsVersion = rawHeaders.getValue(X_MS_VERSION);
         String date = rawHeaders.getValue(HttpHeaderName.DATE);
         if (date != null) {
@@ -96,7 +110,7 @@ public final class ContainersGetAccessPolicyHeaders {
 
     /**
      * Get the xMsBlobPublicAccess property: The x-ms-blob-public-access property.
-     * 
+     *
      * @return the xMsBlobPublicAccess value.
      */
     @Generated
@@ -106,7 +120,7 @@ public final class ContainersGetAccessPolicyHeaders {
 
     /**
      * Set the xMsBlobPublicAccess property: The x-ms-blob-public-access property.
-     * 
+     *
      * @param xMsBlobPublicAccess the xMsBlobPublicAccess value to set.
      * @return the ContainersGetAccessPolicyHeaders object itself.
      */
@@ -118,7 +132,7 @@ public final class ContainersGetAccessPolicyHeaders {
 
     /**
      * Get the eTag property: The ETag property.
-     * 
+     *
      * @return the eTag value.
      */
     @Generated
@@ -128,7 +142,7 @@ public final class ContainersGetAccessPolicyHeaders {
 
     /**
      * Set the eTag property: The ETag property.
-     * 
+     *
      * @param eTag the eTag value to set.
      * @return the ContainersGetAccessPolicyHeaders object itself.
      */
@@ -140,7 +154,7 @@ public final class ContainersGetAccessPolicyHeaders {
 
     /**
      * Get the lastModified property: The Last-Modified property.
-     * 
+     *
      * @return the lastModified value.
      */
     @Generated
@@ -153,7 +167,7 @@ public final class ContainersGetAccessPolicyHeaders {
 
     /**
      * Set the lastModified property: The Last-Modified property.
-     * 
+     *
      * @param lastModified the lastModified value to set.
      * @return the ContainersGetAccessPolicyHeaders object itself.
      */
@@ -169,7 +183,7 @@ public final class ContainersGetAccessPolicyHeaders {
 
     /**
      * Get the xMsClientRequestId property: The x-ms-client-request-id property.
-     * 
+     *
      * @return the xMsClientRequestId value.
      */
     @Generated
@@ -179,7 +193,7 @@ public final class ContainersGetAccessPolicyHeaders {
 
     /**
      * Set the xMsClientRequestId property: The x-ms-client-request-id property.
-     * 
+     *
      * @param xMsClientRequestId the xMsClientRequestId value to set.
      * @return the ContainersGetAccessPolicyHeaders object itself.
      */
@@ -191,7 +205,7 @@ public final class ContainersGetAccessPolicyHeaders {
 
     /**
      * Get the xMsRequestId property: The x-ms-request-id property.
-     * 
+     *
      * @return the xMsRequestId value.
      */
     @Generated
@@ -201,7 +215,7 @@ public final class ContainersGetAccessPolicyHeaders {
 
     /**
      * Set the xMsRequestId property: The x-ms-request-id property.
-     * 
+     *
      * @param xMsRequestId the xMsRequestId value to set.
      * @return the ContainersGetAccessPolicyHeaders object itself.
      */
@@ -212,8 +226,30 @@ public final class ContainersGetAccessPolicyHeaders {
     }
 
     /**
+     * Get the xMsRequestPriority property: The x-ms-request-priority property.
+     *
+     * @return the xMsRequestPriority value.
+     */
+    @Generated
+    public Integer getXMsRequestPriority() {
+        return this.xMsRequestPriority;
+    }
+
+    /**
+     * Set the xMsRequestPriority property: The x-ms-request-priority property.
+     *
+     * @param xMsRequestPriority the xMsRequestPriority value to set.
+     * @return the ContainersGetAccessPolicyHeaders object itself.
+     */
+    @Generated
+    public ContainersGetAccessPolicyHeaders setXMsRequestPriority(Integer xMsRequestPriority) {
+        this.xMsRequestPriority = xMsRequestPriority;
+        return this;
+    }
+
+    /**
      * Get the xMsVersion property: The x-ms-version property.
-     * 
+     *
      * @return the xMsVersion value.
      */
     @Generated
@@ -223,7 +259,7 @@ public final class ContainersGetAccessPolicyHeaders {
 
     /**
      * Set the xMsVersion property: The x-ms-version property.
-     * 
+     *
      * @param xMsVersion the xMsVersion value to set.
      * @return the ContainersGetAccessPolicyHeaders object itself.
      */
@@ -235,7 +271,7 @@ public final class ContainersGetAccessPolicyHeaders {
 
     /**
      * Get the date property: The Date property.
-     * 
+     *
      * @return the date value.
      */
     @Generated
@@ -248,7 +284,7 @@ public final class ContainersGetAccessPolicyHeaders {
 
     /**
      * Set the date property: The Date property.
-     * 
+     *
      * @param date the date value to set.
      * @return the ContainersGetAccessPolicyHeaders object itself.
      */
