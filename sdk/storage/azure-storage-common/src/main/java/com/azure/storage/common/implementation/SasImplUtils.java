@@ -5,6 +5,7 @@ package com.azure.storage.common.implementation;
 
 import com.azure.core.http.HttpPipeline;
 import com.azure.core.util.CoreUtils;
+import com.azure.core.util.logging.ClientLogger;
 import com.azure.storage.common.StorageSharedKeyCredential;
 import com.azure.storage.common.Utility;
 import com.azure.storage.common.policy.StorageSharedKeyCredentialPolicy;
@@ -22,6 +23,54 @@ import java.util.TreeMap;
  * RESERVED FOR INTERNAL USE.
  */
 public class SasImplUtils {
+    private static final ClientLogger LOGGER = new ClientLogger(SasImplUtils.class);
+
+    /**
+     * Validates that a value written into a SAS string-to-sign does not contain a newline ('\n') character.
+     * <p>
+     * The SAS string-to-sign uses '\n' as its field separator, so a newline inside a field would shift the
+     * remaining fields and change the meaning of the signature.
+     *
+     * @param value The value to validate. A null value is considered valid.
+     * @param fieldName The name of the SAS field being validated, used in the error message.
+     * @throws IllegalArgumentException If {@code value} contains a newline ('\n') character.
+     */
+    public static void validateNoNewline(String value, String fieldName) {
+        if (value != null && value.indexOf('\n') >= 0) {
+            throw LOGGER.logExceptionAsError(new IllegalArgumentException(
+                "SAS field '" + fieldName + "' cannot contain a newline ('\\n') character."));
+        }
+    }
+
+    /**
+     * Validates that no key or value in a map of entries written into a SAS string-to-sign contains a newline
+     * ('\n') character.
+     *
+     * @param entries The entries to validate, such as request headers or request query parameters. A null map is
+     * considered valid.
+     * @param fieldName The name of the SAS field being validated, used in the error message.
+     * @throws IllegalArgumentException If any key or value in {@code entries} contains a newline ('\n') character.
+     */
+    public static void validateNoNewlineInEntries(Map<String, String> entries, String fieldName) {
+        if (entries == null) {
+            return;
+        }
+
+        for (Map.Entry<String, String> entry : entries.entrySet()) {
+            String key = entry.getKey();
+            if (key != null && key.indexOf('\n') >= 0) {
+                throw LOGGER.logExceptionAsError(new IllegalArgumentException(
+                    "SAS field '" + fieldName + "' cannot contain an entry name with a newline ('\\n') character."));
+            }
+
+            String value = entry.getValue();
+            if (value != null && value.indexOf('\n') >= 0) {
+                throw LOGGER.logExceptionAsError(new IllegalArgumentException(
+                    "SAS field '" + fieldName + "' cannot contain an entry value with a newline ('\\n') character."));
+            }
+        }
+    }
+
     /**
      * Extracts the {@link StorageSharedKeyCredential} from a {@link HttpPipeline}
      * @param pipeline {@link HttpPipeline}

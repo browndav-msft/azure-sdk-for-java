@@ -7,6 +7,9 @@
   it with `SessionContext.setSessionMode(SessionMode.ENABLED)`; the default `AUTO` mode currently resolves to `SessionMode.DISABLED`.
 - Added support for service version 2027-03-07.
 
+### Bugs Fixed
+- Fixed SAS generation to reject values containing a newline (`\n`) character in any field included in the string-to-sign. An `IllegalArgumentException` is now thrown instead of producing a SAS signature over ambiguous input.
+
 ### Other Changes
 
 #### Dependency Updates

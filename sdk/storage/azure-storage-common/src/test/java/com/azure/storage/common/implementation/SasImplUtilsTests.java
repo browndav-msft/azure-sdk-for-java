@@ -4,15 +4,20 @@ package com.azure.storage.common.implementation;
 
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
+import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.ValueSource;
 
 import java.util.Arrays;
 import java.util.HashMap;
 import java.util.Map;
 import java.util.stream.Collectors;
 
+import static org.junit.jupiter.api.Assertions.assertDoesNotThrow;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNotEquals;
 import static org.junit.jupiter.api.Assertions.assertNull;
+import static org.junit.jupiter.api.Assertions.assertThrows;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 public class SasImplUtilsTests {
 
@@ -142,5 +147,48 @@ public class SasImplUtilsTests {
 
         assertEquals(3, expectedCount);
         assertEquals(sortedExpected, sortedHeaders);
+    }
+
+    @Test
+    public void validateNoNewlineAllowsNullEmptyAndValidValues() {
+        assertDoesNotThrow(() -> SasImplUtils.validateNoNewline(null, "field"));
+        assertDoesNotThrow(() -> SasImplUtils.validateNoNewline("", "field"));
+        assertDoesNotThrow(() -> SasImplUtils.validateNoNewline("value with spaces, tabs\tand \r returns", "field"));
+    }
+
+    @ParameterizedTest
+    @ValueSource(strings = { "\n", "a\nb", "value\n", "\nvalue", "a\r\nb" })
+    public void validateNoNewlineRejectsNewline(String value) {
+        IllegalArgumentException e
+            = assertThrows(IllegalArgumentException.class, () -> SasImplUtils.validateNoNewline(value, "myField"));
+        assertTrue(e.getMessage().contains("myField"));
+    }
+
+    @Test
+    public void validateNoNewlineInEntriesAllowsNullEmptyAndValidEntries() {
+        assertDoesNotThrow(() -> SasImplUtils.validateNoNewlineInEntries(null, "entries"));
+        assertDoesNotThrow(() -> SasImplUtils.validateNoNewlineInEntries(new HashMap<>(), "entries"));
+        requestHeaders.put("x-ms-header", "value");
+        requestHeaders.put("x-ms-empty", "");
+        requestHeaders.put("x-ms-null", null);
+        assertDoesNotThrow(() -> SasImplUtils.validateNoNewlineInEntries(requestHeaders, "entries"));
+    }
+
+    @Test
+    public void validateNoNewlineInEntriesRejectsNewlineInName() {
+        requestHeaders.put("x-ms-header\nx-ms-injected", "value");
+        IllegalArgumentException e = assertThrows(IllegalArgumentException.class,
+            () -> SasImplUtils.validateNoNewlineInEntries(requestHeaders, "requestHeaders"));
+        assertTrue(e.getMessage().contains("requestHeaders"));
+        assertTrue(e.getMessage().contains("entry name"));
+    }
+
+    @Test
+    public void validateNoNewlineInEntriesRejectsNewlineInValue() {
+        requestQueryParams.put("param", "value\ninjected");
+        IllegalArgumentException e = assertThrows(IllegalArgumentException.class,
+            () -> SasImplUtils.validateNoNewlineInEntries(requestQueryParams, "requestQueryParameters"));
+        assertTrue(e.getMessage().contains("requestQueryParameters"));
+        assertTrue(e.getMessage().contains("entry value"));
     }
 }

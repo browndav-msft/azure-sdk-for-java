@@ -6,6 +6,7 @@ package com.azure.storage.queue.sas;
 import com.azure.core.util.Configuration;
 import com.azure.storage.common.StorageSharedKeyCredential;
 import com.azure.storage.common.implementation.Constants;
+import com.azure.storage.common.implementation.SasImplUtils;
 import com.azure.storage.common.implementation.StorageImplUtils;
 import com.azure.storage.common.sas.SasIpRange;
 import com.azure.storage.common.sas.SasProtocol;
@@ -307,6 +308,8 @@ public final class QueueServiceSasSignatureValues {
      * @return A new {@link QueueServiceSasQueryParameters} represented by the current builder.
      * @throws IllegalStateException If the HMAC-SHA256 algorithm isn't supported, if the key isn't a valid Base64
      * encoded string, or the UTF-8 charset isn't supported.
+     * @throws IllegalArgumentException If any caller-supplied value written into the string-to-sign contains a newline
+     * ('\n') character.
      * @throws NullPointerException If {@code storageSharedKeyCredentials} is null.
      * @deprecated Please use the generateSas(QueueServiceSasSignatureValues) method on the desired queue client
      * after initializing {@link QueueServiceSasSignatureValues}.
@@ -315,6 +318,12 @@ public final class QueueServiceSasSignatureValues {
     public QueueServiceSasQueryParameters
         generateSasQueryParameters(StorageSharedKeyCredential storageSharedKeyCredentials) {
         StorageImplUtils.assertNotNull("storageSharedKeyCredentials", storageSharedKeyCredentials);
+
+        SasImplUtils.validateNoNewline(storageSharedKeyCredentials.getAccountName(), "accountName");
+        SasImplUtils.validateNoNewline(queueName, "queueName");
+        SasImplUtils.validateNoNewline(permissions, "permissions");
+        SasImplUtils.validateNoNewline(identifier, "identifier");
+        SasImplUtils.validateNoNewline(sasIpRange == null ? null : sasIpRange.toString(), "sasIpRange");
 
         // Signature is generated on the un-url-encoded values.
         String canonicalName = getCanonicalName(storageSharedKeyCredentials.getAccountName(), queueName);

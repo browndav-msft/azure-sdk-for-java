@@ -6,6 +6,7 @@ package com.azure.storage.common.sas;
 import com.azure.core.util.Configuration;
 import com.azure.storage.common.StorageSharedKeyCredential;
 import com.azure.storage.common.implementation.Constants;
+import com.azure.storage.common.implementation.SasImplUtils;
 import com.azure.storage.common.implementation.StorageImplUtils;
 
 import java.time.OffsetDateTime;
@@ -307,6 +308,8 @@ public final class AccountSasSignatureValues {
      * @throws RuntimeException If the HMAC-SHA256 signature for {@code storageSharedKeyCredentials} fails to generate.
      * @throws NullPointerException If any of {@code storageSharedKeyCredentials}, {@code services},
      * {@code resourceTypes}, {@code expiryTime}, or {@code permissions} is null.
+     * @throws IllegalArgumentException If any caller-supplied value written into the string-to-sign contains a newline
+     * ('\n') character.
      * @see <a href=https://docs.microsoft.com/rest/api/storageservices/create-account-sas>Create an account SAS</a>
      * @deprecated Please use the generateAccountSas(AccountSasSignatureValues) method on the desired service client
      * after initializing {@link AccountSasSignatureValues}.
@@ -319,6 +322,12 @@ public final class AccountSasSignatureValues {
         StorageImplUtils.assertNotNull("resourceTypes", this.resourceTypes);
         StorageImplUtils.assertNotNull("expiryTime", this.expiryTime);
         StorageImplUtils.assertNotNull("permissions", this.permissions);
+
+        SasImplUtils.validateNoNewline(storageSharedKeyCredentials.getAccountName(), "accountName");
+        SasImplUtils.validateNoNewline(this.permissions, "permissions");
+        SasImplUtils.validateNoNewline(this.services, "services");
+        SasImplUtils.validateNoNewline(this.resourceTypes, "resourceTypes");
+        SasImplUtils.validateNoNewline(this.sasIpRange == null ? null : this.sasIpRange.toString(), "sasIpRange");
 
         // Signature is generated on the un-url-encoded values.
         String signature = storageSharedKeyCredentials.computeHmac256(stringToSign(storageSharedKeyCredentials));

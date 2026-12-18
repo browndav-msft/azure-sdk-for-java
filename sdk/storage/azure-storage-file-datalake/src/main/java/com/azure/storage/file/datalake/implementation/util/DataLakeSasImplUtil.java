@@ -28,6 +28,8 @@ import static com.azure.storage.common.implementation.SasImplUtils.formatQueryPa
 import static com.azure.storage.common.implementation.SasImplUtils.formatRequestHeaders;
 import static com.azure.storage.common.implementation.SasImplUtils.formatRequestQueryParameters;
 import static com.azure.storage.common.implementation.SasImplUtils.tryAppendQueryParameter;
+import static com.azure.storage.common.implementation.SasImplUtils.validateNoNewline;
+import static com.azure.storage.common.implementation.SasImplUtils.validateNoNewlineInEntries;
 
 /**
  * This class provides helper methods for common datalake service sas patterns.
@@ -142,11 +144,14 @@ public class DataLakeSasImplUtil {
      * signature.
      * @param context Additional context that is passed through the code when generating a SAS.
      * @return A String representing the Sas
+     * @throws IllegalArgumentException If a value written into the string-to-sign contains a newline ('\n')
+     * character.
      */
     public String generateSas(StorageSharedKeyCredential storageSharedKeyCredentials,
         Consumer<String> stringToSignHandler, Context context) {
         StorageImplUtils.assertNotNull("storageSharedKeyCredentials", storageSharedKeyCredentials);
 
+        validateNoNewlines(storageSharedKeyCredentials.getAccountName(), null);
         ensureState();
 
         // Signature is generated on the un-url-encoded values.
@@ -183,12 +188,15 @@ public class DataLakeSasImplUtil {
      * signature.
      * @param context Additional context that is passed through the code when generating a SAS.
      * @return A String representing the Sas
+     * @throws IllegalArgumentException If a value written into the string-to-sign contains a newline ('\n')
+     * character.
      */
     public String generateUserDelegationSas(UserDelegationKey delegationKey, String accountName,
         Consumer<String> stringToSignHandler, Context context) {
         StorageImplUtils.assertNotNull("delegationKey", delegationKey);
         StorageImplUtils.assertNotNull("accountName", accountName);
 
+        validateNoNewlines(accountName, delegationKey);
         ensureState();
 
         // Signature is generated on the un-url-encoded values.
@@ -329,6 +337,42 @@ public class DataLakeSasImplUtil {
         if (this.authorizedAadObjectId != null && this.unauthorizedAadObjectId != null) {
             throw LOGGER.logExceptionAsError(
                 new IllegalStateException("agentObjectId and preauthorizedAgentObjectId " + "can not both be set."));
+        }
+    }
+
+    /**
+     * Validates that no caller-supplied value written into the string-to-sign contains a newline ('\n') character,
+     * since '\n' is the string-to-sign field separator.
+     *
+     * @param accountName The account name used in the canonical name.
+     * @param key The user delegation key, or null when signing with a shared key.
+     */
+    private void validateNoNewlines(String accountName, UserDelegationKey key) {
+        validateNoNewline(accountName, "accountName");
+        validateNoNewline(fileSystemName, "fileSystemName");
+        validateNoNewline(pathName, "pathName");
+        validateNoNewline(permissions, "permissions");
+        validateNoNewline(sasIpRange == null ? null : sasIpRange.toString(), "sasIpRange");
+        validateNoNewline(encryptionScope, "encryptionScope");
+        validateNoNewline(cacheControl, "cacheControl");
+        validateNoNewline(contentDisposition, "contentDisposition");
+        validateNoNewline(contentEncoding, "contentEncoding");
+        validateNoNewline(contentLanguage, "contentLanguage");
+        validateNoNewline(contentType, "contentType");
+        if (key == null) {
+            validateNoNewline(identifier, "identifier");
+        } else {
+            validateNoNewline(key.getSignedObjectId(), "userDelegationKey.signedObjectId");
+            validateNoNewline(key.getSignedTenantId(), "userDelegationKey.signedTenantId");
+            validateNoNewline(key.getSignedService(), "userDelegationKey.signedService");
+            validateNoNewline(key.getSignedVersion(), "userDelegationKey.signedVersion");
+            validateNoNewline(key.getSignedDelegatedUserTenantId(), "userDelegationKey.signedDelegatedUserTenantId");
+            validateNoNewline(authorizedAadObjectId, "preauthorizedAgentObjectId");
+            validateNoNewline(unauthorizedAadObjectId, "agentObjectId");
+            validateNoNewline(correlationId, "correlationId");
+            validateNoNewline(delegatedUserObjectId, "delegatedUserObjectId");
+            validateNoNewlineInEntries(requestHeaders, "requestHeaders");
+            validateNoNewlineInEntries(requestQueryParameters, "requestQueryParameters");
         }
     }
 

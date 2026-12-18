@@ -23,6 +23,7 @@ import java.util.function.Consumer;
 
 import static com.azure.storage.common.implementation.SasImplUtils.formatQueryParameterDate;
 import static com.azure.storage.common.implementation.SasImplUtils.tryAppendQueryParameter;
+import static com.azure.storage.common.implementation.SasImplUtils.validateNoNewline;
 
 /**
  * This class provides helper methods for common queue service sas patterns.
@@ -82,11 +83,14 @@ public class QueueSasImplUtil {
      * signature.
      * @param context Additional context that is passed through the code when generating a SAS.
      * @return A String representing the Sas
+     * @throws IllegalArgumentException If a value written into the string-to-sign contains a newline ('\n')
+     * character.
      */
     public String generateSas(StorageSharedKeyCredential storageSharedKeyCredentials,
         Consumer<String> stringToSignHandler, Context context) {
         StorageImplUtils.assertNotNull("storageSharedKeyCredentials", storageSharedKeyCredentials);
 
+        validateNoNewlines(storageSharedKeyCredentials.getAccountName(), null);
         ensureState();
 
         // Signature is generated on the un-url-encoded values.
@@ -111,12 +115,15 @@ public class QueueSasImplUtil {
      * signature.
      * @param context Additional context that is passed through the code when generating a SAS.
      * @return A String representing the Sas
+     * @throws IllegalArgumentException If a value written into the string-to-sign contains a newline ('\n')
+     * character.
      */
     public String generateUserDelegationSas(UserDelegationKey delegationKey, String accountName,
         Consumer<String> stringToSignHandler, Context context) {
         StorageImplUtils.assertNotNull("delegationKey", delegationKey);
         StorageImplUtils.assertNotNull("accountName", accountName);
 
+        validateNoNewlines(accountName, delegationKey);
         ensureState();
 
         // Signature is generated on the un-url-encoded values.
@@ -193,6 +200,30 @@ public class QueueSasImplUtil {
                 // We won't reparse the permissions if we don't know the type.
                 LOGGER.info("Not re-parsing permissions. Resource type is not queue.");
             }
+        }
+    }
+
+    /**
+     * Validates that no caller-supplied value written into the string-to-sign contains a newline ('\n') character,
+     * since '\n' is the string-to-sign field separator.
+     *
+     * @param accountName The account name used in the canonical name.
+     * @param key The user delegation key, or null when signing with a shared key.
+     */
+    private void validateNoNewlines(String accountName, UserDelegationKey key) {
+        validateNoNewline(accountName, "accountName");
+        validateNoNewline(queueName, "queueName");
+        validateNoNewline(permissions, "permissions");
+        validateNoNewline(sasIpRange == null ? null : sasIpRange.toString(), "sasIpRange");
+        if (key == null) {
+            validateNoNewline(identifier, "identifier");
+        } else {
+            validateNoNewline(key.getSignedObjectId(), "userDelegationKey.signedObjectId");
+            validateNoNewline(key.getSignedTenantId(), "userDelegationKey.signedTenantId");
+            validateNoNewline(key.getSignedService(), "userDelegationKey.signedService");
+            validateNoNewline(key.getSignedVersion(), "userDelegationKey.signedVersion");
+            validateNoNewline(key.getSignedDelegatedUserTenantId(), "userDelegationKey.signedDelegatedUserTenantId");
+            validateNoNewline(delegatedUserObjectId, "delegatedUserObjectId");
         }
     }
 

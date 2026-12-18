@@ -11,6 +11,9 @@
   `Context` (see `DataLocalityPolicy.LAYOUT_ENDPOINT_KEY`), for internal use by data-locality-aware download paths.
 - Added support for service version 2027-03-07.
 
+### Bugs Fixed
+- Fixed SAS generation to reject values containing a newline (`\n`) character in any field included in the string-to-sign. An `IllegalArgumentException` is now thrown instead of producing a SAS signature over ambiguous input.
+
 ## 12.36.2 (2026-11-03)
 
 ### Bugs Fixed

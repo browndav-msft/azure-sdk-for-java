@@ -16,6 +16,7 @@ import java.util.function.Consumer;
 
 import static com.azure.storage.common.implementation.SasImplUtils.formatQueryParameterDate;
 import static com.azure.storage.common.implementation.SasImplUtils.tryAppendQueryParameter;
+import static com.azure.storage.common.implementation.SasImplUtils.validateNoNewline;
 
 /**
  * This class provides helper methods for common account sas patterns.
@@ -80,6 +81,8 @@ public class AccountSasImplUtil {
      * signature.
      * @param context Additional context that is passed through the code when generating a SAS.
      * @return A String representing the Sas
+     * @throws IllegalArgumentException If a value written into the string-to-sign contains a newline ('\n')
+     * character.
      */
     public String generateSas(StorageSharedKeyCredential storageSharedKeyCredentials,
         Consumer<String> stringToSignHandler, Context context) {
@@ -88,6 +91,13 @@ public class AccountSasImplUtil {
         StorageImplUtils.assertNotNull("resourceTypes", this.resourceTypes);
         StorageImplUtils.assertNotNull("expiryTime", this.expiryTime);
         StorageImplUtils.assertNotNull("permissions", this.permissions);
+
+        validateNoNewline(storageSharedKeyCredentials.getAccountName(), "accountName");
+        validateNoNewline(this.permissions, "permissions");
+        validateNoNewline(this.services, "services");
+        validateNoNewline(this.resourceTypes, "resourceTypes");
+        validateNoNewline(this.sasIpRange == null ? null : this.sasIpRange.toString(), "sasIpRange");
+        validateNoNewline(this.encryptionScope, "encryptionScope");
 
         String stringToSign = stringToSign(storageSharedKeyCredentials);
         StorageImplUtils.logStringToSign(LOGGER, stringToSign, context);

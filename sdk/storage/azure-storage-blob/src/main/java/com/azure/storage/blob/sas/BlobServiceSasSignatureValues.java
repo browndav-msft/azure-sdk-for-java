@@ -11,6 +11,7 @@ import com.azure.storage.blob.models.UserDelegationKey;
 import com.azure.storage.common.StorageSharedKeyCredential;
 import com.azure.storage.common.Utility;
 import com.azure.storage.common.implementation.Constants;
+import com.azure.storage.common.implementation.SasImplUtils;
 import com.azure.storage.common.implementation.StorageImplUtils;
 import com.azure.storage.common.sas.SasIpRange;
 import com.azure.storage.common.sas.SasProtocol;
@@ -704,7 +705,8 @@ public final class BlobServiceSasSignatureValues {
      * @return {@link BlobServiceSasQueryParameters}
      * @throws IllegalStateException If the HMAC-SHA256 algorithm isn't supported, if the key isn't a valid Base64
      * encoded string, or the UTF-8 charset isn't supported.
-     * @throws IllegalArgumentException if {@link #getPermissions()} contains an invalid character for the SAS resource.
+     * @throws IllegalArgumentException if {@link #getPermissions()} contains an invalid character for the SAS resource,
+     * or if any caller-supplied value written into the string-to-sign contains a newline ('\n') character.
      * @throws NullPointerException if {@code storageSharedKeyCredentials} is null.
      * @deprecated Please use the generateSas(BlobServiceSasSignatureValues) method on the desired container/blob client
      * after initializing {@link BlobServiceSasSignatureValues}.
@@ -714,6 +716,7 @@ public final class BlobServiceSasSignatureValues {
         generateSasQueryParameters(StorageSharedKeyCredential storageSharedKeyCredentials) {
         StorageImplUtils.assertNotNull("storageSharedKeyCredentials", storageSharedKeyCredentials);
 
+        validateNoNewlines(storageSharedKeyCredentials.getAccountName(), null);
         ensureState();
 
         // Signature is generated on the un-url-encoded values.
@@ -753,7 +756,8 @@ public final class BlobServiceSasSignatureValues {
      * @return {@link BlobServiceSasQueryParameters}
      * @throws IllegalStateException If the HMAC-SHA256 algorithm isn't supported, if the key isn't a valid Base64
      * encoded string, or the UTF-8 charset isn't supported.
-     * @throws IllegalArgumentException if {@link #getPermissions()} contains an invalid character for the SAS resource.
+     * @throws IllegalArgumentException if {@link #getPermissions()} contains an invalid character for the SAS resource,
+     * or if any caller-supplied value written into the string-to-sign contains a newline ('\n') character.
      * @throws NullPointerException if {@code delegationKey} or {@code account} is null.
      * @see <a href="https://docs.microsoft.com/rest/api/storageservices/create-user-delegation-sas">
      * Create a user delegation SAS</a>
@@ -766,6 +770,7 @@ public final class BlobServiceSasSignatureValues {
         StorageImplUtils.assertNotNull("delegationKey", delegationKey);
         StorageImplUtils.assertNotNull("accountName", accountName);
 
+        validateNoNewlines(accountName, delegationKey);
         ensureState();
 
         // Signature is generated on the un-url-encoded values.
@@ -818,6 +823,32 @@ public final class BlobServiceSasSignatureValues {
                     LOGGER.info("Not re-parsing permissions. Resource type '{}' is unknown.", resource);
                     break;
             }
+        }
+    }
+
+    /**
+     * Validates that no caller-supplied value written into the string-to-sign contains a newline ('\n') character.
+     */
+    private void validateNoNewlines(String accountName, UserDelegationKey key) {
+        SasImplUtils.validateNoNewline(accountName, "accountName");
+        SasImplUtils.validateNoNewline(containerName, "containerName");
+        SasImplUtils.validateNoNewline(blobName, "blobName");
+        SasImplUtils.validateNoNewline(permissions, "permissions");
+        SasImplUtils.validateNoNewline(sasIpRange == null ? null : sasIpRange.toString(), "sasIpRange");
+        SasImplUtils.validateNoNewline(snapshotId, "snapshotId");
+        SasImplUtils.validateNoNewline(cacheControl, "cacheControl");
+        SasImplUtils.validateNoNewline(contentDisposition, "contentDisposition");
+        SasImplUtils.validateNoNewline(contentEncoding, "contentEncoding");
+        SasImplUtils.validateNoNewline(contentLanguage, "contentLanguage");
+        SasImplUtils.validateNoNewline(contentType, "contentType");
+        if (key == null) {
+            SasImplUtils.validateNoNewline(identifier, "identifier");
+        } else {
+            SasImplUtils.validateNoNewline(key.getSignedObjectId(), "userDelegationKey.signedObjectId");
+            SasImplUtils.validateNoNewline(key.getSignedTenantId(), "userDelegationKey.signedTenantId");
+            SasImplUtils.validateNoNewline(key.getSignedService(), "userDelegationKey.signedService");
+            SasImplUtils.validateNoNewline(key.getSignedVersion(), "userDelegationKey.signedVersion");
+            SasImplUtils.validateNoNewline(delegatedUserObjectId, "delegatedUserObjectId");
         }
     }
 

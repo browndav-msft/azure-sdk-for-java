@@ -17,6 +17,9 @@
   for both synchronous and asynchronous clients, with support for XML fallback responses from the service. To explicitly
   request XML, use `new ListBlobsOptions().setStorageResponseSerializationFormat(StorageResponseSerializationFormat.XML)`.
 
+### Bugs Fixed
+- Fixed SAS generation to reject values containing a newline (`\n`) character in any field included in the string-to-sign. An `IllegalArgumentException` is now thrown instead of producing a SAS signature over ambiguous input.
+
 ### Other Changes
 
 #### Dependency Updates

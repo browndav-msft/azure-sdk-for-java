@@ -7,6 +7,7 @@ import com.azure.core.util.Configuration;
 import com.azure.core.util.CoreUtils;
 import com.azure.storage.common.StorageSharedKeyCredential;
 import com.azure.storage.common.implementation.Constants;
+import com.azure.storage.common.implementation.SasImplUtils;
 import com.azure.storage.common.implementation.StorageImplUtils;
 import com.azure.storage.common.sas.SasIpRange;
 import com.azure.storage.common.sas.SasProtocol;
@@ -473,7 +474,8 @@ public final class ShareServiceSasSignatureValues {
      * @return {@link ShareServiceSasQueryParameters}
      * @throws IllegalStateException If the HMAC-SHA256 algorithm isn't supported, if the key isn't a valid Base64
      * encoded string, or the UTF-8 charset isn't supported.
-     * @throws IllegalArgumentException if {@link #getPermissions()} contains an invalid character for the SAS resource.
+     * @throws IllegalArgumentException if {@link #getPermissions()} contains an invalid character for the SAS resource,
+     * or if any caller-supplied value written into the string-to-sign contains a newline ('\n') character.
      * @throws NullPointerException If {@code storageSharedKeyCredentials} is null.
      * @deprecated Please use the generateSas(ShareServiceSasSignatureValues) method on the desired share/file/directory
      * client after initializing {@link ShareServiceSasSignatureValues}.
@@ -482,6 +484,18 @@ public final class ShareServiceSasSignatureValues {
     public ShareServiceSasQueryParameters
         generateSasQueryParameters(StorageSharedKeyCredential storageSharedKeyCredentials) {
         StorageImplUtils.assertNotNull("storageSharedKeyCredentials", storageSharedKeyCredentials);
+
+        SasImplUtils.validateNoNewline(storageSharedKeyCredentials.getAccountName(), "accountName");
+        SasImplUtils.validateNoNewline(shareName, "shareName");
+        SasImplUtils.validateNoNewline(filePath, "filePath");
+        SasImplUtils.validateNoNewline(permissions, "permissions");
+        SasImplUtils.validateNoNewline(identifier, "identifier");
+        SasImplUtils.validateNoNewline(sasIpRange == null ? null : sasIpRange.toString(), "sasIpRange");
+        SasImplUtils.validateNoNewline(cacheControl, "cacheControl");
+        SasImplUtils.validateNoNewline(contentDisposition, "contentDisposition");
+        SasImplUtils.validateNoNewline(contentEncoding, "contentEncoding");
+        SasImplUtils.validateNoNewline(contentLanguage, "contentLanguage");
+        SasImplUtils.validateNoNewline(contentType, "contentType");
 
         final String resource;
         if (CoreUtils.isNullOrEmpty(filePath)) {
