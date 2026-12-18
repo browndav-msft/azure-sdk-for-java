@@ -89,6 +89,7 @@ public class DataLakeFileSystemClientBuilder implements TokenCredentialTrait<Dat
     private Configuration configuration;
     private DataLakeServiceVersion version;
     private DataLakeAudience audience;
+    private Integer defaultRequestPriority;
 
     /**
      * Creates a builder instance that is able to configure and construct {@link DataLakeFileSystemClient
@@ -127,7 +128,7 @@ public class DataLakeFileSystemClientBuilder implements TokenCredentialTrait<Dat
             ? httpPipeline
             : BuilderHelper.buildPipeline(storageSharedKeyCredential, tokenCredential, azureSasCredential, endpoint,
                 retryOptions, coreRetryOptions, logOptions, clientOptions, httpClient, perCallPolicies,
-                perRetryPolicies, configuration, audience, LOGGER);
+                perRetryPolicies, configuration, audience, LOGGER, defaultRequestPriority);
     }
 
     /**
@@ -552,6 +553,19 @@ public class DataLakeFileSystemClientBuilder implements TokenCredentialTrait<Dat
     public DataLakeFileSystemClientBuilder serviceVersion(DataLakeServiceVersion version) {
         blobContainerClientBuilder.serviceVersion(TransformUtils.toBlobServiceVersion(version));
         this.version = version;
+        return this;
+    }
+
+    /**
+     * Sets the default priority for requests sent by clients built from this builder.
+     * Valid values range from {@code 0} (highest priority) to {@code 7} (lowest priority).
+     * The service uses {@code 3} when unset or an out-of-range value is sent.
+     * @param defaultRequestPriority The default request priority, or {@code null} to send no header.
+     * @return the updated DataLakeFileSystemClientBuilder object
+     */
+    public DataLakeFileSystemClientBuilder defaultRequestPriority(Integer defaultRequestPriority) {
+        this.defaultRequestPriority = defaultRequestPriority;
+        blobContainerClientBuilder.defaultRequestPriority(defaultRequestPriority);
         return this;
     }
 

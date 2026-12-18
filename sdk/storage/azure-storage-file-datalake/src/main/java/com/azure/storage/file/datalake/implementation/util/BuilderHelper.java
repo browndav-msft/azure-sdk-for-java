@@ -40,6 +40,7 @@ import com.azure.storage.common.policy.DataLocalityPolicy;
 import com.azure.storage.common.policy.MetadataValidationPolicy;
 import com.azure.storage.common.policy.RequestRetryOptions;
 import com.azure.storage.common.policy.ResponseValidationPolicyBuilder;
+import com.azure.storage.common.policy.RequestPriorityPolicy;
 import com.azure.storage.common.policy.ScrubEtagPolicy;
 import com.azure.storage.common.policy.StorageBearerTokenChallengeAuthorizationPolicy;
 import com.azure.storage.common.policy.StorageSharedKeyCredentialPolicy;
@@ -93,7 +94,7 @@ public final class BuilderHelper {
         RequestRetryOptions retryOptions, RetryOptions coreRetryOptions, HttpLogOptions logOptions,
         ClientOptions clientOptions, HttpClient httpClient, List<HttpPipelinePolicy> perCallPolicies,
         List<HttpPipelinePolicy> perRetryPolicies, Configuration configuration, DataLakeAudience audience,
-        ClientLogger logger) {
+        ClientLogger logger, Integer defaultRequestPriority) {
 
         CredentialValidator.validateCredentialsNotAmbiguous(storageSharedKeyCredential, tokenCredential,
             azureSasCredential, null, logger);
@@ -110,6 +111,9 @@ public final class BuilderHelper {
         policies.add(BuilderUtils.createRetryPolicy(retryOptions, coreRetryOptions, logger));
 
         policies.add(new AddDatePolicy());
+        if (defaultRequestPriority != null) {
+            policies.add(new RequestPriorityPolicy(defaultRequestPriority));
+        }
 
         policies.add(new AddHeadersFromContextPolicy());
 
@@ -272,5 +276,16 @@ public final class BuilderHelper {
      */
     public static void logCredentialChange(ClientLogger logger, String newCredentialType) {
         logger.info("Credential set to '{}' when it was previously configured.", newCredentialType);
+    }
+
+    public static HttpPipeline buildPipeline(StorageSharedKeyCredential storageSharedKeyCredential,
+        TokenCredential tokenCredential, AzureSasCredential azureSasCredential, String endpoint,
+        RequestRetryOptions retryOptions, RetryOptions coreRetryOptions, HttpLogOptions logOptions,
+        ClientOptions clientOptions, HttpClient httpClient, List<HttpPipelinePolicy> perCallPolicies,
+        List<HttpPipelinePolicy> perRetryPolicies, Configuration configuration, DataLakeAudience audience,
+        ClientLogger logger) {
+        return buildPipeline(storageSharedKeyCredential, tokenCredential, azureSasCredential, endpoint, retryOptions,
+            coreRetryOptions, logOptions, clientOptions, httpClient, perCallPolicies, perRetryPolicies, configuration,
+            audience, logger, null);
     }
 }

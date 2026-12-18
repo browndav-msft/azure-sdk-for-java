@@ -80,6 +80,45 @@ public class BuilderHelperTests {
     }
 
     @Test
+    public void dataLakeBuilderDefaultRequestPrioritySanity() {
+        HttpHeaderName priorityHeader = HttpHeaderName.fromString("x-ms-request-priority");
+        HttpClient transport = request -> {
+            assertEquals("5", request.getHeaders().getValue(priorityHeader));
+            return Mono.just(new MockHttpResponse(request, 200));
+        };
+        assertTrue(new DataLakeServiceClientBuilder().endpoint(DFS_ENDPOINT)
+            .credential(CREDENTIALS)
+            .httpClient(transport)
+            .defaultRequestPriority(5)
+            .buildClient()
+            .getFileSystemClient("filesystem")
+            .exists());
+        assertTrue(new DataLakeFileSystemClientBuilder().endpoint(DFS_ENDPOINT)
+            .fileSystemName("filesystem")
+            .credential(CREDENTIALS)
+            .httpClient(transport)
+            .defaultRequestPriority(5)
+            .buildClient()
+            .exists());
+        assertTrue(new DataLakePathClientBuilder().endpoint(DFS_ENDPOINT)
+            .fileSystemName("filesystem")
+            .pathName("path")
+            .credential(CREDENTIALS)
+            .httpClient(transport)
+            .defaultRequestPriority(5)
+            .buildFileClient()
+            .exists());
+        assertTrue(new DataLakePathClientBuilder().endpoint(DFS_ENDPOINT)
+            .fileSystemName("filesystem")
+            .pathName("directory")
+            .credential(CREDENTIALS)
+            .httpClient(transport)
+            .defaultRequestPriority(5)
+            .buildDirectoryClient()
+            .exists());
+    }
+
+    @Test
     public void customDfsSessionAcquisitionUsesDataLakeBuilderTransportSync() {
         customDfsSessionAcquisitionUsesDataLakeBuilderTransport(false);
     }

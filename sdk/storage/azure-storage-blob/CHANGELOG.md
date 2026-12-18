@@ -3,6 +3,7 @@
 ## 12.38.0-beta.2 (Unreleased)
 
 ### Features Added
+- Added `defaultRequestPriority(Integer)` to Blob client builders. It sends `x-ms-request-priority` on requests; `0` is highest, `3` is the service default, and `7` is lowest.
 - Added support for service version 2026-12-06.
 - Session-based authentication now also applies to Blob GET requests that use structured message content validation
   (`ContentValidationAlgorithm.CRC64` or `AUTO`). Previously, these requests always used bearer token authentication.

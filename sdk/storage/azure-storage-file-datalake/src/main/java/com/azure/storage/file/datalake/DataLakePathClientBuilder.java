@@ -97,6 +97,7 @@ public final class DataLakePathClientBuilder
     private DataLakeServiceVersion version;
     private CpkInfo customerProvidedKey;
     private DataLakeAudience audience;
+    private Integer defaultRequestPriority;
 
     /**
      * Creates a builder instance that is able to configure and construct {@link DataLakeFileClient FileClients}, {@link
@@ -135,7 +136,7 @@ public final class DataLakePathClientBuilder
             ? httpPipeline
             : BuilderHelper.buildPipeline(storageSharedKeyCredential, tokenCredential, azureSasCredential, endpoint,
                 retryOptions, coreRetryOptions, logOptions, clientOptions, httpClient, perCallPolicies,
-                perRetryPolicies, configuration, audience, LOGGER);
+                perRetryPolicies, configuration, audience, LOGGER, defaultRequestPriority);
     }
 
     /**
@@ -654,6 +655,19 @@ public final class DataLakePathClientBuilder
     public DataLakePathClientBuilder serviceVersion(DataLakeServiceVersion version) {
         blobClientBuilder.serviceVersion(TransformUtils.toBlobServiceVersion(version));
         this.version = version;
+        return this;
+    }
+
+    /**
+     * Sets the default priority for requests sent by clients built from this builder.
+     * Valid values range from {@code 0} (highest priority) to {@code 7} (lowest priority).
+     * The service uses {@code 3} when unset or an out-of-range value is sent.
+     * @param defaultRequestPriority The default request priority, or {@code null} to send no header.
+     * @return the updated DataLakePathClientBuilder object
+     */
+    public DataLakePathClientBuilder defaultRequestPriority(Integer defaultRequestPriority) {
+        this.defaultRequestPriority = defaultRequestPriority;
+        blobClientBuilder.defaultRequestPriority(defaultRequestPriority);
         return this;
     }
 

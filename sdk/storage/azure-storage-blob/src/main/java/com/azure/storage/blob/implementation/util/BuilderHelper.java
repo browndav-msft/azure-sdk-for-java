@@ -46,6 +46,7 @@ import com.azure.storage.common.policy.ExpectContinueOptions;
 import com.azure.storage.common.policy.MetadataValidationPolicy;
 import com.azure.storage.common.policy.RequestRetryOptions;
 import com.azure.storage.common.policy.ResponseValidationPolicyBuilder;
+import com.azure.storage.common.policy.RequestPriorityPolicy;
 import com.azure.storage.common.policy.ScrubEtagPolicy;
 import com.azure.storage.common.policy.StorageBearerTokenChallengeAuthorizationPolicy;
 import com.azure.storage.common.policy.StorageContentValidationDecodingPolicy;
@@ -106,7 +107,7 @@ public final class BuilderHelper {
         ClientOptions clientOptions, HttpClient httpClient, List<HttpPipelinePolicy> perCallPolicies,
         List<HttpPipelinePolicy> perRetryPolicies, Configuration configuration, BlobAudience audience,
         ExpectContinueOptions expectContinueOptions, ClientLogger logger, SessionContext sessionContext,
-        BlobServiceVersion serviceVersion) {
+        BlobServiceVersion serviceVersion, Integer defaultRequestPriority) {
 
         CredentialValidator.validateCredentialsNotAmbiguous(storageSharedKeyCredential, tokenCredential,
             azureSasCredential, sasToken, logger);
@@ -129,6 +130,9 @@ public final class BuilderHelper {
         policies.add(BuilderUtils.createRetryPolicy(retryOptions, coreRetryOptions, logger));
 
         policies.add(new AddDatePolicy());
+        if (defaultRequestPriority != null) {
+            policies.add(new RequestPriorityPolicy(defaultRequestPriority));
+        }
 
         policies.add(new AddHeadersFromContextPolicy());
 
@@ -392,4 +396,15 @@ public final class BuilderHelper {
         logger.info("Credential set to '{}' when it was previously configured.", newCredentialType);
     }
 
+    public static HttpPipeline buildPipeline(StorageSharedKeyCredential storageSharedKeyCredential,
+        TokenCredential tokenCredential, AzureSasCredential azureSasCredential, String sasToken, String endpoint,
+        RequestRetryOptions retryOptions, RetryOptions coreRetryOptions, HttpLogOptions logOptions,
+        ClientOptions clientOptions, HttpClient httpClient, List<HttpPipelinePolicy> perCallPolicies,
+        List<HttpPipelinePolicy> perRetryPolicies, Configuration configuration, BlobAudience audience,
+        ExpectContinueOptions expectContinueOptions, ClientLogger logger, SessionContext sessionContext,
+        BlobServiceVersion serviceVersion) {
+        return buildPipeline(storageSharedKeyCredential, tokenCredential, azureSasCredential, sasToken, endpoint,
+            retryOptions, coreRetryOptions, logOptions, clientOptions, httpClient, perCallPolicies, perRetryPolicies,
+            configuration, audience, expectContinueOptions, logger, sessionContext, serviceVersion, null);
+    }
 }

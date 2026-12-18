@@ -110,6 +110,58 @@ public class BuilderHelperTests {
             .setHeader(HttpHeaderName.CONTENT_LENGTH, "0");
     }
 
+    @ParameterizedTest
+    @CsvSource({ "0", "3", "7", "-1", "8" })
+    public void blobClientDefaultRequestPrioritySync(Integer priority) {
+        HttpHeaderName priorityHeader = HttpHeaderName.fromString("x-ms-request-priority");
+        HttpClient transport = request -> {
+            assertEquals(priority.toString(), request.getHeaders().getValue(priorityHeader));
+            return Mono.just(new MockHttpResponse(request, 200));
+        };
+        BlobClient client = new BlobClientBuilder().endpoint(ENDPOINT)
+            .containerName("container")
+            .blobName("blob")
+            .credential(CREDENTIALS)
+            .httpClient(transport)
+            .defaultRequestPriority(priority)
+            .buildClient();
+        assertTrue(client.exists());
+    }
+
+    @ParameterizedTest
+    @CsvSource({ "0", "3", "7", "-1", "8" })
+    public void blobClientDefaultRequestPriorityAsync(Integer priority) {
+        HttpHeaderName priorityHeader = HttpHeaderName.fromString("x-ms-request-priority");
+        HttpClient transport = request -> {
+            assertEquals(priority.toString(), request.getHeaders().getValue(priorityHeader));
+            return Mono.just(new MockHttpResponse(request, 200));
+        };
+        BlobAsyncClient client = new BlobClientBuilder().endpoint(ENDPOINT)
+            .containerName("container")
+            .blobName("blob")
+            .credential(CREDENTIALS)
+            .httpClient(transport)
+            .defaultRequestPriority(priority)
+            .buildAsyncClient();
+        assertTrue(client.exists().block());
+    }
+
+    @Test
+    public void blobClientUnsetDefaultRequestPrioritySendsNoHeader() {
+        HttpHeaderName priorityHeader = HttpHeaderName.fromString("x-ms-request-priority");
+        HttpClient transport = request -> {
+            assertNull(request.getHeaders().getValue(priorityHeader));
+            return Mono.just(new MockHttpResponse(request, 200));
+        };
+        BlobClient client = new BlobClientBuilder().endpoint(ENDPOINT)
+            .containerName("container")
+            .blobName("blob")
+            .credential(CREDENTIALS)
+            .httpClient(transport)
+            .buildClient();
+        assertTrue(client.exists());
+    }
+
     /**
      * Tests that a new date will be applied to every retry when using the default pipeline builder.
      */

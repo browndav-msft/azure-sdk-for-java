@@ -105,6 +105,7 @@ public final class SpecializedBlobClientBuilder implements TokenCredentialTrait<
     private Configuration configuration;
     private BlobServiceVersion version;
     private BlobAudience audience;
+    private Integer defaultRequestPriority;
     private ExpectContinueOptions expectContinueOptions;
     private SessionContext sessionContext = new SessionContext();
 
@@ -263,7 +264,7 @@ public final class SpecializedBlobClientBuilder implements TokenCredentialTrait<
             : BuilderHelper.buildPipeline(storageSharedKeyCredential, tokenCredential, azureSasCredential, sasToken,
                 endpoint, retryOptions, coreRetryOptions, logOptions, clientOptions, httpClient, perCallPolicies,
                 perRetryPolicies, configuration, audience, expectContinueOptions, LOGGER, sessionContext,
-                getServiceVersion());
+                getServiceVersion(), defaultRequestPriority);
     }
 
     private BlobServiceVersion getServiceVersion() {
@@ -788,6 +789,18 @@ public final class SpecializedBlobClientBuilder implements TokenCredentialTrait<
      */
     public SpecializedBlobClientBuilder serviceVersion(BlobServiceVersion version) {
         this.version = version;
+        return this;
+    }
+
+    /**
+     * Sets the default priority for requests sent by clients built from this builder.
+     * Valid values range from {@code 0} (highest priority) to {@code 7} (lowest priority).
+     * The service uses {@code 3} when unset or an out-of-range value is sent.
+     * @param defaultRequestPriority The default request priority, or {@code null} to send no header.
+     * @return the updated SpecializedBlobClientBuilder object
+     */
+    public SpecializedBlobClientBuilder defaultRequestPriority(Integer defaultRequestPriority) {
+        this.defaultRequestPriority = defaultRequestPriority;
         return this;
     }
 
