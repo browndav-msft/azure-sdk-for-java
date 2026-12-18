@@ -123,6 +123,9 @@ directive:
   transform: >
     for (const paths of [$.paths, $["x-ms-paths"]]) {
       for (const path of Object.values(paths || {})) {
+        if (Array.isArray(path.parameters)) {
+          path.parameters = path.parameters.filter(p => p.$ref !== "#/parameters/RequestPriority");
+        }
         for (const operation of Object.values(path)) {
           if (operation && Array.isArray(operation.parameters)) {
             operation.parameters = operation.parameters.filter(p => p.$ref !== "#/parameters/RequestPriority");
