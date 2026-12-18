@@ -6,6 +6,7 @@ package com.azure.storage.queue.sas;
 import com.azure.core.util.Configuration;
 import com.azure.storage.common.StorageSharedKeyCredential;
 import com.azure.storage.common.implementation.Constants;
+import com.azure.storage.common.implementation.SasImplUtils;
 import com.azure.storage.common.implementation.StorageImplUtils;
 import com.azure.storage.common.sas.SasIpRange;
 import com.azure.storage.common.sas.SasProtocol;
@@ -307,6 +308,8 @@ public final class QueueServiceSasSignatureValues {
      * @return A new {@link QueueServiceSasQueryParameters} represented by the current builder.
      * @throws IllegalStateException If the HMAC-SHA256 algorithm isn't supported, if the key isn't a valid Base64
      * encoded string, or the UTF-8 charset isn't supported.
+     * @throws IllegalArgumentException If a value written into the string-to-sign contains a newline ('\n')
+     * character.
      * @throws NullPointerException If {@code storageSharedKeyCredentials} is null.
      * @deprecated Please use the generateSas(QueueServiceSasSignatureValues) method on the desired queue client
      * after initializing {@link QueueServiceSasSignatureValues}.
@@ -317,6 +320,8 @@ public final class QueueServiceSasSignatureValues {
         StorageImplUtils.assertNotNull("storageSharedKeyCredentials", storageSharedKeyCredentials);
 
         // Signature is generated on the un-url-encoded values.
+        SasImplUtils.validateNoNewLine(storageSharedKeyCredentials.getAccountName(),
+            "StorageSharedKeyCredential.AccountName");
         String canonicalName = getCanonicalName(storageSharedKeyCredentials.getAccountName(), queueName);
         String stringToSign = stringToSign(canonicalName);
         String signature = storageSharedKeyCredentials.computeHmac256(stringToSign);
@@ -338,6 +343,11 @@ public final class QueueServiceSasSignatureValues {
     }
 
     private String stringToSign(String canonicalName) {
+        SasImplUtils.validateNoNewLine(this.permissions, "Permissions");
+        SasImplUtils.validateNoNewLine(this.queueName, "QueueName");
+        SasImplUtils.validateNoNewLine(this.identifier, "Identifier");
+        SasImplUtils.validateNoNewLine(this.sasIpRange == null ? null : this.sasIpRange.toString(), "IPRange");
+        SasImplUtils.validateNoNewLine(VERSION, "Version");
         return String.join("\n", this.permissions == null ? "" : this.permissions,
             this.startTime == null ? "" : Constants.ISO_8601_UTC_DATE_FORMATTER.format(this.startTime),
             this.expiryTime == null ? "" : Constants.ISO_8601_UTC_DATE_FORMATTER.format(this.expiryTime), canonicalName,

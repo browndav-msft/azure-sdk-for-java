@@ -28,6 +28,8 @@ import static com.azure.storage.common.implementation.SasImplUtils.formatQueryPa
 import static com.azure.storage.common.implementation.SasImplUtils.formatRequestHeaders;
 import static com.azure.storage.common.implementation.SasImplUtils.formatRequestQueryParameters;
 import static com.azure.storage.common.implementation.SasImplUtils.tryAppendQueryParameter;
+import static com.azure.storage.common.implementation.SasImplUtils.validateEntriesNoNewLine;
+import static com.azure.storage.common.implementation.SasImplUtils.validateNoNewLine;
 
 /**
  * This class provides helper methods for common blob service sas patterns.
@@ -167,6 +169,7 @@ public class BlobSasImplUtil {
         ensureState();
 
         // Signature is generated on the un-url-encoded values.
+        validateNoNewLine(storageSharedKeyCredentials.getAccountName(), "StorageSharedKeyCredential.AccountName");
         final String canonicalName = getCanonicalName(storageSharedKeyCredentials.getAccountName());
         final String stringToSign = stringToSign(canonicalName);
         StorageImplUtils.logStringToSign(LOGGER, stringToSign, context);
@@ -209,6 +212,7 @@ public class BlobSasImplUtil {
         ensureState();
 
         // Signature is generated on the un-url-encoded values.
+        validateNoNewLine(accountName, "accountName");
         final String canonicalName = getCanonicalName(accountName);
         final String stringToSign = stringToSign(delegationKey, canonicalName);
         StorageImplUtils.logStringToSign(LOGGER, stringToSign, context);
@@ -365,7 +369,34 @@ public class BlobSasImplUtil {
             : "/blob/" + account + "/" + containerName + "/" + blobName.replace('\\', '/');
     }
 
+    /**
+     * Validates the caller-supplied fields shared by the service and user delegation strings-to-sign. Date, enum, and
+     * SDK-computed values cannot contain a newline and are not validated.
+     */
+    private void validateCommonFields() {
+        validateNoNewLine(this.permissions, "Permissions");
+        validateNoNewLine(this.containerName, "ContainerName");
+        validateNoNewLine(this.blobName, "BlobName");
+        validateNoNewLine(this.sasIpRange == null ? null : this.sasIpRange.toString(), "IPRange");
+        validateNoNewLine(VERSION, "Version");
+        if (this.snapshotId != null) {
+            validateNoNewLine(this.snapshotId, "Snapshot");
+        } else {
+            validateNoNewLine(this.versionId, "BlobVersionId");
+        }
+        validateNoNewLine(this.cacheControl, "CacheControl");
+        validateNoNewLine(this.contentDisposition, "ContentDisposition");
+        validateNoNewLine(this.contentEncoding, "ContentEncoding");
+        validateNoNewLine(this.contentLanguage, "ContentLanguage");
+        validateNoNewLine(this.contentType, "ContentType");
+    }
+
     private String stringToSign(String canonicalName) {
+        validateCommonFields();
+        validateNoNewLine(this.identifier, "Identifier");
+        if (VERSION.compareTo(BlobServiceVersion.V2020_10_02.getVersion()) > 0) {
+            validateNoNewLine(this.encryptionScope, "EncryptionScope");
+        }
         String versionSegment = this.snapshotId == null ? this.versionId : this.snapshotId;
         if (VERSION.compareTo(BlobServiceVersion.V2020_10_02.getVersion()) <= 0) {
             return String.join("\n", this.permissions == null ? "" : permissions,
@@ -396,6 +427,26 @@ public class BlobSasImplUtil {
     }
 
     private String stringToSign(final UserDelegationKey key, String canonicalName) {
+        validateCommonFields();
+        validateNoNewLine(key.getSignedObjectId(), "UserDelegationKey.SignedObjectId");
+        validateNoNewLine(key.getSignedTenantId(), "UserDelegationKey.SignedTenantId");
+        validateNoNewLine(key.getSignedService(), "UserDelegationKey.SignedService");
+        validateNoNewLine(key.getSignedVersion(), "UserDelegationKey.SignedVersion");
+        if (VERSION.compareTo(BlobServiceVersion.V2019_12_12.getVersion()) > 0) {
+            validateNoNewLine(this.authorizedAadObjectId, "PreauthorizedAgentObjectId");
+            validateNoNewLine(this.correlationId, "CorrelationId");
+        }
+        if (VERSION.compareTo(BlobServiceVersion.V2020_10_02.getVersion()) > 0) {
+            validateNoNewLine(this.encryptionScope, "EncryptionScope");
+        }
+        if (VERSION.compareTo(BlobServiceVersion.V2025_05_05.getVersion()) > 0) {
+            validateNoNewLine(key.getSignedDelegatedUserTenantId(), "UserDelegationKey.SignedDelegatedUserTenantId");
+            validateNoNewLine(this.delegatedUserObjectId, "DelegatedUserObjectId");
+        }
+        if (VERSION.compareTo(BlobServiceVersion.V2026_02_06.getVersion()) > 0) {
+            validateEntriesNoNewLine(this.requestHeaders, "RequestHeaders");
+            validateEntriesNoNewLine(this.requestQueryParameters, "RequestQueryParameters");
+        }
         String versionSegment = this.snapshotId == null ? this.versionId : this.snapshotId;
         if (VERSION.compareTo(BlobServiceVersion.V2019_12_12.getVersion()) <= 0) {
             return String.join("\n", this.permissions == null ? "" : this.permissions,

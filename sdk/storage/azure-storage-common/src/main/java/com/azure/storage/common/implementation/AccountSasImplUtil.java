@@ -16,6 +16,7 @@ import java.util.function.Consumer;
 
 import static com.azure.storage.common.implementation.SasImplUtils.formatQueryParameterDate;
 import static com.azure.storage.common.implementation.SasImplUtils.tryAppendQueryParameter;
+import static com.azure.storage.common.implementation.SasImplUtils.validateNoNewLine;
 
 /**
  * This class provides helper methods for common account sas patterns.
@@ -103,6 +104,12 @@ public class AccountSasImplUtil {
     }
 
     private String stringToSign(final StorageSharedKeyCredential storageSharedKeyCredentials) {
+        validateNoNewLine(storageSharedKeyCredentials.getAccountName(), "StorageSharedKeyCredential.AccountName");
+        validateNoNewLine(this.permissions, "Permissions");
+        validateNoNewLine(this.services, "Services");
+        validateNoNewLine(this.resourceTypes, "ResourceTypes");
+        validateNoNewLine(this.sasIpRange == null ? null : this.sasIpRange.toString(), "IPRange");
+        validateNoNewLine(VERSION, "Version");
         if (VERSION.compareTo("2020-10-02") <= 0) {
             return String.join("\n", storageSharedKeyCredentials.getAccountName(),
                 AccountSasPermission.parse(this.permissions).toString(), // guarantees ordering
@@ -113,6 +120,7 @@ public class AccountSasImplUtil {
                 this.protocol == null ? "" : this.protocol.toString(), VERSION, "" // Account SAS requires an additional newline character
             );
         } else {
+            validateNoNewLine(this.encryptionScope, "EncryptionScope");
             return String.join("\n", storageSharedKeyCredentials.getAccountName(),
                 AccountSasPermission.parse(this.permissions).toString(), // guarantees ordering
                 this.services, resourceTypes,

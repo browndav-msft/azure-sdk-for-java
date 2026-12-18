@@ -5,6 +5,7 @@ package com.azure.storage.common.implementation;
 
 import com.azure.core.http.HttpPipeline;
 import com.azure.core.util.CoreUtils;
+import com.azure.core.util.logging.ClientLogger;
 import com.azure.storage.common.StorageSharedKeyCredential;
 import com.azure.storage.common.Utility;
 import com.azure.storage.common.policy.StorageSharedKeyCredentialPolicy;
@@ -22,6 +23,8 @@ import java.util.TreeMap;
  * RESERVED FOR INTERNAL USE.
  */
 public class SasImplUtils {
+    private static final ClientLogger LOGGER = new ClientLogger(SasImplUtils.class);
+
     /**
      * Extracts the {@link StorageSharedKeyCredential} from a {@link HttpPipeline}
      * @param pipeline {@link HttpPipeline}
@@ -35,6 +38,48 @@ public class SasImplUtils {
             }
         }
         return null;
+    }
+
+    /**
+     * Validates that a caller-supplied value that will be written into a SAS string-to-sign does not contain a newline
+     * ({@code '\n'}) character. The string-to-sign is newline-delimited, so a newline in a field value would shift the
+     * remaining fields. {@code null} values are allowed.
+     * <p>
+     * The offending value is never included in the exception message.
+     *
+     * @param value The value to validate.
+     * @param fieldName The name of the SAS field being validated, used in the exception message.
+     * @throws IllegalArgumentException If {@code value} contains a newline character.
+     */
+    public static void validateNoNewLine(String value, String fieldName) {
+        if (value != null && value.indexOf('\n') >= 0) {
+            throw LOGGER.logExceptionAsError(new IllegalArgumentException(
+                "SAS field '" + fieldName + "' cannot contain a newline ('\\n') character."));
+        }
+    }
+
+    /**
+     * Validates that no entry name or value of a map that will be written into a SAS string-to-sign (such as request
+     * headers or request query parameters) contains a newline ({@code '\n'}) character. A {@code null} map is allowed.
+     * <p>
+     * The offending entry is never included in the exception message.
+     *
+     * @param entries The map entries to validate.
+     * @param fieldName The name of the SAS field being validated, used in the exception message.
+     * @throws IllegalArgumentException If any entry name or value contains a newline character.
+     */
+    public static void validateEntriesNoNewLine(Map<String, String> entries, String fieldName) {
+        if (entries == null) {
+            return;
+        }
+        for (Map.Entry<String, String> entry : entries.entrySet()) {
+            String key = entry.getKey();
+            String value = entry.getValue();
+            if ((key != null && key.indexOf('\n') >= 0) || (value != null && value.indexOf('\n') >= 0)) {
+                throw LOGGER.logExceptionAsError(new IllegalArgumentException("SAS field '" + fieldName
+                    + "' cannot contain an entry name or value with a newline ('\\n') " + "character."));
+            }
+        }
     }
 
     /**

@@ -5,6 +5,10 @@
 ### Features Added
 - Added support for service version 2027-03-07.
 
+### Bugs Fixed
+- Queue SAS generation now throws `IllegalArgumentException` when a caller-supplied value included in the
+  string-to-sign contains a newline (`\n`) character.
+
 ### Other Changes
 
 #### Dependency Updates

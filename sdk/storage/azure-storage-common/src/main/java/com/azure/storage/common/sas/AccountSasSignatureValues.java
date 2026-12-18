@@ -6,6 +6,7 @@ package com.azure.storage.common.sas;
 import com.azure.core.util.Configuration;
 import com.azure.storage.common.StorageSharedKeyCredential;
 import com.azure.storage.common.implementation.Constants;
+import com.azure.storage.common.implementation.SasImplUtils;
 import com.azure.storage.common.implementation.StorageImplUtils;
 
 import java.time.OffsetDateTime;
@@ -307,6 +308,8 @@ public final class AccountSasSignatureValues {
      * @throws RuntimeException If the HMAC-SHA256 signature for {@code storageSharedKeyCredentials} fails to generate.
      * @throws NullPointerException If any of {@code storageSharedKeyCredentials}, {@code services},
      * {@code resourceTypes}, {@code expiryTime}, or {@code permissions} is null.
+     * @throws IllegalArgumentException If a value written into the string-to-sign contains a newline ('\n')
+     * character.
      * @see <a href=https://docs.microsoft.com/rest/api/storageservices/create-account-sas>Create an account SAS</a>
      * @deprecated Please use the generateAccountSas(AccountSasSignatureValues) method on the desired service client
      * after initializing {@link AccountSasSignatureValues}.
@@ -329,6 +332,13 @@ public final class AccountSasSignatureValues {
     }
 
     private String stringToSign(final StorageSharedKeyCredential storageSharedKeyCredentials) {
+        SasImplUtils.validateNoNewLine(storageSharedKeyCredentials.getAccountName(),
+            "StorageSharedKeyCredential.AccountName");
+        SasImplUtils.validateNoNewLine(this.permissions, "Permissions");
+        SasImplUtils.validateNoNewLine(this.services, "Services");
+        SasImplUtils.validateNoNewLine(this.resourceTypes, "ResourceTypes");
+        SasImplUtils.validateNoNewLine(this.sasIpRange == null ? null : this.sasIpRange.toString(), "IPRange");
+        SasImplUtils.validateNoNewLine(VERSION_DEPRECATED_SHARED_KEY_SAS_STRING_TO_SIGN, "Version");
         return String.join("\n", storageSharedKeyCredentials.getAccountName(),
             AccountSasPermission.parse(this.permissions).toString(), // guarantees ordering
             this.services, resourceTypes,

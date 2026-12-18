@@ -11,6 +11,10 @@
   it with `SessionContext.setSessionMode(SessionMode.ENABLED)`; the default `AUTO` mode currently resolves to `SessionMode.DISABLED`.
 - Added support for service version 2027-03-07.
 
+### Bugs Fixed
+- Blob SAS generation now throws `IllegalArgumentException` when a caller-supplied value included in the
+  string-to-sign contains a newline (`\n`) character.
+
 ### Breaking Changes
 
 - Changed the default response serialization format for `listBlobs` and `listBlobsByHierarchy` from XML to Apache Arrow

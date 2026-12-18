@@ -11,6 +11,10 @@
   `Context` (see `DataLocalityPolicy.LAYOUT_ENDPOINT_KEY`), for internal use by data-locality-aware download paths.
 - Added support for service version 2027-03-07.
 
+### Bugs Fixed
+- Account SAS generation now throws `IllegalArgumentException` when a caller-supplied value included in the
+  string-to-sign contains a newline (`\n`) character.
+
 ## 12.36.2 (2026-11-03)
 
 ### Bugs Fixed

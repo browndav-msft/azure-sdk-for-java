@@ -7,6 +7,7 @@ import com.azure.core.util.Configuration;
 import com.azure.core.util.CoreUtils;
 import com.azure.storage.common.StorageSharedKeyCredential;
 import com.azure.storage.common.implementation.Constants;
+import com.azure.storage.common.implementation.SasImplUtils;
 import com.azure.storage.common.implementation.StorageImplUtils;
 import com.azure.storage.common.sas.SasIpRange;
 import com.azure.storage.common.sas.SasProtocol;
@@ -473,7 +474,8 @@ public final class ShareServiceSasSignatureValues {
      * @return {@link ShareServiceSasQueryParameters}
      * @throws IllegalStateException If the HMAC-SHA256 algorithm isn't supported, if the key isn't a valid Base64
      * encoded string, or the UTF-8 charset isn't supported.
-     * @throws IllegalArgumentException if {@link #getPermissions()} contains an invalid character for the SAS resource.
+     * @throws IllegalArgumentException if {@link #getPermissions()} contains an invalid character for the SAS resource,
+     * or if a value written into the string-to-sign contains a newline ('\n') character.
      * @throws NullPointerException If {@code storageSharedKeyCredentials} is null.
      * @deprecated Please use the generateSas(ShareServiceSasSignatureValues) method on the desired share/file/directory
      * client after initializing {@link ShareServiceSasSignatureValues}.
@@ -501,6 +503,8 @@ public final class ShareServiceSasSignatureValues {
         }
 
         // Signature is generated on the un-url-encoded values.
+        SasImplUtils.validateNoNewLine(storageSharedKeyCredentials.getAccountName(),
+            "StorageSharedKeyCredential.AccountName");
         String canonicalName = getCanonicalName(storageSharedKeyCredentials.getAccountName(), shareName, filePath);
         String stringToSign = stringToSign(canonicalName);
         String signature = storageSharedKeyCredentials.computeHmac256(stringToSign);
@@ -528,6 +532,17 @@ public final class ShareServiceSasSignatureValues {
     }
 
     private String stringToSign(String canonicalName) {
+        SasImplUtils.validateNoNewLine(this.permissions, "Permissions");
+        SasImplUtils.validateNoNewLine(this.shareName, "ShareName");
+        SasImplUtils.validateNoNewLine(this.filePath, "FilePath");
+        SasImplUtils.validateNoNewLine(this.identifier, "Identifier");
+        SasImplUtils.validateNoNewLine(this.sasIpRange == null ? null : this.sasIpRange.toString(), "IPRange");
+        SasImplUtils.validateNoNewLine(VERSION, "Version");
+        SasImplUtils.validateNoNewLine(this.cacheControl, "CacheControl");
+        SasImplUtils.validateNoNewLine(this.contentDisposition, "ContentDisposition");
+        SasImplUtils.validateNoNewLine(this.contentEncoding, "ContentEncoding");
+        SasImplUtils.validateNoNewLine(this.contentLanguage, "ContentLanguage");
+        SasImplUtils.validateNoNewLine(this.contentType, "ContentType");
         return String.join("\n", this.permissions == null ? "" : this.permissions,
             this.startTime == null ? "" : Constants.ISO_8601_UTC_DATE_FORMATTER.format(this.startTime),
             this.expiryTime == null ? "" : Constants.ISO_8601_UTC_DATE_FORMATTER.format(this.expiryTime), canonicalName,

@@ -28,6 +28,8 @@ import static com.azure.storage.common.implementation.SasImplUtils.formatQueryPa
 import static com.azure.storage.common.implementation.SasImplUtils.formatRequestHeaders;
 import static com.azure.storage.common.implementation.SasImplUtils.formatRequestQueryParameters;
 import static com.azure.storage.common.implementation.SasImplUtils.tryAppendQueryParameter;
+import static com.azure.storage.common.implementation.SasImplUtils.validateEntriesNoNewLine;
+import static com.azure.storage.common.implementation.SasImplUtils.validateNoNewLine;
 
 /**
  * This class provides helper methods for common datalake service sas patterns.
@@ -150,6 +152,7 @@ public class DataLakeSasImplUtil {
         ensureState();
 
         // Signature is generated on the un-url-encoded values.
+        validateNoNewLine(storageSharedKeyCredentials.getAccountName(), "StorageSharedKeyCredential.AccountName");
         final String canonicalName = getCanonicalName(storageSharedKeyCredentials.getAccountName());
         final String stringToSign = stringToSign(canonicalName);
         StorageImplUtils.logStringToSign(LOGGER, stringToSign, context);
@@ -192,6 +195,7 @@ public class DataLakeSasImplUtil {
         ensureState();
 
         // Signature is generated on the un-url-encoded values.
+        validateNoNewLine(accountName, "accountName");
         final String canonicalName = getCanonicalName(accountName);
         final String stringToSign = stringToSign(delegationKey, canonicalName);
         StorageImplUtils.logStringToSign(LOGGER, stringToSign, context);
@@ -343,7 +347,29 @@ public class DataLakeSasImplUtil {
             : String.format("/blob/%s/%s/%s", account, fileSystemName, pathName.replace("\\", "/"));
     }
 
+    /**
+     * Validates the caller-supplied fields shared by the service and user delegation strings-to-sign. Date, enum, and
+     * SDK-computed values cannot contain a newline and are not validated.
+     */
+    private void validateCommonFields() {
+        validateNoNewLine(this.permissions, "Permissions");
+        validateNoNewLine(this.fileSystemName, "FileSystemName");
+        validateNoNewLine(this.pathName, "Path");
+        validateNoNewLine(this.sasIpRange == null ? null : this.sasIpRange.toString(), "IPRange");
+        validateNoNewLine(VERSION, "Version");
+        validateNoNewLine(this.cacheControl, "CacheControl");
+        validateNoNewLine(this.contentDisposition, "ContentDisposition");
+        validateNoNewLine(this.contentEncoding, "ContentEncoding");
+        validateNoNewLine(this.contentLanguage, "ContentLanguage");
+        validateNoNewLine(this.contentType, "ContentType");
+    }
+
     public String stringToSign(String canonicalName) {
+        validateCommonFields();
+        validateNoNewLine(this.identifier, "Identifier");
+        if (VERSION.compareTo(DataLakeServiceVersion.V2020_10_02.getVersion()) > 0) {
+            validateNoNewLine(this.encryptionScope, "EncryptionScope");
+        }
         if (VERSION.compareTo(DataLakeServiceVersion.V2020_10_02.getVersion()) <= 0) {
             return String.join("\n", this.permissions == null ? "" : permissions,
                 this.startTime == null ? "" : Constants.ISO_8601_UTC_DATE_FORMATTER.format(this.startTime),
@@ -373,6 +399,27 @@ public class DataLakeSasImplUtil {
     }
 
     public String stringToSign(final UserDelegationKey key, String canonicalName) {
+        validateCommonFields();
+        validateNoNewLine(key.getSignedObjectId(), "UserDelegationKey.SignedObjectId");
+        validateNoNewLine(key.getSignedTenantId(), "UserDelegationKey.SignedTenantId");
+        validateNoNewLine(key.getSignedService(), "UserDelegationKey.SignedService");
+        validateNoNewLine(key.getSignedVersion(), "UserDelegationKey.SignedVersion");
+        if (VERSION.compareTo(DataLakeServiceVersion.V2019_12_12.getVersion()) > 0) {
+            validateNoNewLine(this.authorizedAadObjectId, "PreauthorizedAgentObjectId");
+            validateNoNewLine(this.unauthorizedAadObjectId, "AgentObjectId");
+            validateNoNewLine(this.correlationId, "CorrelationId");
+        }
+        if (VERSION.compareTo(DataLakeServiceVersion.V2020_10_02.getVersion()) > 0) {
+            validateNoNewLine(this.encryptionScope, "EncryptionScope");
+        }
+        if (VERSION.compareTo(DataLakeServiceVersion.V2025_05_05.getVersion()) > 0) {
+            validateNoNewLine(key.getSignedDelegatedUserTenantId(), "UserDelegationKey.SignedDelegatedUserTenantId");
+            validateNoNewLine(this.delegatedUserObjectId, "DelegatedUserObjectId");
+        }
+        if (VERSION.compareTo(DataLakeServiceVersion.V2026_02_06.getVersion()) > 0) {
+            validateEntriesNoNewLine(this.requestHeaders, "RequestHeaders");
+            validateEntriesNoNewLine(this.requestQueryParameters, "RequestQueryParameters");
+        }
         if (VERSION.compareTo(DataLakeServiceVersion.V2019_12_12.getVersion()) <= 0) {
             return String.join("\n", this.permissions == null ? "" : this.permissions,
                 this.startTime == null ? "" : Constants.ISO_8601_UTC_DATE_FORMATTER.format(this.startTime),

@@ -23,6 +23,7 @@ import java.util.function.Consumer;
 
 import static com.azure.storage.common.implementation.SasImplUtils.formatQueryParameterDate;
 import static com.azure.storage.common.implementation.SasImplUtils.tryAppendQueryParameter;
+import static com.azure.storage.common.implementation.SasImplUtils.validateNoNewLine;
 
 /**
  * This class provides helper methods for common queue service sas patterns.
@@ -90,6 +91,7 @@ public class QueueSasImplUtil {
         ensureState();
 
         // Signature is generated on the un-url-encoded values.
+        validateNoNewLine(storageSharedKeyCredentials.getAccountName(), "StorageSharedKeyCredential.AccountName");
         String canonicalName = getCanonicalName(storageSharedKeyCredentials.getAccountName());
         String stringToSign = stringToSign(canonicalName);
         StorageImplUtils.logStringToSign(LOGGER, stringToSign, context);
@@ -120,6 +122,7 @@ public class QueueSasImplUtil {
         ensureState();
 
         // Signature is generated on the un-url-encoded values.
+        validateNoNewLine(accountName, "accountName");
         final String canonicalName = getCanonicalName(accountName);
         final String stringToSign = stringToSign(delegationKey, canonicalName);
         StorageImplUtils.logStringToSign(LOGGER, stringToSign, context);
@@ -206,7 +209,20 @@ public class QueueSasImplUtil {
         return "/queue/" + account + "/" + queueName;
     }
 
+    /**
+     * Validates the caller-supplied fields shared by the service and user delegation strings-to-sign. Date, enum, and
+     * SDK-computed values cannot contain a newline and are not validated.
+     */
+    private void validateCommonFields() {
+        validateNoNewLine(this.permissions, "Permissions");
+        validateNoNewLine(this.queueName, "QueueName");
+        validateNoNewLine(this.sasIpRange == null ? null : this.sasIpRange.toString(), "IPRange");
+        validateNoNewLine(VERSION, "Version");
+    }
+
     private String stringToSign(String canonicalName) {
+        validateCommonFields();
+        validateNoNewLine(this.identifier, "Identifier");
         return String.join("\n", this.permissions == null ? "" : this.permissions,
             this.startTime == null ? "" : Constants.ISO_8601_UTC_DATE_FORMATTER.format(this.startTime),
             this.expiryTime == null ? "" : Constants.ISO_8601_UTC_DATE_FORMATTER.format(this.expiryTime), canonicalName,
@@ -215,6 +231,13 @@ public class QueueSasImplUtil {
     }
 
     private String stringToSign(final UserDelegationKey key, String canonicalName) {
+        validateCommonFields();
+        validateNoNewLine(key.getSignedObjectId(), "UserDelegationKey.SignedObjectId");
+        validateNoNewLine(key.getSignedTenantId(), "UserDelegationKey.SignedTenantId");
+        validateNoNewLine(key.getSignedService(), "UserDelegationKey.SignedService");
+        validateNoNewLine(key.getSignedVersion(), "UserDelegationKey.SignedVersion");
+        validateNoNewLine(key.getSignedDelegatedUserTenantId(), "UserDelegationKey.SignedDelegatedUserTenantId");
+        validateNoNewLine(this.delegatedUserObjectId, "DelegatedUserObjectId");
         return String.join("\n", this.permissions == null ? "" : this.permissions,
             this.startTime == null ? "" : Constants.ISO_8601_UTC_DATE_FORMATTER.format(this.startTime),
             this.expiryTime == null ? "" : Constants.ISO_8601_UTC_DATE_FORMATTER.format(this.expiryTime), canonicalName,

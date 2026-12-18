@@ -11,6 +11,7 @@ import com.azure.storage.blob.models.UserDelegationKey;
 import com.azure.storage.common.StorageSharedKeyCredential;
 import com.azure.storage.common.Utility;
 import com.azure.storage.common.implementation.Constants;
+import com.azure.storage.common.implementation.SasImplUtils;
 import com.azure.storage.common.implementation.StorageImplUtils;
 import com.azure.storage.common.sas.SasIpRange;
 import com.azure.storage.common.sas.SasProtocol;
@@ -704,7 +705,8 @@ public final class BlobServiceSasSignatureValues {
      * @return {@link BlobServiceSasQueryParameters}
      * @throws IllegalStateException If the HMAC-SHA256 algorithm isn't supported, if the key isn't a valid Base64
      * encoded string, or the UTF-8 charset isn't supported.
-     * @throws IllegalArgumentException if {@link #getPermissions()} contains an invalid character for the SAS resource.
+     * @throws IllegalArgumentException if {@link #getPermissions()} contains an invalid character for the SAS resource,
+     * or if a value written into the string-to-sign contains a newline ('\n') character.
      * @throws NullPointerException if {@code storageSharedKeyCredentials} is null.
      * @deprecated Please use the generateSas(BlobServiceSasSignatureValues) method on the desired container/blob client
      * after initializing {@link BlobServiceSasSignatureValues}.
@@ -717,6 +719,8 @@ public final class BlobServiceSasSignatureValues {
         ensureState();
 
         // Signature is generated on the un-url-encoded values.
+        SasImplUtils.validateNoNewLine(storageSharedKeyCredentials.getAccountName(),
+            "StorageSharedKeyCredential.AccountName");
         final String canonicalName = getCanonicalName(storageSharedKeyCredentials.getAccountName());
         final String signature = storageSharedKeyCredentials.computeHmac256(stringToSign(canonicalName));
 
@@ -753,7 +757,8 @@ public final class BlobServiceSasSignatureValues {
      * @return {@link BlobServiceSasQueryParameters}
      * @throws IllegalStateException If the HMAC-SHA256 algorithm isn't supported, if the key isn't a valid Base64
      * encoded string, or the UTF-8 charset isn't supported.
-     * @throws IllegalArgumentException if {@link #getPermissions()} contains an invalid character for the SAS resource.
+     * @throws IllegalArgumentException if {@link #getPermissions()} contains an invalid character for the SAS resource,
+     * or if a value written into the string-to-sign contains a newline ('\n') character.
      * @throws NullPointerException if {@code delegationKey} or {@code account} is null.
      * @see <a href="https://docs.microsoft.com/rest/api/storageservices/create-user-delegation-sas">
      * Create a user delegation SAS</a>
@@ -769,6 +774,7 @@ public final class BlobServiceSasSignatureValues {
         ensureState();
 
         // Signature is generated on the un-url-encoded values.
+        SasImplUtils.validateNoNewLine(accountName, "accountName");
         final String canonicalName = getCanonicalName(accountName);
         String signature
             = StorageImplUtils.computeHMac256(delegationKey.getValue(), stringToSign(delegationKey, canonicalName));
@@ -832,7 +838,26 @@ public final class BlobServiceSasSignatureValues {
             : "/blob/" + account + "/" + containerName + "/" + blobName.replace('\\', '/');
     }
 
+    /**
+     * Validates the caller-supplied fields shared by the service and user delegation strings-to-sign.
+     */
+    private void validateCommonFields() {
+        SasImplUtils.validateNoNewLine(this.permissions, "Permissions");
+        SasImplUtils.validateNoNewLine(this.containerName, "ContainerName");
+        SasImplUtils.validateNoNewLine(this.blobName, "BlobName");
+        SasImplUtils.validateNoNewLine(this.sasIpRange == null ? null : this.sasIpRange.toString(), "IPRange");
+        SasImplUtils.validateNoNewLine(this.snapshotId, "Snapshot");
+        SasImplUtils.validateNoNewLine(this.cacheControl, "CacheControl");
+        SasImplUtils.validateNoNewLine(this.contentDisposition, "ContentDisposition");
+        SasImplUtils.validateNoNewLine(this.contentEncoding, "ContentEncoding");
+        SasImplUtils.validateNoNewLine(this.contentLanguage, "ContentLanguage");
+        SasImplUtils.validateNoNewLine(this.contentType, "ContentType");
+    }
+
     private String stringToSign(String canonicalName) {
+        validateCommonFields();
+        SasImplUtils.validateNoNewLine(this.identifier, "Identifier");
+        SasImplUtils.validateNoNewLine(VERSION_DEPRECATED_SHARED_KEY_SAS_STRING_TO_SIGN, "Version");
         return String.join("\n", this.permissions == null ? "" : permissions,
             this.startTime == null ? "" : Constants.ISO_8601_UTC_DATE_FORMATTER.format(this.startTime),
             this.expiryTime == null ? "" : Constants.ISO_8601_UTC_DATE_FORMATTER.format(this.expiryTime), canonicalName,
@@ -847,6 +872,13 @@ public final class BlobServiceSasSignatureValues {
     }
 
     private String stringToSign(final UserDelegationKey key, String canonicalName) {
+        validateCommonFields();
+        SasImplUtils.validateNoNewLine(key.getSignedObjectId(), "UserDelegationKey.SignedObjectId");
+        SasImplUtils.validateNoNewLine(key.getSignedTenantId(), "UserDelegationKey.SignedTenantId");
+        SasImplUtils.validateNoNewLine(key.getSignedService(), "UserDelegationKey.SignedService");
+        SasImplUtils.validateNoNewLine(key.getSignedVersion(), "UserDelegationKey.SignedVersion");
+        SasImplUtils.validateNoNewLine(this.delegatedUserObjectId, "DelegatedUserObjectId");
+        SasImplUtils.validateNoNewLine(VERSION_DEPRECATED_USER_DELEGATION_SAS_STRING_TO_SIGN, "Version");
         return String.join("\n", this.permissions == null ? "" : this.permissions,
             this.startTime == null ? "" : Constants.ISO_8601_UTC_DATE_FORMATTER.format(this.startTime),
             this.expiryTime == null ? "" : Constants.ISO_8601_UTC_DATE_FORMATTER.format(this.expiryTime), canonicalName,

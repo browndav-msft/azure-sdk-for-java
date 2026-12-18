@@ -25,6 +25,7 @@ import java.util.function.Consumer;
 
 import static com.azure.storage.common.implementation.SasImplUtils.formatQueryParameterDate;
 import static com.azure.storage.common.implementation.SasImplUtils.tryAppendQueryParameter;
+import static com.azure.storage.common.implementation.SasImplUtils.validateNoNewLine;
 
 /**
  * This class provides helper methods for common file service sas patterns.
@@ -125,6 +126,7 @@ public class ShareSasImplUtil {
         ensureState();
 
         // Signature is generated on the un-url-encoded values.
+        validateNoNewLine(storageSharedKeyCredentials.getAccountName(), "StorageSharedKeyCredential.AccountName");
         final String canonicalName = getCanonicalName(storageSharedKeyCredentials.getAccountName());
         final String stringToSign = stringToSign(canonicalName);
         StorageImplUtils.logStringToSign(LOGGER, stringToSign, context);
@@ -155,6 +157,7 @@ public class ShareSasImplUtil {
         ensureState();
 
         // Signature is generated on the un-url-encoded values.
+        validateNoNewLine(accountName, "accountName");
         final String canonicalName = getCanonicalName(accountName);
         final String stringToSign = stringToSign(delegationKey, canonicalName);
         StorageImplUtils.logStringToSign(LOGGER, stringToSign, context);
@@ -275,7 +278,26 @@ public class ShareSasImplUtil {
             : "/file/" + account + "/" + shareName;
     }
 
+    /**
+     * Validates the caller-supplied fields shared by the service and user delegation strings-to-sign. Date, enum, and
+     * SDK-computed values cannot contain a newline and are not validated.
+     */
+    private void validateCommonFields() {
+        validateNoNewLine(this.permissions, "Permissions");
+        validateNoNewLine(this.shareName, "ShareName");
+        validateNoNewLine(this.filePath, "FilePath");
+        validateNoNewLine(this.sasIpRange == null ? null : this.sasIpRange.toString(), "IPRange");
+        validateNoNewLine(VERSION, "Version");
+        validateNoNewLine(this.cacheControl, "CacheControl");
+        validateNoNewLine(this.contentDisposition, "ContentDisposition");
+        validateNoNewLine(this.contentEncoding, "ContentEncoding");
+        validateNoNewLine(this.contentLanguage, "ContentLanguage");
+        validateNoNewLine(this.contentType, "ContentType");
+    }
+
     private String stringToSign(String canonicalName) {
+        validateCommonFields();
+        validateNoNewLine(this.identifier, "Identifier");
         return String.join("\n", this.permissions == null ? "" : this.permissions,
             this.startTime == null ? "" : Constants.ISO_8601_UTC_DATE_FORMATTER.format(this.startTime),
             this.expiryTime == null ? "" : Constants.ISO_8601_UTC_DATE_FORMATTER.format(this.expiryTime), canonicalName,
@@ -288,6 +310,13 @@ public class ShareSasImplUtil {
     }
 
     private String stringToSign(final UserDelegationKey key, String canonicalName) {
+        validateCommonFields();
+        validateNoNewLine(key.getSignedObjectId(), "UserDelegationKey.SignedObjectId");
+        validateNoNewLine(key.getSignedTenantId(), "UserDelegationKey.SignedTenantId");
+        validateNoNewLine(key.getSignedService(), "UserDelegationKey.SignedService");
+        validateNoNewLine(key.getSignedVersion(), "UserDelegationKey.SignedVersion");
+        validateNoNewLine(key.getSignedDelegatedUserTenantId(), "UserDelegationKey.SignedDelegatedUserTenantId");
+        validateNoNewLine(this.delegatedUserObjectId, "DelegatedUserObjectId");
         return String.join("\n", this.permissions == null ? "" : this.permissions,
             this.startTime == null ? "" : Constants.ISO_8601_UTC_DATE_FORMATTER.format(this.startTime),
             this.expiryTime == null ? "" : Constants.ISO_8601_UTC_DATE_FORMATTER.format(this.expiryTime), canonicalName,
