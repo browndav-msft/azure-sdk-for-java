@@ -32,6 +32,7 @@ import com.azure.storage.blob.BlobServiceVersion;
 import com.azure.storage.blob.BlobUrlParts;
 import com.azure.storage.blob.implementation.models.EncryptionScope;
 import com.azure.storage.blob.implementation.util.BuilderHelper;
+import com.azure.storage.blob.implementation.util.RequestPriorityPolicy;
 import com.azure.storage.blob.models.BlobAudience;
 import com.azure.storage.blob.models.CpkInfo;
 import com.azure.storage.blob.models.CustomerProvidedKey;
@@ -100,6 +101,7 @@ public final class SpecializedBlobClientBuilder implements TokenCredentialTrait<
     private RequestRetryOptions retryOptions;
     private RetryOptions coreRetryOptions;
     private HttpPipeline httpPipeline;
+    private Integer defaultRequestPriority;
 
     private ClientOptions clientOptions = new ClientOptions();
     private Configuration configuration;
@@ -257,12 +259,24 @@ public final class SpecializedBlobClientBuilder implements TokenCredentialTrait<
         return CoreUtils.isNullOrEmpty(containerName) ? BlobContainerAsyncClient.ROOT_CONTAINER_NAME : containerName;
     }
 
+    /**
+     * Sets the default priority sent with requests. Priority 0 is highest, 7 is lowest, and the service uses 3
+     * when the header is omitted or the value is outside the range 0 to 7. A null value omits the header.
+     *
+     * @param defaultRequestPriority The default request priority, or null to omit it.
+     * @return the updated builder.
+     */
+    public SpecializedBlobClientBuilder defaultRequestPriority(Integer defaultRequestPriority) {
+        this.defaultRequestPriority = defaultRequestPriority;
+        return this;
+    }
+
     private HttpPipeline getHttpPipeline() {
         return (httpPipeline != null)
-            ? httpPipeline
+            ? RequestPriorityPolicy.withPriority(httpPipeline, defaultRequestPriority)
             : BuilderHelper.buildPipeline(storageSharedKeyCredential, tokenCredential, azureSasCredential, sasToken,
-                endpoint, retryOptions, coreRetryOptions, logOptions, clientOptions, httpClient, perCallPolicies,
-                perRetryPolicies, configuration, audience, expectContinueOptions, LOGGER, sessionContext,
+                endpoint, retryOptions, coreRetryOptions, logOptions, clientOptions, httpClient,
+                RequestPriorityPolicy.withPriority(perCallPolicies, defaultRequestPriority), perRetryPolicies, configuration, audience, expectContinueOptions, LOGGER, sessionContext,
                 getServiceVersion());
     }
 
