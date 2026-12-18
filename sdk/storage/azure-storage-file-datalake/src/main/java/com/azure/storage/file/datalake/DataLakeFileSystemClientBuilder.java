@@ -15,6 +15,7 @@ import com.azure.core.credential.AzureSasCredential;
 import com.azure.core.credential.TokenCredential;
 import com.azure.core.http.HttpClient;
 import com.azure.core.http.HttpPipeline;
+import com.azure.storage.blob.implementation.util.RequestPriorityPolicy;
 import com.azure.core.http.HttpPipelinePosition;
 import com.azure.core.http.policy.HttpLogDetailLevel;
 import com.azure.core.http.policy.HttpLogOptions;
@@ -84,6 +85,7 @@ public class DataLakeFileSystemClientBuilder implements TokenCredentialTrait<Dat
     private RequestRetryOptions retryOptions;
     private RetryOptions coreRetryOptions;
     private HttpPipeline httpPipeline;
+    private Integer defaultRequestPriority;
 
     private ClientOptions clientOptions = new ClientOptions();
     private Configuration configuration;
@@ -122,12 +124,27 @@ public class DataLakeFileSystemClientBuilder implements TokenCredentialTrait<Dat
         return version != null ? version : DataLakeServiceVersion.getLatest();
     }
 
+    /**
+     * Sets the default priority for requests made by the client. The service treats 0 as the highest priority,
+     * 7 as the lowest, and uses 3 when the header is omitted or the value is outside the range 0 to 7.
+     * Passing null does not add the header.
+     *
+     * @param defaultRequestPriority The request priority, or null to leave it unset.
+     * @return The updated builder.
+     */
+    public DataLakeFileSystemClientBuilder defaultRequestPriority(Integer defaultRequestPriority) {
+        this.defaultRequestPriority = defaultRequestPriority;
+        blobContainerClientBuilder.defaultRequestPriority(defaultRequestPriority);
+        return this;
+    }
+
     private HttpPipeline constructPipeline() {
         return (httpPipeline != null)
-            ? httpPipeline
+            ? RequestPriorityPolicy.withPriority(httpPipeline, defaultRequestPriority)
             : BuilderHelper.buildPipeline(storageSharedKeyCredential, tokenCredential, azureSasCredential, endpoint,
-                retryOptions, coreRetryOptions, logOptions, clientOptions, httpClient, perCallPolicies,
-                perRetryPolicies, configuration, audience, LOGGER);
+                retryOptions, coreRetryOptions, logOptions, clientOptions, httpClient,
+                RequestPriorityPolicy.withPriority(perCallPolicies, defaultRequestPriority), perRetryPolicies,
+                configuration, audience, LOGGER);
     }
 
     /**
