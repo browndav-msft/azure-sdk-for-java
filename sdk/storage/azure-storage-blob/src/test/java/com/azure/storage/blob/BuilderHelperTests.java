@@ -19,7 +19,6 @@ import com.azure.core.http.policy.HttpLogOptions;
 import com.azure.core.http.policy.HttpLoggingPolicy;
 import com.azure.core.http.policy.HttpPipelinePolicy;
 import com.azure.core.http.policy.RetryOptions;
-import com.azure.core.implementation.http.policy.InstrumentationPolicy;
 import com.azure.core.test.http.MockHttpResponse;
 import com.azure.core.test.http.NoOpHttpClient;
 import com.azure.core.test.utils.MockTokenCredential;
@@ -31,6 +30,9 @@ import com.azure.core.util.Context;
 import com.azure.core.util.CoreUtils;
 import com.azure.core.util.DateTimeRfc1123;
 import com.azure.core.util.Header;
+import com.azure.core.util.TracingOptions;
+import com.azure.core.util.tracing.StartSpanOptions;
+import com.azure.core.util.tracing.Tracer;
 import com.azure.core.util.logging.ClientLogger;
 import com.azure.storage.blob.implementation.util.BuilderHelper;
 import com.azure.storage.blob.implementation.util.ModelHelper;
@@ -51,6 +53,7 @@ import com.azure.storage.common.policy.RequestRetryPolicy;
 import com.azure.storage.common.policy.RetryPolicyType;
 import com.azure.storage.common.policy.StorageSharedKeyCredentialPolicy;
 import org.junit.jupiter.api.Test;
+import org.mockito.ArgumentCaptor;
 import org.junit.jupiter.api.parallel.ResourceAccessMode;
 import org.junit.jupiter.api.parallel.ResourceLock;
 import org.junit.jupiter.params.ParameterizedTest;
@@ -91,9 +94,11 @@ import static org.junit.jupiter.api.Assertions.assertSame;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 import static org.mockito.ArgumentMatchers.any;
-import static org.mockito.Mockito.spy;
+import static org.mockito.ArgumentMatchers.anyString;
+import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.times;
 import static org.mockito.Mockito.verify;
+import static org.mockito.Mockito.when;
 
 public class BuilderHelperTests {
     private static final StorageSharedKeyCredential CREDENTIALS
@@ -1482,22 +1487,49 @@ public class BuilderHelperTests {
     @Test
     public void requestPriorityPreservesSuppliedPipelineInstrumentation() {
         WireTapHttpClient transport = priorityTransport();
-        InstrumentationPolicy instrumentation = spy(new InstrumentationPolicy());
-        HttpPipeline pipeline = new HttpPipelineBuilder().httpClient(transport).policies(instrumentation).build();
-        BlobClientBuilder builder = new BlobClientBuilder().endpoint(ENDPOINT)
+        HttpPipeline source = new BlobClientBuilder().endpoint(ENDPOINT)
+            .containerName("container")
+            .blobName("blob")
+            .httpClient(transport)
+            .buildClient()
+            .getHttpPipeline();
+        HttpPipelinePolicy instrumentation = null;
+        for (int i = 0; i < source.getPolicyCount(); i++) {
+            HttpPipelinePolicy candidate = source.getPolicy(i);
+            if (candidate.getClass().getName().equals("com.azure.core.implementation.http.policy.InstrumentationPolicy")) {
+                instrumentation = candidate;
+            }
+        }
+        assertNotNull(instrumentation);
+        Tracer tracer = mock(Tracer.class);
+        when(tracer.isEnabled()).thenReturn(true);
+        when(tracer.start(anyString(), any(StartSpanOptions.class), any(Context.class))).thenReturn(Context.NONE);
+        ClientOptions options = new ClientOptions().setTracingOptions(new TracingOptions()
+            .setAllowedTracingQueryParamNames(Collections.singleton("allowed")));
+        HttpPipeline pipeline = new HttpPipelineBuilder().httpClient(transport)
+            .policies(instrumentation)
+            .tracer(tracer)
+            .clientOptions(options)
+            .build();
+        BlobClient client = new BlobClientBuilder().endpoint(ENDPOINT)
             .containerName("container")
             .blobName("blob")
             .pipeline(pipeline)
-            .defaultRequestPriority(4);
-        BlobClient sync = builder.buildClient();
-        BlobAsyncClient async = builder.buildAsyncClient();
-        assertTrue(sync.exists());
+            .defaultRequestPriority(4)
+            .buildClient();
+        String url = ENDPOINT + "?allowed=value&secret=secret";
+        pipeline.send(new HttpRequest(HttpMethod.HEAD, url)).block();
+        client.getHttpPipeline().sendSync(new HttpRequest(HttpMethod.HEAD, url), Context.NONE);
         assertPriority(transport, 4);
-        assertTrue(async.exists().block());
+        client.getHttpPipeline().send(new HttpRequest(HttpMethod.HEAD, url)).block();
         assertPriority(transport, 4);
-        verify(instrumentation, times(1)).initialize(any(), any());
-        verify(instrumentation, times(1)).processSync(any(), any());
-        verify(instrumentation, times(1)).process(any(), any());
+        ArgumentCaptor<StartSpanOptions> spans = ArgumentCaptor.forClass(StartSpanOptions.class);
+        verify(tracer, times(3)).start(anyString(), spans.capture(), any(Context.class));
+        spans.getAllValues().forEach(span -> {
+            String tracedUrl = (String) span.getAttributes().get("http.url");
+            assertTrue(tracedUrl.contains("allowed=value"));
+            assertFalse(tracedUrl.contains("secret=secret"));
+        });
         assertSame(instrumentation, pipeline.getPolicy(0));
     }
 
