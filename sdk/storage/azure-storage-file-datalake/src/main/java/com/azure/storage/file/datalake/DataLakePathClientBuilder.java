@@ -150,7 +150,8 @@ public final class DataLakePathClientBuilder
             ? RequestPriorityPolicy.withPriority(httpPipeline, defaultRequestPriority)
             : BuilderHelper.buildPipeline(storageSharedKeyCredential, tokenCredential, azureSasCredential, endpoint,
                 retryOptions, coreRetryOptions, logOptions, clientOptions, httpClient,
-                RequestPriorityPolicy.withPriority(perCallPolicies, defaultRequestPriority), perRetryPolicies, configuration, audience, LOGGER);
+                RequestPriorityPolicy.withPriority(perCallPolicies, defaultRequestPriority), perRetryPolicies,
+                configuration, audience, LOGGER);
     }
 
     /**

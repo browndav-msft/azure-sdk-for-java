@@ -276,8 +276,8 @@ public final class SpecializedBlobClientBuilder implements TokenCredentialTrait<
             ? RequestPriorityPolicy.withPriority(httpPipeline, defaultRequestPriority)
             : BuilderHelper.buildPipeline(storageSharedKeyCredential, tokenCredential, azureSasCredential, sasToken,
                 endpoint, retryOptions, coreRetryOptions, logOptions, clientOptions, httpClient,
-                RequestPriorityPolicy.withPriority(perCallPolicies, defaultRequestPriority), perRetryPolicies, configuration, audience, expectContinueOptions, LOGGER, sessionContext,
-                getServiceVersion());
+                RequestPriorityPolicy.withPriority(perCallPolicies, defaultRequestPriority), perRetryPolicies,
+                configuration, audience, expectContinueOptions, LOGGER, sessionContext, getServiceVersion());
     }
 
     private BlobServiceVersion getServiceVersion() {

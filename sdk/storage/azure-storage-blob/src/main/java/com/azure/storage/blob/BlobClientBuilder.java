@@ -235,7 +235,8 @@ public final class BlobClientBuilder
 
         return BuilderHelper.buildPipeline(storageSharedKeyCredential, tokenCredential, azureSasCredential, sasToken,
             endpoint, retryOptions, coreRetryOptions, logOptions, clientOptions, httpClient,
-            RequestPriorityPolicy.withPriority(perCallPolicies, defaultRequestPriority), perRetryPolicies, configuration, audience, expectContinueOptions, LOGGER, sessionContext, serviceVersion);
+            RequestPriorityPolicy.withPriority(perCallPolicies, defaultRequestPriority), perRetryPolicies,
+            configuration, audience, expectContinueOptions, LOGGER, sessionContext, serviceVersion);
     }
 
     /**
