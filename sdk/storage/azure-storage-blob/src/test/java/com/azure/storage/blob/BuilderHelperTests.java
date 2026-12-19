@@ -9,6 +9,8 @@ import com.azure.core.http.HttpHeaderName;
 import com.azure.core.http.HttpHeaders;
 import com.azure.core.http.HttpMethod;
 import com.azure.core.http.HttpPipeline;
+import com.azure.core.http.HttpPipelineBuilder;
+import com.azure.core.http.rest.Response;
 import com.azure.core.http.HttpRequest;
 import com.azure.core.http.HttpResponse;
 import com.azure.core.http.policy.FixedDelayOptions;
@@ -37,6 +39,7 @@ import com.azure.storage.blob.specialized.BlockBlobClient;
 import com.azure.storage.blob.specialized.PageBlobClient;
 import com.azure.storage.blob.specialized.SpecializedBlobClientBuilder;
 import com.azure.storage.common.StorageSharedKeyCredential;
+import com.azure.storage.common.test.shared.http.WireTapHttpClient;
 import com.azure.storage.common.implementation.Constants;
 import com.azure.storage.common.implementation.contentvalidation.StructuredMessageConstants;
 import com.azure.storage.common.implementation.policy.ExpectContinuePolicy;
@@ -54,6 +57,8 @@ import org.junit.jupiter.params.provider.Arguments;
 import org.junit.jupiter.params.provider.CsvSource;
 import org.junit.jupiter.params.provider.EnumSource;
 import org.junit.jupiter.params.provider.MethodSource;
+import org.junit.jupiter.params.provider.NullSource;
+import org.junit.jupiter.params.provider.ValueSource;
 import reactor.core.publisher.Flux;
 import reactor.core.publisher.Mono;
 import reactor.test.StepVerifier;
@@ -1341,5 +1346,164 @@ public class BuilderHelperTests {
         }
         return count;
     }
+
     // endregion
+    private static WireTapHttpClient priorityTransport() {
+        return new WireTapHttpClient(
+            request -> Mono.just(new MockHttpResponse(request, 200).addHeader("x-ms-request-priority", "3")
+                .addHeader("x-ms-sku-name", "Standard_LRS")
+                .addHeader("x-ms-account-kind", "StorageV2")));
+    }
+
+    private static void assertPriority(WireTapHttpClient transport, Integer expected) {
+        assertEquals(expected == null ? null : expected.toString(),
+            transport.getLastRequest().getHeaders().getValue("x-ms-request-priority"));
+    }
+
+    @ParameterizedTest
+    @NullSource
+    @ValueSource(ints = { -1, 0, 1, 3, 7, 8 })
+    public void requestPriorityBlobSync(Integer priority) {
+        WireTapHttpClient transport = priorityTransport();
+        BlobClient client = new BlobClientBuilder().endpoint(ENDPOINT)
+            .containerName("container")
+            .blobName("blob")
+            .httpClient(transport)
+            .defaultRequestPriority(priority)
+            .buildClient();
+        Response<Boolean> response = client.existsWithResponse(null, Context.NONE);
+        assertTrue(response.getValue());
+        assertPriority(transport, priority);
+        assertEquals("3", response.getHeaders().getValue("x-ms-request-priority"));
+    }
+
+    @ParameterizedTest
+    @NullSource
+    @ValueSource(ints = { -1, 0, 1, 3, 7, 8 })
+    public void requestPriorityBlobAsync(Integer priority) {
+        WireTapHttpClient transport = priorityTransport();
+        BlobAsyncClient client = new BlobClientBuilder().endpoint(ENDPOINT)
+            .containerName("container")
+            .blobName("blob")
+            .httpClient(transport)
+            .defaultRequestPriority(priority)
+            .buildAsyncClient();
+        Response<Boolean> response = client.existsWithResponse().block();
+        assertTrue(response.getValue());
+        assertPriority(transport, priority);
+        assertEquals("3", response.getHeaders().getValue("x-ms-request-priority"));
+    }
+
+    @Test
+    public void requestPriorityBlobHierarchySync() {
+        WireTapHttpClient transport = priorityTransport();
+        BlobServiceClient service = new BlobServiceClientBuilder().endpoint(ENDPOINT)
+            .credential(new AzureSasCredential("sig=fake"))
+            .httpClient(transport)
+            .defaultRequestPriority(7)
+            .buildClient();
+        service.getAccountInfo();
+        assertPriority(transport, 7);
+        BlobContainerClient container = service.getBlobContainerClient("container");
+        assertTrue(container.exists());
+        assertPriority(transport, 7);
+        BlobClient blob = container.getBlobClient("blob");
+        assertTrue(blob.exists());
+        assertPriority(transport, 7);
+        assertTrue(blob.getBlockBlobClient().exists());
+        assertPriority(transport, 7);
+        assertTrue(blob.getAppendBlobClient().exists());
+        assertPriority(transport, 7);
+        assertTrue(blob.getPageBlobClient().exists());
+        assertPriority(transport, 7);
+        assertTrue(new BlobContainerClientBuilder().endpoint(ENDPOINT)
+            .containerName("container")
+            .httpClient(transport)
+            .defaultRequestPriority(4)
+            .buildClient()
+            .exists());
+        assertPriority(transport, 4);
+        assertTrue(new SpecializedBlobClientBuilder().endpoint(ENDPOINT)
+            .containerName("container")
+            .blobName("blob")
+            .httpClient(transport)
+            .defaultRequestPriority(2)
+            .buildBlockBlobClient()
+            .exists());
+        assertPriority(transport, 2);
+    }
+
+    @Test
+    public void requestPriorityBlobHierarchyAsync() {
+        WireTapHttpClient transport = priorityTransport();
+        BlobServiceAsyncClient service = new BlobServiceClientBuilder().endpoint(ENDPOINT)
+            .credential(new AzureSasCredential("sig=fake"))
+            .httpClient(transport)
+            .defaultRequestPriority(6)
+            .buildAsyncClient();
+        service.getAccountInfo().block();
+        assertPriority(transport, 6);
+        BlobContainerAsyncClient container = service.getBlobContainerAsyncClient("container");
+        assertTrue(container.exists().block());
+        assertPriority(transport, 6);
+        BlobAsyncClient blob = container.getBlobAsyncClient("blob");
+        assertTrue(blob.exists().block());
+        assertPriority(transport, 6);
+        assertTrue(blob.getBlockBlobAsyncClient().exists().block());
+        assertPriority(transport, 6);
+        assertTrue(blob.getAppendBlobAsyncClient().exists().block());
+        assertPriority(transport, 6);
+        assertTrue(blob.getPageBlobAsyncClient().exists().block());
+        assertPriority(transport, 6);
+    }
+
+    @Test
+    public void requestPriorityExplicitPipelineAndBuilderReuse() {
+        WireTapHttpClient transport = priorityTransport();
+        HttpPipeline pipeline = new HttpPipelineBuilder().httpClient(transport).build();
+        BlobClientBuilder builder = new BlobClientBuilder().endpoint(ENDPOINT)
+            .containerName("container")
+            .blobName("blob")
+            .pipeline(pipeline)
+            .defaultRequestPriority(2);
+        BlobClient first = builder.buildClient();
+        BlobClient second = builder.defaultRequestPriority(null).buildClient();
+        assertTrue(first.exists());
+        assertPriority(transport, 2);
+        assertTrue(second.exists());
+        assertPriority(transport, null);
+    }
+
+    @Test
+    public void requestPriorityFollowsCustomSessionPipeline() {
+        List<String> priorities = Collections.synchronizedList(new ArrayList<>());
+        HttpClient responder = request -> {
+            if (request.getHttpMethod() == HttpMethod.POST) {
+                HttpHeaders headers = new HttpHeaders().set(HttpHeaderName.CONTENT_TYPE, "application/xml");
+                return Mono.just(new MockHttpResponse(request, 201, headers,
+                    CREATE_SESSION_RESPONSE_BODY.getBytes(StandardCharsets.UTF_8)));
+            }
+            return Mono.just(new MockHttpResponse(request, 200));
+        };
+        WireTapHttpClient transport = new WireTapHttpClient(responder,
+            request -> priorities.add(request.getHeaders().getValue("x-ms-request-priority")));
+        HttpPipeline pipeline = new BlobClientBuilder().endpoint(ENDPOINT)
+            .containerName("container")
+            .blobName("blob")
+            .credential(new MockTokenCredential())
+            .sessionContext(new SessionContext().setSessionMode(SessionMode.ENABLED))
+            .httpClient(transport)
+            .defaultRequestPriority(2)
+            .buildClient()
+            .getHttpPipeline();
+        BlobClient client = new BlobClientBuilder().endpoint(ENDPOINT)
+            .containerName("container")
+            .blobName("blob")
+            .pipeline(pipeline)
+            .defaultRequestPriority(4)
+            .buildClient();
+        client.getHttpPipeline().send(new HttpRequest(HttpMethod.GET, ENDPOINT + "container/blob")).block();
+        assertEquals(Arrays.asList("4", "4"), priorities);
+    }
+
 }

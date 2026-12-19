@@ -7,6 +7,7 @@ import com.azure.core.http.HttpClient;
 import com.azure.core.http.HttpHeaderName;
 import com.azure.core.http.HttpMethod;
 import com.azure.core.http.HttpPipeline;
+import com.azure.core.http.HttpPipelineBuilder;
 import com.azure.core.http.HttpRequest;
 import com.azure.core.http.HttpResponse;
 import com.azure.core.http.HttpHeaders;
@@ -23,6 +24,7 @@ import com.azure.core.util.logging.ClientLogger;
 import com.azure.storage.blob.BlobUrlParts;
 import com.azure.storage.blob.SessionContext;
 import com.azure.storage.common.StorageSharedKeyCredential;
+import com.azure.storage.common.test.shared.http.WireTapHttpClient;
 import com.azure.storage.common.policy.RequestRetryOptions;
 import com.azure.storage.common.policy.RetryPolicyType;
 import com.azure.storage.file.datalake.implementation.util.BuilderHelper;
@@ -600,4 +602,116 @@ public class BuilderHelperTests {
             return Mono.just(new MockHttpResponse(request, 200));
         }
     }
+
+    private static WireTapHttpClient priorityTransport() {
+        return new WireTapHttpClient(request -> {
+            String body = "<?xml version=\"1.0\" encoding=\"utf-8\"?>"
+                + "<EnumerationResults><Containers></Containers><NextMarker /></EnumerationResults>";
+            return Mono.just(new MockHttpResponse(request, 200, body.getBytes(StandardCharsets.UTF_8))
+                .addHeader("Content-Type", "application/xml")
+                .addHeader("x-ms-request-priority", "3"));
+        });
+    }
+
+    private static void assertPriority(WireTapHttpClient transport, int priority) {
+        assertEquals(Integer.toString(priority),
+            transport.getLastRequest().getHeaders().getValue("x-ms-request-priority"));
+    }
+
+    @Test
+    public void requestPriorityDataLakeHierarchySync() {
+        WireTapHttpClient transport = priorityTransport();
+        DataLakeServiceClient service = new DataLakeServiceClientBuilder().endpoint(DFS_ENDPOINT)
+            .credential(new AzureSasCredential("sig=fake"))
+            .httpClient(transport)
+            .defaultRequestPriority(5)
+            .buildClient();
+        service.listFileSystems().iterator().hasNext();
+        assertPriority(transport, 5);
+        DataLakeFileSystemClient fs = service.getFileSystemClient("container");
+        assertTrue(fs.exists());
+        assertPriority(transport, 5);
+        DataLakeFileClient file = fs.getFileClient("file");
+        assertTrue(file.exists());
+        assertPriority(transport, 5);
+        DataLakeDirectoryClient dir = fs.getDirectoryClient("directory");
+        dir.delete();
+        assertPriority(transport, 5);
+        assertTrue(transport.getLastRequest().getUrl().getHost().contains(".dfs."));
+        assertTrue(new DataLakePathClientBuilder().endpoint(DFS_ENDPOINT)
+            .fileSystemName("container")
+            .pathName("file")
+            .credential(new AzureSasCredential("sig=fake"))
+            .httpClient(transport)
+            .defaultRequestPriority(2)
+            .buildFileClient()
+            .exists());
+        assertPriority(transport, 2);
+    }
+
+    @Test
+    public void requestPriorityDataLakeHierarchyAsync() {
+        WireTapHttpClient transport = priorityTransport();
+        DataLakeServiceAsyncClient service = new DataLakeServiceClientBuilder().endpoint(DFS_ENDPOINT)
+            .credential(new AzureSasCredential("sig=fake"))
+            .httpClient(transport)
+            .defaultRequestPriority(6)
+            .buildAsyncClient();
+        service.listFileSystems().byPage().blockFirst();
+        assertPriority(transport, 6);
+        DataLakeFileSystemAsyncClient fs = service.getFileSystemAsyncClient("container");
+        assertTrue(fs.exists().block());
+        assertPriority(transport, 6);
+        assertTrue(fs.getFileAsyncClient("file").exists().block());
+        assertPriority(transport, 6);
+        fs.getDirectoryAsyncClient("directory").delete().block();
+        assertPriority(transport, 6);
+        assertTrue(transport.getLastRequest().getUrl().getHost().contains(".dfs."));
+        assertTrue(new DataLakeFileSystemClientBuilder().endpoint(DFS_ENDPOINT)
+            .fileSystemName("container")
+            .credential(new AzureSasCredential("sig=fake"))
+            .httpClient(transport)
+            .defaultRequestPriority(4)
+            .buildAsyncClient()
+            .exists()
+            .block());
+        assertPriority(transport, 4);
+    }
+
+    @Test
+    public void requestPriorityDataLakeStandaloneBuilders() {
+        WireTapHttpClient transport = priorityTransport();
+        AzureSasCredential credential = new AzureSasCredential("sig=fake");
+        DataLakeFileSystemClient fs = new DataLakeFileSystemClientBuilder().endpoint(DFS_ENDPOINT)
+            .fileSystemName("container")
+            .credential(credential)
+            .httpClient(transport)
+            .defaultRequestPriority(1)
+            .buildClient();
+        assertTrue(fs.exists());
+        assertPriority(transport, 1);
+        DataLakePathClientBuilder path = new DataLakePathClientBuilder().endpoint(DFS_ENDPOINT)
+            .fileSystemName("container")
+            .pathName("path")
+            .credential(credential)
+            .httpClient(transport)
+            .defaultRequestPriority(7);
+        assertTrue(path.buildFileAsyncClient().exists().block());
+        assertPriority(transport, 7);
+        path.buildDirectoryClient().delete();
+        assertPriority(transport, 7);
+        path.buildDirectoryAsyncClient().delete().block();
+        assertPriority(transport, 7);
+        HttpPipeline pipeline = new HttpPipelineBuilder().httpClient(transport).build();
+        DataLakePathClientBuilder custom = new DataLakePathClientBuilder().endpoint(DFS_ENDPOINT)
+            .fileSystemName("container")
+            .pathName("path")
+            .pipeline(pipeline)
+            .defaultRequestPriority(3);
+        assertTrue(custom.buildFileClient().exists());
+        assertPriority(transport, 3);
+        custom.buildDirectoryClient().delete();
+        assertPriority(transport, 3);
+    }
+
 }
