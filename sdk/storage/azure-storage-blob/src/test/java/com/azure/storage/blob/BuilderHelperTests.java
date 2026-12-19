@@ -19,6 +19,7 @@ import com.azure.core.http.policy.HttpLogOptions;
 import com.azure.core.http.policy.HttpLoggingPolicy;
 import com.azure.core.http.policy.HttpPipelinePolicy;
 import com.azure.core.http.policy.RetryOptions;
+import com.azure.core.implementation.http.policy.InstrumentationPolicy;
 import com.azure.core.test.http.MockHttpResponse;
 import com.azure.core.test.http.NoOpHttpClient;
 import com.azure.core.test.utils.MockTokenCredential;
@@ -89,6 +90,10 @@ import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertSame;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
+import static org.mockito.ArgumentMatchers.any;
+import static org.mockito.Mockito.spy;
+import static org.mockito.Mockito.times;
+import static org.mockito.Mockito.verify;
 
 public class BuilderHelperTests {
     private static final StorageSharedKeyCredential CREDENTIALS
@@ -1472,6 +1477,28 @@ public class BuilderHelperTests {
         assertPriority(transport, 2);
         assertTrue(second.exists());
         assertPriority(transport, null);
+    }
+
+    @Test
+    public void requestPriorityPreservesSuppliedPipelineInstrumentation() {
+        WireTapHttpClient transport = priorityTransport();
+        InstrumentationPolicy instrumentation = spy(new InstrumentationPolicy());
+        HttpPipeline pipeline = new HttpPipelineBuilder().httpClient(transport).policies(instrumentation).build();
+        BlobClientBuilder builder = new BlobClientBuilder().endpoint(ENDPOINT)
+            .containerName("container")
+            .blobName("blob")
+            .pipeline(pipeline)
+            .defaultRequestPriority(4);
+        BlobClient sync = builder.buildClient();
+        BlobAsyncClient async = builder.buildAsyncClient();
+        assertTrue(sync.exists());
+        assertPriority(transport, 4);
+        assertTrue(async.exists().block());
+        assertPriority(transport, 4);
+        verify(instrumentation, times(1)).initialize(any(), any());
+        verify(instrumentation, times(1)).processSync(any(), any());
+        verify(instrumentation, times(1)).process(any(), any());
+        assertSame(instrumentation, pipeline.getPolicy(0));
     }
 
     @Test
