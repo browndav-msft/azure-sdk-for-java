@@ -3,6 +3,7 @@
 ## 12.31.0-beta.2 (Unreleased)
 
 ### Features Added
+- Added `defaultRequestPriority` to client builders to configure the request priority header.
 - Added support for service version 2026-12-06.
 
 ### Breaking Changes
