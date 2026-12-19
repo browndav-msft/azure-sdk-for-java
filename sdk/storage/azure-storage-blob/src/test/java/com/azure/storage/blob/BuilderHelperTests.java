@@ -1496,7 +1496,9 @@ public class BuilderHelperTests {
         HttpPipelinePolicy instrumentation = null;
         for (int i = 0; i < source.getPolicyCount(); i++) {
             HttpPipelinePolicy candidate = source.getPolicy(i);
-            if (candidate.getClass().getName().equals("com.azure.core.implementation.http.policy.InstrumentationPolicy")) {
+            if (candidate.getClass()
+                .getName()
+                .equals("com.azure.core.implementation.http.policy.InstrumentationPolicy")) {
                 instrumentation = candidate;
             }
         }
@@ -1504,8 +1506,8 @@ public class BuilderHelperTests {
         Tracer tracer = mock(Tracer.class);
         when(tracer.isEnabled()).thenReturn(true);
         when(tracer.start(anyString(), any(StartSpanOptions.class), any(Context.class))).thenReturn(Context.NONE);
-        ClientOptions options = new ClientOptions().setTracingOptions(new TracingOptions()
-            .setAllowedTracingQueryParamNames(Collections.singleton("allowed")));
+        ClientOptions options = new ClientOptions()
+            .setTracingOptions(new TracingOptions().setAllowedTracingQueryParamNames(Collections.singleton("allowed")));
         HttpPipeline pipeline = new HttpPipelineBuilder().httpClient(transport)
             .policies(instrumentation)
             .tracer(tracer)
