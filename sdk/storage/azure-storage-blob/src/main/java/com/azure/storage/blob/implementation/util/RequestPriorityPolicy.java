@@ -19,22 +19,30 @@ import java.util.List;
 /** Internal policy for the default Storage request priority. */
 public final class RequestPriorityPolicy implements HttpPipelinePolicy {
     private static final HttpHeaderName REQUEST_PRIORITY = HttpHeaderName.fromString("x-ms-request-priority");
-    private final String priority;
+    static final String REQUEST_PRIORITY_CONTEXT_KEY = "azure-storage-default-request-priority";
+    private final Integer priority;
 
     private RequestPriorityPolicy(Integer priority) {
-        this.priority = priority.toString();
+        this.priority = priority;
     }
 
     @Override
     public Mono<HttpResponse> process(HttpPipelineCallContext context, HttpPipelineNextPolicy next) {
-        context.getHttpRequest().setHeader(REQUEST_PRIORITY, priority);
+        setPriority(context);
         return next.process();
     }
 
     @Override
     public HttpResponse processSync(HttpPipelineCallContext context, HttpPipelineNextSyncPolicy next) {
-        context.getHttpRequest().setHeader(REQUEST_PRIORITY, priority);
+        setPriority(context);
         return next.processSync();
+    }
+
+    private void setPriority(HttpPipelineCallContext context) {
+        Object inherited = context.getData(REQUEST_PRIORITY_CONTEXT_KEY).orElse(priority);
+        Integer value = inherited instanceof Integer ? (Integer) inherited : priority;
+        context.setData(REQUEST_PRIORITY_CONTEXT_KEY, value);
+        context.getHttpRequest().setHeader(REQUEST_PRIORITY, value.toString());
     }
 
     /**
