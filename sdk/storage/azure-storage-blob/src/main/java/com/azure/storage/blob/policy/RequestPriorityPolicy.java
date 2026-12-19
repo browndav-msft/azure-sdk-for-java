@@ -18,6 +18,7 @@ import reactor.core.publisher.Mono;
  */
 public final class RequestPriorityPolicy implements HttpPipelinePolicy {
     private static final HttpHeaderName REQUEST_PRIORITY = HttpHeaderName.fromString("x-ms-request-priority");
+    /** Context key used to propagate the request priority internally. */
     public static final String REQUEST_PRIORITY_CONTEXT_KEY = "azure-storage-default-request-priority";
     private final Integer priority;
 
