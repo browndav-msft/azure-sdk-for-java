@@ -4,6 +4,7 @@
 package com.azure.storage.blob.implementation.util;
 
 import com.azure.storage.blob.policy.RequestPriorityPolicy;
+import com.azure.storage.blob.policy.PreservedInstrumentationPolicy;
 import com.azure.core.http.HttpPipeline;
 import com.azure.core.http.HttpPipelineBuilder;
 import com.azure.core.http.policy.HttpPipelinePolicy;
@@ -48,7 +49,7 @@ public final class RequestPriorityUtil {
         for (int i = 0; i < pipeline.getPolicyCount(); i++) {
             HttpPipelinePolicy policy = pipeline.getPolicy(i);
             if (!(policy instanceof RequestPriorityPolicy)) {
-                policies.add(policy);
+                policies.add(isInstrumentationPolicy(policy) ? new PreservedInstrumentationPolicy(policy) : policy);
             }
         }
         return new HttpPipelineBuilder().httpClient(pipeline.getHttpClient())
@@ -56,4 +57,15 @@ public final class RequestPriorityUtil {
             .policies(policies.toArray(new HttpPipelinePolicy[0]))
             .build();
     }
+
+    private static boolean isInstrumentationPolicy(HttpPipelinePolicy policy) {
+        // HttpPipelineBuilder reinitializes this internal azure-core policy, mutating the supplied pipeline.
+        for (Class<?> type = policy.getClass(); type != null; type = type.getSuperclass()) {
+            if ("com.azure.core.implementation.http.policy.InstrumentationPolicy".equals(type.getName())) {
+                return true;
+            }
+        }
+        return false;
+    }
+
 }
