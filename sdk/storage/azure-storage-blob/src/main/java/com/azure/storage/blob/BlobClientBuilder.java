@@ -16,7 +16,7 @@ import com.azure.core.credential.AzureSasCredential;
 import com.azure.core.credential.TokenCredential;
 import com.azure.core.http.HttpClient;
 import com.azure.core.http.HttpPipeline;
-import com.azure.storage.blob.implementation.util.RequestPriorityPolicy;
+import com.azure.storage.blob.implementation.util.RequestPriorityUtil;
 import com.azure.core.http.HttpPipelinePosition;
 import com.azure.core.http.policy.HttpLogDetailLevel;
 import com.azure.core.http.policy.HttpLogOptions;
@@ -231,13 +231,13 @@ public final class BlobClientBuilder
 
     private HttpPipeline constructPipeline(String containerName, BlobServiceVersion serviceVersion) {
         if (httpPipeline != null) {
-            return RequestPriorityPolicy.withPriority(httpPipeline, defaultRequestPriority);
+            return RequestPriorityUtil.withPriority(httpPipeline, defaultRequestPriority);
         }
 
         return BuilderHelper.buildPipeline(storageSharedKeyCredential, tokenCredential, azureSasCredential, sasToken,
             endpoint, retryOptions, coreRetryOptions, logOptions, clientOptions, httpClient,
-            RequestPriorityPolicy.withPriority(perCallPolicies, defaultRequestPriority), perRetryPolicies,
-            configuration, audience, expectContinueOptions, LOGGER, sessionContext, serviceVersion);
+            RequestPriorityUtil.withPriority(perCallPolicies, defaultRequestPriority), perRetryPolicies, configuration,
+            audience, expectContinueOptions, LOGGER, sessionContext, serviceVersion);
     }
 
     /**

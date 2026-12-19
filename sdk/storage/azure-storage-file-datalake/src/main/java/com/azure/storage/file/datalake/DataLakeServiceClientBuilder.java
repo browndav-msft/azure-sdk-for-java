@@ -15,7 +15,7 @@ import com.azure.core.credential.AzureSasCredential;
 import com.azure.core.credential.TokenCredential;
 import com.azure.core.http.HttpClient;
 import com.azure.core.http.HttpPipeline;
-import com.azure.storage.blob.implementation.util.RequestPriorityPolicy;
+import com.azure.storage.blob.implementation.util.RequestPriorityUtil;
 import com.azure.core.http.HttpPipelinePosition;
 import com.azure.core.http.policy.HttpLogDetailLevel;
 import com.azure.core.http.policy.HttpLogOptions;
@@ -123,10 +123,10 @@ public class DataLakeServiceClientBuilder implements TokenCredentialTrait<DataLa
 
     private HttpPipeline constructPipeline() {
         return (httpPipeline != null)
-            ? RequestPriorityPolicy.withPriority(httpPipeline, defaultRequestPriority)
+            ? RequestPriorityUtil.withPriority(httpPipeline, defaultRequestPriority)
             : BuilderHelper.buildPipeline(storageSharedKeyCredential, tokenCredential, azureSasCredential, endpoint,
                 retryOptions, coreRetryOptions, logOptions, clientOptions, httpClient,
-                RequestPriorityPolicy.withPriority(perCallPolicies, defaultRequestPriority), perRetryPolicies,
+                RequestPriorityUtil.withPriority(perCallPolicies, defaultRequestPriority), perRetryPolicies,
                 configuration, audience, LOGGER);
     }
 
