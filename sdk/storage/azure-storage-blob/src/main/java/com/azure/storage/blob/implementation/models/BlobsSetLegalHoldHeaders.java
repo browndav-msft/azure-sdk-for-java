@@ -29,6 +29,12 @@ public final class BlobsSetLegalHoldHeaders {
     private String xMsRequestId;
 
     /*
+     * The x-ms-request-priority property.
+     */
+    @Generated
+    private Integer xMsRequestPriority;
+
+    /*
      * The x-ms-version property.
      */
     @Generated
@@ -46,6 +52,8 @@ public final class BlobsSetLegalHoldHeaders {
     @Generated
     private Boolean xMsLegalHold;
 
+    private static final HttpHeaderName X_MS_REQUEST_PRIORITY = HttpHeaderName.fromString("x-ms-request-priority");
+
     private static final HttpHeaderName X_MS_VERSION = HttpHeaderName.fromString("x-ms-version");
 
     private static final HttpHeaderName X_MS_LEGAL_HOLD = HttpHeaderName.fromString("x-ms-legal-hold");
@@ -53,12 +61,18 @@ public final class BlobsSetLegalHoldHeaders {
     // HttpHeaders containing the raw property values.
     /**
      * Creates an instance of BlobsSetLegalHoldHeaders class.
-     * 
+     *
      * @param rawHeaders The raw HttpHeaders that will be used to create the property values.
      */
     public BlobsSetLegalHoldHeaders(HttpHeaders rawHeaders) {
         this.xMsClientRequestId = rawHeaders.getValue(HttpHeaderName.X_MS_CLIENT_REQUEST_ID);
         this.xMsRequestId = rawHeaders.getValue(HttpHeaderName.X_MS_REQUEST_ID);
+        String xMsRequestPriority = rawHeaders.getValue(X_MS_REQUEST_PRIORITY);
+        if (xMsRequestPriority != null) {
+            this.xMsRequestPriority = Integer.parseInt(xMsRequestPriority);
+        } else {
+            this.xMsRequestPriority = null;
+        }
         this.xMsVersion = rawHeaders.getValue(X_MS_VERSION);
         String date = rawHeaders.getValue(HttpHeaderName.DATE);
         if (date != null) {
@@ -76,7 +90,7 @@ public final class BlobsSetLegalHoldHeaders {
 
     /**
      * Get the xMsClientRequestId property: The x-ms-client-request-id property.
-     * 
+     *
      * @return the xMsClientRequestId value.
      */
     @Generated
@@ -86,7 +100,7 @@ public final class BlobsSetLegalHoldHeaders {
 
     /**
      * Set the xMsClientRequestId property: The x-ms-client-request-id property.
-     * 
+     *
      * @param xMsClientRequestId the xMsClientRequestId value to set.
      * @return the BlobsSetLegalHoldHeaders object itself.
      */
@@ -98,7 +112,7 @@ public final class BlobsSetLegalHoldHeaders {
 
     /**
      * Get the xMsRequestId property: The x-ms-request-id property.
-     * 
+     *
      * @return the xMsRequestId value.
      */
     @Generated
@@ -108,7 +122,7 @@ public final class BlobsSetLegalHoldHeaders {
 
     /**
      * Set the xMsRequestId property: The x-ms-request-id property.
-     * 
+     *
      * @param xMsRequestId the xMsRequestId value to set.
      * @return the BlobsSetLegalHoldHeaders object itself.
      */
@@ -119,8 +133,30 @@ public final class BlobsSetLegalHoldHeaders {
     }
 
     /**
+     * Get the xMsRequestPriority property: The x-ms-request-priority property.
+     *
+     * @return the xMsRequestPriority value.
+     */
+    @Generated
+    public Integer getXMsRequestPriority() {
+        return this.xMsRequestPriority;
+    }
+
+    /**
+     * Set the xMsRequestPriority property: The x-ms-request-priority property.
+     *
+     * @param xMsRequestPriority the xMsRequestPriority value to set.
+     * @return the BlobsSetLegalHoldHeaders object itself.
+     */
+    @Generated
+    public BlobsSetLegalHoldHeaders setXMsRequestPriority(Integer xMsRequestPriority) {
+        this.xMsRequestPriority = xMsRequestPriority;
+        return this;
+    }
+
+    /**
      * Get the xMsVersion property: The x-ms-version property.
-     * 
+     *
      * @return the xMsVersion value.
      */
     @Generated
@@ -130,7 +166,7 @@ public final class BlobsSetLegalHoldHeaders {
 
     /**
      * Set the xMsVersion property: The x-ms-version property.
-     * 
+     *
      * @param xMsVersion the xMsVersion value to set.
      * @return the BlobsSetLegalHoldHeaders object itself.
      */
@@ -142,7 +178,7 @@ public final class BlobsSetLegalHoldHeaders {
 
     /**
      * Get the date property: The Date property.
-     * 
+     *
      * @return the date value.
      */
     @Generated
@@ -155,7 +191,7 @@ public final class BlobsSetLegalHoldHeaders {
 
     /**
      * Set the date property: The Date property.
-     * 
+     *
      * @param date the date value to set.
      * @return the BlobsSetLegalHoldHeaders object itself.
      */
@@ -171,7 +207,7 @@ public final class BlobsSetLegalHoldHeaders {
 
     /**
      * Get the xMsLegalHold property: The x-ms-legal-hold property.
-     * 
+     *
      * @return the xMsLegalHold value.
      */
     @Generated
@@ -181,7 +217,7 @@ public final class BlobsSetLegalHoldHeaders {
 
     /**
      * Set the xMsLegalHold property: The x-ms-legal-hold property.
-     * 
+     *
      * @param xMsLegalHold the xMsLegalHold value to set.
      * @return the BlobsSetLegalHoldHeaders object itself.
      */

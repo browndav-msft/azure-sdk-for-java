@@ -2443,7 +2443,7 @@ public class ContainerApiTests extends BlobTestBase {
 
         ResponseBase<ContainersListBlobFlatSegmentApacheArrowHeaders, InputStream> response = impl.getContainers()
             .listBlobFlatSegmentApacheArrowWithResponse(containerName, null, null, null, include, null, null, null,
-                null, com.azure.core.util.Context.NONE);
+                null, null, com.azure.core.util.Context.NONE);
 
         ArrowBlobListDeserializer.ArrowListBlobsResult result;
         try (InputStream body = response.getValue()) {

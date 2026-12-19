@@ -597,7 +597,7 @@ public final class BlobServiceAsyncClient {
 
         return StorageImplUtils.applyOptionalTimeout(this.azureBlobStorage.getServices()
             .listBlobContainersSegmentSinglePageAsync(options.getPrefix(), marker, options.getMaxResultsPerPage(),
-                ModelHelper.toIncludeTypes(options.getDetails()), null, null, Context.NONE),
+                ModelHelper.toIncludeTypes(options.getDetails()), null, null, null, Context.NONE),
             timeout);
     }
 
@@ -666,8 +666,8 @@ public final class BlobServiceAsyncClient {
         throwOnAnonymousAccess();
         StorageImplUtils.assertNotNull("options", options);
         return StorageImplUtils.applyOptionalTimeout(this.azureBlobStorage.getServices()
-            .filterBlobsWithResponseAsync(null, null, options.getQuery(), marker, options.getMaxResultsPerPage(), null,
-                context),
+            .filterBlobsWithResponseAsync(null, null, null, options.getQuery(), marker, options.getMaxResultsPerPage(),
+                null, context),
             timeout).map(response -> {
                 List<TaggedBlobItem> value = response.getValue()
                     .getBlobs()
@@ -733,7 +733,7 @@ public final class BlobServiceAsyncClient {
         context = context == null ? Context.NONE : context;
         throwOnAnonymousAccess();
         return this.azureBlobStorage.getServices()
-            .getPropertiesWithResponseAsync(null, null, context)
+            .getPropertiesWithResponseAsync(null, null, null, context)
             .map(rb -> new SimpleResponse<>(rb, rb.getValue()));
     }
 
@@ -882,7 +882,7 @@ public final class BlobServiceAsyncClient {
         context = context == null ? Context.NONE : context;
 
         return this.azureBlobStorage.getServices()
-            .setPropertiesNoCustomHeadersWithResponseAsync(finalProperties, null, null, context);
+            .setPropertiesNoCustomHeadersWithResponseAsync(finalProperties, null, null, null, context);
     }
 
     /**
@@ -977,7 +977,7 @@ public final class BlobServiceAsyncClient {
                 new KeyInfo().setStart(start == null ? "" : Constants.ISO_8601_UTC_DATE_FORMATTER.format(start))
                     .setExpiry(Constants.ISO_8601_UTC_DATE_FORMATTER.format(expiry))
                     .setDelegatedUserTenantId(delegatedUserTenantId),
-                null, null, context)
+                null, null, null, context)
             .map(rb -> new SimpleResponse<>(rb, rb.getValue()));
     }
 
@@ -1035,7 +1035,7 @@ public final class BlobServiceAsyncClient {
         context = context == null ? Context.NONE : context;
 
         return this.azureBlobStorage.getServices()
-            .getStatisticsWithResponseAsync(null, null, context)
+            .getStatisticsWithResponseAsync(null, null, null, context)
             .map(rb -> new SimpleResponse<>(rb, rb.getValue()));
     }
 
@@ -1086,11 +1086,13 @@ public final class BlobServiceAsyncClient {
 
     Mono<Response<StorageAccountInfo>> getAccountInfoWithResponse(Context context) {
         throwOnAnonymousAccess();
-        return this.azureBlobStorage.getServices().getAccountInfoWithResponseAsync(null, null, context).map(rb -> {
-            ServicesGetAccountInfoHeaders hd = rb.getDeserializedHeaders();
-            return new SimpleResponse<>(rb,
-                new StorageAccountInfo(hd.getXMsSkuName(), hd.getXMsAccountKind(), hd.isXMsIsHnsEnabled()));
-        });
+        return this.azureBlobStorage.getServices()
+            .getAccountInfoWithResponseAsync(null, null, null, context)
+            .map(rb -> {
+                ServicesGetAccountInfoHeaders hd = rb.getDeserializedHeaders();
+                return new SimpleResponse<>(rb,
+                    new StorageAccountInfo(hd.getXMsSkuName(), hd.getXMsAccountKind(), hd.isXMsIsHnsEnabled()));
+            });
     }
 
     /**
@@ -1287,8 +1289,8 @@ public final class BlobServiceAsyncClient {
             : options.getDeletedContainerName();
         context = context == null ? Context.NONE : context;
         return this.azureBlobStorage.getContainers()
-            .restoreWithResponseAsync(finalDestinationContainerName, null, null, options.getDeletedContainerName(),
-                options.getDeletedContainerVersion(), context)
+            .restoreWithResponseAsync(finalDestinationContainerName, null, null, null,
+                options.getDeletedContainerName(), options.getDeletedContainerVersion(), context)
             .map(
                 response -> new SimpleResponse<>(response, getBlobContainerAsyncClient(finalDestinationContainerName)));
     }

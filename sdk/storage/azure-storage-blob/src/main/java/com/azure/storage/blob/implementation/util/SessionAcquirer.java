@@ -3,6 +3,7 @@
 
 package com.azure.storage.blob.implementation.util;
 
+import com.azure.storage.blob.policy.RequestPriorityPolicy;
 import com.azure.core.http.HttpPipeline;
 import com.azure.core.http.HttpPipelineCallContext;
 import com.azure.core.http.HttpRequest;
@@ -124,8 +125,13 @@ final class SessionAcquirer {
             = new CreateSessionConfiguration().setAuthenticationType(AuthenticationType.HMAC);
         Context acquisitionContext = context.addData(SESSION_ACQUISITION_CONTEXT_KEY, true)
             .addData(DataLocalityPolicy.LAYOUT_ENDPOINT_KEY, "");
+        Integer priority = context.getData(RequestPriorityPolicy.REQUEST_PRIORITY_CONTEXT_KEY)
+            .filter(Integer.class::isInstance)
+            .map(Integer.class::cast)
+            .orElse(null);
         return client.getContainers()
-            .createSessionWithResponseAsync(containerName, config, null, null, acquisitionContext);
+            .createSessionNoCustomHeadersWithResponseAsync(containerName, config, null, null, priority,
+                acquisitionContext);
     }
 
     /**

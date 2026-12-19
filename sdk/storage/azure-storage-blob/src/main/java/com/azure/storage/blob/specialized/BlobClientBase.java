@@ -730,7 +730,7 @@ public class BlobClientBase {
         try {
             Callable<Response<Void>> operation = () -> this.azureBlobStorage.getBlobs()
                 .getPropertiesNoCustomHeadersWithResponse(containerName, blobName, snapshot, versionId, null, null,
-                    null, null, null, null, null, null, customerProvidedKey, context);
+                    null, null, null, null, null, null, null, customerProvidedKey, context);
             return new SimpleResponse<>(sendRequest(operation, timeout, BlobStorageException.class), true);
         } catch (RuntimeException e) {
             if (e instanceof BlobStorageException) {
@@ -900,9 +900,10 @@ public class BlobClientBase {
                         sourceModifiedConditions.getTagsConditions(), destinationRequestConditions.getIfModifiedSince(),
                         destinationRequestConditions.getIfUnmodifiedSince(), destinationRequestConditions.getIfMatch(),
                         destinationRequestConditions.getIfNoneMatch(), destinationRequestConditions.getTagsConditions(),
-                        destinationRequestConditions.getLeaseId(), null, ModelHelper.tagsToString(options.getTags()),
-                        options.isSealDestination(), immutabilityPolicy.getExpiryTime(),
-                        immutabilityPolicy.getPolicyMode(), options.isLegalHold(), Context.NONE);
+                        destinationRequestConditions.getLeaseId(), null, null,
+                        ModelHelper.tagsToString(options.getTags()), options.isSealDestination(),
+                        immutabilityPolicy.getExpiryTime(), immutabilityPolicy.getPolicyMode(), options.isLegalHold(),
+                        Context.NONE);
 
                 BlobsStartCopyFromURLHeaders headers = response.getDeserializedHeaders();
                 copyId.set(headers.getXMsCopyId());
@@ -1011,7 +1012,7 @@ public class BlobClientBase {
         Context context) {
         Context finalContext = context == null ? Context.NONE : context;
         Callable<Response<Void>> operation = () -> this.azureBlobStorage.getBlobs()
-            .abortCopyFromURLNoCustomHeadersWithResponse(containerName, blobName, copyId, null, leaseId, null,
+            .abortCopyFromURLNoCustomHeadersWithResponse(containerName, blobName, copyId, null, leaseId, null, null,
                 finalContext);
 
         return sendRequest(operation, timeout, BlobStorageException.class);
@@ -1153,7 +1154,7 @@ public class BlobClientBase {
                 sourceModifiedRequestConditions.getIfNoneMatch(), destRequestConditions.getIfModifiedSince(),
                 destRequestConditions.getIfUnmodifiedSince(), destRequestConditions.getIfMatch(),
                 destRequestConditions.getIfNoneMatch(), destRequestConditions.getTagsConditions(),
-                destRequestConditions.getLeaseId(), null, null, ModelHelper.tagsToString(options.getTags()),
+                destRequestConditions.getLeaseId(), null, null, null, ModelHelper.tagsToString(options.getTags()),
                 immutabilityPolicy.getExpiryTime(), immutabilityPolicy.getPolicyMode(), options.hasLegalHold(),
                 sourceAuth, options.getCopySourceTagsMode(), options.getSourceShareTokenIntent(), this.encryptionScope,
                 finalContext);
@@ -1722,7 +1723,7 @@ public class BlobClientBase {
                 finalRequestConditions.getLeaseId(), deleteBlobSnapshotOptions,
                 finalRequestConditions.getIfModifiedSince(), finalRequestConditions.getIfUnmodifiedSince(),
                 finalRequestConditions.getIfMatch(), finalRequestConditions.getIfNoneMatch(),
-                finalRequestConditions.getTagsConditions(), null, null,
+                finalRequestConditions.getTagsConditions(), null, null, null,
                 finalRequestConditions.getAccessTierIfModifiedSince(),
                 finalRequestConditions.getAccessTierIfUnmodifiedSince(), finalContext);
 
@@ -1856,7 +1857,7 @@ public class BlobClientBase {
             .getPropertiesWithResponse(containerName, blobName, snapshot, versionId, null,
                 finalRequestConditions.getLeaseId(), finalRequestConditions.getIfModifiedSince(),
                 finalRequestConditions.getIfUnmodifiedSince(), finalRequestConditions.getIfMatch(),
-                finalRequestConditions.getIfNoneMatch(), finalRequestConditions.getTagsConditions(), null,
+                finalRequestConditions.getIfNoneMatch(), finalRequestConditions.getTagsConditions(), null, null,
                 customerProvidedKey, finalContext);
         ResponseBase<BlobsGetPropertiesHeaders, Void> response
             = sendRequest(operation, timeout, BlobStorageException.class);
@@ -1942,12 +1943,13 @@ public class BlobClientBase {
         BlobRequestConditions requestConditions
             = options.getRequestConditions() == null ? new BlobRequestConditions() : options.getRequestConditions();
 
-        Callable<ResponseBase<BlobsGetLayoutHeaders, BlobLayoutInternal>> operation = () -> this.azureBlobStorage
-            .getBlobs()
-            .getLayoutWithResponse(containerName, blobName, snapshot, versionId, marker, pageSize, null,
-                range.toHeaderValue(), requestConditions.getLeaseId(), requestConditions.getTagsConditions(),
-                requestConditions.getIfModifiedSince(), requestConditions.getIfUnmodifiedSince(),
-                requestConditions.getIfMatch(), requestConditions.getIfNoneMatch(), null, customerProvidedKey, context);
+        Callable<ResponseBase<BlobsGetLayoutHeaders, BlobLayoutInternal>> operation
+            = () -> this.azureBlobStorage.getBlobs()
+                .getLayoutWithResponse(containerName, blobName, snapshot, versionId, marker, pageSize, null,
+                    range.toHeaderValue(), requestConditions.getLeaseId(), requestConditions.getTagsConditions(),
+                    requestConditions.getIfModifiedSince(), requestConditions.getIfUnmodifiedSince(),
+                    requestConditions.getIfMatch(), requestConditions.getIfNoneMatch(), null, null, customerProvidedKey,
+                    context);
 
         return sendRequest(operation, null, BlobStorageException.class);
     }
@@ -2024,8 +2026,8 @@ public class BlobClientBase {
             .setHttpHeadersNoCustomHeadersWithResponse(containerName, blobName, null,
                 finalRequestConditions.getLeaseId(), finalRequestConditions.getIfModifiedSince(),
                 finalRequestConditions.getIfUnmodifiedSince(), finalRequestConditions.getIfMatch(),
-                finalRequestConditions.getIfNoneMatch(), finalRequestConditions.getTagsConditions(), null, headers,
-                finalContext);
+                finalRequestConditions.getIfNoneMatch(), finalRequestConditions.getTagsConditions(), null, null,
+                headers, finalContext);
 
         return sendRequest(operation, timeout, BlobStorageException.class);
     }
@@ -2091,7 +2093,7 @@ public class BlobClientBase {
             .setMetadataNoCustomHeadersWithResponse(containerName, blobName, null, metadata,
                 finalRequestConditions.getLeaseId(), finalRequestConditions.getIfModifiedSince(),
                 finalRequestConditions.getIfUnmodifiedSince(), finalRequestConditions.getIfMatch(),
-                finalRequestConditions.getIfNoneMatch(), finalRequestConditions.getTagsConditions(), null,
+                finalRequestConditions.getIfNoneMatch(), finalRequestConditions.getTagsConditions(), null, null,
                 customerProvidedKey, encryptionScope, finalContext);
 
         return sendRequest(operation, timeout, BlobStorageException.class);
@@ -2150,7 +2152,7 @@ public class BlobClientBase {
         Context finalContext = context == null ? Context.NONE : context;
 
         Callable<ResponseBase<BlobsGetTagsHeaders, BlobTags>> operation = () -> this.azureBlobStorage.getBlobs()
-            .getTagsWithResponse(containerName, blobName, null, null, snapshot, versionId,
+            .getTagsWithResponse(containerName, blobName, null, null, null, snapshot, versionId,
                 requestConditions.getTagsConditions(), requestConditions.getLeaseId(),
                 requestConditions.getIfModifiedSince(), requestConditions.getIfUnmodifiedSince(),
                 requestConditions.getIfMatch(), requestConditions.getIfNoneMatch(), finalContext);
@@ -2225,7 +2227,7 @@ public class BlobClientBase {
         }
         BlobTags t = new BlobTags().setBlobTagSet(tagList);
         Callable<Response<Void>> operation = () -> this.azureBlobStorage.getBlobs()
-            .setTagsNoCustomHeadersWithResponse(containerName, blobName, null, versionId, null, null, null,
+            .setTagsNoCustomHeadersWithResponse(containerName, blobName, null, versionId, null, null, null, null,
                 requestConditions.getTagsConditions(), requestConditions.getLeaseId(),
                 requestConditions.getIfModifiedSince(), requestConditions.getIfUnmodifiedSince(),
                 requestConditions.getIfMatch(), requestConditions.getIfNoneMatch(), t, finalContext);
@@ -2292,7 +2294,7 @@ public class BlobClientBase {
             .createSnapshotWithResponse(containerName, blobName, null, metadata,
                 finalRequestConditions.getIfModifiedSince(), finalRequestConditions.getIfUnmodifiedSince(),
                 finalRequestConditions.getIfMatch(), finalRequestConditions.getIfNoneMatch(),
-                finalRequestConditions.getTagsConditions(), finalRequestConditions.getLeaseId(), null,
+                finalRequestConditions.getTagsConditions(), finalRequestConditions.getLeaseId(), null, null,
                 customerProvidedKey, encryptionScope, finalContext);
 
         ResponseBase<BlobsCreateSnapshotHeaders, Void> response
@@ -2394,7 +2396,7 @@ public class BlobClientBase {
 
         Callable<Response<Void>> operation = () -> this.azureBlobStorage.getBlobs()
             .setTierNoCustomHeadersWithResponse(containerName, blobName, options.getTier(), snapshot, versionId, null,
-                options.getPriority(), null, options.getLeaseId(), options.getTagsConditions(), finalContext);
+                options.getPriority(), null, null, options.getLeaseId(), options.getTagsConditions(), finalContext);
         return sendRequest(operation, timeout, BlobStorageException.class);
     }
 
@@ -2441,7 +2443,7 @@ public class BlobClientBase {
     public Response<Void> undeleteWithResponse(Duration timeout, Context context) {
         Context finalContext = context == null ? Context.NONE : context;
         Callable<Response<Void>> operation = () -> this.azureBlobStorage.getBlobs()
-            .undeleteNoCustomHeadersWithResponse(containerName, blobName, null, null, finalContext);
+            .undeleteNoCustomHeadersWithResponse(containerName, blobName, null, null, null, finalContext);
         return sendRequest(operation, timeout, BlobStorageException.class);
     }
 
@@ -2490,7 +2492,7 @@ public class BlobClientBase {
     public Response<StorageAccountInfo> getAccountInfoWithResponse(Duration timeout, Context context) {
         Context finalContext = context == null ? Context.NONE : context;
         Callable<ResponseBase<BlobsGetAccountInfoHeaders, Void>> operation = () -> this.azureBlobStorage.getBlobs()
-            .getAccountInfoWithResponse(containerName, blobName, null, null, finalContext);
+            .getAccountInfoWithResponse(containerName, blobName, null, null, null, finalContext);
 
         ResponseBase<BlobsGetAccountInfoHeaders, Void> response
             = sendRequest(operation, timeout, BlobStorageException.class);
@@ -2889,7 +2891,7 @@ public class BlobClientBase {
 
         Callable<ResponseBase<BlobsSetImmutabilityPolicyHeaders, Void>> operation
             = () -> this.azureBlobStorage.getBlobs()
-                .setImmutabilityPolicyWithResponse(containerName, blobName, null, null,
+                .setImmutabilityPolicyWithResponse(containerName, blobName, null, null, null,
                     finalRequestConditions.getIfUnmodifiedSince(), finalImmutabilityPolicy.getExpiryTime(),
                     finalImmutabilityPolicy.getPolicyMode(), snapshot, versionId, finalContext);
         ResponseBase<BlobsSetImmutabilityPolicyHeaders, Void> response
@@ -2944,7 +2946,7 @@ public class BlobClientBase {
     public Response<Void> deleteImmutabilityPolicyWithResponse(Duration timeout, Context context) {
         Context finalContext = context == null ? Context.NONE : context;
         Callable<Response<Void>> operation = () -> this.azureBlobStorage.getBlobs()
-            .deleteImmutabilityPolicyNoCustomHeadersWithResponse(containerName, blobName, null, null, snapshot,
+            .deleteImmutabilityPolicyNoCustomHeadersWithResponse(containerName, blobName, null, null, null, snapshot,
                 versionId, finalContext);
         return sendRequest(operation, timeout, BlobStorageException.class);
     }
@@ -2994,7 +2996,7 @@ public class BlobClientBase {
         Context context) {
         Context finalContext = context == null ? Context.NONE : context;
         Callable<ResponseBase<BlobsSetLegalHoldHeaders, Void>> operation = () -> this.azureBlobStorage.getBlobs()
-            .setLegalHoldWithResponse(containerName, blobName, legalHold, null, null, snapshot, versionId,
+            .setLegalHoldWithResponse(containerName, blobName, legalHold, null, null, null, snapshot, versionId,
                 finalContext);
         ResponseBase<BlobsSetLegalHoldHeaders, Void> response
             = sendRequest(operation, timeout, BlobStorageException.class);

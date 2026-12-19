@@ -31,6 +31,12 @@ public final class ServicesGetAccountInfoHeaders {
     private String xMsRequestId;
 
     /*
+     * The x-ms-request-priority property.
+     */
+    @Generated
+    private Integer xMsRequestPriority;
+
+    /*
      * The x-ms-version property.
      */
     @Generated
@@ -60,6 +66,8 @@ public final class ServicesGetAccountInfoHeaders {
     @Generated
     private Boolean xMsIsHnsEnabled;
 
+    private static final HttpHeaderName X_MS_REQUEST_PRIORITY = HttpHeaderName.fromString("x-ms-request-priority");
+
     private static final HttpHeaderName X_MS_VERSION = HttpHeaderName.fromString("x-ms-version");
 
     private static final HttpHeaderName X_MS_SKU_NAME = HttpHeaderName.fromString("x-ms-sku-name");
@@ -71,12 +79,18 @@ public final class ServicesGetAccountInfoHeaders {
     // HttpHeaders containing the raw property values.
     /**
      * Creates an instance of ServicesGetAccountInfoHeaders class.
-     * 
+     *
      * @param rawHeaders The raw HttpHeaders that will be used to create the property values.
      */
     public ServicesGetAccountInfoHeaders(HttpHeaders rawHeaders) {
         this.xMsClientRequestId = rawHeaders.getValue(HttpHeaderName.X_MS_CLIENT_REQUEST_ID);
         this.xMsRequestId = rawHeaders.getValue(HttpHeaderName.X_MS_REQUEST_ID);
+        String xMsRequestPriority = rawHeaders.getValue(X_MS_REQUEST_PRIORITY);
+        if (xMsRequestPriority != null) {
+            this.xMsRequestPriority = Integer.parseInt(xMsRequestPriority);
+        } else {
+            this.xMsRequestPriority = null;
+        }
         this.xMsVersion = rawHeaders.getValue(X_MS_VERSION);
         String date = rawHeaders.getValue(HttpHeaderName.DATE);
         if (date != null) {
@@ -106,7 +120,7 @@ public final class ServicesGetAccountInfoHeaders {
 
     /**
      * Get the xMsClientRequestId property: The x-ms-client-request-id property.
-     * 
+     *
      * @return the xMsClientRequestId value.
      */
     @Generated
@@ -116,7 +130,7 @@ public final class ServicesGetAccountInfoHeaders {
 
     /**
      * Set the xMsClientRequestId property: The x-ms-client-request-id property.
-     * 
+     *
      * @param xMsClientRequestId the xMsClientRequestId value to set.
      * @return the ServicesGetAccountInfoHeaders object itself.
      */
@@ -128,7 +142,7 @@ public final class ServicesGetAccountInfoHeaders {
 
     /**
      * Get the xMsRequestId property: The x-ms-request-id property.
-     * 
+     *
      * @return the xMsRequestId value.
      */
     @Generated
@@ -138,7 +152,7 @@ public final class ServicesGetAccountInfoHeaders {
 
     /**
      * Set the xMsRequestId property: The x-ms-request-id property.
-     * 
+     *
      * @param xMsRequestId the xMsRequestId value to set.
      * @return the ServicesGetAccountInfoHeaders object itself.
      */
@@ -149,8 +163,30 @@ public final class ServicesGetAccountInfoHeaders {
     }
 
     /**
+     * Get the xMsRequestPriority property: The x-ms-request-priority property.
+     *
+     * @return the xMsRequestPriority value.
+     */
+    @Generated
+    public Integer getXMsRequestPriority() {
+        return this.xMsRequestPriority;
+    }
+
+    /**
+     * Set the xMsRequestPriority property: The x-ms-request-priority property.
+     *
+     * @param xMsRequestPriority the xMsRequestPriority value to set.
+     * @return the ServicesGetAccountInfoHeaders object itself.
+     */
+    @Generated
+    public ServicesGetAccountInfoHeaders setXMsRequestPriority(Integer xMsRequestPriority) {
+        this.xMsRequestPriority = xMsRequestPriority;
+        return this;
+    }
+
+    /**
      * Get the xMsVersion property: The x-ms-version property.
-     * 
+     *
      * @return the xMsVersion value.
      */
     @Generated
@@ -160,7 +196,7 @@ public final class ServicesGetAccountInfoHeaders {
 
     /**
      * Set the xMsVersion property: The x-ms-version property.
-     * 
+     *
      * @param xMsVersion the xMsVersion value to set.
      * @return the ServicesGetAccountInfoHeaders object itself.
      */
@@ -172,7 +208,7 @@ public final class ServicesGetAccountInfoHeaders {
 
     /**
      * Get the date property: The Date property.
-     * 
+     *
      * @return the date value.
      */
     @Generated
@@ -185,7 +221,7 @@ public final class ServicesGetAccountInfoHeaders {
 
     /**
      * Set the date property: The Date property.
-     * 
+     *
      * @param date the date value to set.
      * @return the ServicesGetAccountInfoHeaders object itself.
      */
@@ -201,7 +237,7 @@ public final class ServicesGetAccountInfoHeaders {
 
     /**
      * Get the xMsSkuName property: The x-ms-sku-name property.
-     * 
+     *
      * @return the xMsSkuName value.
      */
     @Generated
@@ -211,7 +247,7 @@ public final class ServicesGetAccountInfoHeaders {
 
     /**
      * Set the xMsSkuName property: The x-ms-sku-name property.
-     * 
+     *
      * @param xMsSkuName the xMsSkuName value to set.
      * @return the ServicesGetAccountInfoHeaders object itself.
      */
@@ -223,7 +259,7 @@ public final class ServicesGetAccountInfoHeaders {
 
     /**
      * Get the xMsAccountKind property: The x-ms-account-kind property.
-     * 
+     *
      * @return the xMsAccountKind value.
      */
     @Generated
@@ -233,7 +269,7 @@ public final class ServicesGetAccountInfoHeaders {
 
     /**
      * Set the xMsAccountKind property: The x-ms-account-kind property.
-     * 
+     *
      * @param xMsAccountKind the xMsAccountKind value to set.
      * @return the ServicesGetAccountInfoHeaders object itself.
      */
@@ -245,7 +281,7 @@ public final class ServicesGetAccountInfoHeaders {
 
     /**
      * Get the xMsIsHnsEnabled property: The x-ms-is-hns-enabled property.
-     * 
+     *
      * @return the xMsIsHnsEnabled value.
      */
     @Generated
@@ -255,7 +291,7 @@ public final class ServicesGetAccountInfoHeaders {
 
     /**
      * Set the xMsIsHnsEnabled property: The x-ms-is-hns-enabled property.
-     * 
+     *
      * @param xMsIsHnsEnabled the xMsIsHnsEnabled value to set.
      * @return the ServicesGetAccountInfoHeaders object itself.
      */

@@ -495,7 +495,8 @@ public final class BlobServiceClient {
         List<ListBlobContainersIncludeType> include = ModelHelper.toIncludeTypes(details);
 
         Callable<PagedResponse<BlobContainerItem>> operation = () -> this.azureBlobStorage.getServices()
-            .listBlobContainersSegmentSinglePage(prefix, marker, maxResultsPerPage, include, null, null, Context.NONE);
+            .listBlobContainersSegmentSinglePage(prefix, marker, maxResultsPerPage, include, null, null, null,
+                Context.NONE);
         return sendRequest(operation, timeout, BlobStorageException.class);
     }
 
@@ -561,8 +562,8 @@ public final class BlobServiceClient {
         StorageImplUtils.assertNotNull("options", options);
         Callable<ResponseBase<ServicesFilterBlobsHeaders, FilterBlobSegment>> operation
             = () -> this.azureBlobStorage.getServices()
-                .filterBlobsWithResponse(null, null, options.getQuery(), marker, options.getMaxResultsPerPage(), null,
-                    finalContext);
+                .filterBlobsWithResponse(null, null, null, options.getQuery(), marker, options.getMaxResultsPerPage(),
+                    null, finalContext);
 
         ResponseBase<ServicesFilterBlobsHeaders, FilterBlobSegment> response
             = StorageImplUtils.sendRequest(operation, timeout, BlobStorageException.class);
@@ -626,7 +627,7 @@ public final class BlobServiceClient {
         Context finalContext = context == null ? Context.NONE : context;
         throwOnAnonymousAccess();
         Callable<ResponseBase<ServicesGetPropertiesHeaders, BlobServiceProperties>> operation
-            = () -> this.azureBlobStorage.getServices().getPropertiesWithResponse(null, null, finalContext);
+            = () -> this.azureBlobStorage.getServices().getPropertiesWithResponse(null, null, null, finalContext);
         ResponseBase<ServicesGetPropertiesHeaders, BlobServiceProperties> response
             = StorageImplUtils.sendRequest(operation, timeout, BlobStorageException.class);
 
@@ -788,7 +789,7 @@ public final class BlobServiceClient {
         }
         Context finalContext = context == null ? Context.NONE : context;
         Callable<Response<Void>> operation = () -> this.azureBlobStorage.getServices()
-            .setPropertiesNoCustomHeadersWithResponse(finalProperties, null, null, finalContext);
+            .setPropertiesNoCustomHeadersWithResponse(finalProperties, null, null, null, finalContext);
         return sendRequest(operation, timeout, BlobStorageException.class);
     }
 
@@ -868,7 +869,7 @@ public final class BlobServiceClient {
                         ? ""
                         : Constants.ISO_8601_UTC_DATE_FORMATTER.format(options.getStartsOn()))
                     .setExpiry(Constants.ISO_8601_UTC_DATE_FORMATTER.format(options.getExpiresOn()))
-                    .setDelegatedUserTenantId(options.getDelegatedUserTenantId()), null, null, finalContext);
+                    .setDelegatedUserTenantId(options.getDelegatedUserTenantId()), null, null, null, finalContext);
 
         ResponseBase<ServicesGetUserDelegationKeyHeaders, UserDelegationKey> response
             = sendRequest(operation, timeout, BlobStorageException.class);
@@ -921,7 +922,7 @@ public final class BlobServiceClient {
         throwOnAnonymousAccess();
         Context finalContext = context == null ? Context.NONE : context;
         Callable<ResponseBase<ServicesGetStatisticsHeaders, BlobServiceStatistics>> operation
-            = () -> this.azureBlobStorage.getServices().getStatisticsWithResponse(null, null, finalContext);
+            = () -> this.azureBlobStorage.getServices().getStatisticsWithResponse(null, null, null, finalContext);
         return sendRequest(operation, timeout, BlobStorageException.class);
     }
 
@@ -959,7 +960,7 @@ public final class BlobServiceClient {
         throwOnAnonymousAccess();
         Context finalContext = context == null ? Context.NONE : context;
         Callable<ResponseBase<ServicesGetAccountInfoHeaders, Void>> operation
-            = () -> this.azureBlobStorage.getServices().getAccountInfoWithResponse(null, null, finalContext);
+            = () -> this.azureBlobStorage.getServices().getAccountInfoWithResponse(null, null, null, finalContext);
         ResponseBase<ServicesGetAccountInfoHeaders, Void> response
             = sendRequest(operation, timeout, BlobStorageException.class);
         ServicesGetAccountInfoHeaders hd = response.getDeserializedHeaders();
@@ -1149,7 +1150,7 @@ public final class BlobServiceClient {
             : options.getDeletedContainerName();
         Context finalContext = context == null ? Context.NONE : context;
         Callable<ResponseBase<ContainersRestoreHeaders, Void>> operation = () -> this.azureBlobStorage.getContainers()
-            .restoreWithResponse(finalDestinationContainerName, null, null, options.getDeletedContainerName(),
+            .restoreWithResponse(finalDestinationContainerName, null, null, null, options.getDeletedContainerName(),
                 options.getDeletedContainerVersion(), finalContext);
         ResponseBase<ContainersRestoreHeaders, Void> response
             = sendRequest(operation, timeout, BlobStorageException.class);

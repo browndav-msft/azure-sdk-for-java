@@ -808,7 +808,7 @@ public class DataLakeFileSystemAsyncClient {
         options = options == null ? new ListPathsOptions() : options;
 
         return StorageImplUtils.applyOptionalTimeout(this.azureDataLakeStorage.getFileSystems()
-            .listPathsWithResponseAsync(options.isRecursive(), null, null, marker, options.getPath(),
+            .listPathsWithResponseAsync(options.isRecursive(), null, null, null, marker, options.getPath(),
                 options.getMaxResults(), options.isUserPrincipalNameReturned(), options.getStartFrom(), Context.NONE),
             timeout);
     }
@@ -892,7 +892,7 @@ public class DataLakeFileSystemAsyncClient {
 
         return StorageImplUtils.applyOptionalTimeout(this.blobDataLakeStorageFs.getFileSystems()
             .listBlobHierarchySegmentWithResponseAsync(prefix, null, marker, maxResults, null,
-                ListBlobsShowOnly.DELETED, null, null, context),
+                ListBlobsShowOnly.DELETED, null, null, null, context),
             timeout);
     }
 
@@ -1707,7 +1707,8 @@ public class DataLakeFileSystemAsyncClient {
         // Initial rest call
         return blobDataLakeStoragePath.getPaths()
             .undeleteWithResponseAsync(null,
-                String.format("?%s=%s", Constants.UrlConstants.DELETIONID_QUERY_PARAMETER, deletionId), null, context)
+                String.format("?%s=%s", Constants.UrlConstants.DELETIONID_QUERY_PARAMETER, deletionId), null, null,
+                context)
             .onErrorMap(DataLakeImplUtils::transformBlobStorageException)
             // Construct the new client and final response from the undelete + getProperties responses
             .map(response -> {

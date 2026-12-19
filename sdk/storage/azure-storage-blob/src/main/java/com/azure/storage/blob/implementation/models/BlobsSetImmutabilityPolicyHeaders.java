@@ -30,6 +30,12 @@ public final class BlobsSetImmutabilityPolicyHeaders {
     private String xMsRequestId;
 
     /*
+     * The x-ms-request-priority property.
+     */
+    @Generated
+    private Integer xMsRequestPriority;
+
+    /*
      * The x-ms-version property.
      */
     @Generated
@@ -53,6 +59,8 @@ public final class BlobsSetImmutabilityPolicyHeaders {
     @Generated
     private BlobImmutabilityPolicyMode xMsImmutabilityPolicyMode;
 
+    private static final HttpHeaderName X_MS_REQUEST_PRIORITY = HttpHeaderName.fromString("x-ms-request-priority");
+
     private static final HttpHeaderName X_MS_VERSION = HttpHeaderName.fromString("x-ms-version");
 
     private static final HttpHeaderName X_MS_IMMUTABILITY_POLICY_UNTIL_DATE
@@ -64,12 +72,18 @@ public final class BlobsSetImmutabilityPolicyHeaders {
     // HttpHeaders containing the raw property values.
     /**
      * Creates an instance of BlobsSetImmutabilityPolicyHeaders class.
-     * 
+     *
      * @param rawHeaders The raw HttpHeaders that will be used to create the property values.
      */
     public BlobsSetImmutabilityPolicyHeaders(HttpHeaders rawHeaders) {
         this.xMsClientRequestId = rawHeaders.getValue(HttpHeaderName.X_MS_CLIENT_REQUEST_ID);
         this.xMsRequestId = rawHeaders.getValue(HttpHeaderName.X_MS_REQUEST_ID);
+        String xMsRequestPriority = rawHeaders.getValue(X_MS_REQUEST_PRIORITY);
+        if (xMsRequestPriority != null) {
+            this.xMsRequestPriority = Integer.parseInt(xMsRequestPriority);
+        } else {
+            this.xMsRequestPriority = null;
+        }
         this.xMsVersion = rawHeaders.getValue(X_MS_VERSION);
         String date = rawHeaders.getValue(HttpHeaderName.DATE);
         if (date != null) {
@@ -93,7 +107,7 @@ public final class BlobsSetImmutabilityPolicyHeaders {
 
     /**
      * Get the xMsClientRequestId property: The x-ms-client-request-id property.
-     * 
+     *
      * @return the xMsClientRequestId value.
      */
     @Generated
@@ -103,7 +117,7 @@ public final class BlobsSetImmutabilityPolicyHeaders {
 
     /**
      * Set the xMsClientRequestId property: The x-ms-client-request-id property.
-     * 
+     *
      * @param xMsClientRequestId the xMsClientRequestId value to set.
      * @return the BlobsSetImmutabilityPolicyHeaders object itself.
      */
@@ -115,7 +129,7 @@ public final class BlobsSetImmutabilityPolicyHeaders {
 
     /**
      * Get the xMsRequestId property: The x-ms-request-id property.
-     * 
+     *
      * @return the xMsRequestId value.
      */
     @Generated
@@ -125,7 +139,7 @@ public final class BlobsSetImmutabilityPolicyHeaders {
 
     /**
      * Set the xMsRequestId property: The x-ms-request-id property.
-     * 
+     *
      * @param xMsRequestId the xMsRequestId value to set.
      * @return the BlobsSetImmutabilityPolicyHeaders object itself.
      */
@@ -136,8 +150,30 @@ public final class BlobsSetImmutabilityPolicyHeaders {
     }
 
     /**
+     * Get the xMsRequestPriority property: The x-ms-request-priority property.
+     *
+     * @return the xMsRequestPriority value.
+     */
+    @Generated
+    public Integer getXMsRequestPriority() {
+        return this.xMsRequestPriority;
+    }
+
+    /**
+     * Set the xMsRequestPriority property: The x-ms-request-priority property.
+     *
+     * @param xMsRequestPriority the xMsRequestPriority value to set.
+     * @return the BlobsSetImmutabilityPolicyHeaders object itself.
+     */
+    @Generated
+    public BlobsSetImmutabilityPolicyHeaders setXMsRequestPriority(Integer xMsRequestPriority) {
+        this.xMsRequestPriority = xMsRequestPriority;
+        return this;
+    }
+
+    /**
      * Get the xMsVersion property: The x-ms-version property.
-     * 
+     *
      * @return the xMsVersion value.
      */
     @Generated
@@ -147,7 +183,7 @@ public final class BlobsSetImmutabilityPolicyHeaders {
 
     /**
      * Set the xMsVersion property: The x-ms-version property.
-     * 
+     *
      * @param xMsVersion the xMsVersion value to set.
      * @return the BlobsSetImmutabilityPolicyHeaders object itself.
      */
@@ -159,7 +195,7 @@ public final class BlobsSetImmutabilityPolicyHeaders {
 
     /**
      * Get the date property: The Date property.
-     * 
+     *
      * @return the date value.
      */
     @Generated
@@ -172,7 +208,7 @@ public final class BlobsSetImmutabilityPolicyHeaders {
 
     /**
      * Set the date property: The Date property.
-     * 
+     *
      * @param date the date value to set.
      * @return the BlobsSetImmutabilityPolicyHeaders object itself.
      */
@@ -188,7 +224,7 @@ public final class BlobsSetImmutabilityPolicyHeaders {
 
     /**
      * Get the xMsImmutabilityPolicyUntilDate property: The x-ms-immutability-policy-until-date property.
-     * 
+     *
      * @return the xMsImmutabilityPolicyUntilDate value.
      */
     @Generated
@@ -201,7 +237,7 @@ public final class BlobsSetImmutabilityPolicyHeaders {
 
     /**
      * Set the xMsImmutabilityPolicyUntilDate property: The x-ms-immutability-policy-until-date property.
-     * 
+     *
      * @param xMsImmutabilityPolicyUntilDate the xMsImmutabilityPolicyUntilDate value to set.
      * @return the BlobsSetImmutabilityPolicyHeaders object itself.
      */
@@ -218,7 +254,7 @@ public final class BlobsSetImmutabilityPolicyHeaders {
 
     /**
      * Get the xMsImmutabilityPolicyMode property: The x-ms-immutability-policy-mode property.
-     * 
+     *
      * @return the xMsImmutabilityPolicyMode value.
      */
     @Generated
@@ -228,7 +264,7 @@ public final class BlobsSetImmutabilityPolicyHeaders {
 
     /**
      * Set the xMsImmutabilityPolicyMode property: The x-ms-immutability-policy-mode property.
-     * 
+     *
      * @param xMsImmutabilityPolicyMode the xMsImmutabilityPolicyMode value to set.
      * @return the BlobsSetImmutabilityPolicyHeaders object itself.
      */

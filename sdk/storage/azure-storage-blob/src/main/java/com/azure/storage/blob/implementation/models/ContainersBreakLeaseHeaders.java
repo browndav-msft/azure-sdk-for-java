@@ -47,6 +47,12 @@ public final class ContainersBreakLeaseHeaders {
     private String xMsRequestId;
 
     /*
+     * The x-ms-request-priority property.
+     */
+    @Generated
+    private Integer xMsRequestPriority;
+
+    /*
      * The x-ms-version property.
      */
     @Generated
@@ -60,12 +66,14 @@ public final class ContainersBreakLeaseHeaders {
 
     private static final HttpHeaderName X_MS_LEASE_TIME = HttpHeaderName.fromString("x-ms-lease-time");
 
+    private static final HttpHeaderName X_MS_REQUEST_PRIORITY = HttpHeaderName.fromString("x-ms-request-priority");
+
     private static final HttpHeaderName X_MS_VERSION = HttpHeaderName.fromString("x-ms-version");
 
     // HttpHeaders containing the raw property values.
     /**
      * Creates an instance of ContainersBreakLeaseHeaders class.
-     * 
+     *
      * @param rawHeaders The raw HttpHeaders that will be used to create the property values.
      */
     public ContainersBreakLeaseHeaders(HttpHeaders rawHeaders) {
@@ -84,6 +92,12 @@ public final class ContainersBreakLeaseHeaders {
         }
         this.xMsClientRequestId = rawHeaders.getValue(HttpHeaderName.X_MS_CLIENT_REQUEST_ID);
         this.xMsRequestId = rawHeaders.getValue(HttpHeaderName.X_MS_REQUEST_ID);
+        String xMsRequestPriority = rawHeaders.getValue(X_MS_REQUEST_PRIORITY);
+        if (xMsRequestPriority != null) {
+            this.xMsRequestPriority = Integer.parseInt(xMsRequestPriority);
+        } else {
+            this.xMsRequestPriority = null;
+        }
         this.xMsVersion = rawHeaders.getValue(X_MS_VERSION);
         String date = rawHeaders.getValue(HttpHeaderName.DATE);
         if (date != null) {
@@ -95,7 +109,7 @@ public final class ContainersBreakLeaseHeaders {
 
     /**
      * Get the eTag property: The ETag property.
-     * 
+     *
      * @return the eTag value.
      */
     @Generated
@@ -105,7 +119,7 @@ public final class ContainersBreakLeaseHeaders {
 
     /**
      * Set the eTag property: The ETag property.
-     * 
+     *
      * @param eTag the eTag value to set.
      * @return the ContainersBreakLeaseHeaders object itself.
      */
@@ -117,7 +131,7 @@ public final class ContainersBreakLeaseHeaders {
 
     /**
      * Get the lastModified property: The Last-Modified property.
-     * 
+     *
      * @return the lastModified value.
      */
     @Generated
@@ -130,7 +144,7 @@ public final class ContainersBreakLeaseHeaders {
 
     /**
      * Set the lastModified property: The Last-Modified property.
-     * 
+     *
      * @param lastModified the lastModified value to set.
      * @return the ContainersBreakLeaseHeaders object itself.
      */
@@ -146,7 +160,7 @@ public final class ContainersBreakLeaseHeaders {
 
     /**
      * Get the xMsLeaseTime property: The x-ms-lease-time property.
-     * 
+     *
      * @return the xMsLeaseTime value.
      */
     @Generated
@@ -156,7 +170,7 @@ public final class ContainersBreakLeaseHeaders {
 
     /**
      * Set the xMsLeaseTime property: The x-ms-lease-time property.
-     * 
+     *
      * @param xMsLeaseTime the xMsLeaseTime value to set.
      * @return the ContainersBreakLeaseHeaders object itself.
      */
@@ -168,7 +182,7 @@ public final class ContainersBreakLeaseHeaders {
 
     /**
      * Get the xMsClientRequestId property: The x-ms-client-request-id property.
-     * 
+     *
      * @return the xMsClientRequestId value.
      */
     @Generated
@@ -178,7 +192,7 @@ public final class ContainersBreakLeaseHeaders {
 
     /**
      * Set the xMsClientRequestId property: The x-ms-client-request-id property.
-     * 
+     *
      * @param xMsClientRequestId the xMsClientRequestId value to set.
      * @return the ContainersBreakLeaseHeaders object itself.
      */
@@ -190,7 +204,7 @@ public final class ContainersBreakLeaseHeaders {
 
     /**
      * Get the xMsRequestId property: The x-ms-request-id property.
-     * 
+     *
      * @return the xMsRequestId value.
      */
     @Generated
@@ -200,7 +214,7 @@ public final class ContainersBreakLeaseHeaders {
 
     /**
      * Set the xMsRequestId property: The x-ms-request-id property.
-     * 
+     *
      * @param xMsRequestId the xMsRequestId value to set.
      * @return the ContainersBreakLeaseHeaders object itself.
      */
@@ -211,8 +225,30 @@ public final class ContainersBreakLeaseHeaders {
     }
 
     /**
+     * Get the xMsRequestPriority property: The x-ms-request-priority property.
+     *
+     * @return the xMsRequestPriority value.
+     */
+    @Generated
+    public Integer getXMsRequestPriority() {
+        return this.xMsRequestPriority;
+    }
+
+    /**
+     * Set the xMsRequestPriority property: The x-ms-request-priority property.
+     *
+     * @param xMsRequestPriority the xMsRequestPriority value to set.
+     * @return the ContainersBreakLeaseHeaders object itself.
+     */
+    @Generated
+    public ContainersBreakLeaseHeaders setXMsRequestPriority(Integer xMsRequestPriority) {
+        this.xMsRequestPriority = xMsRequestPriority;
+        return this;
+    }
+
+    /**
      * Get the xMsVersion property: The x-ms-version property.
-     * 
+     *
      * @return the xMsVersion value.
      */
     @Generated
@@ -222,7 +258,7 @@ public final class ContainersBreakLeaseHeaders {
 
     /**
      * Set the xMsVersion property: The x-ms-version property.
-     * 
+     *
      * @param xMsVersion the xMsVersion value to set.
      * @return the ContainersBreakLeaseHeaders object itself.
      */
@@ -234,7 +270,7 @@ public final class ContainersBreakLeaseHeaders {
 
     /**
      * Get the date property: The Date property.
-     * 
+     *
      * @return the date value.
      */
     @Generated
@@ -247,7 +283,7 @@ public final class ContainersBreakLeaseHeaders {
 
     /**
      * Set the date property: The Date property.
-     * 
+     *
      * @param date the date value to set.
      * @return the ContainersBreakLeaseHeaders object itself.
      */

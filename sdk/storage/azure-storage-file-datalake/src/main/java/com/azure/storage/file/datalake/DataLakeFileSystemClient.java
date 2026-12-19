@@ -765,7 +765,7 @@ public class DataLakeFileSystemClient {
         BiFunction<String, Integer, PagedResponse<PathItem>> pageRetriever = (continuation, pageSize) -> {
             Callable<ResponseBase<FileSystemsListPathsHeaders, PathList>> operation
                 = () -> this.azureDataLakeStorage.getFileSystems()
-                    .listPathsWithResponse(recursive, null, null, continuation, path,
+                    .listPathsWithResponse(recursive, null, null, null, continuation, path,
                         pageSize == null ? maxResults : pageSize, upn, beginFrom, Context.NONE);
 
             ResponseBase<FileSystemsListPathsHeaders, PathList> response
@@ -834,7 +834,7 @@ public class DataLakeFileSystemClient {
             Callable<ResponseBase<FileSystemsListBlobHierarchySegmentHeaders, ListBlobsHierarchySegmentResponse>> operation
                 = () -> this.blobDataLakeStorageFs.getFileSystems()
                     .listBlobHierarchySegmentWithResponse(prefix, null, marker, pageSize, null,
-                        ListBlobsShowOnly.DELETED, null, null, context);
+                        ListBlobsShowOnly.DELETED, null, null, null, context);
 
             ResponseBase<FileSystemsListBlobHierarchySegmentHeaders, ListBlobsHierarchySegmentResponse> response
                 = StorageImplUtils.sendRequest(operation, timeout, DataLakeStorageException.class);
@@ -1619,7 +1619,7 @@ public class DataLakeFileSystemClient {
         // Initial rest call
         Callable<ResponseBase<PathsUndeleteHeaders, Void>> operation = () -> blobDataLakeStoragePath.getPaths()
             .undeleteWithResponse(null, "?" + Constants.UrlConstants.DELETIONID_QUERY_PARAMETER + "=" + deletionId,
-                null, finalContext);
+                null, null, finalContext);
 
         ResponseBase<PathsUndeleteHeaders, Void> response
             = StorageImplUtils.sendRequest(operation, timeout, DataLakeStorageException.class);

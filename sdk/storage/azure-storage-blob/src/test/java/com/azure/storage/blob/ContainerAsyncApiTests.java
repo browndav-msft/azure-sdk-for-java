@@ -2435,7 +2435,7 @@ public class ContainerAsyncApiTests extends BlobTestBase {
             = bc.uploadWithResponse(DATA.getDefaultFlux(), 7, null, metadata, null, null, null)
                 .then(impl.getContainers()
                     .listBlobFlatSegmentApacheArrowWithResponseAsync(containerName, null, null, null, include, null,
-                        null, null, null))
+                        null, null, null, null))
                 .flatMap(response -> FluxUtil.collectBytesInByteBufferStream(response.getValue()).map(bytes -> {
                     String contentType = response.getDeserializedHeaders().getContentType();
                     assertTrue(

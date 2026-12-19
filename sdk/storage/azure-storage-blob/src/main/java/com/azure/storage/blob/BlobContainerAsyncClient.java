@@ -439,7 +439,7 @@ public final class BlobContainerAsyncClient {
         Context context) {
         context = context == null ? Context.NONE : context;
         return this.azureBlobStorage.getContainers()
-            .createNoCustomHeadersWithResponseAsync(containerName, null, metadata, accessType, null,
+            .createNoCustomHeadersWithResponseAsync(containerName, null, metadata, accessType, null, null,
                 blobContainerEncryptionScope, context);
     }
 
@@ -609,7 +609,7 @@ public final class BlobContainerAsyncClient {
 
         return this.azureBlobStorage.getContainers()
             .deleteNoCustomHeadersWithResponseAsync(containerName, null, requestConditions.getLeaseId(),
-                requestConditions.getIfModifiedSince(), requestConditions.getIfUnmodifiedSince(), null, context);
+                requestConditions.getIfModifiedSince(), requestConditions.getIfUnmodifiedSince(), null, null, context);
     }
 
     /**
@@ -763,7 +763,7 @@ public final class BlobContainerAsyncClient {
         context = context == null ? Context.NONE : context;
 
         return this.azureBlobStorage.getContainers()
-            .getPropertiesWithResponseAsync(containerName, null, leaseId, null, context)
+            .getPropertiesWithResponseAsync(containerName, null, leaseId, null, null, context)
             .map(rb -> {
                 ContainersGetPropertiesHeaders hd = rb.getDeserializedHeaders();
                 BlobContainerProperties properties = new BlobContainerProperties(hd.getXMsMeta(), hd.getETag(),
@@ -848,7 +848,7 @@ public final class BlobContainerAsyncClient {
 
         return this.azureBlobStorage.getContainers()
             .setMetadataNoCustomHeadersWithResponseAsync(containerName, null, requestConditions.getLeaseId(), metadata,
-                requestConditions.getIfModifiedSince(), null, context);
+                requestConditions.getIfModifiedSince(), null, null, context);
     }
 
     /**
@@ -915,7 +915,7 @@ public final class BlobContainerAsyncClient {
     Mono<Response<BlobContainerAccessPolicies>> getAccessPolicyWithResponse(String leaseId, Context context) {
         context = context == null ? Context.NONE : context;
         return this.azureBlobStorage.getContainers()
-            .getAccessPolicyWithResponseAsync(containerName, null, leaseId, null, context)
+            .getAccessPolicyWithResponseAsync(containerName, null, leaseId, null, null, context)
             .map(response -> new SimpleResponse<>(response, new BlobContainerAccessPolicies(
                 response.getDeserializedHeaders().getXMsBlobPublicAccess(), response.getValue().items())));
     }
@@ -1022,7 +1022,7 @@ public final class BlobContainerAsyncClient {
         return this.azureBlobStorage.getContainers()
             .setAccessPolicyNoCustomHeadersWithResponseAsync(containerName, null, requestConditions.getLeaseId(),
                 accessType, requestConditions.getIfModifiedSince(), requestConditions.getIfUnmodifiedSince(), null,
-                finalIdentifiers, context);
+                null, finalIdentifiers, context);
     }
 
     /**
@@ -1226,7 +1226,7 @@ public final class BlobContainerAsyncClient {
         return StorageImplUtils.applyOptionalTimeout(
             this.azureBlobStorage.getContainers()
                 .listBlobFlatSegmentWithResponseAsync(containerName, options.getPrefix(), marker,
-                    options.getMaxResultsPerPage(), include, options.getStartFrom(), null, null, Context.NONE),
+                    options.getMaxResultsPerPage(), include, options.getStartFrom(), null, null, null, Context.NONE),
             timeout);
     }
 
@@ -1240,7 +1240,7 @@ public final class BlobContainerAsyncClient {
         return StorageImplUtils.applyOptionalTimeout(this.azureBlobStorage.getContainers()
             .listBlobFlatSegmentApacheArrowWithResponseAsync(containerName, options.getPrefix(), marker,
                 options.getMaxResultsPerPage(), include, null, options.getStartFrom(), options.getEndBefore(), null,
-                Context.NONE),
+                null, Context.NONE),
             timeout).flatMap(response -> {
                 String contentType = response.getHeaders().getValue(com.azure.core.http.HttpHeaderName.CONTENT_TYPE);
 
@@ -1445,7 +1445,7 @@ public final class BlobContainerAsyncClient {
         return StorageImplUtils.applyOptionalTimeout(
             this.azureBlobStorage.getContainers()
                 .listBlobHierarchySegmentWithResponseAsync(containerName, delimiter, options.getPrefix(), marker,
-                    options.getMaxResultsPerPage(), include, options.getStartFrom(), null, null, Context.NONE),
+                    options.getMaxResultsPerPage(), include, options.getStartFrom(), null, null, null, Context.NONE),
             timeout);
     }
 
@@ -1465,7 +1465,7 @@ public final class BlobContainerAsyncClient {
             .applyOptionalTimeout(this.azureBlobStorage.getContainers()
                 .listBlobHierarchySegmentApacheArrowWithResponseAsync(containerName, delimiter,
                     finalOptions.getPrefix(), marker, finalOptions.getMaxResultsPerPage(), include, null,
-                    finalOptions.getStartFrom(), finalOptions.getEndBefore(), null, Context.NONE),
+                    finalOptions.getStartFrom(), finalOptions.getEndBefore(), null, null, Context.NONE),
                 timeout)
             .flatMap(response -> {
                 String contentType = response.getHeaders().getValue(com.azure.core.http.HttpHeaderName.CONTENT_TYPE);
@@ -1589,7 +1589,7 @@ public final class BlobContainerAsyncClient {
         Duration timeout, Context context) {
         StorageImplUtils.assertNotNull("options", options);
         return StorageImplUtils.applyOptionalTimeout(this.azureBlobStorage.getContainers()
-            .filterBlobsWithResponseAsync(containerName, null, null, options.getQuery(), marker,
+            .filterBlobsWithResponseAsync(containerName, null, null, null, options.getQuery(), marker,
                 options.getMaxResultsPerPage(), null, context),
             timeout).map(response -> {
                 List<TaggedBlobItem> value = response.getValue()
@@ -1654,7 +1654,7 @@ public final class BlobContainerAsyncClient {
     Mono<Response<StorageAccountInfo>> getAccountInfoWithResponse(Context context) {
         context = context == null ? Context.NONE : context;
         return this.azureBlobStorage.getContainers()
-            .getAccountInfoWithResponseAsync(containerName, null, null, context)
+            .getAccountInfoWithResponseAsync(containerName, null, null, null, context)
             .map(rb -> {
                 ContainersGetAccountInfoHeaders hd = rb.getDeserializedHeaders();
                 return new SimpleResponse<>(rb,
@@ -1696,7 +1696,7 @@ public final class BlobContainerAsyncClient {
     //        }
     //
     //        return this.azureBlobStorage.getContainers().renameWithResponseAsync(containerName,
-    //            sourceContainerName, null, null, requestConditions.getLeaseId(),
+    //            sourceContainerName, null, null, null, requestConditions.getLeaseId(),
     //            context)
     //            .onErrorMap(ModelHelper::mapToBlobStorageException)
     //            .map(response -> new SimpleResponse<>(response, this));

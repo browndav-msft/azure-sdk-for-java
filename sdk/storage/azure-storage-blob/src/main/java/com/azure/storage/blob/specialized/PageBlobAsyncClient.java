@@ -333,7 +333,7 @@ public final class PageBlobAsyncClient extends BlobAsyncClientBase {
                 requestConditions.getLeaseId(), requestConditions.getIfModifiedSince(),
                 requestConditions.getIfUnmodifiedSince(), requestConditions.getIfMatch(),
                 requestConditions.getIfNoneMatch(), requestConditions.getTagsConditions(), options.getSequenceNumber(),
-                null, ModelHelper.tagsToString(options.getTags()), immutabilityPolicy.getExpiryTime(),
+                null, null, ModelHelper.tagsToString(options.getTags()), immutabilityPolicy.getExpiryTime(),
                 immutabilityPolicy.getPolicyMode(), options.isLegalHold(), options.getHeaders(),
                 getCustomerProvidedKey(), encryptionScope, context)
             .map(rb -> {
@@ -582,7 +582,7 @@ public final class PageBlobAsyncClient extends BlobAsyncClientBase {
                 pageBlobRequestConditions.getIfSequenceNumberEqualTo(), pageBlobRequestConditions.getIfModifiedSince(),
                 pageBlobRequestConditions.getIfUnmodifiedSince(), pageBlobRequestConditions.getIfMatch(),
                 pageBlobRequestConditions.getIfNoneMatch(), pageBlobRequestConditions.getTagsConditions(), null, null,
-                null, getCustomerProvidedKey(), encryptionScope, context)
+                null, null, getCustomerProvidedKey(), encryptionScope, context)
             .map(rb -> {
                 PageBlobsUploadPagesHeaders hd = rb.getDeserializedHeaders();
                 PageBlobItem item = PageBlobItemConstructorProxy.create(hd.getETag(), hd.getLastModified(),
@@ -788,7 +788,7 @@ public final class PageBlobAsyncClient extends BlobAsyncClientBase {
                 destRequestConditions.getIfMatch(), destRequestConditions.getIfNoneMatch(),
                 destRequestConditions.getTagsConditions(), sourceRequestConditions.getIfModifiedSince(),
                 sourceRequestConditions.getIfUnmodifiedSince(), sourceRequestConditions.getIfMatch(),
-                sourceRequestConditions.getIfNoneMatch(), null, sourceAuth, options.getSourceShareTokenIntent(),
+                sourceRequestConditions.getIfNoneMatch(), null, null, sourceAuth, options.getSourceShareTokenIntent(),
                 sourceCpkKey, sourceCpkKeySha256, sourceCpkAlgorithm, getCustomerProvidedKey(), encryptionScope,
                 context)
             .map(rb -> {
@@ -884,7 +884,7 @@ public final class PageBlobAsyncClient extends BlobAsyncClientBase {
                 pageBlobRequestConditions.getIfSequenceNumberLessThan(),
                 pageBlobRequestConditions.getIfSequenceNumberEqualTo(), pageBlobRequestConditions.getIfModifiedSince(),
                 pageBlobRequestConditions.getIfUnmodifiedSince(), pageBlobRequestConditions.getIfMatch(),
-                pageBlobRequestConditions.getIfNoneMatch(), pageBlobRequestConditions.getTagsConditions(), null,
+                pageBlobRequestConditions.getIfNoneMatch(), pageBlobRequestConditions.getTagsConditions(), null, null,
                 getCustomerProvidedKey(), encryptionScope, context)
             .map(rb -> {
                 PageBlobsClearPagesHeaders hd = rb.getDeserializedHeaders();
@@ -972,7 +972,8 @@ public final class PageBlobAsyncClient extends BlobAsyncClientBase {
             .getPageRangesWithResponseAsync(containerName, blobName, getSnapshotId(), null, blobRange.toHeaderValue(),
                 requestConditions.getLeaseId(), requestConditions.getIfModifiedSince(),
                 requestConditions.getIfUnmodifiedSince(), requestConditions.getIfMatch(),
-                requestConditions.getIfNoneMatch(), requestConditions.getTagsConditions(), null, null, null, context)
+                requestConditions.getIfNoneMatch(), requestConditions.getTagsConditions(), null, null, null, null,
+                context)
             .map(response -> new SimpleResponse<>(response.getRequest(), response.getStatusCode(),
                 response.getHeaders(), response.getValue()));
     }
@@ -1081,7 +1082,7 @@ public final class PageBlobAsyncClient extends BlobAsyncClientBase {
                     options.getRange().toHeaderValue(), requestConditions.getLeaseId(),
                     requestConditions.getIfModifiedSince(), requestConditions.getIfUnmodifiedSince(),
                     requestConditions.getIfMatch(), requestConditions.getIfNoneMatch(),
-                    requestConditions.getTagsConditions(), null, marker, options.getMaxResultsPerPage(), context),
+                    requestConditions.getTagsConditions(), null, null, marker, options.getMaxResultsPerPage(), context),
             timeout);
     }
 
@@ -1341,7 +1342,7 @@ public final class PageBlobAsyncClient extends BlobAsyncClientBase {
                 prevSnapshotUrl, blobRange.toHeaderValue(), requestConditions.getLeaseId(),
                 requestConditions.getIfModifiedSince(), requestConditions.getIfUnmodifiedSince(),
                 requestConditions.getIfMatch(), requestConditions.getIfNoneMatch(),
-                requestConditions.getTagsConditions(), null, null, null, context)
+                requestConditions.getTagsConditions(), null, null, null, null, context)
             .map(response -> new SimpleResponse<>(response.getRequest(), response.getStatusCode(),
                 response.getHeaders(), response.getValue()));
     }
@@ -1397,7 +1398,7 @@ public final class PageBlobAsyncClient extends BlobAsyncClientBase {
                 options.getPreviousSnapshot(), null, options.getRange().toHeaderValue(), requestConditions.getLeaseId(),
                 requestConditions.getIfModifiedSince(), requestConditions.getIfUnmodifiedSince(),
                 requestConditions.getIfMatch(), requestConditions.getIfNoneMatch(),
-                requestConditions.getTagsConditions(), null, marker, options.getMaxResultsPerPage(), context),
+                requestConditions.getTagsConditions(), null, null, marker, options.getMaxResultsPerPage(), context),
             timeout);
     }
 
@@ -1471,7 +1472,7 @@ public final class PageBlobAsyncClient extends BlobAsyncClientBase {
             .resizeWithResponseAsync(containerName, blobName, size, null, requestConditions.getLeaseId(),
                 requestConditions.getIfModifiedSince(), requestConditions.getIfUnmodifiedSince(),
                 requestConditions.getIfMatch(), requestConditions.getIfNoneMatch(),
-                requestConditions.getTagsConditions(), null, getCustomerProvidedKey(), encryptionScope, context)
+                requestConditions.getTagsConditions(), null, null, getCustomerProvidedKey(), encryptionScope, context)
             .map(rb -> {
                 PageBlobsResizeHeaders hd = rb.getDeserializedHeaders();
                 PageBlobItem item = new PageBlobItem(hd.getETag(), hd.getLastModified(), null, null, null, null,
@@ -1557,7 +1558,7 @@ public final class PageBlobAsyncClient extends BlobAsyncClientBase {
             .updateSequenceNumberWithResponseAsync(containerName, blobName, action, null,
                 requestConditions.getLeaseId(), requestConditions.getIfModifiedSince(),
                 requestConditions.getIfUnmodifiedSince(), requestConditions.getIfMatch(),
-                requestConditions.getIfNoneMatch(), requestConditions.getTagsConditions(), sequenceNumber, null,
+                requestConditions.getIfNoneMatch(), requestConditions.getTagsConditions(), sequenceNumber, null, null,
                 context)
             .map(rb -> {
                 PageBlobsUpdateSequenceNumberHeaders hd = rb.getDeserializedHeaders();
@@ -1751,7 +1752,7 @@ public final class PageBlobAsyncClient extends BlobAsyncClientBase {
             .copyIncrementalWithResponseAsync(containerName, blobName, builder.toString(), null,
                 modifiedRequestConditions.getIfModifiedSince(), modifiedRequestConditions.getIfUnmodifiedSince(),
                 modifiedRequestConditions.getIfMatch(), modifiedRequestConditions.getIfNoneMatch(),
-                modifiedRequestConditions.getTagsConditions(), null, context)
+                modifiedRequestConditions.getTagsConditions(), null, null, context)
             .map(rb -> new SimpleResponse<>(rb, rb.getDeserializedHeaders().getXMsCopyStatus()));
     }
 }

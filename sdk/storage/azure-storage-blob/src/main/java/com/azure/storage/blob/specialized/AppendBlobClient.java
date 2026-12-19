@@ -362,7 +362,7 @@ public final class AppendBlobClient extends BlobClientBase {
             .createWithResponse(containerName, blobName, 0, null, finalOptions.getMetadata(),
                 requestConditions.getLeaseId(), requestConditions.getIfModifiedSince(),
                 requestConditions.getIfUnmodifiedSince(), requestConditions.getIfMatch(),
-                requestConditions.getIfNoneMatch(), requestConditions.getTagsConditions(), null,
+                requestConditions.getIfNoneMatch(), requestConditions.getTagsConditions(), null, null,
                 ModelHelper.tagsToString(finalOptions.getTags()), immutabilityPolicy.getExpiryTime(),
                 immutabilityPolicy.getPolicyMode(), finalOptions.hasLegalHold(), finalOptions.getHeaders(),
                 getCustomerProvidedKey(), encryptionScope, finalContext);
@@ -733,7 +733,7 @@ public final class AppendBlobClient extends BlobClientBase {
         Context finalContext = context == null ? Context.NONE : context;
 
         Callable<Response<Void>> operation = () -> this.azureBlobStorage.getAppendBlobs()
-            .sealNoCustomHeadersWithResponse(containerName, blobName, null, null, requestConditions.getLeaseId(),
+            .sealNoCustomHeadersWithResponse(containerName, blobName, null, null, null, requestConditions.getLeaseId(),
                 requestConditions.getIfModifiedSince(), requestConditions.getIfUnmodifiedSince(),
                 requestConditions.getIfMatch(), requestConditions.getIfNoneMatch(),
                 requestConditions.getAppendPosition(), finalContext);

@@ -1290,7 +1290,7 @@ public final class DataLakeDirectoryAsyncClient extends DataLakePathAsyncClient 
     Mono<ResponseBase<FileSystemsListPathsHeaders, PathList>> listPathsSegment(String marker, boolean recursive,
         boolean userPrincipleNameReturned, Integer maxResults, String beginFrom) {
         return this.fileSystemDataLakeStorage.getFileSystems()
-            .listPathsWithResponseAsync(recursive, null, null, marker, getDirectoryPath(), maxResults,
+            .listPathsWithResponseAsync(recursive, null, null, null, marker, getDirectoryPath(), maxResults,
                 userPrincipleNameReturned, beginFrom, Context.NONE);
     }
 

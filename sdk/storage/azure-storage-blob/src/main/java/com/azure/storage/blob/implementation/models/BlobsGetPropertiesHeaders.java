@@ -195,6 +195,12 @@ public final class BlobsGetPropertiesHeaders {
     private String xMsRequestId;
 
     /*
+     * The x-ms-request-priority property.
+     */
+    @Generated
+    private Integer xMsRequestPriority;
+
+    /*
      * The x-ms-version property.
      */
     @Generated
@@ -360,6 +366,8 @@ public final class BlobsGetPropertiesHeaders {
     private static final HttpHeaderName X_MS_BLOB_SEQUENCE_NUMBER
         = HttpHeaderName.fromString("x-ms-blob-sequence-number");
 
+    private static final HttpHeaderName X_MS_REQUEST_PRIORITY = HttpHeaderName.fromString("x-ms-request-priority");
+
     private static final HttpHeaderName X_MS_VERSION = HttpHeaderName.fromString("x-ms-version");
 
     private static final HttpHeaderName X_MS_BLOB_COMMITTED_BLOCK_COUNT
@@ -409,7 +417,7 @@ public final class BlobsGetPropertiesHeaders {
     // HttpHeaders containing the raw property values.
     /**
      * Creates an instance of BlobsGetPropertiesHeaders class.
-     * 
+     *
      * @param rawHeaders The raw HttpHeaders that will be used to create the property values.
      */
     public BlobsGetPropertiesHeaders(HttpHeaders rawHeaders) {
@@ -499,6 +507,12 @@ public final class BlobsGetPropertiesHeaders {
         }
         this.xMsClientRequestId = rawHeaders.getValue(HttpHeaderName.X_MS_CLIENT_REQUEST_ID);
         this.xMsRequestId = rawHeaders.getValue(HttpHeaderName.X_MS_REQUEST_ID);
+        String xMsRequestPriority = rawHeaders.getValue(X_MS_REQUEST_PRIORITY);
+        if (xMsRequestPriority != null) {
+            this.xMsRequestPriority = Integer.parseInt(xMsRequestPriority);
+        } else {
+            this.xMsRequestPriority = null;
+        }
         this.xMsVersion = rawHeaders.getValue(X_MS_VERSION);
         String date = rawHeaders.getValue(HttpHeaderName.DATE);
         if (date != null) {
@@ -605,7 +619,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the lastModified property: The Last-Modified property.
-     * 
+     *
      * @return the lastModified value.
      */
     @Generated
@@ -618,7 +632,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the lastModified property: The Last-Modified property.
-     * 
+     *
      * @param lastModified the lastModified value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -634,7 +648,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the xMsCreationTime property: The x-ms-creation-time property.
-     * 
+     *
      * @return the xMsCreationTime value.
      */
     @Generated
@@ -647,7 +661,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the xMsCreationTime property: The x-ms-creation-time property.
-     * 
+     *
      * @param xMsCreationTime the xMsCreationTime value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -663,7 +677,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the xMsMeta property: The x-ms-meta- property.
-     * 
+     *
      * @return the xMsMeta value.
      */
     @Generated
@@ -673,7 +687,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the xMsMeta property: The x-ms-meta- property.
-     * 
+     *
      * @param xMsMeta the xMsMeta value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -685,7 +699,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the xMsOrPolicyId property: The x-ms-or-policy-id property.
-     * 
+     *
      * @return the xMsOrPolicyId value.
      */
     @Generated
@@ -695,7 +709,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the xMsOrPolicyId property: The x-ms-or-policy-id property.
-     * 
+     *
      * @param xMsOrPolicyId the xMsOrPolicyId value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -707,7 +721,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the xMsOr property: The x-ms-or- property.
-     * 
+     *
      * @return the xMsOr value.
      */
     @Generated
@@ -717,7 +731,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the xMsOr property: The x-ms-or- property.
-     * 
+     *
      * @param xMsOr the xMsOr value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -729,7 +743,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the xMsBlobType property: The x-ms-blob-type property.
-     * 
+     *
      * @return the xMsBlobType value.
      */
     @Generated
@@ -739,7 +753,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the xMsBlobType property: The x-ms-blob-type property.
-     * 
+     *
      * @param xMsBlobType the xMsBlobType value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -751,7 +765,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the xMsCopyCompletionTime property: The x-ms-copy-completion-time property.
-     * 
+     *
      * @return the xMsCopyCompletionTime value.
      */
     @Generated
@@ -764,7 +778,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the xMsCopyCompletionTime property: The x-ms-copy-completion-time property.
-     * 
+     *
      * @param xMsCopyCompletionTime the xMsCopyCompletionTime value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -780,7 +794,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the xMsCopyStatusDescription property: The x-ms-copy-status-description property.
-     * 
+     *
      * @return the xMsCopyStatusDescription value.
      */
     @Generated
@@ -790,7 +804,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the xMsCopyStatusDescription property: The x-ms-copy-status-description property.
-     * 
+     *
      * @param xMsCopyStatusDescription the xMsCopyStatusDescription value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -802,7 +816,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the xMsCopyId property: The x-ms-copy-id property.
-     * 
+     *
      * @return the xMsCopyId value.
      */
     @Generated
@@ -812,7 +826,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the xMsCopyId property: The x-ms-copy-id property.
-     * 
+     *
      * @param xMsCopyId the xMsCopyId value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -824,7 +838,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the xMsCopyProgress property: The x-ms-copy-progress property.
-     * 
+     *
      * @return the xMsCopyProgress value.
      */
     @Generated
@@ -834,7 +848,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the xMsCopyProgress property: The x-ms-copy-progress property.
-     * 
+     *
      * @param xMsCopyProgress the xMsCopyProgress value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -846,7 +860,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the xMsCopySource property: The x-ms-copy-source property.
-     * 
+     *
      * @return the xMsCopySource value.
      */
     @Generated
@@ -856,7 +870,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the xMsCopySource property: The x-ms-copy-source property.
-     * 
+     *
      * @param xMsCopySource the xMsCopySource value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -868,7 +882,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the xMsCopyStatus property: The x-ms-copy-status property.
-     * 
+     *
      * @return the xMsCopyStatus value.
      */
     @Generated
@@ -878,7 +892,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the xMsCopyStatus property: The x-ms-copy-status property.
-     * 
+     *
      * @param xMsCopyStatus the xMsCopyStatus value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -890,7 +904,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the xMsIncrementalCopy property: The x-ms-incremental-copy property.
-     * 
+     *
      * @return the xMsIncrementalCopy value.
      */
     @Generated
@@ -900,7 +914,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the xMsIncrementalCopy property: The x-ms-incremental-copy property.
-     * 
+     *
      * @param xMsIncrementalCopy the xMsIncrementalCopy value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -912,7 +926,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the xMsCopyDestinationSnapshot property: The x-ms-copy-destination-snapshot property.
-     * 
+     *
      * @return the xMsCopyDestinationSnapshot value.
      */
     @Generated
@@ -922,7 +936,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the xMsCopyDestinationSnapshot property: The x-ms-copy-destination-snapshot property.
-     * 
+     *
      * @param xMsCopyDestinationSnapshot the xMsCopyDestinationSnapshot value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -934,7 +948,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the xMsLeaseDuration property: The x-ms-lease-duration property.
-     * 
+     *
      * @return the xMsLeaseDuration value.
      */
     @Generated
@@ -944,7 +958,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the xMsLeaseDuration property: The x-ms-lease-duration property.
-     * 
+     *
      * @param xMsLeaseDuration the xMsLeaseDuration value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -956,7 +970,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the xMsLeaseState property: The x-ms-lease-state property.
-     * 
+     *
      * @return the xMsLeaseState value.
      */
     @Generated
@@ -966,7 +980,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the xMsLeaseState property: The x-ms-lease-state property.
-     * 
+     *
      * @param xMsLeaseState the xMsLeaseState value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -978,7 +992,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the xMsLeaseStatus property: The x-ms-lease-status property.
-     * 
+     *
      * @return the xMsLeaseStatus value.
      */
     @Generated
@@ -988,7 +1002,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the xMsLeaseStatus property: The x-ms-lease-status property.
-     * 
+     *
      * @param xMsLeaseStatus the xMsLeaseStatus value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -1000,7 +1014,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the contentLength property: The Content-Length property.
-     * 
+     *
      * @return the contentLength value.
      */
     @Generated
@@ -1010,7 +1024,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the contentLength property: The Content-Length property.
-     * 
+     *
      * @param contentLength the contentLength value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -1022,7 +1036,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the contentType property: The Content-Type property.
-     * 
+     *
      * @return the contentType value.
      */
     @Generated
@@ -1032,7 +1046,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the contentType property: The Content-Type property.
-     * 
+     *
      * @param contentType the contentType value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -1044,7 +1058,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the eTag property: The ETag property.
-     * 
+     *
      * @return the eTag value.
      */
     @Generated
@@ -1054,7 +1068,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the eTag property: The ETag property.
-     * 
+     *
      * @param eTag the eTag value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -1066,7 +1080,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the contentMD5 property: The Content-MD5 property.
-     * 
+     *
      * @return the contentMD5 value.
      */
     @Generated
@@ -1076,7 +1090,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the contentMD5 property: The Content-MD5 property.
-     * 
+     *
      * @param contentMD5 the contentMD5 value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -1088,7 +1102,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the contentEncoding property: The Content-Encoding property.
-     * 
+     *
      * @return the contentEncoding value.
      */
     @Generated
@@ -1098,7 +1112,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the contentEncoding property: The Content-Encoding property.
-     * 
+     *
      * @param contentEncoding the contentEncoding value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -1110,7 +1124,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the contentDisposition property: The Content-Disposition property.
-     * 
+     *
      * @return the contentDisposition value.
      */
     @Generated
@@ -1120,7 +1134,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the contentDisposition property: The Content-Disposition property.
-     * 
+     *
      * @param contentDisposition the contentDisposition value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -1132,7 +1146,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the contentLanguage property: The Content-Language property.
-     * 
+     *
      * @return the contentLanguage value.
      */
     @Generated
@@ -1142,7 +1156,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the contentLanguage property: The Content-Language property.
-     * 
+     *
      * @param contentLanguage the contentLanguage value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -1154,7 +1168,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the cacheControl property: The Cache-Control property.
-     * 
+     *
      * @return the cacheControl value.
      */
     @Generated
@@ -1164,7 +1178,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the cacheControl property: The Cache-Control property.
-     * 
+     *
      * @param cacheControl the cacheControl value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -1176,7 +1190,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the xMsBlobSequenceNumber property: The x-ms-blob-sequence-number property.
-     * 
+     *
      * @return the xMsBlobSequenceNumber value.
      */
     @Generated
@@ -1186,7 +1200,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the xMsBlobSequenceNumber property: The x-ms-blob-sequence-number property.
-     * 
+     *
      * @param xMsBlobSequenceNumber the xMsBlobSequenceNumber value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -1198,7 +1212,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the xMsClientRequestId property: The x-ms-client-request-id property.
-     * 
+     *
      * @return the xMsClientRequestId value.
      */
     @Generated
@@ -1208,7 +1222,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the xMsClientRequestId property: The x-ms-client-request-id property.
-     * 
+     *
      * @param xMsClientRequestId the xMsClientRequestId value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -1220,7 +1234,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the xMsRequestId property: The x-ms-request-id property.
-     * 
+     *
      * @return the xMsRequestId value.
      */
     @Generated
@@ -1230,7 +1244,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the xMsRequestId property: The x-ms-request-id property.
-     * 
+     *
      * @param xMsRequestId the xMsRequestId value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -1241,8 +1255,30 @@ public final class BlobsGetPropertiesHeaders {
     }
 
     /**
+     * Get the xMsRequestPriority property: The x-ms-request-priority property.
+     *
+     * @return the xMsRequestPriority value.
+     */
+    @Generated
+    public Integer getXMsRequestPriority() {
+        return this.xMsRequestPriority;
+    }
+
+    /**
+     * Set the xMsRequestPriority property: The x-ms-request-priority property.
+     *
+     * @param xMsRequestPriority the xMsRequestPriority value to set.
+     * @return the BlobsGetPropertiesHeaders object itself.
+     */
+    @Generated
+    public BlobsGetPropertiesHeaders setXMsRequestPriority(Integer xMsRequestPriority) {
+        this.xMsRequestPriority = xMsRequestPriority;
+        return this;
+    }
+
+    /**
      * Get the xMsVersion property: The x-ms-version property.
-     * 
+     *
      * @return the xMsVersion value.
      */
     @Generated
@@ -1252,7 +1288,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the xMsVersion property: The x-ms-version property.
-     * 
+     *
      * @param xMsVersion the xMsVersion value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -1264,7 +1300,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the date property: The Date property.
-     * 
+     *
      * @return the date value.
      */
     @Generated
@@ -1277,7 +1313,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the date property: The Date property.
-     * 
+     *
      * @param date the date value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -1293,7 +1329,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the acceptRanges property: The Accept-Ranges property.
-     * 
+     *
      * @return the acceptRanges value.
      */
     @Generated
@@ -1303,7 +1339,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the acceptRanges property: The Accept-Ranges property.
-     * 
+     *
      * @param acceptRanges the acceptRanges value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -1315,7 +1351,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the xMsBlobCommittedBlockCount property: The x-ms-blob-committed-block-count property.
-     * 
+     *
      * @return the xMsBlobCommittedBlockCount value.
      */
     @Generated
@@ -1325,7 +1361,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the xMsBlobCommittedBlockCount property: The x-ms-blob-committed-block-count property.
-     * 
+     *
      * @param xMsBlobCommittedBlockCount the xMsBlobCommittedBlockCount value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -1337,7 +1373,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the xMsServerEncrypted property: The x-ms-server-encrypted property.
-     * 
+     *
      * @return the xMsServerEncrypted value.
      */
     @Generated
@@ -1347,7 +1383,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the xMsServerEncrypted property: The x-ms-server-encrypted property.
-     * 
+     *
      * @param xMsServerEncrypted the xMsServerEncrypted value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -1359,7 +1395,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the xMsEncryptionKeySha256 property: The x-ms-encryption-key-sha256 property.
-     * 
+     *
      * @return the xMsEncryptionKeySha256 value.
      */
     @Generated
@@ -1369,7 +1405,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the xMsEncryptionKeySha256 property: The x-ms-encryption-key-sha256 property.
-     * 
+     *
      * @param xMsEncryptionKeySha256 the xMsEncryptionKeySha256 value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -1381,7 +1417,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the xMsEncryptionScope property: The x-ms-encryption-scope property.
-     * 
+     *
      * @return the xMsEncryptionScope value.
      */
     @Generated
@@ -1391,7 +1427,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the xMsEncryptionScope property: The x-ms-encryption-scope property.
-     * 
+     *
      * @param xMsEncryptionScope the xMsEncryptionScope value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -1403,7 +1439,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the xMsAccessTier property: The x-ms-access-tier property.
-     * 
+     *
      * @return the xMsAccessTier value.
      */
     @Generated
@@ -1413,7 +1449,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the xMsAccessTier property: The x-ms-access-tier property.
-     * 
+     *
      * @param xMsAccessTier the xMsAccessTier value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -1425,7 +1461,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the xMsAccessTierInferred property: The x-ms-access-tier-inferred property.
-     * 
+     *
      * @return the xMsAccessTierInferred value.
      */
     @Generated
@@ -1435,7 +1471,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the xMsAccessTierInferred property: The x-ms-access-tier-inferred property.
-     * 
+     *
      * @param xMsAccessTierInferred the xMsAccessTierInferred value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -1447,7 +1483,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the xMsArchiveStatus property: The x-ms-archive-status property.
-     * 
+     *
      * @return the xMsArchiveStatus value.
      */
     @Generated
@@ -1457,7 +1493,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the xMsArchiveStatus property: The x-ms-archive-status property.
-     * 
+     *
      * @param xMsArchiveStatus the xMsArchiveStatus value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -1469,7 +1505,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the xMsAccessTierChangeTime property: The x-ms-access-tier-change-time property.
-     * 
+     *
      * @return the xMsAccessTierChangeTime value.
      */
     @Generated
@@ -1482,7 +1518,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the xMsAccessTierChangeTime property: The x-ms-access-tier-change-time property.
-     * 
+     *
      * @param xMsAccessTierChangeTime the xMsAccessTierChangeTime value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -1498,7 +1534,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the xMsSmartAccessTier property: The x-ms-smart-access-tier property.
-     * 
+     *
      * @return the xMsSmartAccessTier value.
      */
     @Generated
@@ -1508,7 +1544,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the xMsSmartAccessTier property: The x-ms-smart-access-tier property.
-     * 
+     *
      * @param xMsSmartAccessTier the xMsSmartAccessTier value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -1520,7 +1556,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the xMsVersionId property: The x-ms-version-id property.
-     * 
+     *
      * @return the xMsVersionId value.
      */
     @Generated
@@ -1530,7 +1566,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the xMsVersionId property: The x-ms-version-id property.
-     * 
+     *
      * @param xMsVersionId the xMsVersionId value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -1542,7 +1578,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the xMsIsCurrentVersion property: The x-ms-is-current-version property.
-     * 
+     *
      * @return the xMsIsCurrentVersion value.
      */
     @Generated
@@ -1552,7 +1588,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the xMsIsCurrentVersion property: The x-ms-is-current-version property.
-     * 
+     *
      * @param xMsIsCurrentVersion the xMsIsCurrentVersion value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -1564,7 +1600,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the xMsTagCount property: The x-ms-tag-count property.
-     * 
+     *
      * @return the xMsTagCount value.
      */
     @Generated
@@ -1574,7 +1610,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the xMsTagCount property: The x-ms-tag-count property.
-     * 
+     *
      * @param xMsTagCount the xMsTagCount value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -1586,7 +1622,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the xMsExpiryTime property: The x-ms-expiry-time property.
-     * 
+     *
      * @return the xMsExpiryTime value.
      */
     @Generated
@@ -1599,7 +1635,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the xMsExpiryTime property: The x-ms-expiry-time property.
-     * 
+     *
      * @param xMsExpiryTime the xMsExpiryTime value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -1615,7 +1651,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the xMsBlobSealed property: The x-ms-blob-sealed property.
-     * 
+     *
      * @return the xMsBlobSealed value.
      */
     @Generated
@@ -1625,7 +1661,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the xMsBlobSealed property: The x-ms-blob-sealed property.
-     * 
+     *
      * @param xMsBlobSealed the xMsBlobSealed value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -1637,7 +1673,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the xMsRehydratePriority property: The x-ms-rehydrate-priority property.
-     * 
+     *
      * @return the xMsRehydratePriority value.
      */
     @Generated
@@ -1647,7 +1683,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the xMsRehydratePriority property: The x-ms-rehydrate-priority property.
-     * 
+     *
      * @param xMsRehydratePriority the xMsRehydratePriority value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -1659,7 +1695,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the xMsLastAccessTime property: The x-ms-last-access-time property.
-     * 
+     *
      * @return the xMsLastAccessTime value.
      */
     @Generated
@@ -1672,7 +1708,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the xMsLastAccessTime property: The x-ms-last-access-time property.
-     * 
+     *
      * @param xMsLastAccessTime the xMsLastAccessTime value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -1688,7 +1724,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the xMsImmutabilityPolicyUntilDate property: The x-ms-immutability-policy-until-date property.
-     * 
+     *
      * @return the xMsImmutabilityPolicyUntilDate value.
      */
     @Generated
@@ -1701,7 +1737,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the xMsImmutabilityPolicyUntilDate property: The x-ms-immutability-policy-until-date property.
-     * 
+     *
      * @param xMsImmutabilityPolicyUntilDate the xMsImmutabilityPolicyUntilDate value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -1717,7 +1753,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the xMsImmutabilityPolicyMode property: The x-ms-immutability-policy-mode property.
-     * 
+     *
      * @return the xMsImmutabilityPolicyMode value.
      */
     @Generated
@@ -1727,7 +1763,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the xMsImmutabilityPolicyMode property: The x-ms-immutability-policy-mode property.
-     * 
+     *
      * @param xMsImmutabilityPolicyMode the xMsImmutabilityPolicyMode value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */
@@ -1740,7 +1776,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Get the xMsLegalHold property: The x-ms-legal-hold property.
-     * 
+     *
      * @return the xMsLegalHold value.
      */
     @Generated
@@ -1750,7 +1786,7 @@ public final class BlobsGetPropertiesHeaders {
 
     /**
      * Set the xMsLegalHold property: The x-ms-legal-hold property.
-     * 
+     *
      * @param xMsLegalHold the xMsLegalHold value to set.
      * @return the BlobsGetPropertiesHeaders object itself.
      */

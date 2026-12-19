@@ -43,6 +43,12 @@ public final class BlockBlobsStageBlockFromURLHeaders {
     private String xMsRequestId;
 
     /*
+     * The x-ms-request-priority property.
+     */
+    @Generated
+    private Integer xMsRequestPriority;
+
+    /*
      * The x-ms-version property.
      */
     @Generated
@@ -74,6 +80,8 @@ public final class BlockBlobsStageBlockFromURLHeaders {
 
     private static final HttpHeaderName X_MS_CONTENT_CRC64 = HttpHeaderName.fromString("x-ms-content-crc64");
 
+    private static final HttpHeaderName X_MS_REQUEST_PRIORITY = HttpHeaderName.fromString("x-ms-request-priority");
+
     private static final HttpHeaderName X_MS_VERSION = HttpHeaderName.fromString("x-ms-version");
 
     private static final HttpHeaderName X_MS_REQUEST_SERVER_ENCRYPTED
@@ -87,7 +95,7 @@ public final class BlockBlobsStageBlockFromURLHeaders {
     // HttpHeaders containing the raw property values.
     /**
      * Creates an instance of BlockBlobsStageBlockFromURLHeaders class.
-     * 
+     *
      * @param rawHeaders The raw HttpHeaders that will be used to create the property values.
      */
     public BlockBlobsStageBlockFromURLHeaders(HttpHeaders rawHeaders) {
@@ -105,6 +113,12 @@ public final class BlockBlobsStageBlockFromURLHeaders {
         }
         this.xMsClientRequestId = rawHeaders.getValue(HttpHeaderName.X_MS_CLIENT_REQUEST_ID);
         this.xMsRequestId = rawHeaders.getValue(HttpHeaderName.X_MS_REQUEST_ID);
+        String xMsRequestPriority = rawHeaders.getValue(X_MS_REQUEST_PRIORITY);
+        if (xMsRequestPriority != null) {
+            this.xMsRequestPriority = Integer.parseInt(xMsRequestPriority);
+        } else {
+            this.xMsRequestPriority = null;
+        }
         this.xMsVersion = rawHeaders.getValue(X_MS_VERSION);
         String date = rawHeaders.getValue(HttpHeaderName.DATE);
         if (date != null) {
@@ -124,7 +138,7 @@ public final class BlockBlobsStageBlockFromURLHeaders {
 
     /**
      * Get the contentMD5 property: The Content-MD5 property.
-     * 
+     *
      * @return the contentMD5 value.
      */
     @Generated
@@ -134,7 +148,7 @@ public final class BlockBlobsStageBlockFromURLHeaders {
 
     /**
      * Set the contentMD5 property: The Content-MD5 property.
-     * 
+     *
      * @param contentMD5 the contentMD5 value to set.
      * @return the BlockBlobsStageBlockFromURLHeaders object itself.
      */
@@ -146,7 +160,7 @@ public final class BlockBlobsStageBlockFromURLHeaders {
 
     /**
      * Get the xMsContentCrc64 property: The x-ms-content-crc64 property.
-     * 
+     *
      * @return the xMsContentCrc64 value.
      */
     @Generated
@@ -156,7 +170,7 @@ public final class BlockBlobsStageBlockFromURLHeaders {
 
     /**
      * Set the xMsContentCrc64 property: The x-ms-content-crc64 property.
-     * 
+     *
      * @param xMsContentCrc64 the xMsContentCrc64 value to set.
      * @return the BlockBlobsStageBlockFromURLHeaders object itself.
      */
@@ -168,7 +182,7 @@ public final class BlockBlobsStageBlockFromURLHeaders {
 
     /**
      * Get the xMsClientRequestId property: The x-ms-client-request-id property.
-     * 
+     *
      * @return the xMsClientRequestId value.
      */
     @Generated
@@ -178,7 +192,7 @@ public final class BlockBlobsStageBlockFromURLHeaders {
 
     /**
      * Set the xMsClientRequestId property: The x-ms-client-request-id property.
-     * 
+     *
      * @param xMsClientRequestId the xMsClientRequestId value to set.
      * @return the BlockBlobsStageBlockFromURLHeaders object itself.
      */
@@ -190,7 +204,7 @@ public final class BlockBlobsStageBlockFromURLHeaders {
 
     /**
      * Get the xMsRequestId property: The x-ms-request-id property.
-     * 
+     *
      * @return the xMsRequestId value.
      */
     @Generated
@@ -200,7 +214,7 @@ public final class BlockBlobsStageBlockFromURLHeaders {
 
     /**
      * Set the xMsRequestId property: The x-ms-request-id property.
-     * 
+     *
      * @param xMsRequestId the xMsRequestId value to set.
      * @return the BlockBlobsStageBlockFromURLHeaders object itself.
      */
@@ -211,8 +225,30 @@ public final class BlockBlobsStageBlockFromURLHeaders {
     }
 
     /**
+     * Get the xMsRequestPriority property: The x-ms-request-priority property.
+     *
+     * @return the xMsRequestPriority value.
+     */
+    @Generated
+    public Integer getXMsRequestPriority() {
+        return this.xMsRequestPriority;
+    }
+
+    /**
+     * Set the xMsRequestPriority property: The x-ms-request-priority property.
+     *
+     * @param xMsRequestPriority the xMsRequestPriority value to set.
+     * @return the BlockBlobsStageBlockFromURLHeaders object itself.
+     */
+    @Generated
+    public BlockBlobsStageBlockFromURLHeaders setXMsRequestPriority(Integer xMsRequestPriority) {
+        this.xMsRequestPriority = xMsRequestPriority;
+        return this;
+    }
+
+    /**
      * Get the xMsVersion property: The x-ms-version property.
-     * 
+     *
      * @return the xMsVersion value.
      */
     @Generated
@@ -222,7 +258,7 @@ public final class BlockBlobsStageBlockFromURLHeaders {
 
     /**
      * Set the xMsVersion property: The x-ms-version property.
-     * 
+     *
      * @param xMsVersion the xMsVersion value to set.
      * @return the BlockBlobsStageBlockFromURLHeaders object itself.
      */
@@ -234,7 +270,7 @@ public final class BlockBlobsStageBlockFromURLHeaders {
 
     /**
      * Get the date property: The Date property.
-     * 
+     *
      * @return the date value.
      */
     @Generated
@@ -247,7 +283,7 @@ public final class BlockBlobsStageBlockFromURLHeaders {
 
     /**
      * Set the date property: The Date property.
-     * 
+     *
      * @param date the date value to set.
      * @return the BlockBlobsStageBlockFromURLHeaders object itself.
      */
@@ -263,7 +299,7 @@ public final class BlockBlobsStageBlockFromURLHeaders {
 
     /**
      * Get the xMsRequestServerEncrypted property: The x-ms-request-server-encrypted property.
-     * 
+     *
      * @return the xMsRequestServerEncrypted value.
      */
     @Generated
@@ -273,7 +309,7 @@ public final class BlockBlobsStageBlockFromURLHeaders {
 
     /**
      * Set the xMsRequestServerEncrypted property: The x-ms-request-server-encrypted property.
-     * 
+     *
      * @param xMsRequestServerEncrypted the xMsRequestServerEncrypted value to set.
      * @return the BlockBlobsStageBlockFromURLHeaders object itself.
      */
@@ -285,7 +321,7 @@ public final class BlockBlobsStageBlockFromURLHeaders {
 
     /**
      * Get the xMsEncryptionKeySha256 property: The x-ms-encryption-key-sha256 property.
-     * 
+     *
      * @return the xMsEncryptionKeySha256 value.
      */
     @Generated
@@ -295,7 +331,7 @@ public final class BlockBlobsStageBlockFromURLHeaders {
 
     /**
      * Set the xMsEncryptionKeySha256 property: The x-ms-encryption-key-sha256 property.
-     * 
+     *
      * @param xMsEncryptionKeySha256 the xMsEncryptionKeySha256 value to set.
      * @return the BlockBlobsStageBlockFromURLHeaders object itself.
      */
@@ -307,7 +343,7 @@ public final class BlockBlobsStageBlockFromURLHeaders {
 
     /**
      * Get the xMsEncryptionScope property: The x-ms-encryption-scope property.
-     * 
+     *
      * @return the xMsEncryptionScope value.
      */
     @Generated
@@ -317,7 +353,7 @@ public final class BlockBlobsStageBlockFromURLHeaders {
 
     /**
      * Set the xMsEncryptionScope property: The x-ms-encryption-scope property.
-     * 
+     *
      * @param xMsEncryptionScope the xMsEncryptionScope value to set.
      * @return the BlockBlobsStageBlockFromURLHeaders object itself.
      */

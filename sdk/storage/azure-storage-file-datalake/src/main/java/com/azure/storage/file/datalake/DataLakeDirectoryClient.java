@@ -1201,7 +1201,7 @@ public class DataLakeDirectoryClient extends DataLakePathClient {
         BiFunction<String, Integer, PagedResponse<PathItem>> retriever = (marker, pageSize) -> {
             Callable<ResponseBase<FileSystemsListPathsHeaders, PathList>> operation
                 = () -> this.fileSystemDataLakeStorage.getFileSystems()
-                    .listPathsWithResponse(recursive, null, null, marker, getDirectoryPath(),
+                    .listPathsWithResponse(recursive, null, null, null, marker, getDirectoryPath(),
                         pageSize == null ? maxResults : pageSize, upn, beginFrom, context);
 
             ResponseBase<FileSystemsListPathsHeaders, PathList> response

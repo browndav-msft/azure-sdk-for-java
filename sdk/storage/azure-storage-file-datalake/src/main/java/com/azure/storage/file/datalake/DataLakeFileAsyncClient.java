@@ -1213,7 +1213,7 @@ public class DataLakeFileAsyncClient extends DataLakePathAsyncClient {
 
         return this.dataLakeStorage.getPaths()
             .appendDataNoCustomHeadersWithResponseAsync(data, fileOffset, null, length, null,
-                appendOptions.getLeaseAction(), leaseDuration, appendOptions.getProposedLeaseId(), null,
+                appendOptions.getLeaseAction(), leaseDuration, appendOptions.getProposedLeaseId(), null, null,
                 appendOptions.isFlush(), null, null, headers, leaseAccessConditions, getCpkInfo(), context);
     }
 
@@ -1404,7 +1404,7 @@ public class DataLakeFileAsyncClient extends DataLakePathAsyncClient {
         return this.dataLakeStorage.getPaths()
             .flushDataWithResponseAsync(null, position, flushOptions.isUncommittedDataRetained(),
                 flushOptions.isClose(), (long) 0, flushOptions.getLeaseAction(), leaseDuration,
-                flushOptions.getProposedLeaseId(), null, httpHeaders, lac, mac, getCpkInfo(), context)
+                flushOptions.getProposedLeaseId(), null, null, httpHeaders, lac, mac, getCpkInfo(), context)
             .map(response -> new SimpleResponse<>(response,
                 new PathInfo(response.getDeserializedHeaders().getETag(),
                     response.getDeserializedHeaders().getLastModified(),
@@ -1919,7 +1919,7 @@ public class DataLakeFileAsyncClient extends DataLakePathAsyncClient {
             pathExpiryOptions = PathExpiryOptions.NEVER_EXPIRE;
         }
         return this.blobDataLakeStorage.getPaths()
-            .setExpiryNoCustomHeadersWithResponseAsync(pathExpiryOptions, null, null, expiresOn, context);
+            .setExpiryNoCustomHeadersWithResponseAsync(pathExpiryOptions, null, null, null, expiresOn, context);
     }
 
 }

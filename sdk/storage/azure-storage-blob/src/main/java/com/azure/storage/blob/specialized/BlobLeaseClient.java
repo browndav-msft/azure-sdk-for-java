@@ -206,7 +206,7 @@ public final class BlobLeaseClient {
                 .acquireLeaseWithResponse(containerName, blobName, null, options.getDuration(), this.leaseId,
                     requestConditions.getIfModifiedSince(), requestConditions.getIfUnmodifiedSince(),
                     requestConditions.getIfMatch(), requestConditions.getIfNoneMatch(),
-                    requestConditions.getTagsConditions(), null, finalContext);
+                    requestConditions.getTagsConditions(), null, null, finalContext);
             ResponseBase<BlobsAcquireLeaseHeaders, Void> response
                 = sendRequest(operation, timeout, BlobStorageException.class);
             this.leaseId = response.getDeserializedHeaders().getXMsLeaseId();
@@ -214,7 +214,7 @@ public final class BlobLeaseClient {
         } else {
             Callable<ResponseBase<ContainersAcquireLeaseHeaders, Void>> operation = () -> this.client.getContainers()
                 .acquireLeaseWithResponse(containerName, null, options.getDuration(), this.leaseId,
-                    requestConditions.getIfModifiedSince(), requestConditions.getIfUnmodifiedSince(), null,
+                    requestConditions.getIfModifiedSince(), requestConditions.getIfUnmodifiedSince(), null, null,
                     finalContext);
             ResponseBase<ContainersAcquireLeaseHeaders, Void> response
                 = sendRequest(operation, timeout, BlobStorageException.class);
@@ -307,14 +307,14 @@ public final class BlobLeaseClient {
                 .renewLeaseWithResponse(containerName, blobName, this.leaseId, null,
                     requestConditions.getIfModifiedSince(), requestConditions.getIfUnmodifiedSince(),
                     requestConditions.getIfMatch(), requestConditions.getIfNoneMatch(),
-                    requestConditions.getTagsConditions(), null, finalContext);
+                    requestConditions.getTagsConditions(), null, null, finalContext);
             ResponseBase<BlobsRenewLeaseHeaders, Void> response
                 = sendRequest(operation, timeout, BlobStorageException.class);
             return new SimpleResponse<>(response, response.getDeserializedHeaders().getXMsLeaseId());
         } else {
             Callable<ResponseBase<ContainersRenewLeaseHeaders, Void>> operation = () -> this.client.getContainers()
                 .renewLeaseWithResponse(containerName, this.leaseId, null, requestConditions.getIfModifiedSince(),
-                    requestConditions.getIfUnmodifiedSince(), null, finalContext);
+                    requestConditions.getIfUnmodifiedSince(), null, null, finalContext);
             ResponseBase<ContainersRenewLeaseHeaders, Void> response
                 = sendRequest(operation, timeout, BlobStorageException.class);
             return new SimpleResponse<>(response, response.getDeserializedHeaders().getXMsLeaseId());
@@ -405,11 +405,11 @@ public final class BlobLeaseClient {
                 .releaseLeaseNoCustomHeadersWithResponse(containerName, blobName, this.leaseId, null,
                     requestConditions.getIfModifiedSince(), requestConditions.getIfUnmodifiedSince(),
                     requestConditions.getIfMatch(), requestConditions.getIfNoneMatch(),
-                    requestConditions.getTagsConditions(), null, finalContext);
+                    requestConditions.getTagsConditions(), null, null, finalContext);
         } else {
             operation = () -> this.client.getContainers()
                 .releaseLeaseNoCustomHeadersWithResponse(containerName, this.leaseId, null,
-                    requestConditions.getIfModifiedSince(), requestConditions.getIfUnmodifiedSince(), null,
+                    requestConditions.getIfModifiedSince(), requestConditions.getIfUnmodifiedSince(), null, null,
                     finalContext);
         }
         return sendRequest(operation, timeout, BlobStorageException.class);
@@ -519,14 +519,14 @@ public final class BlobLeaseClient {
                 .breakLeaseWithResponse(containerName, blobName, null, breakPeriod,
                     requestConditions.getIfModifiedSince(), requestConditions.getIfUnmodifiedSince(),
                     requestConditions.getIfMatch(), requestConditions.getIfNoneMatch(),
-                    requestConditions.getTagsConditions(), null, finalContext);
+                    requestConditions.getTagsConditions(), null, null, finalContext);
             ResponseBase<BlobsBreakLeaseHeaders, Void> response
                 = sendRequest(operation, timeout, BlobStorageException.class);
             return new SimpleResponse<>(response, response.getDeserializedHeaders().getXMsLeaseTime());
         } else {
             Callable<ResponseBase<ContainersBreakLeaseHeaders, Void>> operation = () -> this.client.getContainers()
                 .breakLeaseWithResponse(containerName, null, breakPeriod, requestConditions.getIfModifiedSince(),
-                    requestConditions.getIfUnmodifiedSince(), null, finalContext);
+                    requestConditions.getIfUnmodifiedSince(), null, null, finalContext);
             ResponseBase<ContainersBreakLeaseHeaders, Void> response
                 = sendRequest(operation, timeout, BlobStorageException.class);
             return new SimpleResponse<>(response, response.getDeserializedHeaders().getXMsLeaseTime());
@@ -620,7 +620,7 @@ public final class BlobLeaseClient {
                 .changeLeaseWithResponse(containerName, blobName, this.leaseId, options.getProposedId(), null,
                     requestConditions.getIfModifiedSince(), requestConditions.getIfUnmodifiedSince(),
                     requestConditions.getIfMatch(), requestConditions.getIfNoneMatch(),
-                    requestConditions.getTagsConditions(), null, finalContext);
+                    requestConditions.getTagsConditions(), null, null, finalContext);
             ResponseBase<BlobsChangeLeaseHeaders, Void> response
                 = sendRequest(operation, timeout, BlobStorageException.class);
             this.leaseId = response.getDeserializedHeaders().getXMsLeaseId();
@@ -628,7 +628,7 @@ public final class BlobLeaseClient {
         } else {
             Callable<ResponseBase<ContainersChangeLeaseHeaders, Void>> operation = () -> this.client.getContainers()
                 .changeLeaseWithResponse(containerName, this.leaseId, options.getProposedId(), null,
-                    requestConditions.getIfModifiedSince(), requestConditions.getIfUnmodifiedSince(), null,
+                    requestConditions.getIfModifiedSince(), requestConditions.getIfUnmodifiedSince(), null, null,
                     finalContext);
             ResponseBase<ContainersChangeLeaseHeaders, Void> response
                 = sendRequest(operation, timeout, BlobStorageException.class);
