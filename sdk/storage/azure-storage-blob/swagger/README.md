@@ -16,7 +16,7 @@ autorest
 ### Code generation settings
 ``` yaml
 use: '@autorest/java@4.1.63'
-input-file: https://raw.githubusercontent.com/Azure/azure-rest-api-specs/refs/heads/main/specification/storage/data-plane/BlobStorage/stable/2027-03-07/blob.json
+input-file: https://raw.githubusercontent.com/browndav-msft/azure-rest-api-specs/270fe70eccbf719e5751a30a84dde0c58fbdab97/specification/storage/data-plane/BlobStorage/stable/2027-05-07/blob.json
 java: true
 output-folder: ../
 namespace: com.azure.storage.blob
@@ -718,4 +718,21 @@ directive:
           "description": ""
         }
       ];
+```
+
+### Configure request priority in the HTTP pipeline
+``` yaml
+directive:
+- from: swagger-document
+  where: $
+  transform: >
+    for (const paths of [$.paths, $["x-ms-paths"]]) {
+      for (const path of Object.values(paths || {})) {
+        for (const operation of Object.values(path)) {
+          if (operation && Array.isArray(operation.parameters)) {
+            operation.parameters = operation.parameters.filter(p => p.$ref !== "#/parameters/RequestPriority");
+          }
+        }
+      }
+    }
 ```

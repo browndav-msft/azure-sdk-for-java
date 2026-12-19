@@ -16,7 +16,7 @@ autorest
 ### Code generation settings
 ``` yaml
 use: '@autorest/java@4.1.63'
-input-file: https://raw.githubusercontent.com/Azure/azure-rest-api-specs/15d7f54a5389d5906ffb4e56bb2f38fe5525c0d3/specification/storage/data-plane/Azure.Storage.Files.DataLake/stable/2026-06-06/DataLakeStorage.json
+input-file: https://raw.githubusercontent.com/browndav-msft/azure-rest-api-specs/270fe70eccbf719e5751a30a84dde0c58fbdab97/specification/storage/data-plane/DataLakeStorage/stable/2026-06-06/DataLakeStorage.json
 java: true
 output-folder: ../
 namespace: com.azure.storage.file.datalake
@@ -114,3 +114,23 @@ directive:
 
 
 
+
+### Configure request priority in the HTTP pipeline
+``` yaml
+directive:
+- from: swagger-document
+  where: $
+  transform: >
+    for (const paths of [$.paths, $["x-ms-paths"]]) {
+      for (const path of Object.values(paths || {})) {
+        if (Array.isArray(path.parameters)) {
+          path.parameters = path.parameters.filter(p => p.$ref !== "#/parameters/RequestPriority");
+        }
+        for (const operation of Object.values(path)) {
+          if (operation && Array.isArray(operation.parameters)) {
+            operation.parameters = operation.parameters.filter(p => p.$ref !== "#/parameters/RequestPriority");
+          }
+        }
+      }
+    }
+```

@@ -32,6 +32,7 @@ import com.azure.storage.blob.implementation.models.ContainersAcquireLeaseHeader
 import com.azure.storage.blob.implementation.models.ContainersBreakLeaseHeaders;
 import com.azure.storage.blob.implementation.models.ContainersChangeLeaseHeaders;
 import com.azure.storage.blob.implementation.models.ContainersCreateHeaders;
+import com.azure.storage.blob.implementation.models.ContainersCreateSessionHeaders;
 import com.azure.storage.blob.implementation.models.ContainersDeleteHeaders;
 import com.azure.storage.blob.implementation.models.ContainersFilterBlobsHeaders;
 import com.azure.storage.blob.implementation.models.ContainersGetAccessPolicyHeaders;
@@ -1048,7 +1049,18 @@ public final class ContainersImpl {
         @Post("/{containerName}")
         @ExpectedResponses({ 201 })
         @UnexpectedResponseExceptionType(BlobStorageExceptionInternal.class)
-        Mono<Response<CreateSessionResponse>> createSession(@HostParam("url") String url,
+        Mono<ResponseBase<ContainersCreateSessionHeaders, CreateSessionResponse>> createSession(
+            @HostParam("url") String url, @PathParam("containerName") String containerName,
+            @QueryParam("restype") String restype, @QueryParam("comp") String comp,
+            @QueryParam("timeout") Integer timeout, @HeaderParam("x-ms-version") String version,
+            @HeaderParam("x-ms-client-request-id") String requestId,
+            @BodyParam("application/xml") CreateSessionConfiguration createSessionConfiguration,
+            @HeaderParam("Accept") String accept, Context context);
+
+        @Post("/{containerName}")
+        @ExpectedResponses({ 201 })
+        @UnexpectedResponseExceptionType(BlobStorageExceptionInternal.class)
+        Mono<Response<CreateSessionResponse>> createSessionNoCustomHeaders(@HostParam("url") String url,
             @PathParam("containerName") String containerName, @QueryParam("restype") String restype,
             @QueryParam("comp") String comp, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
@@ -1058,7 +1070,18 @@ public final class ContainersImpl {
         @Post("/{containerName}")
         @ExpectedResponses({ 201 })
         @UnexpectedResponseExceptionType(BlobStorageExceptionInternal.class)
-        Response<CreateSessionResponse> createSessionSync(@HostParam("url") String url,
+        ResponseBase<ContainersCreateSessionHeaders, CreateSessionResponse> createSessionSync(
+            @HostParam("url") String url, @PathParam("containerName") String containerName,
+            @QueryParam("restype") String restype, @QueryParam("comp") String comp,
+            @QueryParam("timeout") Integer timeout, @HeaderParam("x-ms-version") String version,
+            @HeaderParam("x-ms-client-request-id") String requestId,
+            @BodyParam("application/xml") CreateSessionConfiguration createSessionConfiguration,
+            @HeaderParam("Accept") String accept, Context context);
+
+        @Post("/{containerName}")
+        @ExpectedResponses({ 201 })
+        @UnexpectedResponseExceptionType(BlobStorageExceptionInternal.class)
+        Response<CreateSessionResponse> createSessionNoCustomHeadersSync(@HostParam("url") String url,
             @PathParam("containerName") String containerName, @QueryParam("restype") String restype,
             @QueryParam("comp") String comp, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
@@ -7695,11 +7718,12 @@ public final class ContainersImpl {
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return the response body along with {@link Response} on successful completion of {@link Mono}.
+     * @return the response body along with {@link ResponseBase} on successful completion of {@link Mono}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Response<CreateSessionResponse>> createSessionWithResponseAsync(String containerName,
-        CreateSessionConfiguration createSessionConfiguration, Integer timeout, String requestId) {
+    public Mono<ResponseBase<ContainersCreateSessionHeaders, CreateSessionResponse>> createSessionWithResponseAsync(
+        String containerName, CreateSessionConfiguration createSessionConfiguration, Integer timeout,
+        String requestId) {
         return FluxUtil
             .withContext(context -> createSessionWithResponseAsync(containerName, createSessionConfiguration, timeout,
                 requestId, context))
@@ -7720,11 +7744,12 @@ public final class ContainersImpl {
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return the response body along with {@link Response} on successful completion of {@link Mono}.
+     * @return the response body along with {@link ResponseBase} on successful completion of {@link Mono}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Response<CreateSessionResponse>> createSessionWithResponseAsync(String containerName,
-        CreateSessionConfiguration createSessionConfiguration, Integer timeout, String requestId, Context context) {
+    public Mono<ResponseBase<ContainersCreateSessionHeaders, CreateSessionResponse>> createSessionWithResponseAsync(
+        String containerName, CreateSessionConfiguration createSessionConfiguration, Integer timeout, String requestId,
+        Context context) {
         final String restype = "container";
         final String comp = "session";
         final String accept = "application/xml";
@@ -7791,15 +7816,68 @@ public final class ContainersImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return the response body along with {@link Response} on successful completion of {@link Mono}.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Mono<Response<CreateSessionResponse>> createSessionNoCustomHeadersWithResponseAsync(String containerName,
+        CreateSessionConfiguration createSessionConfiguration, Integer timeout, String requestId) {
+        return FluxUtil
+            .withContext(context -> createSessionNoCustomHeadersWithResponseAsync(containerName,
+                createSessionConfiguration, timeout, requestId, context))
+            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
+    }
+
+    /**
+     * The Create Session operation enables users to create a session scoped to a container.
+     *
+     * @param containerName The container name.
+     * @param createSessionConfiguration The createSessionConfiguration parameter.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return the response body along with {@link Response}.
+     * @return the response body along with {@link Response} on successful completion of {@link Mono}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Response<CreateSessionResponse> createSessionWithResponse(String containerName,
+    public Mono<Response<CreateSessionResponse>> createSessionNoCustomHeadersWithResponseAsync(String containerName,
         CreateSessionConfiguration createSessionConfiguration, Integer timeout, String requestId, Context context) {
+        final String restype = "container";
+        final String comp = "session";
+        final String accept = "application/xml";
+        return service
+            .createSessionNoCustomHeaders(this.client.getUrl(), containerName, restype, comp, timeout,
+                this.client.getVersion(), requestId, createSessionConfiguration, accept, context)
+            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
+    }
+
+    /**
+     * The Create Session operation enables users to create a session scoped to a container.
+     *
+     * @param containerName The container name.
+     * @param createSessionConfiguration The createSessionConfiguration parameter.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @param context The context to associate with this operation.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return the response body along with {@link ResponseBase}.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public ResponseBase<ContainersCreateSessionHeaders, CreateSessionResponse> createSessionWithResponse(
+        String containerName, CreateSessionConfiguration createSessionConfiguration, Integer timeout, String requestId,
+        Context context) {
         try {
             final String restype = "container";
             final String comp = "session";
@@ -7832,6 +7910,36 @@ public final class ContainersImpl {
         try {
             return createSessionWithResponse(containerName, createSessionConfiguration, timeout, requestId,
                 Context.NONE).getValue();
+        } catch (BlobStorageExceptionInternal internalException) {
+            throw ModelHelper.mapToBlobStorageException(internalException);
+        }
+    }
+
+    /**
+     * The Create Session operation enables users to create a session scoped to a container.
+     *
+     * @param containerName The container name.
+     * @param createSessionConfiguration The createSessionConfiguration parameter.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @param context The context to associate with this operation.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return the response body along with {@link Response}.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Response<CreateSessionResponse> createSessionNoCustomHeadersWithResponse(String containerName,
+        CreateSessionConfiguration createSessionConfiguration, Integer timeout, String requestId, Context context) {
+        try {
+            final String restype = "container";
+            final String comp = "session";
+            final String accept = "application/xml";
+            return service.createSessionNoCustomHeadersSync(this.client.getUrl(), containerName, restype, comp, timeout,
+                this.client.getVersion(), requestId, createSessionConfiguration, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
