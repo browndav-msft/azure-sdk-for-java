@@ -47,17 +47,25 @@ public final class PathsSetAccessControlHeaders {
     private String xMsRequestId;
 
     /*
+     * The x-ms-request-priority property.
+     */
+    @Generated
+    private Integer xMsRequestPriority;
+
+    /*
      * The x-ms-version property.
      */
     @Generated
     private String xMsVersion;
+
+    private static final HttpHeaderName X_MS_REQUEST_PRIORITY = HttpHeaderName.fromString("x-ms-request-priority");
 
     private static final HttpHeaderName X_MS_VERSION = HttpHeaderName.fromString("x-ms-version");
 
     // HttpHeaders containing the raw property values.
     /**
      * Creates an instance of PathsSetAccessControlHeaders class.
-     * 
+     *
      * @param rawHeaders The raw HttpHeaders that will be used to create the property values.
      */
     public PathsSetAccessControlHeaders(HttpHeaders rawHeaders) {
@@ -76,12 +84,18 @@ public final class PathsSetAccessControlHeaders {
         }
         this.xMsClientRequestId = rawHeaders.getValue(HttpHeaderName.X_MS_CLIENT_REQUEST_ID);
         this.xMsRequestId = rawHeaders.getValue(HttpHeaderName.X_MS_REQUEST_ID);
+        String xMsRequestPriority = rawHeaders.getValue(X_MS_REQUEST_PRIORITY);
+        if (xMsRequestPriority != null) {
+            this.xMsRequestPriority = Integer.parseInt(xMsRequestPriority);
+        } else {
+            this.xMsRequestPriority = null;
+        }
         this.xMsVersion = rawHeaders.getValue(X_MS_VERSION);
     }
 
     /**
      * Get the date property: The Date property.
-     * 
+     *
      * @return the date value.
      */
     @Generated
@@ -94,7 +108,7 @@ public final class PathsSetAccessControlHeaders {
 
     /**
      * Set the date property: The Date property.
-     * 
+     *
      * @param date the date value to set.
      * @return the PathsSetAccessControlHeaders object itself.
      */
@@ -110,7 +124,7 @@ public final class PathsSetAccessControlHeaders {
 
     /**
      * Get the eTag property: The ETag property.
-     * 
+     *
      * @return the eTag value.
      */
     @Generated
@@ -120,7 +134,7 @@ public final class PathsSetAccessControlHeaders {
 
     /**
      * Set the eTag property: The ETag property.
-     * 
+     *
      * @param eTag the eTag value to set.
      * @return the PathsSetAccessControlHeaders object itself.
      */
@@ -132,7 +146,7 @@ public final class PathsSetAccessControlHeaders {
 
     /**
      * Get the lastModified property: The Last-Modified property.
-     * 
+     *
      * @return the lastModified value.
      */
     @Generated
@@ -145,7 +159,7 @@ public final class PathsSetAccessControlHeaders {
 
     /**
      * Set the lastModified property: The Last-Modified property.
-     * 
+     *
      * @param lastModified the lastModified value to set.
      * @return the PathsSetAccessControlHeaders object itself.
      */
@@ -161,7 +175,7 @@ public final class PathsSetAccessControlHeaders {
 
     /**
      * Get the xMsClientRequestId property: The x-ms-client-request-id property.
-     * 
+     *
      * @return the xMsClientRequestId value.
      */
     @Generated
@@ -171,7 +185,7 @@ public final class PathsSetAccessControlHeaders {
 
     /**
      * Set the xMsClientRequestId property: The x-ms-client-request-id property.
-     * 
+     *
      * @param xMsClientRequestId the xMsClientRequestId value to set.
      * @return the PathsSetAccessControlHeaders object itself.
      */
@@ -183,7 +197,7 @@ public final class PathsSetAccessControlHeaders {
 
     /**
      * Get the xMsRequestId property: The x-ms-request-id property.
-     * 
+     *
      * @return the xMsRequestId value.
      */
     @Generated
@@ -193,7 +207,7 @@ public final class PathsSetAccessControlHeaders {
 
     /**
      * Set the xMsRequestId property: The x-ms-request-id property.
-     * 
+     *
      * @param xMsRequestId the xMsRequestId value to set.
      * @return the PathsSetAccessControlHeaders object itself.
      */
@@ -204,8 +218,30 @@ public final class PathsSetAccessControlHeaders {
     }
 
     /**
+     * Get the xMsRequestPriority property: The x-ms-request-priority property.
+     *
+     * @return the xMsRequestPriority value.
+     */
+    @Generated
+    public Integer getXMsRequestPriority() {
+        return this.xMsRequestPriority;
+    }
+
+    /**
+     * Set the xMsRequestPriority property: The x-ms-request-priority property.
+     *
+     * @param xMsRequestPriority the xMsRequestPriority value to set.
+     * @return the PathsSetAccessControlHeaders object itself.
+     */
+    @Generated
+    public PathsSetAccessControlHeaders setXMsRequestPriority(Integer xMsRequestPriority) {
+        this.xMsRequestPriority = xMsRequestPriority;
+        return this;
+    }
+
+    /**
      * Get the xMsVersion property: The x-ms-version property.
-     * 
+     *
      * @return the xMsVersion value.
      */
     @Generated
@@ -215,7 +251,7 @@ public final class PathsSetAccessControlHeaders {
 
     /**
      * Set the xMsVersion property: The x-ms-version property.
-     * 
+     *
      * @param xMsVersion the xMsVersion value to set.
      * @return the PathsSetAccessControlHeaders object itself.
      */

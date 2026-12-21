@@ -29,6 +29,12 @@ public final class ServicesListFileSystemsHeaders {
     private String xMsRequestId;
 
     /*
+     * The x-ms-request-priority property.
+     */
+    @Generated
+    private Integer xMsRequestPriority;
+
+    /*
      * The x-ms-version property.
      */
     @Generated
@@ -46,6 +52,8 @@ public final class ServicesListFileSystemsHeaders {
     @Generated
     private String contentType;
 
+    private static final HttpHeaderName X_MS_REQUEST_PRIORITY = HttpHeaderName.fromString("x-ms-request-priority");
+
     private static final HttpHeaderName X_MS_VERSION = HttpHeaderName.fromString("x-ms-version");
 
     private static final HttpHeaderName X_MS_CONTINUATION = HttpHeaderName.fromString("x-ms-continuation");
@@ -53,7 +61,7 @@ public final class ServicesListFileSystemsHeaders {
     // HttpHeaders containing the raw property values.
     /**
      * Creates an instance of ServicesListFileSystemsHeaders class.
-     * 
+     *
      * @param rawHeaders The raw HttpHeaders that will be used to create the property values.
      */
     public ServicesListFileSystemsHeaders(HttpHeaders rawHeaders) {
@@ -64,6 +72,12 @@ public final class ServicesListFileSystemsHeaders {
             this.date = null;
         }
         this.xMsRequestId = rawHeaders.getValue(HttpHeaderName.X_MS_REQUEST_ID);
+        String xMsRequestPriority = rawHeaders.getValue(X_MS_REQUEST_PRIORITY);
+        if (xMsRequestPriority != null) {
+            this.xMsRequestPriority = Integer.parseInt(xMsRequestPriority);
+        } else {
+            this.xMsRequestPriority = null;
+        }
         this.xMsVersion = rawHeaders.getValue(X_MS_VERSION);
         this.xMsContinuation = rawHeaders.getValue(X_MS_CONTINUATION);
         this.contentType = rawHeaders.getValue(HttpHeaderName.CONTENT_TYPE);
@@ -71,7 +85,7 @@ public final class ServicesListFileSystemsHeaders {
 
     /**
      * Get the date property: The Date property.
-     * 
+     *
      * @return the date value.
      */
     @Generated
@@ -84,7 +98,7 @@ public final class ServicesListFileSystemsHeaders {
 
     /**
      * Set the date property: The Date property.
-     * 
+     *
      * @param date the date value to set.
      * @return the ServicesListFileSystemsHeaders object itself.
      */
@@ -100,7 +114,7 @@ public final class ServicesListFileSystemsHeaders {
 
     /**
      * Get the xMsRequestId property: The x-ms-request-id property.
-     * 
+     *
      * @return the xMsRequestId value.
      */
     @Generated
@@ -110,7 +124,7 @@ public final class ServicesListFileSystemsHeaders {
 
     /**
      * Set the xMsRequestId property: The x-ms-request-id property.
-     * 
+     *
      * @param xMsRequestId the xMsRequestId value to set.
      * @return the ServicesListFileSystemsHeaders object itself.
      */
@@ -121,8 +135,30 @@ public final class ServicesListFileSystemsHeaders {
     }
 
     /**
+     * Get the xMsRequestPriority property: The x-ms-request-priority property.
+     *
+     * @return the xMsRequestPriority value.
+     */
+    @Generated
+    public Integer getXMsRequestPriority() {
+        return this.xMsRequestPriority;
+    }
+
+    /**
+     * Set the xMsRequestPriority property: The x-ms-request-priority property.
+     *
+     * @param xMsRequestPriority the xMsRequestPriority value to set.
+     * @return the ServicesListFileSystemsHeaders object itself.
+     */
+    @Generated
+    public ServicesListFileSystemsHeaders setXMsRequestPriority(Integer xMsRequestPriority) {
+        this.xMsRequestPriority = xMsRequestPriority;
+        return this;
+    }
+
+    /**
      * Get the xMsVersion property: The x-ms-version property.
-     * 
+     *
      * @return the xMsVersion value.
      */
     @Generated
@@ -132,7 +168,7 @@ public final class ServicesListFileSystemsHeaders {
 
     /**
      * Set the xMsVersion property: The x-ms-version property.
-     * 
+     *
      * @param xMsVersion the xMsVersion value to set.
      * @return the ServicesListFileSystemsHeaders object itself.
      */
@@ -144,7 +180,7 @@ public final class ServicesListFileSystemsHeaders {
 
     /**
      * Get the xMsContinuation property: The x-ms-continuation property.
-     * 
+     *
      * @return the xMsContinuation value.
      */
     @Generated
@@ -154,7 +190,7 @@ public final class ServicesListFileSystemsHeaders {
 
     /**
      * Set the xMsContinuation property: The x-ms-continuation property.
-     * 
+     *
      * @param xMsContinuation the xMsContinuation value to set.
      * @return the ServicesListFileSystemsHeaders object itself.
      */
@@ -166,7 +202,7 @@ public final class ServicesListFileSystemsHeaders {
 
     /**
      * Get the contentType property: The Content-Type property.
-     * 
+     *
      * @return the contentType value.
      */
     @Generated
@@ -176,7 +212,7 @@ public final class ServicesListFileSystemsHeaders {
 
     /**
      * Set the contentType property: The Content-Type property.
-     * 
+     *
      * @param contentType the contentType value to set.
      * @return the ServicesListFileSystemsHeaders object itself.
      */

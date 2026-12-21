@@ -41,6 +41,12 @@ public final class FileSystemsCreateHeaders {
     private String xMsRequestId;
 
     /*
+     * The x-ms-request-priority property.
+     */
+    @Generated
+    private Integer xMsRequestPriority;
+
+    /*
      * The x-ms-version property.
      */
     @Generated
@@ -52,6 +58,8 @@ public final class FileSystemsCreateHeaders {
     @Generated
     private String xMsNamespaceEnabled;
 
+    private static final HttpHeaderName X_MS_REQUEST_PRIORITY = HttpHeaderName.fromString("x-ms-request-priority");
+
     private static final HttpHeaderName X_MS_VERSION = HttpHeaderName.fromString("x-ms-version");
 
     private static final HttpHeaderName X_MS_NAMESPACE_ENABLED = HttpHeaderName.fromString("x-ms-namespace-enabled");
@@ -59,7 +67,7 @@ public final class FileSystemsCreateHeaders {
     // HttpHeaders containing the raw property values.
     /**
      * Creates an instance of FileSystemsCreateHeaders class.
-     * 
+     *
      * @param rawHeaders The raw HttpHeaders that will be used to create the property values.
      */
     public FileSystemsCreateHeaders(HttpHeaders rawHeaders) {
@@ -77,13 +85,19 @@ public final class FileSystemsCreateHeaders {
             this.lastModified = null;
         }
         this.xMsRequestId = rawHeaders.getValue(HttpHeaderName.X_MS_REQUEST_ID);
+        String xMsRequestPriority = rawHeaders.getValue(X_MS_REQUEST_PRIORITY);
+        if (xMsRequestPriority != null) {
+            this.xMsRequestPriority = Integer.parseInt(xMsRequestPriority);
+        } else {
+            this.xMsRequestPriority = null;
+        }
         this.xMsVersion = rawHeaders.getValue(X_MS_VERSION);
         this.xMsNamespaceEnabled = rawHeaders.getValue(X_MS_NAMESPACE_ENABLED);
     }
 
     /**
      * Get the date property: The Date property.
-     * 
+     *
      * @return the date value.
      */
     @Generated
@@ -96,7 +110,7 @@ public final class FileSystemsCreateHeaders {
 
     /**
      * Set the date property: The Date property.
-     * 
+     *
      * @param date the date value to set.
      * @return the FileSystemsCreateHeaders object itself.
      */
@@ -112,7 +126,7 @@ public final class FileSystemsCreateHeaders {
 
     /**
      * Get the eTag property: The ETag property.
-     * 
+     *
      * @return the eTag value.
      */
     @Generated
@@ -122,7 +136,7 @@ public final class FileSystemsCreateHeaders {
 
     /**
      * Set the eTag property: The ETag property.
-     * 
+     *
      * @param eTag the eTag value to set.
      * @return the FileSystemsCreateHeaders object itself.
      */
@@ -134,7 +148,7 @@ public final class FileSystemsCreateHeaders {
 
     /**
      * Get the lastModified property: The Last-Modified property.
-     * 
+     *
      * @return the lastModified value.
      */
     @Generated
@@ -147,7 +161,7 @@ public final class FileSystemsCreateHeaders {
 
     /**
      * Set the lastModified property: The Last-Modified property.
-     * 
+     *
      * @param lastModified the lastModified value to set.
      * @return the FileSystemsCreateHeaders object itself.
      */
@@ -163,7 +177,7 @@ public final class FileSystemsCreateHeaders {
 
     /**
      * Get the xMsRequestId property: The x-ms-request-id property.
-     * 
+     *
      * @return the xMsRequestId value.
      */
     @Generated
@@ -173,7 +187,7 @@ public final class FileSystemsCreateHeaders {
 
     /**
      * Set the xMsRequestId property: The x-ms-request-id property.
-     * 
+     *
      * @param xMsRequestId the xMsRequestId value to set.
      * @return the FileSystemsCreateHeaders object itself.
      */
@@ -184,8 +198,30 @@ public final class FileSystemsCreateHeaders {
     }
 
     /**
+     * Get the xMsRequestPriority property: The x-ms-request-priority property.
+     *
+     * @return the xMsRequestPriority value.
+     */
+    @Generated
+    public Integer getXMsRequestPriority() {
+        return this.xMsRequestPriority;
+    }
+
+    /**
+     * Set the xMsRequestPriority property: The x-ms-request-priority property.
+     *
+     * @param xMsRequestPriority the xMsRequestPriority value to set.
+     * @return the FileSystemsCreateHeaders object itself.
+     */
+    @Generated
+    public FileSystemsCreateHeaders setXMsRequestPriority(Integer xMsRequestPriority) {
+        this.xMsRequestPriority = xMsRequestPriority;
+        return this;
+    }
+
+    /**
      * Get the xMsVersion property: The x-ms-version property.
-     * 
+     *
      * @return the xMsVersion value.
      */
     @Generated
@@ -195,7 +231,7 @@ public final class FileSystemsCreateHeaders {
 
     /**
      * Set the xMsVersion property: The x-ms-version property.
-     * 
+     *
      * @param xMsVersion the xMsVersion value to set.
      * @return the FileSystemsCreateHeaders object itself.
      */
@@ -207,7 +243,7 @@ public final class FileSystemsCreateHeaders {
 
     /**
      * Get the xMsNamespaceEnabled property: The x-ms-namespace-enabled property.
-     * 
+     *
      * @return the xMsNamespaceEnabled value.
      */
     @Generated
@@ -217,7 +253,7 @@ public final class FileSystemsCreateHeaders {
 
     /**
      * Set the xMsNamespaceEnabled property: The x-ms-namespace-enabled property.
-     * 
+     *
      * @param xMsNamespaceEnabled the xMsNamespaceEnabled value to set.
      * @return the FileSystemsCreateHeaders object itself.
      */

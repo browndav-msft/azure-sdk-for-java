@@ -82,7 +82,8 @@ public final class FileSystemsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         Mono<ResponseBase<FileSystemsCreateHeaders, Void>> create(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @QueryParam("resource") String resource,
-            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-properties") String properties,
             @HeaderParam("Accept") String accept, Context context);
 
@@ -91,7 +92,8 @@ public final class FileSystemsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         Mono<Response<Void>> createNoCustomHeaders(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @QueryParam("resource") String resource,
-            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-properties") String properties,
             @HeaderParam("Accept") String accept, Context context);
 
@@ -100,7 +102,8 @@ public final class FileSystemsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         ResponseBase<FileSystemsCreateHeaders, Void> createSync(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @QueryParam("resource") String resource,
-            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-properties") String properties,
             @HeaderParam("Accept") String accept, Context context);
 
@@ -109,7 +112,8 @@ public final class FileSystemsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         Response<Void> createNoCustomHeadersSync(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @QueryParam("resource") String resource,
-            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-properties") String properties,
             @HeaderParam("Accept") String accept, Context context);
 
@@ -118,7 +122,8 @@ public final class FileSystemsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         Mono<ResponseBase<FileSystemsSetPropertiesHeaders, Void>> setProperties(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @QueryParam("resource") String resource,
-            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-properties") String properties,
             @HeaderParam("If-Modified-Since") DateTimeRfc1123 ifModifiedSince,
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince, @HeaderParam("Accept") String accept,
@@ -129,7 +134,8 @@ public final class FileSystemsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         Mono<Response<Void>> setPropertiesNoCustomHeaders(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @QueryParam("resource") String resource,
-            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-properties") String properties,
             @HeaderParam("If-Modified-Since") DateTimeRfc1123 ifModifiedSince,
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince, @HeaderParam("Accept") String accept,
@@ -140,7 +146,8 @@ public final class FileSystemsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         ResponseBase<FileSystemsSetPropertiesHeaders, Void> setPropertiesSync(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @QueryParam("resource") String resource,
-            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-properties") String properties,
             @HeaderParam("If-Modified-Since") DateTimeRfc1123 ifModifiedSince,
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince, @HeaderParam("Accept") String accept,
@@ -151,7 +158,8 @@ public final class FileSystemsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         Response<Void> setPropertiesNoCustomHeadersSync(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @QueryParam("resource") String resource,
-            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-properties") String properties,
             @HeaderParam("If-Modified-Since") DateTimeRfc1123 ifModifiedSince,
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince, @HeaderParam("Accept") String accept,
@@ -162,7 +170,8 @@ public final class FileSystemsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         Mono<ResponseBase<FileSystemsGetPropertiesHeaders, Void>> getProperties(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @QueryParam("resource") String resource,
-            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("Accept") String accept, Context context);
 
         @Head("/{filesystem}")
@@ -170,7 +179,8 @@ public final class FileSystemsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         Mono<Response<Void>> getPropertiesNoCustomHeaders(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @QueryParam("resource") String resource,
-            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("Accept") String accept, Context context);
 
         @Head("/{filesystem}")
@@ -178,7 +188,8 @@ public final class FileSystemsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         ResponseBase<FileSystemsGetPropertiesHeaders, Void> getPropertiesSync(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @QueryParam("resource") String resource,
-            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("Accept") String accept, Context context);
 
         @Head("/{filesystem}")
@@ -186,7 +197,8 @@ public final class FileSystemsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         Response<Void> getPropertiesNoCustomHeadersSync(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @QueryParam("resource") String resource,
-            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("Accept") String accept, Context context);
 
         @Delete("/{filesystem}")
@@ -194,7 +206,8 @@ public final class FileSystemsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         Mono<ResponseBase<FileSystemsDeleteHeaders, Void>> delete(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @QueryParam("resource") String resource,
-            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version,
             @HeaderParam("If-Modified-Since") DateTimeRfc1123 ifModifiedSince,
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince, @HeaderParam("Accept") String accept,
@@ -205,7 +218,8 @@ public final class FileSystemsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         Mono<Response<Void>> deleteNoCustomHeaders(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @QueryParam("resource") String resource,
-            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version,
             @HeaderParam("If-Modified-Since") DateTimeRfc1123 ifModifiedSince,
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince, @HeaderParam("Accept") String accept,
@@ -216,7 +230,8 @@ public final class FileSystemsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         ResponseBase<FileSystemsDeleteHeaders, Void> deleteSync(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @QueryParam("resource") String resource,
-            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version,
             @HeaderParam("If-Modified-Since") DateTimeRfc1123 ifModifiedSince,
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince, @HeaderParam("Accept") String accept,
@@ -227,7 +242,8 @@ public final class FileSystemsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         Response<Void> deleteNoCustomHeadersSync(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @QueryParam("resource") String resource,
-            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version,
             @HeaderParam("If-Modified-Since") DateTimeRfc1123 ifModifiedSince,
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince, @HeaderParam("Accept") String accept,
@@ -238,7 +254,8 @@ public final class FileSystemsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         Mono<ResponseBase<FileSystemsListPathsHeaders, PathList>> listPaths(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @QueryParam("resource") String resource,
-            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @QueryParam("continuation") String continuation,
             @QueryParam("directory") String path, @QueryParam("recursive") boolean recursive,
             @QueryParam("maxResults") Integer maxResults, @QueryParam("upn") Boolean upn,
@@ -249,7 +266,8 @@ public final class FileSystemsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         Mono<Response<PathList>> listPathsNoCustomHeaders(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @QueryParam("resource") String resource,
-            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @QueryParam("continuation") String continuation,
             @QueryParam("directory") String path, @QueryParam("recursive") boolean recursive,
             @QueryParam("maxResults") Integer maxResults, @QueryParam("upn") Boolean upn,
@@ -260,7 +278,8 @@ public final class FileSystemsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         ResponseBase<FileSystemsListPathsHeaders, PathList> listPathsSync(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @QueryParam("resource") String resource,
-            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @QueryParam("continuation") String continuation,
             @QueryParam("directory") String path, @QueryParam("recursive") boolean recursive,
             @QueryParam("maxResults") Integer maxResults, @QueryParam("upn") Boolean upn,
@@ -271,7 +290,8 @@ public final class FileSystemsImpl {
         @UnexpectedResponseExceptionType(DataLakeStorageExceptionInternal.class)
         Response<PathList> listPathsNoCustomHeadersSync(@HostParam("url") String url,
             @PathParam("filesystem") String fileSystem, @QueryParam("resource") String resource,
-            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @QueryParam("continuation") String continuation,
             @QueryParam("directory") String path, @QueryParam("recursive") boolean recursive,
             @QueryParam("maxResults") Integer maxResults, @QueryParam("upn") Boolean upn,
@@ -287,7 +307,8 @@ public final class FileSystemsImpl {
                 @QueryParam("marker") String marker, @QueryParam("maxResults") Integer maxResults,
                 @QueryParam("include") String include, @QueryParam("showonly") ListBlobsShowOnly showonly,
                 @QueryParam("timeout") Integer timeout, @HeaderParam("x-ms-version") String version,
-                @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
+                @HeaderParam("x-ms-client-request-id") String requestId,
+                @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
                 Context context);
 
         @Get("/{filesystem}")
@@ -300,7 +321,8 @@ public final class FileSystemsImpl {
             @QueryParam("maxResults") Integer maxResults, @QueryParam("include") String include,
             @QueryParam("showonly") ListBlobsShowOnly showonly, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("Accept") String accept, Context context);
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            Context context);
 
         @Get("/{filesystem}")
         @ExpectedResponses({ 200 })
@@ -312,7 +334,8 @@ public final class FileSystemsImpl {
                 @QueryParam("marker") String marker, @QueryParam("maxResults") Integer maxResults,
                 @QueryParam("include") String include, @QueryParam("showonly") ListBlobsShowOnly showonly,
                 @QueryParam("timeout") Integer timeout, @HeaderParam("x-ms-version") String version,
-                @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
+                @HeaderParam("x-ms-client-request-id") String requestId,
+                @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
                 Context context);
 
         @Get("/{filesystem}")
@@ -325,7 +348,8 @@ public final class FileSystemsImpl {
             @QueryParam("maxResults") Integer maxResults, @QueryParam("include") String include,
             @QueryParam("showonly") ListBlobsShowOnly showonly, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("Accept") String accept, Context context);
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            Context context);
     }
 
     /**
@@ -336,6 +360,8 @@ public final class FileSystemsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -351,9 +377,10 @@ public final class FileSystemsImpl {
      * @return the {@link ResponseBase} on successful completion of {@link Mono}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<ResponseBase<FileSystemsCreateHeaders, Void>> createWithResponseAsync(String requestId, Integer timeout,
-        String properties) {
-        return FluxUtil.withContext(context -> createWithResponseAsync(requestId, timeout, properties, context))
+    public Mono<ResponseBase<FileSystemsCreateHeaders, Void>> createWithResponseAsync(String requestId,
+        Integer requestPriority, Integer timeout, String properties) {
+        return FluxUtil
+            .withContext(context -> createWithResponseAsync(requestId, requestPriority, timeout, properties, context))
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
 
@@ -365,6 +392,8 @@ public final class FileSystemsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -381,12 +410,12 @@ public final class FileSystemsImpl {
      * @return the {@link ResponseBase} on successful completion of {@link Mono}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<ResponseBase<FileSystemsCreateHeaders, Void>> createWithResponseAsync(String requestId, Integer timeout,
-        String properties, Context context) {
+    public Mono<ResponseBase<FileSystemsCreateHeaders, Void>> createWithResponseAsync(String requestId,
+        Integer requestPriority, Integer timeout, String properties, Context context) {
         final String accept = "application/json";
         return service
-            .create(this.client.getUrl(), this.client.getFileSystem(), this.client.getResource(), requestId, timeout,
-                this.client.getVersion(), properties, accept, context)
+            .create(this.client.getUrl(), this.client.getFileSystem(), this.client.getResource(), requestId,
+                requestPriority, timeout, this.client.getVersion(), properties, accept, context)
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
 
@@ -398,6 +427,8 @@ public final class FileSystemsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -413,8 +444,8 @@ public final class FileSystemsImpl {
      * @return A {@link Mono} that completes when a successful response is received.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Void> createAsync(String requestId, Integer timeout, String properties) {
-        return createWithResponseAsync(requestId, timeout, properties)
+    public Mono<Void> createAsync(String requestId, Integer requestPriority, Integer timeout, String properties) {
+        return createWithResponseAsync(requestId, requestPriority, timeout, properties)
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException)
             .flatMap(ignored -> Mono.empty());
     }
@@ -427,6 +458,8 @@ public final class FileSystemsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -443,8 +476,9 @@ public final class FileSystemsImpl {
      * @return A {@link Mono} that completes when a successful response is received.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Void> createAsync(String requestId, Integer timeout, String properties, Context context) {
-        return createWithResponseAsync(requestId, timeout, properties, context)
+    public Mono<Void> createAsync(String requestId, Integer requestPriority, Integer timeout, String properties,
+        Context context) {
+        return createWithResponseAsync(requestId, requestPriority, timeout, properties, context)
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException)
             .flatMap(ignored -> Mono.empty());
     }
@@ -457,6 +491,8 @@ public final class FileSystemsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -472,10 +508,10 @@ public final class FileSystemsImpl {
      * @return the {@link Response} on successful completion of {@link Mono}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Response<Void>> createNoCustomHeadersWithResponseAsync(String requestId, Integer timeout,
-        String properties) {
-        return FluxUtil
-            .withContext(context -> createNoCustomHeadersWithResponseAsync(requestId, timeout, properties, context))
+    public Mono<Response<Void>> createNoCustomHeadersWithResponseAsync(String requestId, Integer requestPriority,
+        Integer timeout, String properties) {
+        return FluxUtil.withContext(
+            context -> createNoCustomHeadersWithResponseAsync(requestId, requestPriority, timeout, properties, context))
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
 
@@ -487,6 +523,8 @@ public final class FileSystemsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -503,12 +541,12 @@ public final class FileSystemsImpl {
      * @return the {@link Response} on successful completion of {@link Mono}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Response<Void>> createNoCustomHeadersWithResponseAsync(String requestId, Integer timeout,
-        String properties, Context context) {
+    public Mono<Response<Void>> createNoCustomHeadersWithResponseAsync(String requestId, Integer requestPriority,
+        Integer timeout, String properties, Context context) {
         final String accept = "application/json";
         return service
             .createNoCustomHeaders(this.client.getUrl(), this.client.getFileSystem(), this.client.getResource(),
-                requestId, timeout, this.client.getVersion(), properties, accept, context)
+                requestId, requestPriority, timeout, this.client.getVersion(), properties, accept, context)
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
 
@@ -520,6 +558,8 @@ public final class FileSystemsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -536,12 +576,12 @@ public final class FileSystemsImpl {
      * @return the {@link ResponseBase}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public ResponseBase<FileSystemsCreateHeaders, Void> createWithResponse(String requestId, Integer timeout,
-        String properties, Context context) {
+    public ResponseBase<FileSystemsCreateHeaders, Void> createWithResponse(String requestId, Integer requestPriority,
+        Integer timeout, String properties, Context context) {
         try {
             final String accept = "application/json";
             return service.createSync(this.client.getUrl(), this.client.getFileSystem(), this.client.getResource(),
-                requestId, timeout, this.client.getVersion(), properties, accept, context);
+                requestId, requestPriority, timeout, this.client.getVersion(), properties, accept, context);
         } catch (DataLakeStorageExceptionInternal internalException) {
             throw ModelHelper.mapToDataLakeStorageException(internalException);
         }
@@ -555,6 +595,8 @@ public final class FileSystemsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -569,8 +611,8 @@ public final class FileSystemsImpl {
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public void create(String requestId, Integer timeout, String properties) {
-        createWithResponse(requestId, timeout, properties, Context.NONE);
+    public void create(String requestId, Integer requestPriority, Integer timeout, String properties) {
+        createWithResponse(requestId, requestPriority, timeout, properties, Context.NONE);
     }
 
     /**
@@ -581,6 +623,8 @@ public final class FileSystemsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -597,12 +641,13 @@ public final class FileSystemsImpl {
      * @return the {@link Response}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Response<Void> createNoCustomHeadersWithResponse(String requestId, Integer timeout, String properties,
-        Context context) {
+    public Response<Void> createNoCustomHeadersWithResponse(String requestId, Integer requestPriority, Integer timeout,
+        String properties, Context context) {
         try {
             final String accept = "application/json";
             return service.createNoCustomHeadersSync(this.client.getUrl(), this.client.getFileSystem(),
-                this.client.getResource(), requestId, timeout, this.client.getVersion(), properties, accept, context);
+                this.client.getResource(), requestId, requestPriority, timeout, this.client.getVersion(), properties,
+                accept, context);
         } catch (DataLakeStorageExceptionInternal internalException) {
             throw ModelHelper.mapToDataLakeStorageException(internalException);
         }
@@ -617,6 +662,8 @@ public final class FileSystemsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -634,9 +681,10 @@ public final class FileSystemsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<FileSystemsSetPropertiesHeaders, Void>> setPropertiesWithResponseAsync(String requestId,
-        Integer timeout, String properties, ModifiedAccessConditions modifiedAccessConditions) {
+        Integer requestPriority, Integer timeout, String properties,
+        ModifiedAccessConditions modifiedAccessConditions) {
         return FluxUtil
-            .withContext(context -> setPropertiesWithResponseAsync(requestId, timeout, properties,
+            .withContext(context -> setPropertiesWithResponseAsync(requestId, requestPriority, timeout, properties,
                 modifiedAccessConditions, context))
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
@@ -650,6 +698,8 @@ public final class FileSystemsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -668,7 +718,8 @@ public final class FileSystemsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<FileSystemsSetPropertiesHeaders, Void>> setPropertiesWithResponseAsync(String requestId,
-        Integer timeout, String properties, ModifiedAccessConditions modifiedAccessConditions, Context context) {
+        Integer requestPriority, Integer timeout, String properties, ModifiedAccessConditions modifiedAccessConditions,
+        Context context) {
         final String accept = "application/json";
         OffsetDateTime ifModifiedSinceInternal = null;
         if (modifiedAccessConditions != null) {
@@ -686,8 +737,8 @@ public final class FileSystemsImpl {
             = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
         return service
             .setProperties(this.client.getUrl(), this.client.getFileSystem(), this.client.getResource(), requestId,
-                timeout, this.client.getVersion(), properties, ifModifiedSinceConverted, ifUnmodifiedSinceConverted,
-                accept, context)
+                requestPriority, timeout, this.client.getVersion(), properties, ifModifiedSinceConverted,
+                ifUnmodifiedSinceConverted, accept, context)
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
 
@@ -700,6 +751,8 @@ public final class FileSystemsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -716,9 +769,9 @@ public final class FileSystemsImpl {
      * @return A {@link Mono} that completes when a successful response is received.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Void> setPropertiesAsync(String requestId, Integer timeout, String properties,
+    public Mono<Void> setPropertiesAsync(String requestId, Integer requestPriority, Integer timeout, String properties,
         ModifiedAccessConditions modifiedAccessConditions) {
-        return setPropertiesWithResponseAsync(requestId, timeout, properties, modifiedAccessConditions)
+        return setPropertiesWithResponseAsync(requestId, requestPriority, timeout, properties, modifiedAccessConditions)
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException)
             .flatMap(ignored -> Mono.empty());
     }
@@ -732,6 +785,8 @@ public final class FileSystemsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -749,11 +804,11 @@ public final class FileSystemsImpl {
      * @return A {@link Mono} that completes when a successful response is received.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Void> setPropertiesAsync(String requestId, Integer timeout, String properties,
+    public Mono<Void> setPropertiesAsync(String requestId, Integer requestPriority, Integer timeout, String properties,
         ModifiedAccessConditions modifiedAccessConditions, Context context) {
-        return setPropertiesWithResponseAsync(requestId, timeout, properties, modifiedAccessConditions, context)
-            .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException)
-            .flatMap(ignored -> Mono.empty());
+        return setPropertiesWithResponseAsync(requestId, requestPriority, timeout, properties, modifiedAccessConditions,
+            context).onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException)
+                .flatMap(ignored -> Mono.empty());
     }
 
     /**
@@ -765,6 +820,8 @@ public final class FileSystemsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -781,11 +838,11 @@ public final class FileSystemsImpl {
      * @return the {@link Response} on successful completion of {@link Mono}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Response<Void>> setPropertiesNoCustomHeadersWithResponseAsync(String requestId, Integer timeout,
-        String properties, ModifiedAccessConditions modifiedAccessConditions) {
+    public Mono<Response<Void>> setPropertiesNoCustomHeadersWithResponseAsync(String requestId, Integer requestPriority,
+        Integer timeout, String properties, ModifiedAccessConditions modifiedAccessConditions) {
         return FluxUtil
-            .withContext(context -> setPropertiesNoCustomHeadersWithResponseAsync(requestId, timeout, properties,
-                modifiedAccessConditions, context))
+            .withContext(context -> setPropertiesNoCustomHeadersWithResponseAsync(requestId, requestPriority, timeout,
+                properties, modifiedAccessConditions, context))
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
 
@@ -798,6 +855,8 @@ public final class FileSystemsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -815,8 +874,8 @@ public final class FileSystemsImpl {
      * @return the {@link Response} on successful completion of {@link Mono}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Response<Void>> setPropertiesNoCustomHeadersWithResponseAsync(String requestId, Integer timeout,
-        String properties, ModifiedAccessConditions modifiedAccessConditions, Context context) {
+    public Mono<Response<Void>> setPropertiesNoCustomHeadersWithResponseAsync(String requestId, Integer requestPriority,
+        Integer timeout, String properties, ModifiedAccessConditions modifiedAccessConditions, Context context) {
         final String accept = "application/json";
         OffsetDateTime ifModifiedSinceInternal = null;
         if (modifiedAccessConditions != null) {
@@ -834,7 +893,7 @@ public final class FileSystemsImpl {
             = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
         return service
             .setPropertiesNoCustomHeaders(this.client.getUrl(), this.client.getFileSystem(), this.client.getResource(),
-                requestId, timeout, this.client.getVersion(), properties, ifModifiedSinceConverted,
+                requestId, requestPriority, timeout, this.client.getVersion(), properties, ifModifiedSinceConverted,
                 ifUnmodifiedSinceConverted, accept, context)
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
@@ -848,6 +907,8 @@ public final class FileSystemsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -866,7 +927,8 @@ public final class FileSystemsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public ResponseBase<FileSystemsSetPropertiesHeaders, Void> setPropertiesWithResponse(String requestId,
-        Integer timeout, String properties, ModifiedAccessConditions modifiedAccessConditions, Context context) {
+        Integer requestPriority, Integer timeout, String properties, ModifiedAccessConditions modifiedAccessConditions,
+        Context context) {
         try {
             final String accept = "application/json";
             OffsetDateTime ifModifiedSinceInternal = null;
@@ -884,7 +946,7 @@ public final class FileSystemsImpl {
             DateTimeRfc1123 ifUnmodifiedSinceConverted
                 = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
             return service.setPropertiesSync(this.client.getUrl(), this.client.getFileSystem(),
-                this.client.getResource(), requestId, timeout, this.client.getVersion(), properties,
+                this.client.getResource(), requestId, requestPriority, timeout, this.client.getVersion(), properties,
                 ifModifiedSinceConverted, ifUnmodifiedSinceConverted, accept, context);
         } catch (DataLakeStorageExceptionInternal internalException) {
             throw ModelHelper.mapToDataLakeStorageException(internalException);
@@ -900,6 +962,8 @@ public final class FileSystemsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -915,9 +979,10 @@ public final class FileSystemsImpl {
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public void setProperties(String requestId, Integer timeout, String properties,
+    public void setProperties(String requestId, Integer requestPriority, Integer timeout, String properties,
         ModifiedAccessConditions modifiedAccessConditions) {
-        setPropertiesWithResponse(requestId, timeout, properties, modifiedAccessConditions, Context.NONE);
+        setPropertiesWithResponse(requestId, requestPriority, timeout, properties, modifiedAccessConditions,
+            Context.NONE);
     }
 
     /**
@@ -929,6 +994,8 @@ public final class FileSystemsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -946,8 +1013,8 @@ public final class FileSystemsImpl {
      * @return the {@link Response}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Response<Void> setPropertiesNoCustomHeadersWithResponse(String requestId, Integer timeout, String properties,
-        ModifiedAccessConditions modifiedAccessConditions, Context context) {
+    public Response<Void> setPropertiesNoCustomHeadersWithResponse(String requestId, Integer requestPriority,
+        Integer timeout, String properties, ModifiedAccessConditions modifiedAccessConditions, Context context) {
         try {
             final String accept = "application/json";
             OffsetDateTime ifModifiedSinceInternal = null;
@@ -965,7 +1032,7 @@ public final class FileSystemsImpl {
             DateTimeRfc1123 ifUnmodifiedSinceConverted
                 = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
             return service.setPropertiesNoCustomHeadersSync(this.client.getUrl(), this.client.getFileSystem(),
-                this.client.getResource(), requestId, timeout, this.client.getVersion(), properties,
+                this.client.getResource(), requestId, requestPriority, timeout, this.client.getVersion(), properties,
                 ifModifiedSinceConverted, ifUnmodifiedSinceConverted, accept, context);
         } catch (DataLakeStorageExceptionInternal internalException) {
             throw ModelHelper.mapToDataLakeStorageException(internalException);
@@ -979,6 +1046,8 @@ public final class FileSystemsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -989,8 +1058,9 @@ public final class FileSystemsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<FileSystemsGetPropertiesHeaders, Void>> getPropertiesWithResponseAsync(String requestId,
-        Integer timeout) {
-        return FluxUtil.withContext(context -> getPropertiesWithResponseAsync(requestId, timeout, context))
+        Integer requestPriority, Integer timeout) {
+        return FluxUtil
+            .withContext(context -> getPropertiesWithResponseAsync(requestId, requestPriority, timeout, context))
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
 
@@ -1001,6 +1071,8 @@ public final class FileSystemsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -1012,11 +1084,11 @@ public final class FileSystemsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<FileSystemsGetPropertiesHeaders, Void>> getPropertiesWithResponseAsync(String requestId,
-        Integer timeout, Context context) {
+        Integer requestPriority, Integer timeout, Context context) {
         final String accept = "application/json";
         return service
             .getProperties(this.client.getUrl(), this.client.getFileSystem(), this.client.getResource(), requestId,
-                timeout, this.client.getVersion(), accept, context)
+                requestPriority, timeout, this.client.getVersion(), accept, context)
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
 
@@ -1027,6 +1099,8 @@ public final class FileSystemsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -1036,8 +1110,8 @@ public final class FileSystemsImpl {
      * @return A {@link Mono} that completes when a successful response is received.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Void> getPropertiesAsync(String requestId, Integer timeout) {
-        return getPropertiesWithResponseAsync(requestId, timeout)
+    public Mono<Void> getPropertiesAsync(String requestId, Integer requestPriority, Integer timeout) {
+        return getPropertiesWithResponseAsync(requestId, requestPriority, timeout)
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException)
             .flatMap(ignored -> Mono.empty());
     }
@@ -1049,6 +1123,8 @@ public final class FileSystemsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -1059,8 +1135,8 @@ public final class FileSystemsImpl {
      * @return A {@link Mono} that completes when a successful response is received.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Void> getPropertiesAsync(String requestId, Integer timeout, Context context) {
-        return getPropertiesWithResponseAsync(requestId, timeout, context)
+    public Mono<Void> getPropertiesAsync(String requestId, Integer requestPriority, Integer timeout, Context context) {
+        return getPropertiesWithResponseAsync(requestId, requestPriority, timeout, context)
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException)
             .flatMap(ignored -> Mono.empty());
     }
@@ -1072,6 +1148,8 @@ public final class FileSystemsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -1081,9 +1159,11 @@ public final class FileSystemsImpl {
      * @return the {@link Response} on successful completion of {@link Mono}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Response<Void>> getPropertiesNoCustomHeadersWithResponseAsync(String requestId, Integer timeout) {
+    public Mono<Response<Void>> getPropertiesNoCustomHeadersWithResponseAsync(String requestId, Integer requestPriority,
+        Integer timeout) {
         return FluxUtil
-            .withContext(context -> getPropertiesNoCustomHeadersWithResponseAsync(requestId, timeout, context))
+            .withContext(
+                context -> getPropertiesNoCustomHeadersWithResponseAsync(requestId, requestPriority, timeout, context))
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
 
@@ -1094,6 +1174,8 @@ public final class FileSystemsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -1104,12 +1186,12 @@ public final class FileSystemsImpl {
      * @return the {@link Response} on successful completion of {@link Mono}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Response<Void>> getPropertiesNoCustomHeadersWithResponseAsync(String requestId, Integer timeout,
-        Context context) {
+    public Mono<Response<Void>> getPropertiesNoCustomHeadersWithResponseAsync(String requestId, Integer requestPriority,
+        Integer timeout, Context context) {
         final String accept = "application/json";
         return service
             .getPropertiesNoCustomHeaders(this.client.getUrl(), this.client.getFileSystem(), this.client.getResource(),
-                requestId, timeout, this.client.getVersion(), accept, context)
+                requestId, requestPriority, timeout, this.client.getVersion(), accept, context)
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
 
@@ -1120,6 +1202,8 @@ public final class FileSystemsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -1131,11 +1215,12 @@ public final class FileSystemsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public ResponseBase<FileSystemsGetPropertiesHeaders, Void> getPropertiesWithResponse(String requestId,
-        Integer timeout, Context context) {
+        Integer requestPriority, Integer timeout, Context context) {
         try {
             final String accept = "application/json";
             return service.getPropertiesSync(this.client.getUrl(), this.client.getFileSystem(),
-                this.client.getResource(), requestId, timeout, this.client.getVersion(), accept, context);
+                this.client.getResource(), requestId, requestPriority, timeout, this.client.getVersion(), accept,
+                context);
         } catch (DataLakeStorageExceptionInternal internalException) {
             throw ModelHelper.mapToDataLakeStorageException(internalException);
         }
@@ -1148,6 +1233,8 @@ public final class FileSystemsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -1156,8 +1243,8 @@ public final class FileSystemsImpl {
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public void getProperties(String requestId, Integer timeout) {
-        getPropertiesWithResponse(requestId, timeout, Context.NONE);
+    public void getProperties(String requestId, Integer requestPriority, Integer timeout) {
+        getPropertiesWithResponse(requestId, requestPriority, timeout, Context.NONE);
     }
 
     /**
@@ -1167,6 +1254,8 @@ public final class FileSystemsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -1177,11 +1266,13 @@ public final class FileSystemsImpl {
      * @return the {@link Response}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Response<Void> getPropertiesNoCustomHeadersWithResponse(String requestId, Integer timeout, Context context) {
+    public Response<Void> getPropertiesNoCustomHeadersWithResponse(String requestId, Integer requestPriority,
+        Integer timeout, Context context) {
         try {
             final String accept = "application/json";
             return service.getPropertiesNoCustomHeadersSync(this.client.getUrl(), this.client.getFileSystem(),
-                this.client.getResource(), requestId, timeout, this.client.getVersion(), accept, context);
+                this.client.getResource(), requestId, requestPriority, timeout, this.client.getVersion(), accept,
+                context);
         } catch (DataLakeStorageExceptionInternal internalException) {
             throw ModelHelper.mapToDataLakeStorageException(internalException);
         }
@@ -1201,6 +1292,8 @@ public final class FileSystemsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -1211,10 +1304,10 @@ public final class FileSystemsImpl {
      * @return the {@link ResponseBase} on successful completion of {@link Mono}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<ResponseBase<FileSystemsDeleteHeaders, Void>> deleteWithResponseAsync(String requestId, Integer timeout,
-        ModifiedAccessConditions modifiedAccessConditions) {
-        return FluxUtil
-            .withContext(context -> deleteWithResponseAsync(requestId, timeout, modifiedAccessConditions, context))
+    public Mono<ResponseBase<FileSystemsDeleteHeaders, Void>> deleteWithResponseAsync(String requestId,
+        Integer requestPriority, Integer timeout, ModifiedAccessConditions modifiedAccessConditions) {
+        return FluxUtil.withContext(
+            context -> deleteWithResponseAsync(requestId, requestPriority, timeout, modifiedAccessConditions, context))
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
 
@@ -1232,6 +1325,8 @@ public final class FileSystemsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -1243,8 +1338,8 @@ public final class FileSystemsImpl {
      * @return the {@link ResponseBase} on successful completion of {@link Mono}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<ResponseBase<FileSystemsDeleteHeaders, Void>> deleteWithResponseAsync(String requestId, Integer timeout,
-        ModifiedAccessConditions modifiedAccessConditions, Context context) {
+    public Mono<ResponseBase<FileSystemsDeleteHeaders, Void>> deleteWithResponseAsync(String requestId,
+        Integer requestPriority, Integer timeout, ModifiedAccessConditions modifiedAccessConditions, Context context) {
         final String accept = "application/json";
         OffsetDateTime ifModifiedSinceInternal = null;
         if (modifiedAccessConditions != null) {
@@ -1261,8 +1356,9 @@ public final class FileSystemsImpl {
         DateTimeRfc1123 ifUnmodifiedSinceConverted
             = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
         return service
-            .delete(this.client.getUrl(), this.client.getFileSystem(), this.client.getResource(), requestId, timeout,
-                this.client.getVersion(), ifModifiedSinceConverted, ifUnmodifiedSinceConverted, accept, context)
+            .delete(this.client.getUrl(), this.client.getFileSystem(), this.client.getResource(), requestId,
+                requestPriority, timeout, this.client.getVersion(), ifModifiedSinceConverted,
+                ifUnmodifiedSinceConverted, accept, context)
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
 
@@ -1280,6 +1376,8 @@ public final class FileSystemsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -1290,9 +1388,9 @@ public final class FileSystemsImpl {
      * @return A {@link Mono} that completes when a successful response is received.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Void> deleteAsync(String requestId, Integer timeout,
+    public Mono<Void> deleteAsync(String requestId, Integer requestPriority, Integer timeout,
         ModifiedAccessConditions modifiedAccessConditions) {
-        return deleteWithResponseAsync(requestId, timeout, modifiedAccessConditions)
+        return deleteWithResponseAsync(requestId, requestPriority, timeout, modifiedAccessConditions)
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException)
             .flatMap(ignored -> Mono.empty());
     }
@@ -1311,6 +1409,8 @@ public final class FileSystemsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -1322,71 +1422,76 @@ public final class FileSystemsImpl {
      * @return A {@link Mono} that completes when a successful response is received.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Void> deleteAsync(String requestId, Integer timeout, ModifiedAccessConditions modifiedAccessConditions,
-        Context context) {
-        return deleteWithResponseAsync(requestId, timeout, modifiedAccessConditions, context)
-            .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException)
-            .flatMap(ignored -> Mono.empty());
-    }
-
-    /**
-     * Delete FileSystem
-     *
-     * Marks the FileSystem for deletion. When a FileSystem is deleted, a FileSystem with the same identifier cannot be
-     * created for at least 30 seconds. While the filesystem is being deleted, attempts to create a filesystem with the
-     * same identifier will fail with status code 409 (Conflict), with the service returning additional error
-     * information indicating that the filesystem is being deleted. All other operations, including operations on any
-     * files or directories within the filesystem, will fail with status code 404 (Not Found) while the filesystem is
-     * being deleted. This operation supports conditional HTTP requests. For more information, see [Specifying
-     * Conditional Headers for Blob Service
-     * Operations](https://learn.microsoft.com/rest/api/storageservices/specifying-conditional-headers-for-blob-service-operations).
-     *
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param modifiedAccessConditions Parameter group.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws DataLakeStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return the {@link Response} on successful completion of {@link Mono}.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Response<Void>> deleteNoCustomHeadersWithResponseAsync(String requestId, Integer timeout,
-        ModifiedAccessConditions modifiedAccessConditions) {
-        return FluxUtil.withContext(
-            context -> deleteNoCustomHeadersWithResponseAsync(requestId, timeout, modifiedAccessConditions, context))
-            .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
-    }
-
-    /**
-     * Delete FileSystem
-     *
-     * Marks the FileSystem for deletion. When a FileSystem is deleted, a FileSystem with the same identifier cannot be
-     * created for at least 30 seconds. While the filesystem is being deleted, attempts to create a filesystem with the
-     * same identifier will fail with status code 409 (Conflict), with the service returning additional error
-     * information indicating that the filesystem is being deleted. All other operations, including operations on any
-     * files or directories within the filesystem, will fail with status code 404 (Not Found) while the filesystem is
-     * being deleted. This operation supports conditional HTTP requests. For more information, see [Specifying
-     * Conditional Headers for Blob Service
-     * Operations](https://learn.microsoft.com/rest/api/storageservices/specifying-conditional-headers-for-blob-service-operations).
-     *
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param modifiedAccessConditions Parameter group.
-     * @param context The context to associate with this operation.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws DataLakeStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return the {@link Response} on successful completion of {@link Mono}.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Response<Void>> deleteNoCustomHeadersWithResponseAsync(String requestId, Integer timeout,
+    public Mono<Void> deleteAsync(String requestId, Integer requestPriority, Integer timeout,
         ModifiedAccessConditions modifiedAccessConditions, Context context) {
+        return deleteWithResponseAsync(requestId, requestPriority, timeout, modifiedAccessConditions, context)
+            .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException)
+            .flatMap(ignored -> Mono.empty());
+    }
+
+    /**
+     * Delete FileSystem
+     *
+     * Marks the FileSystem for deletion. When a FileSystem is deleted, a FileSystem with the same identifier cannot be
+     * created for at least 30 seconds. While the filesystem is being deleted, attempts to create a filesystem with the
+     * same identifier will fail with status code 409 (Conflict), with the service returning additional error
+     * information indicating that the filesystem is being deleted. All other operations, including operations on any
+     * files or directories within the filesystem, will fail with status code 404 (Not Found) while the filesystem is
+     * being deleted. This operation supports conditional HTTP requests. For more information, see [Specifying
+     * Conditional Headers for Blob Service
+     * Operations](https://learn.microsoft.com/rest/api/storageservices/specifying-conditional-headers-for-blob-service-operations).
+     *
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param modifiedAccessConditions Parameter group.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws DataLakeStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return the {@link Response} on successful completion of {@link Mono}.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Mono<Response<Void>> deleteNoCustomHeadersWithResponseAsync(String requestId, Integer requestPriority,
+        Integer timeout, ModifiedAccessConditions modifiedAccessConditions) {
+        return FluxUtil
+            .withContext(context -> deleteNoCustomHeadersWithResponseAsync(requestId, requestPriority, timeout,
+                modifiedAccessConditions, context))
+            .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
+    }
+
+    /**
+     * Delete FileSystem
+     *
+     * Marks the FileSystem for deletion. When a FileSystem is deleted, a FileSystem with the same identifier cannot be
+     * created for at least 30 seconds. While the filesystem is being deleted, attempts to create a filesystem with the
+     * same identifier will fail with status code 409 (Conflict), with the service returning additional error
+     * information indicating that the filesystem is being deleted. All other operations, including operations on any
+     * files or directories within the filesystem, will fail with status code 404 (Not Found) while the filesystem is
+     * being deleted. This operation supports conditional HTTP requests. For more information, see [Specifying
+     * Conditional Headers for Blob Service
+     * Operations](https://learn.microsoft.com/rest/api/storageservices/specifying-conditional-headers-for-blob-service-operations).
+     *
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param modifiedAccessConditions Parameter group.
+     * @param context The context to associate with this operation.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws DataLakeStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return the {@link Response} on successful completion of {@link Mono}.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Mono<Response<Void>> deleteNoCustomHeadersWithResponseAsync(String requestId, Integer requestPriority,
+        Integer timeout, ModifiedAccessConditions modifiedAccessConditions, Context context) {
         final String accept = "application/json";
         OffsetDateTime ifModifiedSinceInternal = null;
         if (modifiedAccessConditions != null) {
@@ -1404,8 +1509,8 @@ public final class FileSystemsImpl {
             = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
         return service
             .deleteNoCustomHeaders(this.client.getUrl(), this.client.getFileSystem(), this.client.getResource(),
-                requestId, timeout, this.client.getVersion(), ifModifiedSinceConverted, ifUnmodifiedSinceConverted,
-                accept, context)
+                requestId, requestPriority, timeout, this.client.getVersion(), ifModifiedSinceConverted,
+                ifUnmodifiedSinceConverted, accept, context)
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
 
@@ -1423,6 +1528,8 @@ public final class FileSystemsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -1434,8 +1541,8 @@ public final class FileSystemsImpl {
      * @return the {@link ResponseBase}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public ResponseBase<FileSystemsDeleteHeaders, Void> deleteWithResponse(String requestId, Integer timeout,
-        ModifiedAccessConditions modifiedAccessConditions, Context context) {
+    public ResponseBase<FileSystemsDeleteHeaders, Void> deleteWithResponse(String requestId, Integer requestPriority,
+        Integer timeout, ModifiedAccessConditions modifiedAccessConditions, Context context) {
         try {
             final String accept = "application/json";
             OffsetDateTime ifModifiedSinceInternal = null;
@@ -1453,8 +1560,8 @@ public final class FileSystemsImpl {
             DateTimeRfc1123 ifUnmodifiedSinceConverted
                 = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
             return service.deleteSync(this.client.getUrl(), this.client.getFileSystem(), this.client.getResource(),
-                requestId, timeout, this.client.getVersion(), ifModifiedSinceConverted, ifUnmodifiedSinceConverted,
-                accept, context);
+                requestId, requestPriority, timeout, this.client.getVersion(), ifModifiedSinceConverted,
+                ifUnmodifiedSinceConverted, accept, context);
         } catch (DataLakeStorageExceptionInternal internalException) {
             throw ModelHelper.mapToDataLakeStorageException(internalException);
         }
@@ -1474,6 +1581,8 @@ public final class FileSystemsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -1483,8 +1592,9 @@ public final class FileSystemsImpl {
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public void delete(String requestId, Integer timeout, ModifiedAccessConditions modifiedAccessConditions) {
-        deleteWithResponse(requestId, timeout, modifiedAccessConditions, Context.NONE);
+    public void delete(String requestId, Integer requestPriority, Integer timeout,
+        ModifiedAccessConditions modifiedAccessConditions) {
+        deleteWithResponse(requestId, requestPriority, timeout, modifiedAccessConditions, Context.NONE);
     }
 
     /**
@@ -1501,6 +1611,8 @@ public final class FileSystemsImpl {
      *
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -1512,7 +1624,7 @@ public final class FileSystemsImpl {
      * @return the {@link Response}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Response<Void> deleteNoCustomHeadersWithResponse(String requestId, Integer timeout,
+    public Response<Void> deleteNoCustomHeadersWithResponse(String requestId, Integer requestPriority, Integer timeout,
         ModifiedAccessConditions modifiedAccessConditions, Context context) {
         try {
             final String accept = "application/json";
@@ -1531,8 +1643,8 @@ public final class FileSystemsImpl {
             DateTimeRfc1123 ifUnmodifiedSinceConverted
                 = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
             return service.deleteNoCustomHeadersSync(this.client.getUrl(), this.client.getFileSystem(),
-                this.client.getResource(), requestId, timeout, this.client.getVersion(), ifModifiedSinceConverted,
-                ifUnmodifiedSinceConverted, accept, context);
+                this.client.getResource(), requestId, requestPriority, timeout, this.client.getVersion(),
+                ifModifiedSinceConverted, ifUnmodifiedSinceConverted, accept, context);
         } catch (DataLakeStorageExceptionInternal internalException) {
             throw ModelHelper.mapToDataLakeStorageException(internalException);
         }
@@ -1546,6 +1658,8 @@ public final class FileSystemsImpl {
      * @param recursive Required.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -1574,184 +1688,10 @@ public final class FileSystemsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<FileSystemsListPathsHeaders, PathList>> listPathsWithResponseAsync(boolean recursive,
-        String requestId, Integer timeout, String continuation, String path, Integer maxResults, Boolean upn,
-        String beginFrom) {
+        String requestId, Integer requestPriority, Integer timeout, String continuation, String path,
+        Integer maxResults, Boolean upn, String beginFrom) {
         return FluxUtil
-            .withContext(context -> listPathsWithResponseAsync(recursive, requestId, timeout, continuation, path,
-                maxResults, upn, beginFrom, context))
-            .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
-    }
-
-    /**
-     * List Paths
-     *
-     * List FileSystem paths and their properties.
-     *
-     * @param recursive Required.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param continuation Optional. When deleting a directory, the number of paths that are deleted with each
-     * invocation is limited. If the number of paths to be deleted exceeds this limit, a continuation token is returned
-     * in this response header. When a continuation token is returned in the response, it must be specified in a
-     * subsequent invocation of the delete operation to continue deleting the directory.
-     * @param path Optional. Filters results to paths within the specified directory. An error occurs if the directory
-     * does not exist.
-     * @param maxResults An optional value that specifies the maximum number of items to return. If omitted or greater
-     * than 5,000, the response will include up to 5,000 items.
-     * @param upn Optional. Valid only when Hierarchical Namespace is enabled for the account. If "true", the user
-     * identity values returned in the x-ms-owner, x-ms-group, and x-ms-acl response headers will be transformed from
-     * Azure Active Directory Object IDs to User Principal Names. If "false", the values will be returned as Azure
-     * Active Directory Object IDs. The default value is false. Note that group and application Object IDs are not
-     * translated because they do not have unique friendly names.
-     * @param beginFrom Optional. A relative path within the specified directory where the listing will start from. For
-     * example, a recursive listing under directory folder1/folder2 with beginFrom as folder3/readmefile.txt will start
-     * listing from folder1/folder2/folder3/readmefile.txt. Please note that, multiple entity levels are supported for
-     * recursive listing. Non-recursive listing supports only one entity level. An error will appear if multiple entity
-     * levels are specified for non-recursive listing.
-     * @param context The context to associate with this operation.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws DataLakeStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return the response body along with {@link ResponseBase} on successful completion of {@link Mono}.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<ResponseBase<FileSystemsListPathsHeaders, PathList>> listPathsWithResponseAsync(boolean recursive,
-        String requestId, Integer timeout, String continuation, String path, Integer maxResults, Boolean upn,
-        String beginFrom, Context context) {
-        final String accept = "application/json";
-        return service
-            .listPaths(this.client.getUrl(), this.client.getFileSystem(), this.client.getResource(), requestId, timeout,
-                this.client.getVersion(), continuation, path, recursive, maxResults, upn, beginFrom, accept, context)
-            .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
-    }
-
-    /**
-     * List Paths
-     *
-     * List FileSystem paths and their properties.
-     *
-     * @param recursive Required.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param continuation Optional. When deleting a directory, the number of paths that are deleted with each
-     * invocation is limited. If the number of paths to be deleted exceeds this limit, a continuation token is returned
-     * in this response header. When a continuation token is returned in the response, it must be specified in a
-     * subsequent invocation of the delete operation to continue deleting the directory.
-     * @param path Optional. Filters results to paths within the specified directory. An error occurs if the directory
-     * does not exist.
-     * @param maxResults An optional value that specifies the maximum number of items to return. If omitted or greater
-     * than 5,000, the response will include up to 5,000 items.
-     * @param upn Optional. Valid only when Hierarchical Namespace is enabled for the account. If "true", the user
-     * identity values returned in the x-ms-owner, x-ms-group, and x-ms-acl response headers will be transformed from
-     * Azure Active Directory Object IDs to User Principal Names. If "false", the values will be returned as Azure
-     * Active Directory Object IDs. The default value is false. Note that group and application Object IDs are not
-     * translated because they do not have unique friendly names.
-     * @param beginFrom Optional. A relative path within the specified directory where the listing will start from. For
-     * example, a recursive listing under directory folder1/folder2 with beginFrom as folder3/readmefile.txt will start
-     * listing from folder1/folder2/folder3/readmefile.txt. Please note that, multiple entity levels are supported for
-     * recursive listing. Non-recursive listing supports only one entity level. An error will appear if multiple entity
-     * levels are specified for non-recursive listing.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws DataLakeStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return the response body on successful completion of {@link Mono}.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<PathList> listPathsAsync(boolean recursive, String requestId, Integer timeout, String continuation,
-        String path, Integer maxResults, Boolean upn, String beginFrom) {
-        return listPathsWithResponseAsync(recursive, requestId, timeout, continuation, path, maxResults, upn, beginFrom)
-            .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException)
-            .flatMap(res -> Mono.justOrEmpty(res.getValue()));
-    }
-
-    /**
-     * List Paths
-     *
-     * List FileSystem paths and their properties.
-     *
-     * @param recursive Required.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param continuation Optional. When deleting a directory, the number of paths that are deleted with each
-     * invocation is limited. If the number of paths to be deleted exceeds this limit, a continuation token is returned
-     * in this response header. When a continuation token is returned in the response, it must be specified in a
-     * subsequent invocation of the delete operation to continue deleting the directory.
-     * @param path Optional. Filters results to paths within the specified directory. An error occurs if the directory
-     * does not exist.
-     * @param maxResults An optional value that specifies the maximum number of items to return. If omitted or greater
-     * than 5,000, the response will include up to 5,000 items.
-     * @param upn Optional. Valid only when Hierarchical Namespace is enabled for the account. If "true", the user
-     * identity values returned in the x-ms-owner, x-ms-group, and x-ms-acl response headers will be transformed from
-     * Azure Active Directory Object IDs to User Principal Names. If "false", the values will be returned as Azure
-     * Active Directory Object IDs. The default value is false. Note that group and application Object IDs are not
-     * translated because they do not have unique friendly names.
-     * @param beginFrom Optional. A relative path within the specified directory where the listing will start from. For
-     * example, a recursive listing under directory folder1/folder2 with beginFrom as folder3/readmefile.txt will start
-     * listing from folder1/folder2/folder3/readmefile.txt. Please note that, multiple entity levels are supported for
-     * recursive listing. Non-recursive listing supports only one entity level. An error will appear if multiple entity
-     * levels are specified for non-recursive listing.
-     * @param context The context to associate with this operation.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws DataLakeStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return the response body on successful completion of {@link Mono}.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<PathList> listPathsAsync(boolean recursive, String requestId, Integer timeout, String continuation,
-        String path, Integer maxResults, Boolean upn, String beginFrom, Context context) {
-        return listPathsWithResponseAsync(recursive, requestId, timeout, continuation, path, maxResults, upn, beginFrom,
-            context).onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException)
-                .flatMap(res -> Mono.justOrEmpty(res.getValue()));
-    }
-
-    /**
-     * List Paths
-     *
-     * List FileSystem paths and their properties.
-     *
-     * @param recursive Required.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param continuation Optional. When deleting a directory, the number of paths that are deleted with each
-     * invocation is limited. If the number of paths to be deleted exceeds this limit, a continuation token is returned
-     * in this response header. When a continuation token is returned in the response, it must be specified in a
-     * subsequent invocation of the delete operation to continue deleting the directory.
-     * @param path Optional. Filters results to paths within the specified directory. An error occurs if the directory
-     * does not exist.
-     * @param maxResults An optional value that specifies the maximum number of items to return. If omitted or greater
-     * than 5,000, the response will include up to 5,000 items.
-     * @param upn Optional. Valid only when Hierarchical Namespace is enabled for the account. If "true", the user
-     * identity values returned in the x-ms-owner, x-ms-group, and x-ms-acl response headers will be transformed from
-     * Azure Active Directory Object IDs to User Principal Names. If "false", the values will be returned as Azure
-     * Active Directory Object IDs. The default value is false. Note that group and application Object IDs are not
-     * translated because they do not have unique friendly names.
-     * @param beginFrom Optional. A relative path within the specified directory where the listing will start from. For
-     * example, a recursive listing under directory folder1/folder2 with beginFrom as folder3/readmefile.txt will start
-     * listing from folder1/folder2/folder3/readmefile.txt. Please note that, multiple entity levels are supported for
-     * recursive listing. Non-recursive listing supports only one entity level. An error will appear if multiple entity
-     * levels are specified for non-recursive listing.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws DataLakeStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return the response body along with {@link Response} on successful completion of {@link Mono}.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Response<PathList>> listPathsNoCustomHeadersWithResponseAsync(boolean recursive, String requestId,
-        Integer timeout, String continuation, String path, Integer maxResults, Boolean upn, String beginFrom) {
-        return FluxUtil
-            .withContext(context -> listPathsNoCustomHeadersWithResponseAsync(recursive, requestId, timeout,
+            .withContext(context -> listPathsWithResponseAsync(recursive, requestId, requestPriority, timeout,
                 continuation, path, maxResults, upn, beginFrom, context))
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
@@ -1764,6 +1704,194 @@ public final class FileSystemsImpl {
      * @param recursive Required.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param continuation Optional. When deleting a directory, the number of paths that are deleted with each
+     * invocation is limited. If the number of paths to be deleted exceeds this limit, a continuation token is returned
+     * in this response header. When a continuation token is returned in the response, it must be specified in a
+     * subsequent invocation of the delete operation to continue deleting the directory.
+     * @param path Optional. Filters results to paths within the specified directory. An error occurs if the directory
+     * does not exist.
+     * @param maxResults An optional value that specifies the maximum number of items to return. If omitted or greater
+     * than 5,000, the response will include up to 5,000 items.
+     * @param upn Optional. Valid only when Hierarchical Namespace is enabled for the account. If "true", the user
+     * identity values returned in the x-ms-owner, x-ms-group, and x-ms-acl response headers will be transformed from
+     * Azure Active Directory Object IDs to User Principal Names. If "false", the values will be returned as Azure
+     * Active Directory Object IDs. The default value is false. Note that group and application Object IDs are not
+     * translated because they do not have unique friendly names.
+     * @param beginFrom Optional. A relative path within the specified directory where the listing will start from. For
+     * example, a recursive listing under directory folder1/folder2 with beginFrom as folder3/readmefile.txt will start
+     * listing from folder1/folder2/folder3/readmefile.txt. Please note that, multiple entity levels are supported for
+     * recursive listing. Non-recursive listing supports only one entity level. An error will appear if multiple entity
+     * levels are specified for non-recursive listing.
+     * @param context The context to associate with this operation.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws DataLakeStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return the response body along with {@link ResponseBase} on successful completion of {@link Mono}.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Mono<ResponseBase<FileSystemsListPathsHeaders, PathList>> listPathsWithResponseAsync(boolean recursive,
+        String requestId, Integer requestPriority, Integer timeout, String continuation, String path,
+        Integer maxResults, Boolean upn, String beginFrom, Context context) {
+        final String accept = "application/json";
+        return service
+            .listPaths(this.client.getUrl(), this.client.getFileSystem(), this.client.getResource(), requestId,
+                requestPriority, timeout, this.client.getVersion(), continuation, path, recursive, maxResults, upn,
+                beginFrom, accept, context)
+            .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
+    }
+
+    /**
+     * List Paths
+     *
+     * List FileSystem paths and their properties.
+     *
+     * @param recursive Required.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param continuation Optional. When deleting a directory, the number of paths that are deleted with each
+     * invocation is limited. If the number of paths to be deleted exceeds this limit, a continuation token is returned
+     * in this response header. When a continuation token is returned in the response, it must be specified in a
+     * subsequent invocation of the delete operation to continue deleting the directory.
+     * @param path Optional. Filters results to paths within the specified directory. An error occurs if the directory
+     * does not exist.
+     * @param maxResults An optional value that specifies the maximum number of items to return. If omitted or greater
+     * than 5,000, the response will include up to 5,000 items.
+     * @param upn Optional. Valid only when Hierarchical Namespace is enabled for the account. If "true", the user
+     * identity values returned in the x-ms-owner, x-ms-group, and x-ms-acl response headers will be transformed from
+     * Azure Active Directory Object IDs to User Principal Names. If "false", the values will be returned as Azure
+     * Active Directory Object IDs. The default value is false. Note that group and application Object IDs are not
+     * translated because they do not have unique friendly names.
+     * @param beginFrom Optional. A relative path within the specified directory where the listing will start from. For
+     * example, a recursive listing under directory folder1/folder2 with beginFrom as folder3/readmefile.txt will start
+     * listing from folder1/folder2/folder3/readmefile.txt. Please note that, multiple entity levels are supported for
+     * recursive listing. Non-recursive listing supports only one entity level. An error will appear if multiple entity
+     * levels are specified for non-recursive listing.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws DataLakeStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return the response body on successful completion of {@link Mono}.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Mono<PathList> listPathsAsync(boolean recursive, String requestId, Integer requestPriority, Integer timeout,
+        String continuation, String path, Integer maxResults, Boolean upn, String beginFrom) {
+        return listPathsWithResponseAsync(recursive, requestId, requestPriority, timeout, continuation, path,
+            maxResults, upn, beginFrom)
+                .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException)
+                .flatMap(res -> Mono.justOrEmpty(res.getValue()));
+    }
+
+    /**
+     * List Paths
+     *
+     * List FileSystem paths and their properties.
+     *
+     * @param recursive Required.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param continuation Optional. When deleting a directory, the number of paths that are deleted with each
+     * invocation is limited. If the number of paths to be deleted exceeds this limit, a continuation token is returned
+     * in this response header. When a continuation token is returned in the response, it must be specified in a
+     * subsequent invocation of the delete operation to continue deleting the directory.
+     * @param path Optional. Filters results to paths within the specified directory. An error occurs if the directory
+     * does not exist.
+     * @param maxResults An optional value that specifies the maximum number of items to return. If omitted or greater
+     * than 5,000, the response will include up to 5,000 items.
+     * @param upn Optional. Valid only when Hierarchical Namespace is enabled for the account. If "true", the user
+     * identity values returned in the x-ms-owner, x-ms-group, and x-ms-acl response headers will be transformed from
+     * Azure Active Directory Object IDs to User Principal Names. If "false", the values will be returned as Azure
+     * Active Directory Object IDs. The default value is false. Note that group and application Object IDs are not
+     * translated because they do not have unique friendly names.
+     * @param beginFrom Optional. A relative path within the specified directory where the listing will start from. For
+     * example, a recursive listing under directory folder1/folder2 with beginFrom as folder3/readmefile.txt will start
+     * listing from folder1/folder2/folder3/readmefile.txt. Please note that, multiple entity levels are supported for
+     * recursive listing. Non-recursive listing supports only one entity level. An error will appear if multiple entity
+     * levels are specified for non-recursive listing.
+     * @param context The context to associate with this operation.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws DataLakeStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return the response body on successful completion of {@link Mono}.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Mono<PathList> listPathsAsync(boolean recursive, String requestId, Integer requestPriority, Integer timeout,
+        String continuation, String path, Integer maxResults, Boolean upn, String beginFrom, Context context) {
+        return listPathsWithResponseAsync(recursive, requestId, requestPriority, timeout, continuation, path,
+            maxResults, upn, beginFrom, context)
+                .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException)
+                .flatMap(res -> Mono.justOrEmpty(res.getValue()));
+    }
+
+    /**
+     * List Paths
+     *
+     * List FileSystem paths and their properties.
+     *
+     * @param recursive Required.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param continuation Optional. When deleting a directory, the number of paths that are deleted with each
+     * invocation is limited. If the number of paths to be deleted exceeds this limit, a continuation token is returned
+     * in this response header. When a continuation token is returned in the response, it must be specified in a
+     * subsequent invocation of the delete operation to continue deleting the directory.
+     * @param path Optional. Filters results to paths within the specified directory. An error occurs if the directory
+     * does not exist.
+     * @param maxResults An optional value that specifies the maximum number of items to return. If omitted or greater
+     * than 5,000, the response will include up to 5,000 items.
+     * @param upn Optional. Valid only when Hierarchical Namespace is enabled for the account. If "true", the user
+     * identity values returned in the x-ms-owner, x-ms-group, and x-ms-acl response headers will be transformed from
+     * Azure Active Directory Object IDs to User Principal Names. If "false", the values will be returned as Azure
+     * Active Directory Object IDs. The default value is false. Note that group and application Object IDs are not
+     * translated because they do not have unique friendly names.
+     * @param beginFrom Optional. A relative path within the specified directory where the listing will start from. For
+     * example, a recursive listing under directory folder1/folder2 with beginFrom as folder3/readmefile.txt will start
+     * listing from folder1/folder2/folder3/readmefile.txt. Please note that, multiple entity levels are supported for
+     * recursive listing. Non-recursive listing supports only one entity level. An error will appear if multiple entity
+     * levels are specified for non-recursive listing.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws DataLakeStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return the response body along with {@link Response} on successful completion of {@link Mono}.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Mono<Response<PathList>> listPathsNoCustomHeadersWithResponseAsync(boolean recursive, String requestId,
+        Integer requestPriority, Integer timeout, String continuation, String path, Integer maxResults, Boolean upn,
+        String beginFrom) {
+        return FluxUtil
+            .withContext(context -> listPathsNoCustomHeadersWithResponseAsync(recursive, requestId, requestPriority,
+                timeout, continuation, path, maxResults, upn, beginFrom, context))
+            .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
+    }
+
+    /**
+     * List Paths
+     *
+     * List FileSystem paths and their properties.
+     *
+     * @param recursive Required.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -1793,13 +1921,13 @@ public final class FileSystemsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<PathList>> listPathsNoCustomHeadersWithResponseAsync(boolean recursive, String requestId,
-        Integer timeout, String continuation, String path, Integer maxResults, Boolean upn, String beginFrom,
-        Context context) {
+        Integer requestPriority, Integer timeout, String continuation, String path, Integer maxResults, Boolean upn,
+        String beginFrom, Context context) {
         final String accept = "application/json";
         return service
             .listPathsNoCustomHeaders(this.client.getUrl(), this.client.getFileSystem(), this.client.getResource(),
-                requestId, timeout, this.client.getVersion(), continuation, path, recursive, maxResults, upn, beginFrom,
-                accept, context)
+                requestId, requestPriority, timeout, this.client.getVersion(), continuation, path, recursive,
+                maxResults, upn, beginFrom, accept, context)
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
 
@@ -1811,6 +1939,8 @@ public final class FileSystemsImpl {
      * @param recursive Required.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -1840,13 +1970,13 @@ public final class FileSystemsImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public ResponseBase<FileSystemsListPathsHeaders, PathList> listPathsWithResponse(boolean recursive,
-        String requestId, Integer timeout, String continuation, String path, Integer maxResults, Boolean upn,
-        String beginFrom, Context context) {
+        String requestId, Integer requestPriority, Integer timeout, String continuation, String path,
+        Integer maxResults, Boolean upn, String beginFrom, Context context) {
         try {
             final String accept = "application/json";
             return service.listPathsSync(this.client.getUrl(), this.client.getFileSystem(), this.client.getResource(),
-                requestId, timeout, this.client.getVersion(), continuation, path, recursive, maxResults, upn, beginFrom,
-                accept, context);
+                requestId, requestPriority, timeout, this.client.getVersion(), continuation, path, recursive,
+                maxResults, upn, beginFrom, accept, context);
         } catch (DataLakeStorageExceptionInternal internalException) {
             throw ModelHelper.mapToDataLakeStorageException(internalException);
         }
@@ -1860,6 +1990,8 @@ public final class FileSystemsImpl {
      * @param recursive Required.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -1887,11 +2019,11 @@ public final class FileSystemsImpl {
      * @return the response.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public PathList listPaths(boolean recursive, String requestId, Integer timeout, String continuation, String path,
-        Integer maxResults, Boolean upn, String beginFrom) {
+    public PathList listPaths(boolean recursive, String requestId, Integer requestPriority, Integer timeout,
+        String continuation, String path, Integer maxResults, Boolean upn, String beginFrom) {
         try {
-            return listPathsWithResponse(recursive, requestId, timeout, continuation, path, maxResults, upn, beginFrom,
-                Context.NONE).getValue();
+            return listPathsWithResponse(recursive, requestId, requestPriority, timeout, continuation, path, maxResults,
+                upn, beginFrom, Context.NONE).getValue();
         } catch (DataLakeStorageExceptionInternal internalException) {
             throw ModelHelper.mapToDataLakeStorageException(internalException);
         }
@@ -1905,6 +2037,8 @@ public final class FileSystemsImpl {
      * @param recursive Required.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -1933,13 +2067,14 @@ public final class FileSystemsImpl {
      * @return the response body along with {@link Response}.
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
-    public Response<PathList> listPathsNoCustomHeadersWithResponse(boolean recursive, String requestId, Integer timeout,
-        String continuation, String path, Integer maxResults, Boolean upn, String beginFrom, Context context) {
+    public Response<PathList> listPathsNoCustomHeadersWithResponse(boolean recursive, String requestId,
+        Integer requestPriority, Integer timeout, String continuation, String path, Integer maxResults, Boolean upn,
+        String beginFrom, Context context) {
         try {
             final String accept = "application/json";
             return service.listPathsNoCustomHeadersSync(this.client.getUrl(), this.client.getFileSystem(),
-                this.client.getResource(), requestId, timeout, this.client.getVersion(), continuation, path, recursive,
-                maxResults, upn, beginFrom, accept, context);
+                this.client.getResource(), requestId, requestPriority, timeout, this.client.getVersion(), continuation,
+                path, recursive, maxResults, upn, beginFrom, accept, context);
         } catch (DataLakeStorageExceptionInternal internalException) {
             throw ModelHelper.mapToDataLakeStorageException(internalException);
         }
@@ -1966,6 +2101,8 @@ public final class FileSystemsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws DataLakeStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -1974,10 +2111,11 @@ public final class FileSystemsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<FileSystemsListBlobHierarchySegmentHeaders, ListBlobsHierarchySegmentResponse>>
         listBlobHierarchySegmentWithResponseAsync(String prefix, String delimiter, String marker, Integer maxResults,
-            List<ListBlobsIncludeItem> include, ListBlobsShowOnly showonly, Integer timeout, String requestId) {
+            List<ListBlobsIncludeItem> include, ListBlobsShowOnly showonly, Integer timeout, String requestId,
+            Integer requestPriority) {
         return FluxUtil
             .withContext(context -> listBlobHierarchySegmentWithResponseAsync(prefix, delimiter, marker, maxResults,
-                include, showonly, timeout, requestId, context))
+                include, showonly, timeout, requestId, requestPriority, context))
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
 
@@ -2002,6 +2140,8 @@ public final class FileSystemsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws DataLakeStorageExceptionInternal thrown if the request is rejected by server.
@@ -2012,7 +2152,7 @@ public final class FileSystemsImpl {
     public Mono<ResponseBase<FileSystemsListBlobHierarchySegmentHeaders, ListBlobsHierarchySegmentResponse>>
         listBlobHierarchySegmentWithResponseAsync(String prefix, String delimiter, String marker, Integer maxResults,
             List<ListBlobsIncludeItem> include, ListBlobsShowOnly showonly, Integer timeout, String requestId,
-            Context context) {
+            Integer requestPriority, Context context) {
         final String restype = "container";
         final String comp = "list";
         final String accept = "application/xml";
@@ -2024,7 +2164,7 @@ public final class FileSystemsImpl {
         return service
             .listBlobHierarchySegment(this.client.getUrl(), this.client.getFileSystem(), restype, comp, prefix,
                 delimiter, marker, maxResults, includeConverted, showonly, timeout, this.client.getVersion(), requestId,
-                accept, context)
+                requestPriority, accept, context)
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
 
@@ -2049,6 +2189,8 @@ public final class FileSystemsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws DataLakeStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -2057,9 +2199,9 @@ public final class FileSystemsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ListBlobsHierarchySegmentResponse> listBlobHierarchySegmentAsync(String prefix, String delimiter,
         String marker, Integer maxResults, List<ListBlobsIncludeItem> include, ListBlobsShowOnly showonly,
-        Integer timeout, String requestId) {
+        Integer timeout, String requestId, Integer requestPriority) {
         return listBlobHierarchySegmentWithResponseAsync(prefix, delimiter, marker, maxResults, include, showonly,
-            timeout, requestId)
+            timeout, requestId, requestPriority)
                 .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException)
                 .flatMap(res -> Mono.justOrEmpty(res.getValue()));
     }
@@ -2085,6 +2227,8 @@ public final class FileSystemsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws DataLakeStorageExceptionInternal thrown if the request is rejected by server.
@@ -2094,9 +2238,9 @@ public final class FileSystemsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ListBlobsHierarchySegmentResponse> listBlobHierarchySegmentAsync(String prefix, String delimiter,
         String marker, Integer maxResults, List<ListBlobsIncludeItem> include, ListBlobsShowOnly showonly,
-        Integer timeout, String requestId, Context context) {
+        Integer timeout, String requestId, Integer requestPriority, Context context) {
         return listBlobHierarchySegmentWithResponseAsync(prefix, delimiter, marker, maxResults, include, showonly,
-            timeout, requestId, context)
+            timeout, requestId, requestPriority, context)
                 .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException)
                 .flatMap(res -> Mono.justOrEmpty(res.getValue()));
     }
@@ -2122,6 +2266,8 @@ public final class FileSystemsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws DataLakeStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -2130,10 +2276,10 @@ public final class FileSystemsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<ListBlobsHierarchySegmentResponse>> listBlobHierarchySegmentNoCustomHeadersWithResponseAsync(
         String prefix, String delimiter, String marker, Integer maxResults, List<ListBlobsIncludeItem> include,
-        ListBlobsShowOnly showonly, Integer timeout, String requestId) {
+        ListBlobsShowOnly showonly, Integer timeout, String requestId, Integer requestPriority) {
         return FluxUtil
             .withContext(context -> listBlobHierarchySegmentNoCustomHeadersWithResponseAsync(prefix, delimiter, marker,
-                maxResults, include, showonly, timeout, requestId, context))
+                maxResults, include, showonly, timeout, requestId, requestPriority, context))
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
 
@@ -2158,6 +2304,8 @@ public final class FileSystemsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws DataLakeStorageExceptionInternal thrown if the request is rejected by server.
@@ -2167,7 +2315,7 @@ public final class FileSystemsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<ListBlobsHierarchySegmentResponse>> listBlobHierarchySegmentNoCustomHeadersWithResponseAsync(
         String prefix, String delimiter, String marker, Integer maxResults, List<ListBlobsIncludeItem> include,
-        ListBlobsShowOnly showonly, Integer timeout, String requestId, Context context) {
+        ListBlobsShowOnly showonly, Integer timeout, String requestId, Integer requestPriority, Context context) {
         final String restype = "container";
         final String comp = "list";
         final String accept = "application/xml";
@@ -2179,7 +2327,7 @@ public final class FileSystemsImpl {
         return service
             .listBlobHierarchySegmentNoCustomHeaders(this.client.getUrl(), this.client.getFileSystem(), restype, comp,
                 prefix, delimiter, marker, maxResults, includeConverted, showonly, timeout, this.client.getVersion(),
-                requestId, accept, context)
+                requestId, requestPriority, accept, context)
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException);
     }
 
@@ -2204,6 +2352,8 @@ public final class FileSystemsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws DataLakeStorageExceptionInternal thrown if the request is rejected by server.
@@ -2214,7 +2364,7 @@ public final class FileSystemsImpl {
     public ResponseBase<FileSystemsListBlobHierarchySegmentHeaders, ListBlobsHierarchySegmentResponse>
         listBlobHierarchySegmentWithResponse(String prefix, String delimiter, String marker, Integer maxResults,
             List<ListBlobsIncludeItem> include, ListBlobsShowOnly showonly, Integer timeout, String requestId,
-            Context context) {
+            Integer requestPriority, Context context) {
         try {
             final String restype = "container";
             final String comp = "list";
@@ -2226,7 +2376,7 @@ public final class FileSystemsImpl {
                     .collect(Collectors.joining(","));
             return service.listBlobHierarchySegmentSync(this.client.getUrl(), this.client.getFileSystem(), restype,
                 comp, prefix, delimiter, marker, maxResults, includeConverted, showonly, timeout,
-                this.client.getVersion(), requestId, accept, context);
+                this.client.getVersion(), requestId, requestPriority, accept, context);
         } catch (DataLakeStorageExceptionInternal internalException) {
             throw ModelHelper.mapToDataLakeStorageException(internalException);
         }
@@ -2253,6 +2403,8 @@ public final class FileSystemsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws DataLakeStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -2261,10 +2413,10 @@ public final class FileSystemsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public ListBlobsHierarchySegmentResponse listBlobHierarchySegment(String prefix, String delimiter, String marker,
         Integer maxResults, List<ListBlobsIncludeItem> include, ListBlobsShowOnly showonly, Integer timeout,
-        String requestId) {
+        String requestId, Integer requestPriority) {
         try {
             return listBlobHierarchySegmentWithResponse(prefix, delimiter, marker, maxResults, include, showonly,
-                timeout, requestId, Context.NONE).getValue();
+                timeout, requestId, requestPriority, Context.NONE).getValue();
         } catch (DataLakeStorageExceptionInternal internalException) {
             throw ModelHelper.mapToDataLakeStorageException(internalException);
         }
@@ -2291,6 +2443,8 @@ public final class FileSystemsImpl {
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws DataLakeStorageExceptionInternal thrown if the request is rejected by server.
@@ -2300,7 +2454,7 @@ public final class FileSystemsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Response<ListBlobsHierarchySegmentResponse> listBlobHierarchySegmentNoCustomHeadersWithResponse(
         String prefix, String delimiter, String marker, Integer maxResults, List<ListBlobsIncludeItem> include,
-        ListBlobsShowOnly showonly, Integer timeout, String requestId, Context context) {
+        ListBlobsShowOnly showonly, Integer timeout, String requestId, Integer requestPriority, Context context) {
         try {
             final String restype = "container";
             final String comp = "list";
@@ -2312,7 +2466,7 @@ public final class FileSystemsImpl {
                     .collect(Collectors.joining(","));
             return service.listBlobHierarchySegmentNoCustomHeadersSync(this.client.getUrl(),
                 this.client.getFileSystem(), restype, comp, prefix, delimiter, marker, maxResults, includeConverted,
-                showonly, timeout, this.client.getVersion(), requestId, accept, context);
+                showonly, timeout, this.client.getVersion(), requestId, requestPriority, accept, context);
         } catch (DataLakeStorageExceptionInternal internalException) {
             throw ModelHelper.mapToDataLakeStorageException(internalException);
         }

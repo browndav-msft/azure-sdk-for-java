@@ -41,6 +41,12 @@ public final class FileSystemsGetPropertiesHeaders {
     private String xMsRequestId;
 
     /*
+     * The x-ms-request-priority property.
+     */
+    @Generated
+    private Integer xMsRequestPriority;
+
+    /*
      * The x-ms-version property.
      */
     @Generated
@@ -58,6 +64,8 @@ public final class FileSystemsGetPropertiesHeaders {
     @Generated
     private String xMsNamespaceEnabled;
 
+    private static final HttpHeaderName X_MS_REQUEST_PRIORITY = HttpHeaderName.fromString("x-ms-request-priority");
+
     private static final HttpHeaderName X_MS_VERSION = HttpHeaderName.fromString("x-ms-version");
 
     private static final HttpHeaderName X_MS_PROPERTIES = HttpHeaderName.fromString("x-ms-properties");
@@ -67,7 +75,7 @@ public final class FileSystemsGetPropertiesHeaders {
     // HttpHeaders containing the raw property values.
     /**
      * Creates an instance of FileSystemsGetPropertiesHeaders class.
-     * 
+     *
      * @param rawHeaders The raw HttpHeaders that will be used to create the property values.
      */
     public FileSystemsGetPropertiesHeaders(HttpHeaders rawHeaders) {
@@ -85,6 +93,12 @@ public final class FileSystemsGetPropertiesHeaders {
             this.lastModified = null;
         }
         this.xMsRequestId = rawHeaders.getValue(HttpHeaderName.X_MS_REQUEST_ID);
+        String xMsRequestPriority = rawHeaders.getValue(X_MS_REQUEST_PRIORITY);
+        if (xMsRequestPriority != null) {
+            this.xMsRequestPriority = Integer.parseInt(xMsRequestPriority);
+        } else {
+            this.xMsRequestPriority = null;
+        }
         this.xMsVersion = rawHeaders.getValue(X_MS_VERSION);
         this.xMsProperties = rawHeaders.getValue(X_MS_PROPERTIES);
         this.xMsNamespaceEnabled = rawHeaders.getValue(X_MS_NAMESPACE_ENABLED);
@@ -92,7 +106,7 @@ public final class FileSystemsGetPropertiesHeaders {
 
     /**
      * Get the date property: The Date property.
-     * 
+     *
      * @return the date value.
      */
     @Generated
@@ -105,7 +119,7 @@ public final class FileSystemsGetPropertiesHeaders {
 
     /**
      * Set the date property: The Date property.
-     * 
+     *
      * @param date the date value to set.
      * @return the FileSystemsGetPropertiesHeaders object itself.
      */
@@ -121,7 +135,7 @@ public final class FileSystemsGetPropertiesHeaders {
 
     /**
      * Get the eTag property: The ETag property.
-     * 
+     *
      * @return the eTag value.
      */
     @Generated
@@ -131,7 +145,7 @@ public final class FileSystemsGetPropertiesHeaders {
 
     /**
      * Set the eTag property: The ETag property.
-     * 
+     *
      * @param eTag the eTag value to set.
      * @return the FileSystemsGetPropertiesHeaders object itself.
      */
@@ -143,7 +157,7 @@ public final class FileSystemsGetPropertiesHeaders {
 
     /**
      * Get the lastModified property: The Last-Modified property.
-     * 
+     *
      * @return the lastModified value.
      */
     @Generated
@@ -156,7 +170,7 @@ public final class FileSystemsGetPropertiesHeaders {
 
     /**
      * Set the lastModified property: The Last-Modified property.
-     * 
+     *
      * @param lastModified the lastModified value to set.
      * @return the FileSystemsGetPropertiesHeaders object itself.
      */
@@ -172,7 +186,7 @@ public final class FileSystemsGetPropertiesHeaders {
 
     /**
      * Get the xMsRequestId property: The x-ms-request-id property.
-     * 
+     *
      * @return the xMsRequestId value.
      */
     @Generated
@@ -182,7 +196,7 @@ public final class FileSystemsGetPropertiesHeaders {
 
     /**
      * Set the xMsRequestId property: The x-ms-request-id property.
-     * 
+     *
      * @param xMsRequestId the xMsRequestId value to set.
      * @return the FileSystemsGetPropertiesHeaders object itself.
      */
@@ -193,8 +207,30 @@ public final class FileSystemsGetPropertiesHeaders {
     }
 
     /**
+     * Get the xMsRequestPriority property: The x-ms-request-priority property.
+     *
+     * @return the xMsRequestPriority value.
+     */
+    @Generated
+    public Integer getXMsRequestPriority() {
+        return this.xMsRequestPriority;
+    }
+
+    /**
+     * Set the xMsRequestPriority property: The x-ms-request-priority property.
+     *
+     * @param xMsRequestPriority the xMsRequestPriority value to set.
+     * @return the FileSystemsGetPropertiesHeaders object itself.
+     */
+    @Generated
+    public FileSystemsGetPropertiesHeaders setXMsRequestPriority(Integer xMsRequestPriority) {
+        this.xMsRequestPriority = xMsRequestPriority;
+        return this;
+    }
+
+    /**
      * Get the xMsVersion property: The x-ms-version property.
-     * 
+     *
      * @return the xMsVersion value.
      */
     @Generated
@@ -204,7 +240,7 @@ public final class FileSystemsGetPropertiesHeaders {
 
     /**
      * Set the xMsVersion property: The x-ms-version property.
-     * 
+     *
      * @param xMsVersion the xMsVersion value to set.
      * @return the FileSystemsGetPropertiesHeaders object itself.
      */
@@ -216,7 +252,7 @@ public final class FileSystemsGetPropertiesHeaders {
 
     /**
      * Get the xMsProperties property: The x-ms-properties property.
-     * 
+     *
      * @return the xMsProperties value.
      */
     @Generated
@@ -226,7 +262,7 @@ public final class FileSystemsGetPropertiesHeaders {
 
     /**
      * Set the xMsProperties property: The x-ms-properties property.
-     * 
+     *
      * @param xMsProperties the xMsProperties value to set.
      * @return the FileSystemsGetPropertiesHeaders object itself.
      */
@@ -238,7 +274,7 @@ public final class FileSystemsGetPropertiesHeaders {
 
     /**
      * Get the xMsNamespaceEnabled property: The x-ms-namespace-enabled property.
-     * 
+     *
      * @return the xMsNamespaceEnabled value.
      */
     @Generated
@@ -248,7 +284,7 @@ public final class FileSystemsGetPropertiesHeaders {
 
     /**
      * Set the xMsNamespaceEnabled property: The x-ms-namespace-enabled property.
-     * 
+     *
      * @param xMsNamespaceEnabled the xMsNamespaceEnabled value to set.
      * @return the FileSystemsGetPropertiesHeaders object itself.
      */

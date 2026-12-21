@@ -71,6 +71,12 @@ public final class ContainersGetPropertiesHeaders {
     private String xMsRequestId;
 
     /*
+     * The x-ms-request-priority property.
+     */
+    @Generated
+    private Integer xMsRequestPriority;
+
+    /*
      * The x-ms-version property.
      */
     @Generated
@@ -124,6 +130,8 @@ public final class ContainersGetPropertiesHeaders {
 
     private static final HttpHeaderName X_MS_LEASE_STATUS = HttpHeaderName.fromString("x-ms-lease-status");
 
+    private static final HttpHeaderName X_MS_REQUEST_PRIORITY = HttpHeaderName.fromString("x-ms-request-priority");
+
     private static final HttpHeaderName X_MS_VERSION = HttpHeaderName.fromString("x-ms-version");
 
     private static final HttpHeaderName X_MS_BLOB_PUBLIC_ACCESS = HttpHeaderName.fromString("x-ms-blob-public-access");
@@ -145,7 +153,7 @@ public final class ContainersGetPropertiesHeaders {
     // HttpHeaders containing the raw property values.
     /**
      * Creates an instance of ContainersGetPropertiesHeaders class.
-     * 
+     *
      * @param rawHeaders The raw HttpHeaders that will be used to create the property values.
      */
     public ContainersGetPropertiesHeaders(HttpHeaders rawHeaders) {
@@ -176,6 +184,12 @@ public final class ContainersGetPropertiesHeaders {
         }
         this.xMsClientRequestId = rawHeaders.getValue(HttpHeaderName.X_MS_CLIENT_REQUEST_ID);
         this.xMsRequestId = rawHeaders.getValue(HttpHeaderName.X_MS_REQUEST_ID);
+        String xMsRequestPriority = rawHeaders.getValue(X_MS_REQUEST_PRIORITY);
+        if (xMsRequestPriority != null) {
+            this.xMsRequestPriority = Integer.parseInt(xMsRequestPriority);
+        } else {
+            this.xMsRequestPriority = null;
+        }
         this.xMsVersion = rawHeaders.getValue(X_MS_VERSION);
         String date = rawHeaders.getValue(HttpHeaderName.DATE);
         if (date != null) {
@@ -229,7 +243,7 @@ public final class ContainersGetPropertiesHeaders {
 
     /**
      * Get the xMsMeta property: The x-ms-meta- property.
-     * 
+     *
      * @return the xMsMeta value.
      */
     @Generated
@@ -239,7 +253,7 @@ public final class ContainersGetPropertiesHeaders {
 
     /**
      * Set the xMsMeta property: The x-ms-meta- property.
-     * 
+     *
      * @param xMsMeta the xMsMeta value to set.
      * @return the ContainersGetPropertiesHeaders object itself.
      */
@@ -251,7 +265,7 @@ public final class ContainersGetPropertiesHeaders {
 
     /**
      * Get the eTag property: The ETag property.
-     * 
+     *
      * @return the eTag value.
      */
     @Generated
@@ -261,7 +275,7 @@ public final class ContainersGetPropertiesHeaders {
 
     /**
      * Set the eTag property: The ETag property.
-     * 
+     *
      * @param eTag the eTag value to set.
      * @return the ContainersGetPropertiesHeaders object itself.
      */
@@ -273,7 +287,7 @@ public final class ContainersGetPropertiesHeaders {
 
     /**
      * Get the lastModified property: The Last-Modified property.
-     * 
+     *
      * @return the lastModified value.
      */
     @Generated
@@ -286,7 +300,7 @@ public final class ContainersGetPropertiesHeaders {
 
     /**
      * Set the lastModified property: The Last-Modified property.
-     * 
+     *
      * @param lastModified the lastModified value to set.
      * @return the ContainersGetPropertiesHeaders object itself.
      */
@@ -302,7 +316,7 @@ public final class ContainersGetPropertiesHeaders {
 
     /**
      * Get the xMsLeaseDuration property: The x-ms-lease-duration property.
-     * 
+     *
      * @return the xMsLeaseDuration value.
      */
     @Generated
@@ -312,7 +326,7 @@ public final class ContainersGetPropertiesHeaders {
 
     /**
      * Set the xMsLeaseDuration property: The x-ms-lease-duration property.
-     * 
+     *
      * @param xMsLeaseDuration the xMsLeaseDuration value to set.
      * @return the ContainersGetPropertiesHeaders object itself.
      */
@@ -324,7 +338,7 @@ public final class ContainersGetPropertiesHeaders {
 
     /**
      * Get the xMsLeaseState property: The x-ms-lease-state property.
-     * 
+     *
      * @return the xMsLeaseState value.
      */
     @Generated
@@ -334,7 +348,7 @@ public final class ContainersGetPropertiesHeaders {
 
     /**
      * Set the xMsLeaseState property: The x-ms-lease-state property.
-     * 
+     *
      * @param xMsLeaseState the xMsLeaseState value to set.
      * @return the ContainersGetPropertiesHeaders object itself.
      */
@@ -346,7 +360,7 @@ public final class ContainersGetPropertiesHeaders {
 
     /**
      * Get the xMsLeaseStatus property: The x-ms-lease-status property.
-     * 
+     *
      * @return the xMsLeaseStatus value.
      */
     @Generated
@@ -356,7 +370,7 @@ public final class ContainersGetPropertiesHeaders {
 
     /**
      * Set the xMsLeaseStatus property: The x-ms-lease-status property.
-     * 
+     *
      * @param xMsLeaseStatus the xMsLeaseStatus value to set.
      * @return the ContainersGetPropertiesHeaders object itself.
      */
@@ -368,7 +382,7 @@ public final class ContainersGetPropertiesHeaders {
 
     /**
      * Get the xMsClientRequestId property: The x-ms-client-request-id property.
-     * 
+     *
      * @return the xMsClientRequestId value.
      */
     @Generated
@@ -378,7 +392,7 @@ public final class ContainersGetPropertiesHeaders {
 
     /**
      * Set the xMsClientRequestId property: The x-ms-client-request-id property.
-     * 
+     *
      * @param xMsClientRequestId the xMsClientRequestId value to set.
      * @return the ContainersGetPropertiesHeaders object itself.
      */
@@ -390,7 +404,7 @@ public final class ContainersGetPropertiesHeaders {
 
     /**
      * Get the xMsRequestId property: The x-ms-request-id property.
-     * 
+     *
      * @return the xMsRequestId value.
      */
     @Generated
@@ -400,7 +414,7 @@ public final class ContainersGetPropertiesHeaders {
 
     /**
      * Set the xMsRequestId property: The x-ms-request-id property.
-     * 
+     *
      * @param xMsRequestId the xMsRequestId value to set.
      * @return the ContainersGetPropertiesHeaders object itself.
      */
@@ -411,8 +425,30 @@ public final class ContainersGetPropertiesHeaders {
     }
 
     /**
+     * Get the xMsRequestPriority property: The x-ms-request-priority property.
+     *
+     * @return the xMsRequestPriority value.
+     */
+    @Generated
+    public Integer getXMsRequestPriority() {
+        return this.xMsRequestPriority;
+    }
+
+    /**
+     * Set the xMsRequestPriority property: The x-ms-request-priority property.
+     *
+     * @param xMsRequestPriority the xMsRequestPriority value to set.
+     * @return the ContainersGetPropertiesHeaders object itself.
+     */
+    @Generated
+    public ContainersGetPropertiesHeaders setXMsRequestPriority(Integer xMsRequestPriority) {
+        this.xMsRequestPriority = xMsRequestPriority;
+        return this;
+    }
+
+    /**
      * Get the xMsVersion property: The x-ms-version property.
-     * 
+     *
      * @return the xMsVersion value.
      */
     @Generated
@@ -422,7 +458,7 @@ public final class ContainersGetPropertiesHeaders {
 
     /**
      * Set the xMsVersion property: The x-ms-version property.
-     * 
+     *
      * @param xMsVersion the xMsVersion value to set.
      * @return the ContainersGetPropertiesHeaders object itself.
      */
@@ -434,7 +470,7 @@ public final class ContainersGetPropertiesHeaders {
 
     /**
      * Get the date property: The Date property.
-     * 
+     *
      * @return the date value.
      */
     @Generated
@@ -447,7 +483,7 @@ public final class ContainersGetPropertiesHeaders {
 
     /**
      * Set the date property: The Date property.
-     * 
+     *
      * @param date the date value to set.
      * @return the ContainersGetPropertiesHeaders object itself.
      */
@@ -463,7 +499,7 @@ public final class ContainersGetPropertiesHeaders {
 
     /**
      * Get the xMsBlobPublicAccess property: The x-ms-blob-public-access property.
-     * 
+     *
      * @return the xMsBlobPublicAccess value.
      */
     @Generated
@@ -473,7 +509,7 @@ public final class ContainersGetPropertiesHeaders {
 
     /**
      * Set the xMsBlobPublicAccess property: The x-ms-blob-public-access property.
-     * 
+     *
      * @param xMsBlobPublicAccess the xMsBlobPublicAccess value to set.
      * @return the ContainersGetPropertiesHeaders object itself.
      */
@@ -485,7 +521,7 @@ public final class ContainersGetPropertiesHeaders {
 
     /**
      * Get the xMsHasImmutabilityPolicy property: The x-ms-has-immutability-policy property.
-     * 
+     *
      * @return the xMsHasImmutabilityPolicy value.
      */
     @Generated
@@ -495,7 +531,7 @@ public final class ContainersGetPropertiesHeaders {
 
     /**
      * Set the xMsHasImmutabilityPolicy property: The x-ms-has-immutability-policy property.
-     * 
+     *
      * @param xMsHasImmutabilityPolicy the xMsHasImmutabilityPolicy value to set.
      * @return the ContainersGetPropertiesHeaders object itself.
      */
@@ -507,7 +543,7 @@ public final class ContainersGetPropertiesHeaders {
 
     /**
      * Get the xMsHasLegalHold property: The x-ms-has-legal-hold property.
-     * 
+     *
      * @return the xMsHasLegalHold value.
      */
     @Generated
@@ -517,7 +553,7 @@ public final class ContainersGetPropertiesHeaders {
 
     /**
      * Set the xMsHasLegalHold property: The x-ms-has-legal-hold property.
-     * 
+     *
      * @param xMsHasLegalHold the xMsHasLegalHold value to set.
      * @return the ContainersGetPropertiesHeaders object itself.
      */
@@ -529,7 +565,7 @@ public final class ContainersGetPropertiesHeaders {
 
     /**
      * Get the xMsDefaultEncryptionScope property: The x-ms-default-encryption-scope property.
-     * 
+     *
      * @return the xMsDefaultEncryptionScope value.
      */
     @Generated
@@ -539,7 +575,7 @@ public final class ContainersGetPropertiesHeaders {
 
     /**
      * Set the xMsDefaultEncryptionScope property: The x-ms-default-encryption-scope property.
-     * 
+     *
      * @param xMsDefaultEncryptionScope the xMsDefaultEncryptionScope value to set.
      * @return the ContainersGetPropertiesHeaders object itself.
      */
@@ -551,7 +587,7 @@ public final class ContainersGetPropertiesHeaders {
 
     /**
      * Get the xMsDenyEncryptionScopeOverride property: The x-ms-deny-encryption-scope-override property.
-     * 
+     *
      * @return the xMsDenyEncryptionScopeOverride value.
      */
     @Generated
@@ -561,7 +597,7 @@ public final class ContainersGetPropertiesHeaders {
 
     /**
      * Set the xMsDenyEncryptionScopeOverride property: The x-ms-deny-encryption-scope-override property.
-     * 
+     *
      * @param xMsDenyEncryptionScopeOverride the xMsDenyEncryptionScopeOverride value to set.
      * @return the ContainersGetPropertiesHeaders object itself.
      */
@@ -574,7 +610,7 @@ public final class ContainersGetPropertiesHeaders {
     /**
      * Get the xMsImmutableStorageWithVersioningEnabled property: The x-ms-immutable-storage-with-versioning-enabled
      * property.
-     * 
+     *
      * @return the xMsImmutableStorageWithVersioningEnabled value.
      */
     @Generated
@@ -585,7 +621,7 @@ public final class ContainersGetPropertiesHeaders {
     /**
      * Set the xMsImmutableStorageWithVersioningEnabled property: The x-ms-immutable-storage-with-versioning-enabled
      * property.
-     * 
+     *
      * @param xMsImmutableStorageWithVersioningEnabled the xMsImmutableStorageWithVersioningEnabled value to set.
      * @return the ContainersGetPropertiesHeaders object itself.
      */

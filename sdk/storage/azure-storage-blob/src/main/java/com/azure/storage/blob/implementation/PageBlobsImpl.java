@@ -109,6 +109,7 @@ public final class PageBlobsImpl {
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-blob-content-length") long blobContentLength,
             @HeaderParam("x-ms-blob-sequence-number") Long blobSequenceNumber,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @HeaderParam("x-ms-tags") String blobTagsString,
             @HeaderParam("x-ms-immutability-policy-until-date") DateTimeRfc1123 immutabilityPolicyExpiry,
             @HeaderParam("x-ms-immutability-policy-mode") BlobImmutabilityPolicyMode immutabilityPolicyMode,
@@ -139,6 +140,7 @@ public final class PageBlobsImpl {
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-blob-content-length") long blobContentLength,
             @HeaderParam("x-ms-blob-sequence-number") Long blobSequenceNumber,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @HeaderParam("x-ms-tags") String blobTagsString,
             @HeaderParam("x-ms-immutability-policy-until-date") DateTimeRfc1123 immutabilityPolicyExpiry,
             @HeaderParam("x-ms-immutability-policy-mode") BlobImmutabilityPolicyMode immutabilityPolicyMode,
@@ -169,6 +171,7 @@ public final class PageBlobsImpl {
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-blob-content-length") long blobContentLength,
             @HeaderParam("x-ms-blob-sequence-number") Long blobSequenceNumber,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @HeaderParam("x-ms-tags") String blobTagsString,
             @HeaderParam("x-ms-immutability-policy-until-date") DateTimeRfc1123 immutabilityPolicyExpiry,
             @HeaderParam("x-ms-immutability-policy-mode") BlobImmutabilityPolicyMode immutabilityPolicyMode,
@@ -199,6 +202,7 @@ public final class PageBlobsImpl {
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-blob-content-length") long blobContentLength,
             @HeaderParam("x-ms-blob-sequence-number") Long blobSequenceNumber,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @HeaderParam("x-ms-tags") String blobTagsString,
             @HeaderParam("x-ms-immutability-policy-until-date") DateTimeRfc1123 immutabilityPolicyExpiry,
             @HeaderParam("x-ms-immutability-policy-mode") BlobImmutabilityPolicyMode immutabilityPolicyMode,
@@ -226,6 +230,7 @@ public final class PageBlobsImpl {
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
             @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @HeaderParam("x-ms-structured-body") String structuredBodyType,
             @HeaderParam("x-ms-structured-content-length") Long structuredContentLength,
             @BodyParam("application/octet-stream") Flux<ByteBuffer> body, @HeaderParam("Accept") String accept,
@@ -253,6 +258,7 @@ public final class PageBlobsImpl {
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
             @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @HeaderParam("x-ms-structured-body") String structuredBodyType,
             @HeaderParam("x-ms-structured-content-length") Long structuredContentLength,
             @BodyParam("application/octet-stream") Flux<ByteBuffer> body, @HeaderParam("Accept") String accept,
@@ -280,6 +286,7 @@ public final class PageBlobsImpl {
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
             @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @HeaderParam("x-ms-structured-body") String structuredBodyType,
             @HeaderParam("x-ms-structured-content-length") Long structuredContentLength,
             @BodyParam("application/octet-stream") BinaryData body, @HeaderParam("Accept") String accept,
@@ -307,6 +314,7 @@ public final class PageBlobsImpl {
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
             @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @HeaderParam("x-ms-structured-body") String structuredBodyType,
             @HeaderParam("x-ms-structured-content-length") Long structuredContentLength,
             @BodyParam("application/octet-stream") BinaryData body, @HeaderParam("Accept") String accept,
@@ -334,6 +342,7 @@ public final class PageBlobsImpl {
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
             @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @HeaderParam("x-ms-structured-body") String structuredBodyType,
             @HeaderParam("x-ms-structured-content-length") Long structuredContentLength,
             @BodyParam("application/octet-stream") BinaryData body, @HeaderParam("Accept") String accept,
@@ -361,6 +370,7 @@ public final class PageBlobsImpl {
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
             @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @HeaderParam("x-ms-structured-body") String structuredBodyType,
             @HeaderParam("x-ms-structured-content-length") Long structuredContentLength,
             @BodyParam("application/octet-stream") BinaryData body, @HeaderParam("Accept") String accept,
@@ -385,7 +395,8 @@ public final class PageBlobsImpl {
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
             Context context);
 
         @Put("/{containerName}/{blob}")
@@ -407,7 +418,8 @@ public final class PageBlobsImpl {
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
             Context context);
 
         @Put("/{containerName}/{blob}")
@@ -429,7 +441,8 @@ public final class PageBlobsImpl {
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
             Context context);
 
         @Put("/{containerName}/{blob}")
@@ -451,7 +464,8 @@ public final class PageBlobsImpl {
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId, @HeaderParam("Accept") String accept,
+            @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
             Context context);
 
         @Put("/{containerName}/{blob}")
@@ -480,6 +494,7 @@ public final class PageBlobsImpl {
             @HeaderParam("x-ms-source-if-match") String sourceIfMatch,
             @HeaderParam("x-ms-source-if-none-match") String sourceIfNoneMatch,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @HeaderParam("x-ms-copy-source-authorization") String copySourceAuthorization,
             @HeaderParam("x-ms-file-request-intent") FileShareTokenIntent fileRequestIntent,
             @HeaderParam("x-ms-source-encryption-key") String sourceEncryptionKey,
@@ -513,6 +528,7 @@ public final class PageBlobsImpl {
             @HeaderParam("x-ms-source-if-match") String sourceIfMatch,
             @HeaderParam("x-ms-source-if-none-match") String sourceIfNoneMatch,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @HeaderParam("x-ms-copy-source-authorization") String copySourceAuthorization,
             @HeaderParam("x-ms-file-request-intent") FileShareTokenIntent fileRequestIntent,
             @HeaderParam("x-ms-source-encryption-key") String sourceEncryptionKey,
@@ -546,6 +562,7 @@ public final class PageBlobsImpl {
             @HeaderParam("x-ms-source-if-match") String sourceIfMatch,
             @HeaderParam("x-ms-source-if-none-match") String sourceIfNoneMatch,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @HeaderParam("x-ms-copy-source-authorization") String copySourceAuthorization,
             @HeaderParam("x-ms-file-request-intent") FileShareTokenIntent fileRequestIntent,
             @HeaderParam("x-ms-source-encryption-key") String sourceEncryptionKey,
@@ -579,6 +596,7 @@ public final class PageBlobsImpl {
             @HeaderParam("x-ms-source-if-match") String sourceIfMatch,
             @HeaderParam("x-ms-source-if-none-match") String sourceIfNoneMatch,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority,
             @HeaderParam("x-ms-copy-source-authorization") String copySourceAuthorization,
             @HeaderParam("x-ms-file-request-intent") FileShareTokenIntent fileRequestIntent,
             @HeaderParam("x-ms-source-encryption-key") String sourceEncryptionKey,
@@ -598,7 +616,8 @@ public final class PageBlobsImpl {
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("marker") String marker,
+            @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("marker") String marker,
             @QueryParam("maxresults") Integer maxresults, @HeaderParam("Accept") String accept, Context context);
 
         @Get("/{containerName}/{blob}")
@@ -613,7 +632,8 @@ public final class PageBlobsImpl {
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("marker") String marker,
+            @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("marker") String marker,
             @QueryParam("maxresults") Integer maxresults, @HeaderParam("Accept") String accept, Context context);
 
         @Get("/{containerName}/{blob}")
@@ -628,7 +648,8 @@ public final class PageBlobsImpl {
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("marker") String marker,
+            @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("marker") String marker,
             @QueryParam("maxresults") Integer maxresults, @HeaderParam("Accept") String accept, Context context);
 
         @Get("/{containerName}/{blob}")
@@ -643,7 +664,8 @@ public final class PageBlobsImpl {
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("marker") String marker,
+            @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("marker") String marker,
             @QueryParam("maxresults") Integer maxresults, @HeaderParam("Accept") String accept, Context context);
 
         @Get("/{containerName}/{blob}")
@@ -659,7 +681,8 @@ public final class PageBlobsImpl {
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("marker") String marker,
+            @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("marker") String marker,
             @QueryParam("maxresults") Integer maxresults, @HeaderParam("Accept") String accept, Context context);
 
         @Get("/{containerName}/{blob}")
@@ -675,7 +698,8 @@ public final class PageBlobsImpl {
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("marker") String marker,
+            @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("marker") String marker,
             @QueryParam("maxresults") Integer maxresults, @HeaderParam("Accept") String accept, Context context);
 
         @Get("/{containerName}/{blob}")
@@ -691,7 +715,8 @@ public final class PageBlobsImpl {
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("marker") String marker,
+            @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("marker") String marker,
             @QueryParam("maxresults") Integer maxresults, @HeaderParam("Accept") String accept, Context context);
 
         @Get("/{containerName}/{blob}")
@@ -707,7 +732,8 @@ public final class PageBlobsImpl {
             @HeaderParam("If-Unmodified-Since") DateTimeRfc1123 ifUnmodifiedSince,
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-version") String version,
-            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("marker") String marker,
+            @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("marker") String marker,
             @QueryParam("maxresults") Integer maxresults, @HeaderParam("Accept") String accept, Context context);
 
         @Put("/{containerName}/{blob}")
@@ -725,7 +751,8 @@ public final class PageBlobsImpl {
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-blob-content-length") long blobContentLength,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("Accept") String accept, Context context);
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            Context context);
 
         @Put("/{containerName}/{blob}")
         @ExpectedResponses({ 200 })
@@ -742,7 +769,8 @@ public final class PageBlobsImpl {
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-blob-content-length") long blobContentLength,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("Accept") String accept, Context context);
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            Context context);
 
         @Put("/{containerName}/{blob}")
         @ExpectedResponses({ 200 })
@@ -759,7 +787,8 @@ public final class PageBlobsImpl {
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-blob-content-length") long blobContentLength,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("Accept") String accept, Context context);
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            Context context);
 
         @Put("/{containerName}/{blob}")
         @ExpectedResponses({ 200 })
@@ -776,7 +805,8 @@ public final class PageBlobsImpl {
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-blob-content-length") long blobContentLength,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("Accept") String accept, Context context);
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            Context context);
 
         @Put("/{containerName}/{blob}")
         @ExpectedResponses({ 200 })
@@ -792,7 +822,8 @@ public final class PageBlobsImpl {
             @HeaderParam("x-ms-sequence-number-action") SequenceNumberActionType sequenceNumberAction,
             @HeaderParam("x-ms-blob-sequence-number") Long blobSequenceNumber,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("Accept") String accept, Context context);
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            Context context);
 
         @Put("/{containerName}/{blob}")
         @ExpectedResponses({ 200 })
@@ -808,7 +839,8 @@ public final class PageBlobsImpl {
             @HeaderParam("x-ms-sequence-number-action") SequenceNumberActionType sequenceNumberAction,
             @HeaderParam("x-ms-blob-sequence-number") Long blobSequenceNumber,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("Accept") String accept, Context context);
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            Context context);
 
         @Put("/{containerName}/{blob}")
         @ExpectedResponses({ 200 })
@@ -824,7 +856,8 @@ public final class PageBlobsImpl {
             @HeaderParam("x-ms-sequence-number-action") SequenceNumberActionType sequenceNumberAction,
             @HeaderParam("x-ms-blob-sequence-number") Long blobSequenceNumber,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("Accept") String accept, Context context);
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            Context context);
 
         @Put("/{containerName}/{blob}")
         @ExpectedResponses({ 200 })
@@ -840,7 +873,8 @@ public final class PageBlobsImpl {
             @HeaderParam("x-ms-sequence-number-action") SequenceNumberActionType sequenceNumberAction,
             @HeaderParam("x-ms-blob-sequence-number") Long blobSequenceNumber,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("Accept") String accept, Context context);
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            Context context);
 
         @Put("/{containerName}/{blob}")
         @ExpectedResponses({ 202 })
@@ -853,7 +887,8 @@ public final class PageBlobsImpl {
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-copy-source") String copySource,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("Accept") String accept, Context context);
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            Context context);
 
         @Put("/{containerName}/{blob}")
         @ExpectedResponses({ 202 })
@@ -866,7 +901,8 @@ public final class PageBlobsImpl {
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-copy-source") String copySource,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("Accept") String accept, Context context);
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            Context context);
 
         @Put("/{containerName}/{blob}")
         @ExpectedResponses({ 202 })
@@ -879,7 +915,8 @@ public final class PageBlobsImpl {
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-copy-source") String copySource,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("Accept") String accept, Context context);
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            Context context);
 
         @Put("/{containerName}/{blob}")
         @ExpectedResponses({ 202 })
@@ -892,7 +929,8 @@ public final class PageBlobsImpl {
             @HeaderParam("If-Match") String ifMatch, @HeaderParam("If-None-Match") String ifNoneMatch,
             @HeaderParam("x-ms-if-tags") String ifTags, @HeaderParam("x-ms-copy-source") String copySource,
             @HeaderParam("x-ms-version") String version, @HeaderParam("x-ms-client-request-id") String requestId,
-            @HeaderParam("Accept") String accept, Context context);
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @HeaderParam("Accept") String accept,
+            Context context);
     }
 
     /**
@@ -925,6 +963,9 @@ public final class PageBlobsImpl {
      * use to track requests. The value of the sequence number must be between 0 and 2^63 - 1.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param blobTagsString Optional. Used to set blob tags in various blob operations.
      * @param immutabilityPolicyExpiry Specifies the date time when the blobs immutability policy is set to expire.
      * @param immutabilityPolicyMode Specifies the immutability policy mode to set on the blob.
@@ -942,14 +983,14 @@ public final class PageBlobsImpl {
         long contentLength, long blobContentLength, Integer timeout, PremiumPageBlobAccessTier tier,
         Map<String, String> metadata, String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince,
         String ifMatch, String ifNoneMatch, String ifTags, Long blobSequenceNumber, String requestId,
-        String blobTagsString, OffsetDateTime immutabilityPolicyExpiry,
+        Integer requestPriority, String blobTagsString, OffsetDateTime immutabilityPolicyExpiry,
         BlobImmutabilityPolicyMode immutabilityPolicyMode, Boolean legalHold, BlobHttpHeaders blobHttpHeaders,
         CpkInfo cpkInfo, EncryptionScope encryptionScopeParam) {
         return FluxUtil
             .withContext(context -> createWithResponseAsync(containerName, blob, contentLength, blobContentLength,
                 timeout, tier, metadata, leaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags,
-                blobSequenceNumber, requestId, blobTagsString, immutabilityPolicyExpiry, immutabilityPolicyMode,
-                legalHold, blobHttpHeaders, cpkInfo, encryptionScopeParam, context))
+                blobSequenceNumber, requestId, requestPriority, blobTagsString, immutabilityPolicyExpiry,
+                immutabilityPolicyMode, legalHold, blobHttpHeaders, cpkInfo, encryptionScopeParam, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -983,6 +1024,9 @@ public final class PageBlobsImpl {
      * use to track requests. The value of the sequence number must be between 0 and 2^63 - 1.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param blobTagsString Optional. Used to set blob tags in various blob operations.
      * @param immutabilityPolicyExpiry Specifies the date time when the blobs immutability policy is set to expire.
      * @param immutabilityPolicyMode Specifies the immutability policy mode to set on the blob.
@@ -1001,7 +1045,7 @@ public final class PageBlobsImpl {
         long contentLength, long blobContentLength, Integer timeout, PremiumPageBlobAccessTier tier,
         Map<String, String> metadata, String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince,
         String ifMatch, String ifNoneMatch, String ifTags, Long blobSequenceNumber, String requestId,
-        String blobTagsString, OffsetDateTime immutabilityPolicyExpiry,
+        Integer requestPriority, String blobTagsString, OffsetDateTime immutabilityPolicyExpiry,
         BlobImmutabilityPolicyMode immutabilityPolicyMode, Boolean legalHold, BlobHttpHeaders blobHttpHeaders,
         CpkInfo cpkInfo, EncryptionScope encryptionScopeParam, Context context) {
         final String blobType = "PageBlob";
@@ -1068,7 +1112,7 @@ public final class PageBlobsImpl {
                 contentEncoding, contentLanguage, contentMd5Converted, cacheControl, metadata, leaseId,
                 contentDisposition, encryptionKey, encryptionKeySha256, encryptionAlgorithm, encryptionScope,
                 ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags, blobContentLength,
-                blobSequenceNumber, this.client.getVersion(), requestId, blobTagsString,
+                blobSequenceNumber, this.client.getVersion(), requestId, requestPriority, blobTagsString,
                 immutabilityPolicyExpiryConverted, immutabilityPolicyMode, legalHold, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
@@ -1103,6 +1147,9 @@ public final class PageBlobsImpl {
      * use to track requests. The value of the sequence number must be between 0 and 2^63 - 1.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param blobTagsString Optional. Used to set blob tags in various blob operations.
      * @param immutabilityPolicyExpiry Specifies the date time when the blobs immutability policy is set to expire.
      * @param immutabilityPolicyMode Specifies the immutability policy mode to set on the blob.
@@ -1119,70 +1166,13 @@ public final class PageBlobsImpl {
     public Mono<Void> createAsync(String containerName, String blob, long contentLength, long blobContentLength,
         Integer timeout, PremiumPageBlobAccessTier tier, Map<String, String> metadata, String leaseId,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, Long blobSequenceNumber, String requestId, String blobTagsString,
+        String ifTags, Long blobSequenceNumber, String requestId, Integer requestPriority, String blobTagsString,
         OffsetDateTime immutabilityPolicyExpiry, BlobImmutabilityPolicyMode immutabilityPolicyMode, Boolean legalHold,
         BlobHttpHeaders blobHttpHeaders, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam) {
         return createWithResponseAsync(containerName, blob, contentLength, blobContentLength, timeout, tier, metadata,
             leaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, blobSequenceNumber, requestId,
-            blobTagsString, immutabilityPolicyExpiry, immutabilityPolicyMode, legalHold, blobHttpHeaders, cpkInfo,
-            encryptionScopeParam).onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
-                .flatMap(ignored -> Mono.empty());
-    }
-
-    /**
-     * The Create operation creates a new page blob.
-     *
-     * @param containerName The container name.
-     * @param blob The blob name.
-     * @param contentLength The length of the request.
-     * @param blobContentLength This header specifies the maximum size for the page blob, up to 1 TB. The page blob size
-     * must be aligned to a 512-byte boundary.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param tier Optional. Indicates the tier to be set on the page blob.
-     * @param metadata Optional. Specifies a user-defined name-value pair associated with the blob. If no name-value
-     * pairs are specified, the operation will copy the metadata from the source blob or file to the destination blob.
-     * If one or more name-value pairs are specified, the destination blob is created with the specified metadata, and
-     * metadata is not copied from the source blob or file. Note that beginning with version 2009-09-19, metadata names
-     * must adhere to the naming rules for C# identifiers. See Naming and Referencing Containers, Blobs, and Metadata
-     * for more information.
-     * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
-     * @param ifModifiedSince Specify this header value to operate only on a blob if it has been modified since the
-     * specified date/time.
-     * @param ifUnmodifiedSince Specify this header value to operate only on a blob if it has not been modified since
-     * the specified date/time.
-     * @param ifMatch Specify an ETag value to operate only on blobs with a matching value.
-     * @param ifNoneMatch Specify an ETag value to operate only on blobs without a matching value.
-     * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
-     * @param blobSequenceNumber Set for page blobs only. The sequence number is a user-controlled value that you can
-     * use to track requests. The value of the sequence number must be between 0 and 2^63 - 1.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param blobTagsString Optional. Used to set blob tags in various blob operations.
-     * @param immutabilityPolicyExpiry Specifies the date time when the blobs immutability policy is set to expire.
-     * @param immutabilityPolicyMode Specifies the immutability policy mode to set on the blob.
-     * @param legalHold Specified if a legal hold should be set on the blob.
-     * @param blobHttpHeaders Parameter group.
-     * @param cpkInfo Parameter group.
-     * @param encryptionScopeParam Parameter group.
-     * @param context The context to associate with this operation.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return A {@link Mono} that completes when a successful response is received.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Void> createAsync(String containerName, String blob, long contentLength, long blobContentLength,
-        Integer timeout, PremiumPageBlobAccessTier tier, Map<String, String> metadata, String leaseId,
-        OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, Long blobSequenceNumber, String requestId, String blobTagsString,
-        OffsetDateTime immutabilityPolicyExpiry, BlobImmutabilityPolicyMode immutabilityPolicyMode, Boolean legalHold,
-        BlobHttpHeaders blobHttpHeaders, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam, Context context) {
-        return createWithResponseAsync(containerName, blob, contentLength, blobContentLength, timeout, tier, metadata,
-            leaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, blobSequenceNumber, requestId,
-            blobTagsString, immutabilityPolicyExpiry, immutabilityPolicyMode, legalHold, blobHttpHeaders, cpkInfo,
-            encryptionScopeParam, context)
+            requestPriority, blobTagsString, immutabilityPolicyExpiry, immutabilityPolicyMode, legalHold,
+            blobHttpHeaders, cpkInfo, encryptionScopeParam)
                 .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
@@ -1217,6 +1207,70 @@ public final class PageBlobsImpl {
      * use to track requests. The value of the sequence number must be between 0 and 2^63 - 1.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
+     * @param blobTagsString Optional. Used to set blob tags in various blob operations.
+     * @param immutabilityPolicyExpiry Specifies the date time when the blobs immutability policy is set to expire.
+     * @param immutabilityPolicyMode Specifies the immutability policy mode to set on the blob.
+     * @param legalHold Specified if a legal hold should be set on the blob.
+     * @param blobHttpHeaders Parameter group.
+     * @param cpkInfo Parameter group.
+     * @param encryptionScopeParam Parameter group.
+     * @param context The context to associate with this operation.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return A {@link Mono} that completes when a successful response is received.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Mono<Void> createAsync(String containerName, String blob, long contentLength, long blobContentLength,
+        Integer timeout, PremiumPageBlobAccessTier tier, Map<String, String> metadata, String leaseId,
+        OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
+        String ifTags, Long blobSequenceNumber, String requestId, Integer requestPriority, String blobTagsString,
+        OffsetDateTime immutabilityPolicyExpiry, BlobImmutabilityPolicyMode immutabilityPolicyMode, Boolean legalHold,
+        BlobHttpHeaders blobHttpHeaders, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam, Context context) {
+        return createWithResponseAsync(containerName, blob, contentLength, blobContentLength, timeout, tier, metadata,
+            leaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, blobSequenceNumber, requestId,
+            requestPriority, blobTagsString, immutabilityPolicyExpiry, immutabilityPolicyMode, legalHold,
+            blobHttpHeaders, cpkInfo, encryptionScopeParam, context)
+                .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
+                .flatMap(ignored -> Mono.empty());
+    }
+
+    /**
+     * The Create operation creates a new page blob.
+     *
+     * @param containerName The container name.
+     * @param blob The blob name.
+     * @param contentLength The length of the request.
+     * @param blobContentLength This header specifies the maximum size for the page blob, up to 1 TB. The page blob size
+     * must be aligned to a 512-byte boundary.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param tier Optional. Indicates the tier to be set on the page blob.
+     * @param metadata Optional. Specifies a user-defined name-value pair associated with the blob. If no name-value
+     * pairs are specified, the operation will copy the metadata from the source blob or file to the destination blob.
+     * If one or more name-value pairs are specified, the destination blob is created with the specified metadata, and
+     * metadata is not copied from the source blob or file. Note that beginning with version 2009-09-19, metadata names
+     * must adhere to the naming rules for C# identifiers. See Naming and Referencing Containers, Blobs, and Metadata
+     * for more information.
+     * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
+     * @param ifModifiedSince Specify this header value to operate only on a blob if it has been modified since the
+     * specified date/time.
+     * @param ifUnmodifiedSince Specify this header value to operate only on a blob if it has not been modified since
+     * the specified date/time.
+     * @param ifMatch Specify an ETag value to operate only on blobs with a matching value.
+     * @param ifNoneMatch Specify an ETag value to operate only on blobs without a matching value.
+     * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
+     * @param blobSequenceNumber Set for page blobs only. The sequence number is a user-controlled value that you can
+     * use to track requests. The value of the sequence number must be between 0 and 2^63 - 1.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param blobTagsString Optional. Used to set blob tags in various blob operations.
      * @param immutabilityPolicyExpiry Specifies the date time when the blobs immutability policy is set to expire.
      * @param immutabilityPolicyMode Specifies the immutability policy mode to set on the blob.
@@ -1234,14 +1288,15 @@ public final class PageBlobsImpl {
         long contentLength, long blobContentLength, Integer timeout, PremiumPageBlobAccessTier tier,
         Map<String, String> metadata, String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince,
         String ifMatch, String ifNoneMatch, String ifTags, Long blobSequenceNumber, String requestId,
-        String blobTagsString, OffsetDateTime immutabilityPolicyExpiry,
+        Integer requestPriority, String blobTagsString, OffsetDateTime immutabilityPolicyExpiry,
         BlobImmutabilityPolicyMode immutabilityPolicyMode, Boolean legalHold, BlobHttpHeaders blobHttpHeaders,
         CpkInfo cpkInfo, EncryptionScope encryptionScopeParam) {
         return FluxUtil
-            .withContext(context -> createNoCustomHeadersWithResponseAsync(containerName, blob, contentLength,
-                blobContentLength, timeout, tier, metadata, leaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch,
-                ifNoneMatch, ifTags, blobSequenceNumber, requestId, blobTagsString, immutabilityPolicyExpiry,
-                immutabilityPolicyMode, legalHold, blobHttpHeaders, cpkInfo, encryptionScopeParam, context))
+            .withContext(
+                context -> createNoCustomHeadersWithResponseAsync(containerName, blob, contentLength, blobContentLength,
+                    timeout, tier, metadata, leaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags,
+                    blobSequenceNumber, requestId, requestPriority, blobTagsString, immutabilityPolicyExpiry,
+                    immutabilityPolicyMode, legalHold, blobHttpHeaders, cpkInfo, encryptionScopeParam, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -1275,6 +1330,9 @@ public final class PageBlobsImpl {
      * use to track requests. The value of the sequence number must be between 0 and 2^63 - 1.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param blobTagsString Optional. Used to set blob tags in various blob operations.
      * @param immutabilityPolicyExpiry Specifies the date time when the blobs immutability policy is set to expire.
      * @param immutabilityPolicyMode Specifies the immutability policy mode to set on the blob.
@@ -1293,7 +1351,7 @@ public final class PageBlobsImpl {
         long contentLength, long blobContentLength, Integer timeout, PremiumPageBlobAccessTier tier,
         Map<String, String> metadata, String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince,
         String ifMatch, String ifNoneMatch, String ifTags, Long blobSequenceNumber, String requestId,
-        String blobTagsString, OffsetDateTime immutabilityPolicyExpiry,
+        Integer requestPriority, String blobTagsString, OffsetDateTime immutabilityPolicyExpiry,
         BlobImmutabilityPolicyMode immutabilityPolicyMode, Boolean legalHold, BlobHttpHeaders blobHttpHeaders,
         CpkInfo cpkInfo, EncryptionScope encryptionScopeParam, Context context) {
         final String blobType = "PageBlob";
@@ -1360,7 +1418,7 @@ public final class PageBlobsImpl {
                 contentType, contentEncoding, contentLanguage, contentMd5Converted, cacheControl, metadata, leaseId,
                 contentDisposition, encryptionKey, encryptionKeySha256, encryptionAlgorithm, encryptionScope,
                 ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags, blobContentLength,
-                blobSequenceNumber, this.client.getVersion(), requestId, blobTagsString,
+                blobSequenceNumber, this.client.getVersion(), requestId, requestPriority, blobTagsString,
                 immutabilityPolicyExpiryConverted, immutabilityPolicyMode, legalHold, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
@@ -1395,6 +1453,9 @@ public final class PageBlobsImpl {
      * use to track requests. The value of the sequence number must be between 0 and 2^63 - 1.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param blobTagsString Optional. Used to set blob tags in various blob operations.
      * @param immutabilityPolicyExpiry Specifies the date time when the blobs immutability policy is set to expire.
      * @param immutabilityPolicyMode Specifies the immutability policy mode to set on the blob.
@@ -1413,7 +1474,7 @@ public final class PageBlobsImpl {
         long contentLength, long blobContentLength, Integer timeout, PremiumPageBlobAccessTier tier,
         Map<String, String> metadata, String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince,
         String ifMatch, String ifNoneMatch, String ifTags, Long blobSequenceNumber, String requestId,
-        String blobTagsString, OffsetDateTime immutabilityPolicyExpiry,
+        Integer requestPriority, String blobTagsString, OffsetDateTime immutabilityPolicyExpiry,
         BlobImmutabilityPolicyMode immutabilityPolicyMode, Boolean legalHold, BlobHttpHeaders blobHttpHeaders,
         CpkInfo cpkInfo, EncryptionScope encryptionScopeParam, Context context) {
         try {
@@ -1480,7 +1541,7 @@ public final class PageBlobsImpl {
                 contentType, contentEncoding, contentLanguage, contentMd5Converted, cacheControl, metadata, leaseId,
                 contentDisposition, encryptionKey, encryptionKeySha256, encryptionAlgorithm, encryptionScope,
                 ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags, blobContentLength,
-                blobSequenceNumber, this.client.getVersion(), requestId, blobTagsString,
+                blobSequenceNumber, this.client.getVersion(), requestId, requestPriority, blobTagsString,
                 immutabilityPolicyExpiryConverted, immutabilityPolicyMode, legalHold, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
@@ -1517,6 +1578,9 @@ public final class PageBlobsImpl {
      * use to track requests. The value of the sequence number must be between 0 and 2^63 - 1.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param blobTagsString Optional. Used to set blob tags in various blob operations.
      * @param immutabilityPolicyExpiry Specifies the date time when the blobs immutability policy is set to expire.
      * @param immutabilityPolicyMode Specifies the immutability policy mode to set on the blob.
@@ -1532,13 +1596,13 @@ public final class PageBlobsImpl {
     public void create(String containerName, String blob, long contentLength, long blobContentLength, Integer timeout,
         PremiumPageBlobAccessTier tier, Map<String, String> metadata, String leaseId, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, Long blobSequenceNumber,
-        String requestId, String blobTagsString, OffsetDateTime immutabilityPolicyExpiry,
+        String requestId, Integer requestPriority, String blobTagsString, OffsetDateTime immutabilityPolicyExpiry,
         BlobImmutabilityPolicyMode immutabilityPolicyMode, Boolean legalHold, BlobHttpHeaders blobHttpHeaders,
         CpkInfo cpkInfo, EncryptionScope encryptionScopeParam) {
         createWithResponse(containerName, blob, contentLength, blobContentLength, timeout, tier, metadata, leaseId,
             ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, blobSequenceNumber, requestId,
-            blobTagsString, immutabilityPolicyExpiry, immutabilityPolicyMode, legalHold, blobHttpHeaders, cpkInfo,
-            encryptionScopeParam, Context.NONE);
+            requestPriority, blobTagsString, immutabilityPolicyExpiry, immutabilityPolicyMode, legalHold,
+            blobHttpHeaders, cpkInfo, encryptionScopeParam, Context.NONE);
     }
 
     /**
@@ -1571,6 +1635,9 @@ public final class PageBlobsImpl {
      * use to track requests. The value of the sequence number must be between 0 and 2^63 - 1.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param blobTagsString Optional. Used to set blob tags in various blob operations.
      * @param immutabilityPolicyExpiry Specifies the date time when the blobs immutability policy is set to expire.
      * @param immutabilityPolicyMode Specifies the immutability policy mode to set on the blob.
@@ -1588,9 +1655,10 @@ public final class PageBlobsImpl {
     public Response<Void> createNoCustomHeadersWithResponse(String containerName, String blob, long contentLength,
         long blobContentLength, Integer timeout, PremiumPageBlobAccessTier tier, Map<String, String> metadata,
         String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch, String ifTags, Long blobSequenceNumber, String requestId, String blobTagsString,
-        OffsetDateTime immutabilityPolicyExpiry, BlobImmutabilityPolicyMode immutabilityPolicyMode, Boolean legalHold,
-        BlobHttpHeaders blobHttpHeaders, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam, Context context) {
+        String ifNoneMatch, String ifTags, Long blobSequenceNumber, String requestId, Integer requestPriority,
+        String blobTagsString, OffsetDateTime immutabilityPolicyExpiry,
+        BlobImmutabilityPolicyMode immutabilityPolicyMode, Boolean legalHold, BlobHttpHeaders blobHttpHeaders,
+        CpkInfo cpkInfo, EncryptionScope encryptionScopeParam, Context context) {
         try {
             final String blobType = "PageBlob";
             final String accept = "application/xml";
@@ -1655,8 +1723,8 @@ public final class PageBlobsImpl {
                 contentLength, tier, contentType, contentEncoding, contentLanguage, contentMd5Converted, cacheControl,
                 metadata, leaseId, contentDisposition, encryptionKey, encryptionKeySha256, encryptionAlgorithm,
                 encryptionScope, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
-                blobContentLength, blobSequenceNumber, this.client.getVersion(), requestId, blobTagsString,
-                immutabilityPolicyExpiryConverted, immutabilityPolicyMode, legalHold, accept, context);
+                blobContentLength, blobSequenceNumber, this.client.getVersion(), requestId, requestPriority,
+                blobTagsString, immutabilityPolicyExpiryConverted, immutabilityPolicyMode, legalHold, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -1691,6 +1759,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param structuredBodyType Required if the request body is a structured message. Specifies the message schema
      * version and properties.
      * @param structuredContentLength Required if the request body is a structured message. Specifies the length of the
@@ -1708,14 +1779,14 @@ public final class PageBlobsImpl {
         byte[] transactionalContentCrc64, Integer timeout, String range, String leaseId,
         Long ifSequenceNumberLessThanOrEqualTo, Long ifSequenceNumberLessThan, Long ifSequenceNumberEqualTo,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String requestId, String structuredBodyType, Long structuredContentLength, CpkInfo cpkInfo,
-        EncryptionScope encryptionScopeParam) {
+        String ifTags, String requestId, Integer requestPriority, String structuredBodyType,
+        Long structuredContentLength, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam) {
         return FluxUtil
             .withContext(context -> uploadPagesWithResponseAsync(containerName, blob, contentLength, body,
                 transactionalContentMD5, transactionalContentCrc64, timeout, range, leaseId,
                 ifSequenceNumberLessThanOrEqualTo, ifSequenceNumberLessThan, ifSequenceNumberEqualTo, ifModifiedSince,
-                ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, structuredBodyType, structuredContentLength,
-                cpkInfo, encryptionScopeParam, context))
+                ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, structuredBodyType,
+                structuredContentLength, cpkInfo, encryptionScopeParam, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -1748,6 +1819,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param structuredBodyType Required if the request body is a structured message. Specifies the message schema
      * version and properties.
      * @param structuredContentLength Required if the request body is a structured message. Specifies the length of the
@@ -1766,8 +1840,8 @@ public final class PageBlobsImpl {
         byte[] transactionalContentCrc64, Integer timeout, String range, String leaseId,
         Long ifSequenceNumberLessThanOrEqualTo, Long ifSequenceNumberLessThan, Long ifSequenceNumberEqualTo,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String requestId, String structuredBodyType, Long structuredContentLength, CpkInfo cpkInfo,
-        EncryptionScope encryptionScopeParam, Context context) {
+        String ifTags, String requestId, Integer requestPriority, String structuredBodyType,
+        Long structuredContentLength, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam, Context context) {
         final String comp = "page";
         final String pageWrite = "update";
         final String accept = "application/xml";
@@ -1797,13 +1871,12 @@ public final class PageBlobsImpl {
             = ifModifiedSince == null ? null : new DateTimeRfc1123(ifModifiedSince);
         DateTimeRfc1123 ifUnmodifiedSinceConverted
             = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
-        return service
-            .uploadPages(this.client.getUrl(), containerName, blob, comp, pageWrite, contentLength,
-                transactionalContentMD5Converted, transactionalContentCrc64Converted, timeout, range, leaseId,
-                encryptionKey, encryptionKeySha256, encryptionAlgorithm, encryptionScope,
-                ifSequenceNumberLessThanOrEqualTo, ifSequenceNumberLessThan, ifSequenceNumberEqualTo,
-                ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
-                this.client.getVersion(), requestId, structuredBodyType, structuredContentLength, body, accept, context)
+        return service.uploadPages(this.client.getUrl(), containerName, blob, comp, pageWrite, contentLength,
+            transactionalContentMD5Converted, transactionalContentCrc64Converted, timeout, range, leaseId,
+            encryptionKey, encryptionKeySha256, encryptionAlgorithm, encryptionScope, ifSequenceNumberLessThanOrEqualTo,
+            ifSequenceNumberLessThan, ifSequenceNumberEqualTo, ifModifiedSinceConverted, ifUnmodifiedSinceConverted,
+            ifMatch, ifNoneMatch, ifTags, this.client.getVersion(), requestId, requestPriority, structuredBodyType,
+            structuredContentLength, body, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -1836,6 +1909,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param structuredBodyType Required if the request body is a structured message. Specifies the message schema
      * version and properties.
      * @param structuredContentLength Required if the request body is a structured message. Specifies the length of the
@@ -1852,13 +1928,13 @@ public final class PageBlobsImpl {
         byte[] transactionalContentMD5, byte[] transactionalContentCrc64, Integer timeout, String range, String leaseId,
         Long ifSequenceNumberLessThanOrEqualTo, Long ifSequenceNumberLessThan, Long ifSequenceNumberEqualTo,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String requestId, String structuredBodyType, Long structuredContentLength, CpkInfo cpkInfo,
-        EncryptionScope encryptionScopeParam) {
+        String ifTags, String requestId, Integer requestPriority, String structuredBodyType,
+        Long structuredContentLength, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam) {
         return uploadPagesWithResponseAsync(containerName, blob, contentLength, body, transactionalContentMD5,
             transactionalContentCrc64, timeout, range, leaseId, ifSequenceNumberLessThanOrEqualTo,
             ifSequenceNumberLessThan, ifSequenceNumberEqualTo, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch,
-            ifTags, requestId, structuredBodyType, structuredContentLength, cpkInfo, encryptionScopeParam)
-                .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
+            ifTags, requestId, requestPriority, structuredBodyType, structuredContentLength, cpkInfo,
+            encryptionScopeParam).onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
 
@@ -1891,6 +1967,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param structuredBodyType Required if the request body is a structured message. Specifies the message schema
      * version and properties.
      * @param structuredContentLength Required if the request body is a structured message. Specifies the length of the
@@ -1908,12 +1987,13 @@ public final class PageBlobsImpl {
         byte[] transactionalContentMD5, byte[] transactionalContentCrc64, Integer timeout, String range, String leaseId,
         Long ifSequenceNumberLessThanOrEqualTo, Long ifSequenceNumberLessThan, Long ifSequenceNumberEqualTo,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String requestId, String structuredBodyType, Long structuredContentLength, CpkInfo cpkInfo,
-        EncryptionScope encryptionScopeParam, Context context) {
+        String ifTags, String requestId, Integer requestPriority, String structuredBodyType,
+        Long structuredContentLength, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam, Context context) {
         return uploadPagesWithResponseAsync(containerName, blob, contentLength, body, transactionalContentMD5,
             transactionalContentCrc64, timeout, range, leaseId, ifSequenceNumberLessThanOrEqualTo,
             ifSequenceNumberLessThan, ifSequenceNumberEqualTo, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch,
-            ifTags, requestId, structuredBodyType, structuredContentLength, cpkInfo, encryptionScopeParam, context)
+            ifTags, requestId, requestPriority, structuredBodyType, structuredContentLength, cpkInfo,
+            encryptionScopeParam, context)
                 .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
@@ -1947,6 +2027,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param structuredBodyType Required if the request body is a structured message. Specifies the message schema
      * version and properties.
      * @param structuredContentLength Required if the request body is a structured message. Specifies the length of the
@@ -1964,14 +2047,14 @@ public final class PageBlobsImpl {
         Integer timeout, String range, String leaseId, Long ifSequenceNumberLessThanOrEqualTo,
         Long ifSequenceNumberLessThan, Long ifSequenceNumberEqualTo, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        String structuredBodyType, Long structuredContentLength, CpkInfo cpkInfo,
+        Integer requestPriority, String structuredBodyType, Long structuredContentLength, CpkInfo cpkInfo,
         EncryptionScope encryptionScopeParam) {
         return FluxUtil
             .withContext(context -> uploadPagesNoCustomHeadersWithResponseAsync(containerName, blob, contentLength,
                 body, transactionalContentMD5, transactionalContentCrc64, timeout, range, leaseId,
                 ifSequenceNumberLessThanOrEqualTo, ifSequenceNumberLessThan, ifSequenceNumberEqualTo, ifModifiedSince,
-                ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, structuredBodyType, structuredContentLength,
-                cpkInfo, encryptionScopeParam, context))
+                ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, structuredBodyType,
+                structuredContentLength, cpkInfo, encryptionScopeParam, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -2004,6 +2087,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param structuredBodyType Required if the request body is a structured message. Specifies the message schema
      * version and properties.
      * @param structuredContentLength Required if the request body is a structured message. Specifies the length of the
@@ -2022,8 +2108,8 @@ public final class PageBlobsImpl {
         Integer timeout, String range, String leaseId, Long ifSequenceNumberLessThanOrEqualTo,
         Long ifSequenceNumberLessThan, Long ifSequenceNumberEqualTo, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        String structuredBodyType, Long structuredContentLength, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam,
-        Context context) {
+        Integer requestPriority, String structuredBodyType, Long structuredContentLength, CpkInfo cpkInfo,
+        EncryptionScope encryptionScopeParam, Context context) {
         final String comp = "page";
         final String pageWrite = "update";
         final String accept = "application/xml";
@@ -2059,7 +2145,8 @@ public final class PageBlobsImpl {
                 encryptionKey, encryptionKeySha256, encryptionAlgorithm, encryptionScope,
                 ifSequenceNumberLessThanOrEqualTo, ifSequenceNumberLessThan, ifSequenceNumberEqualTo,
                 ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
-                this.client.getVersion(), requestId, structuredBodyType, structuredContentLength, body, accept, context)
+                this.client.getVersion(), requestId, requestPriority, structuredBodyType, structuredContentLength, body,
+                accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -2092,6 +2179,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param structuredBodyType Required if the request body is a structured message. Specifies the message schema
      * version and properties.
      * @param structuredContentLength Required if the request body is a structured message. Specifies the length of the
@@ -2109,14 +2199,14 @@ public final class PageBlobsImpl {
         byte[] transactionalContentCrc64, Integer timeout, String range, String leaseId,
         Long ifSequenceNumberLessThanOrEqualTo, Long ifSequenceNumberLessThan, Long ifSequenceNumberEqualTo,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String requestId, String structuredBodyType, Long structuredContentLength, CpkInfo cpkInfo,
-        EncryptionScope encryptionScopeParam) {
+        String ifTags, String requestId, Integer requestPriority, String structuredBodyType,
+        Long structuredContentLength, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam) {
         return FluxUtil
             .withContext(context -> uploadPagesWithResponseAsync(containerName, blob, contentLength, body,
                 transactionalContentMD5, transactionalContentCrc64, timeout, range, leaseId,
                 ifSequenceNumberLessThanOrEqualTo, ifSequenceNumberLessThan, ifSequenceNumberEqualTo, ifModifiedSince,
-                ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, structuredBodyType, structuredContentLength,
-                cpkInfo, encryptionScopeParam, context))
+                ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, structuredBodyType,
+                structuredContentLength, cpkInfo, encryptionScopeParam, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -2149,6 +2239,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param structuredBodyType Required if the request body is a structured message. Specifies the message schema
      * version and properties.
      * @param structuredContentLength Required if the request body is a structured message. Specifies the length of the
@@ -2167,8 +2260,8 @@ public final class PageBlobsImpl {
         byte[] transactionalContentCrc64, Integer timeout, String range, String leaseId,
         Long ifSequenceNumberLessThanOrEqualTo, Long ifSequenceNumberLessThan, Long ifSequenceNumberEqualTo,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String requestId, String structuredBodyType, Long structuredContentLength, CpkInfo cpkInfo,
-        EncryptionScope encryptionScopeParam, Context context) {
+        String ifTags, String requestId, Integer requestPriority, String structuredBodyType,
+        Long structuredContentLength, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam, Context context) {
         final String comp = "page";
         final String pageWrite = "update";
         final String accept = "application/xml";
@@ -2198,13 +2291,12 @@ public final class PageBlobsImpl {
             = ifModifiedSince == null ? null : new DateTimeRfc1123(ifModifiedSince);
         DateTimeRfc1123 ifUnmodifiedSinceConverted
             = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
-        return service
-            .uploadPages(this.client.getUrl(), containerName, blob, comp, pageWrite, contentLength,
-                transactionalContentMD5Converted, transactionalContentCrc64Converted, timeout, range, leaseId,
-                encryptionKey, encryptionKeySha256, encryptionAlgorithm, encryptionScope,
-                ifSequenceNumberLessThanOrEqualTo, ifSequenceNumberLessThan, ifSequenceNumberEqualTo,
-                ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
-                this.client.getVersion(), requestId, structuredBodyType, structuredContentLength, body, accept, context)
+        return service.uploadPages(this.client.getUrl(), containerName, blob, comp, pageWrite, contentLength,
+            transactionalContentMD5Converted, transactionalContentCrc64Converted, timeout, range, leaseId,
+            encryptionKey, encryptionKeySha256, encryptionAlgorithm, encryptionScope, ifSequenceNumberLessThanOrEqualTo,
+            ifSequenceNumberLessThan, ifSequenceNumberEqualTo, ifModifiedSinceConverted, ifUnmodifiedSinceConverted,
+            ifMatch, ifNoneMatch, ifTags, this.client.getVersion(), requestId, requestPriority, structuredBodyType,
+            structuredContentLength, body, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -2237,6 +2329,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param structuredBodyType Required if the request body is a structured message. Specifies the message schema
      * version and properties.
      * @param structuredContentLength Required if the request body is a structured message. Specifies the length of the
@@ -2253,13 +2348,13 @@ public final class PageBlobsImpl {
         byte[] transactionalContentMD5, byte[] transactionalContentCrc64, Integer timeout, String range, String leaseId,
         Long ifSequenceNumberLessThanOrEqualTo, Long ifSequenceNumberLessThan, Long ifSequenceNumberEqualTo,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String requestId, String structuredBodyType, Long structuredContentLength, CpkInfo cpkInfo,
-        EncryptionScope encryptionScopeParam) {
+        String ifTags, String requestId, Integer requestPriority, String structuredBodyType,
+        Long structuredContentLength, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam) {
         return uploadPagesWithResponseAsync(containerName, blob, contentLength, body, transactionalContentMD5,
             transactionalContentCrc64, timeout, range, leaseId, ifSequenceNumberLessThanOrEqualTo,
             ifSequenceNumberLessThan, ifSequenceNumberEqualTo, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch,
-            ifTags, requestId, structuredBodyType, structuredContentLength, cpkInfo, encryptionScopeParam)
-                .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
+            ifTags, requestId, requestPriority, structuredBodyType, structuredContentLength, cpkInfo,
+            encryptionScopeParam).onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
 
@@ -2292,6 +2387,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param structuredBodyType Required if the request body is a structured message. Specifies the message schema
      * version and properties.
      * @param structuredContentLength Required if the request body is a structured message. Specifies the length of the
@@ -2309,12 +2407,13 @@ public final class PageBlobsImpl {
         byte[] transactionalContentMD5, byte[] transactionalContentCrc64, Integer timeout, String range, String leaseId,
         Long ifSequenceNumberLessThanOrEqualTo, Long ifSequenceNumberLessThan, Long ifSequenceNumberEqualTo,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String requestId, String structuredBodyType, Long structuredContentLength, CpkInfo cpkInfo,
-        EncryptionScope encryptionScopeParam, Context context) {
+        String ifTags, String requestId, Integer requestPriority, String structuredBodyType,
+        Long structuredContentLength, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam, Context context) {
         return uploadPagesWithResponseAsync(containerName, blob, contentLength, body, transactionalContentMD5,
             transactionalContentCrc64, timeout, range, leaseId, ifSequenceNumberLessThanOrEqualTo,
             ifSequenceNumberLessThan, ifSequenceNumberEqualTo, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch,
-            ifTags, requestId, structuredBodyType, structuredContentLength, cpkInfo, encryptionScopeParam, context)
+            ifTags, requestId, requestPriority, structuredBodyType, structuredContentLength, cpkInfo,
+            encryptionScopeParam, context)
                 .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
@@ -2348,6 +2447,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param structuredBodyType Required if the request body is a structured message. Specifies the message schema
      * version and properties.
      * @param structuredContentLength Required if the request body is a structured message. Specifies the length of the
@@ -2365,14 +2467,14 @@ public final class PageBlobsImpl {
         Integer timeout, String range, String leaseId, Long ifSequenceNumberLessThanOrEqualTo,
         Long ifSequenceNumberLessThan, Long ifSequenceNumberEqualTo, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        String structuredBodyType, Long structuredContentLength, CpkInfo cpkInfo,
+        Integer requestPriority, String structuredBodyType, Long structuredContentLength, CpkInfo cpkInfo,
         EncryptionScope encryptionScopeParam) {
         return FluxUtil
             .withContext(context -> uploadPagesNoCustomHeadersWithResponseAsync(containerName, blob, contentLength,
                 body, transactionalContentMD5, transactionalContentCrc64, timeout, range, leaseId,
                 ifSequenceNumberLessThanOrEqualTo, ifSequenceNumberLessThan, ifSequenceNumberEqualTo, ifModifiedSince,
-                ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, structuredBodyType, structuredContentLength,
-                cpkInfo, encryptionScopeParam, context))
+                ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, structuredBodyType,
+                structuredContentLength, cpkInfo, encryptionScopeParam, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -2405,6 +2507,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param structuredBodyType Required if the request body is a structured message. Specifies the message schema
      * version and properties.
      * @param structuredContentLength Required if the request body is a structured message. Specifies the length of the
@@ -2423,8 +2528,8 @@ public final class PageBlobsImpl {
         Integer timeout, String range, String leaseId, Long ifSequenceNumberLessThanOrEqualTo,
         Long ifSequenceNumberLessThan, Long ifSequenceNumberEqualTo, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        String structuredBodyType, Long structuredContentLength, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam,
-        Context context) {
+        Integer requestPriority, String structuredBodyType, Long structuredContentLength, CpkInfo cpkInfo,
+        EncryptionScope encryptionScopeParam, Context context) {
         final String comp = "page";
         final String pageWrite = "update";
         final String accept = "application/xml";
@@ -2460,7 +2565,8 @@ public final class PageBlobsImpl {
                 encryptionKey, encryptionKeySha256, encryptionAlgorithm, encryptionScope,
                 ifSequenceNumberLessThanOrEqualTo, ifSequenceNumberLessThan, ifSequenceNumberEqualTo,
                 ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
-                this.client.getVersion(), requestId, structuredBodyType, structuredContentLength, body, accept, context)
+                this.client.getVersion(), requestId, requestPriority, structuredBodyType, structuredContentLength, body,
+                accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -2493,6 +2599,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param structuredBodyType Required if the request body is a structured message. Specifies the message schema
      * version and properties.
      * @param structuredContentLength Required if the request body is a structured message. Specifies the length of the
@@ -2511,8 +2620,8 @@ public final class PageBlobsImpl {
         Integer timeout, String range, String leaseId, Long ifSequenceNumberLessThanOrEqualTo,
         Long ifSequenceNumberLessThan, Long ifSequenceNumberEqualTo, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        String structuredBodyType, Long structuredContentLength, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam,
-        Context context) {
+        Integer requestPriority, String structuredBodyType, Long structuredContentLength, CpkInfo cpkInfo,
+        EncryptionScope encryptionScopeParam, Context context) {
         try {
             final String comp = "page";
             final String pageWrite = "update";
@@ -2548,8 +2657,8 @@ public final class PageBlobsImpl {
                 encryptionKey, encryptionKeySha256, encryptionAlgorithm, encryptionScope,
                 ifSequenceNumberLessThanOrEqualTo, ifSequenceNumberLessThan, ifSequenceNumberEqualTo,
                 ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
-                this.client.getVersion(), requestId, structuredBodyType, structuredContentLength, body, accept,
-                context);
+                this.client.getVersion(), requestId, requestPriority, structuredBodyType, structuredContentLength, body,
+                accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -2584,6 +2693,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param structuredBodyType Required if the request body is a structured message. Specifies the message schema
      * version and properties.
      * @param structuredContentLength Required if the request body is a structured message. Specifies the length of the
@@ -2599,13 +2711,13 @@ public final class PageBlobsImpl {
         byte[] transactionalContentMD5, byte[] transactionalContentCrc64, Integer timeout, String range, String leaseId,
         Long ifSequenceNumberLessThanOrEqualTo, Long ifSequenceNumberLessThan, Long ifSequenceNumberEqualTo,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String requestId, String structuredBodyType, Long structuredContentLength, CpkInfo cpkInfo,
-        EncryptionScope encryptionScopeParam) {
+        String ifTags, String requestId, Integer requestPriority, String structuredBodyType,
+        Long structuredContentLength, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam) {
         uploadPagesWithResponse(containerName, blob, contentLength, body, transactionalContentMD5,
             transactionalContentCrc64, timeout, range, leaseId, ifSequenceNumberLessThanOrEqualTo,
             ifSequenceNumberLessThan, ifSequenceNumberEqualTo, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch,
-            ifTags, requestId, structuredBodyType, structuredContentLength, cpkInfo, encryptionScopeParam,
-            Context.NONE);
+            ifTags, requestId, requestPriority, structuredBodyType, structuredContentLength, cpkInfo,
+            encryptionScopeParam, Context.NONE);
     }
 
     /**
@@ -2637,6 +2749,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param structuredBodyType Required if the request body is a structured message. Specifies the message schema
      * version and properties.
      * @param structuredContentLength Required if the request body is a structured message. Specifies the length of the
@@ -2654,8 +2769,8 @@ public final class PageBlobsImpl {
         BinaryData body, byte[] transactionalContentMD5, byte[] transactionalContentCrc64, Integer timeout,
         String range, String leaseId, Long ifSequenceNumberLessThanOrEqualTo, Long ifSequenceNumberLessThan,
         Long ifSequenceNumberEqualTo, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch, String ifTags, String requestId, String structuredBodyType, Long structuredContentLength,
-        CpkInfo cpkInfo, EncryptionScope encryptionScopeParam, Context context) {
+        String ifNoneMatch, String ifTags, String requestId, Integer requestPriority, String structuredBodyType,
+        Long structuredContentLength, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam, Context context) {
         try {
             final String comp = "page";
             final String pageWrite = "update";
@@ -2691,8 +2806,8 @@ public final class PageBlobsImpl {
                 leaseId, encryptionKey, encryptionKeySha256, encryptionAlgorithm, encryptionScope,
                 ifSequenceNumberLessThanOrEqualTo, ifSequenceNumberLessThan, ifSequenceNumberEqualTo,
                 ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
-                this.client.getVersion(), requestId, structuredBodyType, structuredContentLength, body, accept,
-                context);
+                this.client.getVersion(), requestId, requestPriority, structuredBodyType, structuredContentLength, body,
+                accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -2724,6 +2839,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param encryptionScopeParam Parameter group.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -2736,11 +2854,12 @@ public final class PageBlobsImpl {
         String blob, long contentLength, Integer timeout, String range, String leaseId,
         Long ifSequenceNumberLessThanOrEqualTo, Long ifSequenceNumberLessThan, Long ifSequenceNumberEqualTo,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String requestId, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam) {
+        String ifTags, String requestId, Integer requestPriority, CpkInfo cpkInfo,
+        EncryptionScope encryptionScopeParam) {
         return FluxUtil
             .withContext(context -> clearPagesWithResponseAsync(containerName, blob, contentLength, timeout, range,
                 leaseId, ifSequenceNumberLessThanOrEqualTo, ifSequenceNumberLessThan, ifSequenceNumberEqualTo,
-                ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, cpkInfo,
+                ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, cpkInfo,
                 encryptionScopeParam, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
@@ -2771,6 +2890,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param encryptionScopeParam Parameter group.
      * @param context The context to associate with this operation.
@@ -2784,7 +2906,8 @@ public final class PageBlobsImpl {
         String blob, long contentLength, Integer timeout, String range, String leaseId,
         Long ifSequenceNumberLessThanOrEqualTo, Long ifSequenceNumberLessThan, Long ifSequenceNumberEqualTo,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String requestId, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam, Context context) {
+        String ifTags, String requestId, Integer requestPriority, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam,
+        Context context) {
         final String comp = "page";
         final String pageWrite = "clear";
         final String accept = "application/xml";
@@ -2817,7 +2940,7 @@ public final class PageBlobsImpl {
                 leaseId, encryptionKey, encryptionKeySha256, encryptionAlgorithm, encryptionScope,
                 ifSequenceNumberLessThanOrEqualTo, ifSequenceNumberLessThan, ifSequenceNumberEqualTo,
                 ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
-                this.client.getVersion(), requestId, accept, context)
+                this.client.getVersion(), requestId, requestPriority, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -2847,6 +2970,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param encryptionScopeParam Parameter group.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -2858,10 +2984,11 @@ public final class PageBlobsImpl {
     public Mono<Void> clearPagesAsync(String containerName, String blob, long contentLength, Integer timeout,
         String range, String leaseId, Long ifSequenceNumberLessThanOrEqualTo, Long ifSequenceNumberLessThan,
         Long ifSequenceNumberEqualTo, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch, String ifTags, String requestId, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam) {
+        String ifNoneMatch, String ifTags, String requestId, Integer requestPriority, CpkInfo cpkInfo,
+        EncryptionScope encryptionScopeParam) {
         return clearPagesWithResponseAsync(containerName, blob, contentLength, timeout, range, leaseId,
             ifSequenceNumberLessThanOrEqualTo, ifSequenceNumberLessThan, ifSequenceNumberEqualTo, ifModifiedSince,
-            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, cpkInfo, encryptionScopeParam)
+            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, cpkInfo, encryptionScopeParam)
                 .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
@@ -2892,6 +3019,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param encryptionScopeParam Parameter group.
      * @param context The context to associate with this operation.
@@ -2904,12 +3034,12 @@ public final class PageBlobsImpl {
     public Mono<Void> clearPagesAsync(String containerName, String blob, long contentLength, Integer timeout,
         String range, String leaseId, Long ifSequenceNumberLessThanOrEqualTo, Long ifSequenceNumberLessThan,
         Long ifSequenceNumberEqualTo, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch, String ifTags, String requestId, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam,
-        Context context) {
+        String ifNoneMatch, String ifTags, String requestId, Integer requestPriority, CpkInfo cpkInfo,
+        EncryptionScope encryptionScopeParam, Context context) {
         return clearPagesWithResponseAsync(containerName, blob, contentLength, timeout, range, leaseId,
             ifSequenceNumberLessThanOrEqualTo, ifSequenceNumberLessThan, ifSequenceNumberEqualTo, ifModifiedSince,
-            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, cpkInfo, encryptionScopeParam, context)
-                .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
+            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, cpkInfo, encryptionScopeParam,
+            context).onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
 
@@ -2939,6 +3069,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param encryptionScopeParam Parameter group.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -2951,12 +3084,12 @@ public final class PageBlobsImpl {
         long contentLength, Integer timeout, String range, String leaseId, Long ifSequenceNumberLessThanOrEqualTo,
         Long ifSequenceNumberLessThan, Long ifSequenceNumberEqualTo, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        CpkInfo cpkInfo, EncryptionScope encryptionScopeParam) {
+        Integer requestPriority, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam) {
         return FluxUtil
             .withContext(context -> clearPagesNoCustomHeadersWithResponseAsync(containerName, blob, contentLength,
                 timeout, range, leaseId, ifSequenceNumberLessThanOrEqualTo, ifSequenceNumberLessThan,
                 ifSequenceNumberEqualTo, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId,
-                cpkInfo, encryptionScopeParam, context))
+                requestPriority, cpkInfo, encryptionScopeParam, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -2986,6 +3119,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param encryptionScopeParam Parameter group.
      * @param context The context to associate with this operation.
@@ -2999,7 +3135,7 @@ public final class PageBlobsImpl {
         long contentLength, Integer timeout, String range, String leaseId, Long ifSequenceNumberLessThanOrEqualTo,
         Long ifSequenceNumberLessThan, Long ifSequenceNumberEqualTo, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        CpkInfo cpkInfo, EncryptionScope encryptionScopeParam, Context context) {
+        Integer requestPriority, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam, Context context) {
         final String comp = "page";
         final String pageWrite = "clear";
         final String accept = "application/xml";
@@ -3032,7 +3168,7 @@ public final class PageBlobsImpl {
                 timeout, range, leaseId, encryptionKey, encryptionKeySha256, encryptionAlgorithm, encryptionScope,
                 ifSequenceNumberLessThanOrEqualTo, ifSequenceNumberLessThan, ifSequenceNumberEqualTo,
                 ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
-                this.client.getVersion(), requestId, accept, context)
+                this.client.getVersion(), requestId, requestPriority, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -3062,6 +3198,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param encryptionScopeParam Parameter group.
      * @param context The context to associate with this operation.
@@ -3075,7 +3214,7 @@ public final class PageBlobsImpl {
         long contentLength, Integer timeout, String range, String leaseId, Long ifSequenceNumberLessThanOrEqualTo,
         Long ifSequenceNumberLessThan, Long ifSequenceNumberEqualTo, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        CpkInfo cpkInfo, EncryptionScope encryptionScopeParam, Context context) {
+        Integer requestPriority, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam, Context context) {
         try {
             final String comp = "page";
             final String pageWrite = "clear";
@@ -3108,7 +3247,7 @@ public final class PageBlobsImpl {
                 timeout, range, leaseId, encryptionKey, encryptionKeySha256, encryptionAlgorithm, encryptionScope,
                 ifSequenceNumberLessThanOrEqualTo, ifSequenceNumberLessThan, ifSequenceNumberEqualTo,
                 ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
-                this.client.getVersion(), requestId, accept, context);
+                this.client.getVersion(), requestId, requestPriority, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -3140,6 +3279,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param encryptionScopeParam Parameter group.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -3150,10 +3292,12 @@ public final class PageBlobsImpl {
     public void clearPages(String containerName, String blob, long contentLength, Integer timeout, String range,
         String leaseId, Long ifSequenceNumberLessThanOrEqualTo, Long ifSequenceNumberLessThan,
         Long ifSequenceNumberEqualTo, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch, String ifTags, String requestId, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam) {
+        String ifNoneMatch, String ifTags, String requestId, Integer requestPriority, CpkInfo cpkInfo,
+        EncryptionScope encryptionScopeParam) {
         clearPagesWithResponse(containerName, blob, contentLength, timeout, range, leaseId,
             ifSequenceNumberLessThanOrEqualTo, ifSequenceNumberLessThan, ifSequenceNumberEqualTo, ifModifiedSince,
-            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, cpkInfo, encryptionScopeParam, Context.NONE);
+            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, cpkInfo, encryptionScopeParam,
+            Context.NONE);
     }
 
     /**
@@ -3182,6 +3326,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param encryptionScopeParam Parameter group.
      * @param context The context to associate with this operation.
@@ -3195,7 +3342,7 @@ public final class PageBlobsImpl {
         Integer timeout, String range, String leaseId, Long ifSequenceNumberLessThanOrEqualTo,
         Long ifSequenceNumberLessThan, Long ifSequenceNumberEqualTo, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        CpkInfo cpkInfo, EncryptionScope encryptionScopeParam, Context context) {
+        Integer requestPriority, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam, Context context) {
         try {
             final String comp = "page";
             final String pageWrite = "clear";
@@ -3228,7 +3375,7 @@ public final class PageBlobsImpl {
                 contentLength, timeout, range, leaseId, encryptionKey, encryptionKeySha256, encryptionAlgorithm,
                 encryptionScope, ifSequenceNumberLessThanOrEqualTo, ifSequenceNumberLessThan, ifSequenceNumberEqualTo,
                 ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
-                this.client.getVersion(), requestId, accept, context);
+                this.client.getVersion(), requestId, requestPriority, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -3273,6 +3420,9 @@ public final class PageBlobsImpl {
      * @param sourceIfNoneMatch Specify an ETag value to operate only on blobs without a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param copySourceAuthorization Only Bearer type is supported. Credentials should be a valid OAuth access token to
      * copy source.
      * @param fileRequestIntent Valid value is backup.
@@ -3296,16 +3446,17 @@ public final class PageBlobsImpl {
         Long ifSequenceNumberLessThanOrEqualTo, Long ifSequenceNumberLessThan, Long ifSequenceNumberEqualTo,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
         String ifTags, OffsetDateTime sourceIfModifiedSince, OffsetDateTime sourceIfUnmodifiedSince,
-        String sourceIfMatch, String sourceIfNoneMatch, String requestId, String copySourceAuthorization,
-        FileShareTokenIntent fileRequestIntent, String sourceEncryptionKey, String sourceEncryptionKeySha256,
-        EncryptionAlgorithmType sourceEncryptionAlgorithm, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam) {
+        String sourceIfMatch, String sourceIfNoneMatch, String requestId, Integer requestPriority,
+        String copySourceAuthorization, FileShareTokenIntent fileRequestIntent, String sourceEncryptionKey,
+        String sourceEncryptionKeySha256, EncryptionAlgorithmType sourceEncryptionAlgorithm, CpkInfo cpkInfo,
+        EncryptionScope encryptionScopeParam) {
         return FluxUtil
             .withContext(context -> uploadPagesFromURLWithResponseAsync(containerName, blob, sourceUrl, sourceRange,
                 contentLength, range, sourceContentMD5, sourceContentcrc64, timeout, leaseId,
                 ifSequenceNumberLessThanOrEqualTo, ifSequenceNumberLessThan, ifSequenceNumberEqualTo, ifModifiedSince,
                 ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, sourceIfModifiedSince, sourceIfUnmodifiedSince,
-                sourceIfMatch, sourceIfNoneMatch, requestId, copySourceAuthorization, fileRequestIntent,
-                sourceEncryptionKey, sourceEncryptionKeySha256, sourceEncryptionAlgorithm, cpkInfo,
+                sourceIfMatch, sourceIfNoneMatch, requestId, requestPriority, copySourceAuthorization,
+                fileRequestIntent, sourceEncryptionKey, sourceEncryptionKeySha256, sourceEncryptionAlgorithm, cpkInfo,
                 encryptionScopeParam, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
@@ -3349,6 +3500,9 @@ public final class PageBlobsImpl {
      * @param sourceIfNoneMatch Specify an ETag value to operate only on blobs without a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param copySourceAuthorization Only Bearer type is supported. Credentials should be a valid OAuth access token to
      * copy source.
      * @param fileRequestIntent Valid value is backup.
@@ -3373,10 +3527,10 @@ public final class PageBlobsImpl {
         Long ifSequenceNumberLessThanOrEqualTo, Long ifSequenceNumberLessThan, Long ifSequenceNumberEqualTo,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
         String ifTags, OffsetDateTime sourceIfModifiedSince, OffsetDateTime sourceIfUnmodifiedSince,
-        String sourceIfMatch, String sourceIfNoneMatch, String requestId, String copySourceAuthorization,
-        FileShareTokenIntent fileRequestIntent, String sourceEncryptionKey, String sourceEncryptionKeySha256,
-        EncryptionAlgorithmType sourceEncryptionAlgorithm, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam,
-        Context context) {
+        String sourceIfMatch, String sourceIfNoneMatch, String requestId, Integer requestPriority,
+        String copySourceAuthorization, FileShareTokenIntent fileRequestIntent, String sourceEncryptionKey,
+        String sourceEncryptionKeySha256, EncryptionAlgorithmType sourceEncryptionAlgorithm, CpkInfo cpkInfo,
+        EncryptionScope encryptionScopeParam, Context context) {
         final String comp = "page";
         final String pageWrite = "update";
         final String accept = "application/xml";
@@ -3416,9 +3570,9 @@ public final class PageBlobsImpl {
                 encryptionKeySha256, encryptionAlgorithm, encryptionScope, leaseId, ifSequenceNumberLessThanOrEqualTo,
                 ifSequenceNumberLessThan, ifSequenceNumberEqualTo, ifModifiedSinceConverted, ifUnmodifiedSinceConverted,
                 ifMatch, ifNoneMatch, ifTags, sourceIfModifiedSinceConverted, sourceIfUnmodifiedSinceConverted,
-                sourceIfMatch, sourceIfNoneMatch, this.client.getVersion(), requestId, copySourceAuthorization,
-                fileRequestIntent, sourceEncryptionKey, sourceEncryptionKeySha256, sourceEncryptionAlgorithm, accept,
-                context)
+                sourceIfMatch, sourceIfNoneMatch, this.client.getVersion(), requestId, requestPriority,
+                copySourceAuthorization, fileRequestIntent, sourceEncryptionKey, sourceEncryptionKeySha256,
+                sourceEncryptionAlgorithm, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -3461,6 +3615,9 @@ public final class PageBlobsImpl {
      * @param sourceIfNoneMatch Specify an ETag value to operate only on blobs without a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param copySourceAuthorization Only Bearer type is supported. Credentials should be a valid OAuth access token to
      * copy source.
      * @param fileRequestIntent Valid value is backup.
@@ -3483,14 +3640,15 @@ public final class PageBlobsImpl {
         String leaseId, Long ifSequenceNumberLessThanOrEqualTo, Long ifSequenceNumberLessThan,
         Long ifSequenceNumberEqualTo, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
         String ifNoneMatch, String ifTags, OffsetDateTime sourceIfModifiedSince, OffsetDateTime sourceIfUnmodifiedSince,
-        String sourceIfMatch, String sourceIfNoneMatch, String requestId, String copySourceAuthorization,
-        FileShareTokenIntent fileRequestIntent, String sourceEncryptionKey, String sourceEncryptionKeySha256,
-        EncryptionAlgorithmType sourceEncryptionAlgorithm, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam) {
+        String sourceIfMatch, String sourceIfNoneMatch, String requestId, Integer requestPriority,
+        String copySourceAuthorization, FileShareTokenIntent fileRequestIntent, String sourceEncryptionKey,
+        String sourceEncryptionKeySha256, EncryptionAlgorithmType sourceEncryptionAlgorithm, CpkInfo cpkInfo,
+        EncryptionScope encryptionScopeParam) {
         return uploadPagesFromURLWithResponseAsync(containerName, blob, sourceUrl, sourceRange, contentLength, range,
             sourceContentMD5, sourceContentcrc64, timeout, leaseId, ifSequenceNumberLessThanOrEqualTo,
             ifSequenceNumberLessThan, ifSequenceNumberEqualTo, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch,
             ifTags, sourceIfModifiedSince, sourceIfUnmodifiedSince, sourceIfMatch, sourceIfNoneMatch, requestId,
-            copySourceAuthorization, fileRequestIntent, sourceEncryptionKey, sourceEncryptionKeySha256,
+            requestPriority, copySourceAuthorization, fileRequestIntent, sourceEncryptionKey, sourceEncryptionKeySha256,
             sourceEncryptionAlgorithm, cpkInfo, encryptionScopeParam)
                 .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(ignored -> Mono.empty());
@@ -3535,6 +3693,9 @@ public final class PageBlobsImpl {
      * @param sourceIfNoneMatch Specify an ETag value to operate only on blobs without a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param copySourceAuthorization Only Bearer type is supported. Credentials should be a valid OAuth access token to
      * copy source.
      * @param fileRequestIntent Valid value is backup.
@@ -3558,15 +3719,15 @@ public final class PageBlobsImpl {
         String leaseId, Long ifSequenceNumberLessThanOrEqualTo, Long ifSequenceNumberLessThan,
         Long ifSequenceNumberEqualTo, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
         String ifNoneMatch, String ifTags, OffsetDateTime sourceIfModifiedSince, OffsetDateTime sourceIfUnmodifiedSince,
-        String sourceIfMatch, String sourceIfNoneMatch, String requestId, String copySourceAuthorization,
-        FileShareTokenIntent fileRequestIntent, String sourceEncryptionKey, String sourceEncryptionKeySha256,
-        EncryptionAlgorithmType sourceEncryptionAlgorithm, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam,
-        Context context) {
+        String sourceIfMatch, String sourceIfNoneMatch, String requestId, Integer requestPriority,
+        String copySourceAuthorization, FileShareTokenIntent fileRequestIntent, String sourceEncryptionKey,
+        String sourceEncryptionKeySha256, EncryptionAlgorithmType sourceEncryptionAlgorithm, CpkInfo cpkInfo,
+        EncryptionScope encryptionScopeParam, Context context) {
         return uploadPagesFromURLWithResponseAsync(containerName, blob, sourceUrl, sourceRange, contentLength, range,
             sourceContentMD5, sourceContentcrc64, timeout, leaseId, ifSequenceNumberLessThanOrEqualTo,
             ifSequenceNumberLessThan, ifSequenceNumberEqualTo, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch,
             ifTags, sourceIfModifiedSince, sourceIfUnmodifiedSince, sourceIfMatch, sourceIfNoneMatch, requestId,
-            copySourceAuthorization, fileRequestIntent, sourceEncryptionKey, sourceEncryptionKeySha256,
+            requestPriority, copySourceAuthorization, fileRequestIntent, sourceEncryptionKey, sourceEncryptionKeySha256,
             sourceEncryptionAlgorithm, cpkInfo, encryptionScopeParam, context)
                 .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(ignored -> Mono.empty());
@@ -3611,6 +3772,9 @@ public final class PageBlobsImpl {
      * @param sourceIfNoneMatch Specify an ETag value to operate only on blobs without a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param copySourceAuthorization Only Bearer type is supported. Credentials should be a valid OAuth access token to
      * copy source.
      * @param fileRequestIntent Valid value is backup.
@@ -3634,7 +3798,7 @@ public final class PageBlobsImpl {
         Long ifSequenceNumberLessThan, Long ifSequenceNumberEqualTo, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags,
         OffsetDateTime sourceIfModifiedSince, OffsetDateTime sourceIfUnmodifiedSince, String sourceIfMatch,
-        String sourceIfNoneMatch, String requestId, String copySourceAuthorization,
+        String sourceIfNoneMatch, String requestId, Integer requestPriority, String copySourceAuthorization,
         FileShareTokenIntent fileRequestIntent, String sourceEncryptionKey, String sourceEncryptionKeySha256,
         EncryptionAlgorithmType sourceEncryptionAlgorithm, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam) {
         return FluxUtil
@@ -3642,8 +3806,8 @@ public final class PageBlobsImpl {
                 sourceRange, contentLength, range, sourceContentMD5, sourceContentcrc64, timeout, leaseId,
                 ifSequenceNumberLessThanOrEqualTo, ifSequenceNumberLessThan, ifSequenceNumberEqualTo, ifModifiedSince,
                 ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, sourceIfModifiedSince, sourceIfUnmodifiedSince,
-                sourceIfMatch, sourceIfNoneMatch, requestId, copySourceAuthorization, fileRequestIntent,
-                sourceEncryptionKey, sourceEncryptionKeySha256, sourceEncryptionAlgorithm, cpkInfo,
+                sourceIfMatch, sourceIfNoneMatch, requestId, requestPriority, copySourceAuthorization,
+                fileRequestIntent, sourceEncryptionKey, sourceEncryptionKeySha256, sourceEncryptionAlgorithm, cpkInfo,
                 encryptionScopeParam, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
@@ -3687,6 +3851,9 @@ public final class PageBlobsImpl {
      * @param sourceIfNoneMatch Specify an ETag value to operate only on blobs without a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param copySourceAuthorization Only Bearer type is supported. Credentials should be a valid OAuth access token to
      * copy source.
      * @param fileRequestIntent Valid value is backup.
@@ -3711,7 +3878,7 @@ public final class PageBlobsImpl {
         Long ifSequenceNumberLessThan, Long ifSequenceNumberEqualTo, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags,
         OffsetDateTime sourceIfModifiedSince, OffsetDateTime sourceIfUnmodifiedSince, String sourceIfMatch,
-        String sourceIfNoneMatch, String requestId, String copySourceAuthorization,
+        String sourceIfNoneMatch, String requestId, Integer requestPriority, String copySourceAuthorization,
         FileShareTokenIntent fileRequestIntent, String sourceEncryptionKey, String sourceEncryptionKeySha256,
         EncryptionAlgorithmType sourceEncryptionAlgorithm, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam,
         Context context) {
@@ -3755,8 +3922,8 @@ public final class PageBlobsImpl {
                 ifSequenceNumberLessThanOrEqualTo, ifSequenceNumberLessThan, ifSequenceNumberEqualTo,
                 ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
                 sourceIfModifiedSinceConverted, sourceIfUnmodifiedSinceConverted, sourceIfMatch, sourceIfNoneMatch,
-                this.client.getVersion(), requestId, copySourceAuthorization, fileRequestIntent, sourceEncryptionKey,
-                sourceEncryptionKeySha256, sourceEncryptionAlgorithm, accept, context)
+                this.client.getVersion(), requestId, requestPriority, copySourceAuthorization, fileRequestIntent,
+                sourceEncryptionKey, sourceEncryptionKeySha256, sourceEncryptionAlgorithm, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -3799,6 +3966,9 @@ public final class PageBlobsImpl {
      * @param sourceIfNoneMatch Specify an ETag value to operate only on blobs without a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param copySourceAuthorization Only Bearer type is supported. Credentials should be a valid OAuth access token to
      * copy source.
      * @param fileRequestIntent Valid value is backup.
@@ -3823,7 +3993,7 @@ public final class PageBlobsImpl {
         Long ifSequenceNumberLessThan, Long ifSequenceNumberEqualTo, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags,
         OffsetDateTime sourceIfModifiedSince, OffsetDateTime sourceIfUnmodifiedSince, String sourceIfMatch,
-        String sourceIfNoneMatch, String requestId, String copySourceAuthorization,
+        String sourceIfNoneMatch, String requestId, Integer requestPriority, String copySourceAuthorization,
         FileShareTokenIntent fileRequestIntent, String sourceEncryptionKey, String sourceEncryptionKeySha256,
         EncryptionAlgorithmType sourceEncryptionAlgorithm, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam,
         Context context) {
@@ -3867,8 +4037,8 @@ public final class PageBlobsImpl {
                 ifSequenceNumberLessThanOrEqualTo, ifSequenceNumberLessThan, ifSequenceNumberEqualTo,
                 ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
                 sourceIfModifiedSinceConverted, sourceIfUnmodifiedSinceConverted, sourceIfMatch, sourceIfNoneMatch,
-                this.client.getVersion(), requestId, copySourceAuthorization, fileRequestIntent, sourceEncryptionKey,
-                sourceEncryptionKeySha256, sourceEncryptionAlgorithm, accept, context);
+                this.client.getVersion(), requestId, requestPriority, copySourceAuthorization, fileRequestIntent,
+                sourceEncryptionKey, sourceEncryptionKeySha256, sourceEncryptionAlgorithm, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -3913,6 +4083,9 @@ public final class PageBlobsImpl {
      * @param sourceIfNoneMatch Specify an ETag value to operate only on blobs without a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param copySourceAuthorization Only Bearer type is supported. Credentials should be a valid OAuth access token to
      * copy source.
      * @param fileRequestIntent Valid value is backup.
@@ -3934,14 +4107,15 @@ public final class PageBlobsImpl {
         String leaseId, Long ifSequenceNumberLessThanOrEqualTo, Long ifSequenceNumberLessThan,
         Long ifSequenceNumberEqualTo, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
         String ifNoneMatch, String ifTags, OffsetDateTime sourceIfModifiedSince, OffsetDateTime sourceIfUnmodifiedSince,
-        String sourceIfMatch, String sourceIfNoneMatch, String requestId, String copySourceAuthorization,
-        FileShareTokenIntent fileRequestIntent, String sourceEncryptionKey, String sourceEncryptionKeySha256,
-        EncryptionAlgorithmType sourceEncryptionAlgorithm, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam) {
+        String sourceIfMatch, String sourceIfNoneMatch, String requestId, Integer requestPriority,
+        String copySourceAuthorization, FileShareTokenIntent fileRequestIntent, String sourceEncryptionKey,
+        String sourceEncryptionKeySha256, EncryptionAlgorithmType sourceEncryptionAlgorithm, CpkInfo cpkInfo,
+        EncryptionScope encryptionScopeParam) {
         uploadPagesFromURLWithResponse(containerName, blob, sourceUrl, sourceRange, contentLength, range,
             sourceContentMD5, sourceContentcrc64, timeout, leaseId, ifSequenceNumberLessThanOrEqualTo,
             ifSequenceNumberLessThan, ifSequenceNumberEqualTo, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch,
             ifTags, sourceIfModifiedSince, sourceIfUnmodifiedSince, sourceIfMatch, sourceIfNoneMatch, requestId,
-            copySourceAuthorization, fileRequestIntent, sourceEncryptionKey, sourceEncryptionKeySha256,
+            requestPriority, copySourceAuthorization, fileRequestIntent, sourceEncryptionKey, sourceEncryptionKeySha256,
             sourceEncryptionAlgorithm, cpkInfo, encryptionScopeParam, Context.NONE);
     }
 
@@ -3984,6 +4158,9 @@ public final class PageBlobsImpl {
      * @param sourceIfNoneMatch Specify an ETag value to operate only on blobs without a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param copySourceAuthorization Only Bearer type is supported. Credentials should be a valid OAuth access token to
      * copy source.
      * @param fileRequestIntent Valid value is backup.
@@ -4008,7 +4185,7 @@ public final class PageBlobsImpl {
         Long ifSequenceNumberLessThan, Long ifSequenceNumberEqualTo, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags,
         OffsetDateTime sourceIfModifiedSince, OffsetDateTime sourceIfUnmodifiedSince, String sourceIfMatch,
-        String sourceIfNoneMatch, String requestId, String copySourceAuthorization,
+        String sourceIfNoneMatch, String requestId, Integer requestPriority, String copySourceAuthorization,
         FileShareTokenIntent fileRequestIntent, String sourceEncryptionKey, String sourceEncryptionKeySha256,
         EncryptionAlgorithmType sourceEncryptionAlgorithm, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam,
         Context context) {
@@ -4052,8 +4229,8 @@ public final class PageBlobsImpl {
                 leaseId, ifSequenceNumberLessThanOrEqualTo, ifSequenceNumberLessThan, ifSequenceNumberEqualTo,
                 ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
                 sourceIfModifiedSinceConverted, sourceIfUnmodifiedSinceConverted, sourceIfMatch, sourceIfNoneMatch,
-                this.client.getVersion(), requestId, copySourceAuthorization, fileRequestIntent, sourceEncryptionKey,
-                sourceEncryptionKeySha256, sourceEncryptionAlgorithm, accept, context);
+                this.client.getVersion(), requestId, requestPriority, copySourceAuthorization, fileRequestIntent,
+                sourceEncryptionKey, sourceEncryptionKeySha256, sourceEncryptionAlgorithm, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -4083,6 +4260,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param marker A string value that identifies the portion of the list of containers to be returned with the next
      * listing operation. The operation returns the NextMarker value within the response body if the listing operation
      * did not return all containers remaining to be listed with the current page. The NextMarker value can be used as
@@ -4102,218 +4282,10 @@ public final class PageBlobsImpl {
     public Mono<ResponseBase<PageBlobsGetPageRangesHeaders, PageList>> getPageRangesWithResponseAsync(
         String containerName, String blob, String snapshot, Integer timeout, String range, String leaseId,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String requestId, String marker, Integer maxresults) {
+        String ifTags, String requestId, Integer requestPriority, String marker, Integer maxresults) {
         return FluxUtil
             .withContext(context -> getPageRangesWithResponseAsync(containerName, blob, snapshot, timeout, range,
-                leaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, marker,
-                maxresults, context))
-            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
-    }
-
-    /**
-     * The Get Page Ranges operation returns the list of valid page ranges for a page blob, version or snapshot of a
-     * page blob.
-     *
-     * @param containerName The container name.
-     * @param blob The blob name.
-     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
-     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
-     * of a Blob.&lt;/a&gt;.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param range Return only the bytes of the blob in the specified range.
-     * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
-     * @param ifModifiedSince Specify this header value to operate only on a blob if it has been modified since the
-     * specified date/time.
-     * @param ifUnmodifiedSince Specify this header value to operate only on a blob if it has not been modified since
-     * the specified date/time.
-     * @param ifMatch Specify an ETag value to operate only on blobs with a matching value.
-     * @param ifNoneMatch Specify an ETag value to operate only on blobs without a matching value.
-     * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param marker A string value that identifies the portion of the list of containers to be returned with the next
-     * listing operation. The operation returns the NextMarker value within the response body if the listing operation
-     * did not return all containers remaining to be listed with the current page. The NextMarker value can be used as
-     * the value for the marker parameter in a subsequent call to request the next page of list items. The marker value
-     * is opaque to the client.
-     * @param maxresults Specifies the maximum number of containers to return. If the request does not specify
-     * maxresults, or specifies a value greater than 5000, the server will return up to 5000 items. Note that if the
-     * listing operation crosses a partition boundary, then the service will return a continuation token for retrieving
-     * the remainder of the results. For this reason, it is possible that the service will return fewer results than
-     * specified by maxresults, or than the default of 5000.
-     * @param context The context to associate with this operation.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return the list of pages along with {@link ResponseBase} on successful completion of {@link Mono}.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<ResponseBase<PageBlobsGetPageRangesHeaders, PageList>> getPageRangesWithResponseAsync(
-        String containerName, String blob, String snapshot, Integer timeout, String range, String leaseId,
-        OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String requestId, String marker, Integer maxresults, Context context) {
-        final String comp = "pagelist";
-        final String accept = "application/xml";
-        DateTimeRfc1123 ifModifiedSinceConverted
-            = ifModifiedSince == null ? null : new DateTimeRfc1123(ifModifiedSince);
-        DateTimeRfc1123 ifUnmodifiedSinceConverted
-            = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
-        return service
-            .getPageRanges(this.client.getUrl(), containerName, blob, comp, snapshot, timeout, range, leaseId,
-                ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
-                this.client.getVersion(), requestId, marker, maxresults, accept, context)
-            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
-    }
-
-    /**
-     * The Get Page Ranges operation returns the list of valid page ranges for a page blob, version or snapshot of a
-     * page blob.
-     *
-     * @param containerName The container name.
-     * @param blob The blob name.
-     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
-     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
-     * of a Blob.&lt;/a&gt;.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param range Return only the bytes of the blob in the specified range.
-     * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
-     * @param ifModifiedSince Specify this header value to operate only on a blob if it has been modified since the
-     * specified date/time.
-     * @param ifUnmodifiedSince Specify this header value to operate only on a blob if it has not been modified since
-     * the specified date/time.
-     * @param ifMatch Specify an ETag value to operate only on blobs with a matching value.
-     * @param ifNoneMatch Specify an ETag value to operate only on blobs without a matching value.
-     * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param marker A string value that identifies the portion of the list of containers to be returned with the next
-     * listing operation. The operation returns the NextMarker value within the response body if the listing operation
-     * did not return all containers remaining to be listed with the current page. The NextMarker value can be used as
-     * the value for the marker parameter in a subsequent call to request the next page of list items. The marker value
-     * is opaque to the client.
-     * @param maxresults Specifies the maximum number of containers to return. If the request does not specify
-     * maxresults, or specifies a value greater than 5000, the server will return up to 5000 items. Note that if the
-     * listing operation crosses a partition boundary, then the service will return a continuation token for retrieving
-     * the remainder of the results. For this reason, it is possible that the service will return fewer results than
-     * specified by maxresults, or than the default of 5000.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return the list of pages on successful completion of {@link Mono}.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<PageList> getPageRangesAsync(String containerName, String blob, String snapshot, Integer timeout,
-        String range, String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch, String ifTags, String requestId, String marker, Integer maxresults) {
-        return getPageRangesWithResponseAsync(containerName, blob, snapshot, timeout, range, leaseId, ifModifiedSince,
-            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, marker, maxresults)
-                .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
-                .flatMap(res -> Mono.justOrEmpty(res.getValue()));
-    }
-
-    /**
-     * The Get Page Ranges operation returns the list of valid page ranges for a page blob, version or snapshot of a
-     * page blob.
-     *
-     * @param containerName The container name.
-     * @param blob The blob name.
-     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
-     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
-     * of a Blob.&lt;/a&gt;.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param range Return only the bytes of the blob in the specified range.
-     * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
-     * @param ifModifiedSince Specify this header value to operate only on a blob if it has been modified since the
-     * specified date/time.
-     * @param ifUnmodifiedSince Specify this header value to operate only on a blob if it has not been modified since
-     * the specified date/time.
-     * @param ifMatch Specify an ETag value to operate only on blobs with a matching value.
-     * @param ifNoneMatch Specify an ETag value to operate only on blobs without a matching value.
-     * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param marker A string value that identifies the portion of the list of containers to be returned with the next
-     * listing operation. The operation returns the NextMarker value within the response body if the listing operation
-     * did not return all containers remaining to be listed with the current page. The NextMarker value can be used as
-     * the value for the marker parameter in a subsequent call to request the next page of list items. The marker value
-     * is opaque to the client.
-     * @param maxresults Specifies the maximum number of containers to return. If the request does not specify
-     * maxresults, or specifies a value greater than 5000, the server will return up to 5000 items. Note that if the
-     * listing operation crosses a partition boundary, then the service will return a continuation token for retrieving
-     * the remainder of the results. For this reason, it is possible that the service will return fewer results than
-     * specified by maxresults, or than the default of 5000.
-     * @param context The context to associate with this operation.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return the list of pages on successful completion of {@link Mono}.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<PageList> getPageRangesAsync(String containerName, String blob, String snapshot, Integer timeout,
-        String range, String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch, String ifTags, String requestId, String marker, Integer maxresults, Context context) {
-        return getPageRangesWithResponseAsync(containerName, blob, snapshot, timeout, range, leaseId, ifModifiedSince,
-            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, marker, maxresults, context)
-                .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
-                .flatMap(res -> Mono.justOrEmpty(res.getValue()));
-    }
-
-    /**
-     * The Get Page Ranges operation returns the list of valid page ranges for a page blob, version or snapshot of a
-     * page blob.
-     *
-     * @param containerName The container name.
-     * @param blob The blob name.
-     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
-     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
-     * of a Blob.&lt;/a&gt;.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param range Return only the bytes of the blob in the specified range.
-     * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
-     * @param ifModifiedSince Specify this header value to operate only on a blob if it has been modified since the
-     * specified date/time.
-     * @param ifUnmodifiedSince Specify this header value to operate only on a blob if it has not been modified since
-     * the specified date/time.
-     * @param ifMatch Specify an ETag value to operate only on blobs with a matching value.
-     * @param ifNoneMatch Specify an ETag value to operate only on blobs without a matching value.
-     * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param marker A string value that identifies the portion of the list of containers to be returned with the next
-     * listing operation. The operation returns the NextMarker value within the response body if the listing operation
-     * did not return all containers remaining to be listed with the current page. The NextMarker value can be used as
-     * the value for the marker parameter in a subsequent call to request the next page of list items. The marker value
-     * is opaque to the client.
-     * @param maxresults Specifies the maximum number of containers to return. If the request does not specify
-     * maxresults, or specifies a value greater than 5000, the server will return up to 5000 items. Note that if the
-     * listing operation crosses a partition boundary, then the service will return a continuation token for retrieving
-     * the remainder of the results. For this reason, it is possible that the service will return fewer results than
-     * specified by maxresults, or than the default of 5000.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return the list of pages along with {@link Response} on successful completion of {@link Mono}.
-     */
-    @ServiceMethod(returns = ReturnType.SINGLE)
-    public Mono<Response<PageList>> getPageRangesNoCustomHeadersWithResponseAsync(String containerName, String blob,
-        String snapshot, Integer timeout, String range, String leaseId, OffsetDateTime ifModifiedSince,
-        OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        String marker, Integer maxresults) {
-        return FluxUtil
-            .withContext(context -> getPageRangesNoCustomHeadersWithResponseAsync(containerName, blob, snapshot,
-                timeout, range, leaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId,
+                leaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority,
                 marker, maxresults, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
@@ -4342,6 +4314,231 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
+     * @param marker A string value that identifies the portion of the list of containers to be returned with the next
+     * listing operation. The operation returns the NextMarker value within the response body if the listing operation
+     * did not return all containers remaining to be listed with the current page. The NextMarker value can be used as
+     * the value for the marker parameter in a subsequent call to request the next page of list items. The marker value
+     * is opaque to the client.
+     * @param maxresults Specifies the maximum number of containers to return. If the request does not specify
+     * maxresults, or specifies a value greater than 5000, the server will return up to 5000 items. Note that if the
+     * listing operation crosses a partition boundary, then the service will return a continuation token for retrieving
+     * the remainder of the results. For this reason, it is possible that the service will return fewer results than
+     * specified by maxresults, or than the default of 5000.
+     * @param context The context to associate with this operation.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return the list of pages along with {@link ResponseBase} on successful completion of {@link Mono}.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Mono<ResponseBase<PageBlobsGetPageRangesHeaders, PageList>> getPageRangesWithResponseAsync(
+        String containerName, String blob, String snapshot, Integer timeout, String range, String leaseId,
+        OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
+        String ifTags, String requestId, Integer requestPriority, String marker, Integer maxresults, Context context) {
+        final String comp = "pagelist";
+        final String accept = "application/xml";
+        DateTimeRfc1123 ifModifiedSinceConverted
+            = ifModifiedSince == null ? null : new DateTimeRfc1123(ifModifiedSince);
+        DateTimeRfc1123 ifUnmodifiedSinceConverted
+            = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
+        return service
+            .getPageRanges(this.client.getUrl(), containerName, blob, comp, snapshot, timeout, range, leaseId,
+                ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
+                this.client.getVersion(), requestId, requestPriority, marker, maxresults, accept, context)
+            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
+    }
+
+    /**
+     * The Get Page Ranges operation returns the list of valid page ranges for a page blob, version or snapshot of a
+     * page blob.
+     *
+     * @param containerName The container name.
+     * @param blob The blob name.
+     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
+     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
+     * of a Blob.&lt;/a&gt;.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param range Return only the bytes of the blob in the specified range.
+     * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
+     * @param ifModifiedSince Specify this header value to operate only on a blob if it has been modified since the
+     * specified date/time.
+     * @param ifUnmodifiedSince Specify this header value to operate only on a blob if it has not been modified since
+     * the specified date/time.
+     * @param ifMatch Specify an ETag value to operate only on blobs with a matching value.
+     * @param ifNoneMatch Specify an ETag value to operate only on blobs without a matching value.
+     * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
+     * @param marker A string value that identifies the portion of the list of containers to be returned with the next
+     * listing operation. The operation returns the NextMarker value within the response body if the listing operation
+     * did not return all containers remaining to be listed with the current page. The NextMarker value can be used as
+     * the value for the marker parameter in a subsequent call to request the next page of list items. The marker value
+     * is opaque to the client.
+     * @param maxresults Specifies the maximum number of containers to return. If the request does not specify
+     * maxresults, or specifies a value greater than 5000, the server will return up to 5000 items. Note that if the
+     * listing operation crosses a partition boundary, then the service will return a continuation token for retrieving
+     * the remainder of the results. For this reason, it is possible that the service will return fewer results than
+     * specified by maxresults, or than the default of 5000.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return the list of pages on successful completion of {@link Mono}.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Mono<PageList> getPageRangesAsync(String containerName, String blob, String snapshot, Integer timeout,
+        String range, String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
+        String ifNoneMatch, String ifTags, String requestId, Integer requestPriority, String marker,
+        Integer maxresults) {
+        return getPageRangesWithResponseAsync(containerName, blob, snapshot, timeout, range, leaseId, ifModifiedSince,
+            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, marker, maxresults)
+                .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
+                .flatMap(res -> Mono.justOrEmpty(res.getValue()));
+    }
+
+    /**
+     * The Get Page Ranges operation returns the list of valid page ranges for a page blob, version or snapshot of a
+     * page blob.
+     *
+     * @param containerName The container name.
+     * @param blob The blob name.
+     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
+     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
+     * of a Blob.&lt;/a&gt;.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param range Return only the bytes of the blob in the specified range.
+     * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
+     * @param ifModifiedSince Specify this header value to operate only on a blob if it has been modified since the
+     * specified date/time.
+     * @param ifUnmodifiedSince Specify this header value to operate only on a blob if it has not been modified since
+     * the specified date/time.
+     * @param ifMatch Specify an ETag value to operate only on blobs with a matching value.
+     * @param ifNoneMatch Specify an ETag value to operate only on blobs without a matching value.
+     * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
+     * @param marker A string value that identifies the portion of the list of containers to be returned with the next
+     * listing operation. The operation returns the NextMarker value within the response body if the listing operation
+     * did not return all containers remaining to be listed with the current page. The NextMarker value can be used as
+     * the value for the marker parameter in a subsequent call to request the next page of list items. The marker value
+     * is opaque to the client.
+     * @param maxresults Specifies the maximum number of containers to return. If the request does not specify
+     * maxresults, or specifies a value greater than 5000, the server will return up to 5000 items. Note that if the
+     * listing operation crosses a partition boundary, then the service will return a continuation token for retrieving
+     * the remainder of the results. For this reason, it is possible that the service will return fewer results than
+     * specified by maxresults, or than the default of 5000.
+     * @param context The context to associate with this operation.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return the list of pages on successful completion of {@link Mono}.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Mono<PageList> getPageRangesAsync(String containerName, String blob, String snapshot, Integer timeout,
+        String range, String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
+        String ifNoneMatch, String ifTags, String requestId, Integer requestPriority, String marker, Integer maxresults,
+        Context context) {
+        return getPageRangesWithResponseAsync(containerName, blob, snapshot, timeout, range, leaseId, ifModifiedSince,
+            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, marker, maxresults, context)
+                .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
+                .flatMap(res -> Mono.justOrEmpty(res.getValue()));
+    }
+
+    /**
+     * The Get Page Ranges operation returns the list of valid page ranges for a page blob, version or snapshot of a
+     * page blob.
+     *
+     * @param containerName The container name.
+     * @param blob The blob name.
+     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
+     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
+     * of a Blob.&lt;/a&gt;.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param range Return only the bytes of the blob in the specified range.
+     * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
+     * @param ifModifiedSince Specify this header value to operate only on a blob if it has been modified since the
+     * specified date/time.
+     * @param ifUnmodifiedSince Specify this header value to operate only on a blob if it has not been modified since
+     * the specified date/time.
+     * @param ifMatch Specify an ETag value to operate only on blobs with a matching value.
+     * @param ifNoneMatch Specify an ETag value to operate only on blobs without a matching value.
+     * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
+     * @param marker A string value that identifies the portion of the list of containers to be returned with the next
+     * listing operation. The operation returns the NextMarker value within the response body if the listing operation
+     * did not return all containers remaining to be listed with the current page. The NextMarker value can be used as
+     * the value for the marker parameter in a subsequent call to request the next page of list items. The marker value
+     * is opaque to the client.
+     * @param maxresults Specifies the maximum number of containers to return. If the request does not specify
+     * maxresults, or specifies a value greater than 5000, the server will return up to 5000 items. Note that if the
+     * listing operation crosses a partition boundary, then the service will return a continuation token for retrieving
+     * the remainder of the results. For this reason, it is possible that the service will return fewer results than
+     * specified by maxresults, or than the default of 5000.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return the list of pages along with {@link Response} on successful completion of {@link Mono}.
+     */
+    @ServiceMethod(returns = ReturnType.SINGLE)
+    public Mono<Response<PageList>> getPageRangesNoCustomHeadersWithResponseAsync(String containerName, String blob,
+        String snapshot, Integer timeout, String range, String leaseId, OffsetDateTime ifModifiedSince,
+        OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
+        Integer requestPriority, String marker, Integer maxresults) {
+        return FluxUtil
+            .withContext(context -> getPageRangesNoCustomHeadersWithResponseAsync(containerName, blob, snapshot,
+                timeout, range, leaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId,
+                requestPriority, marker, maxresults, context))
+            .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
+    }
+
+    /**
+     * The Get Page Ranges operation returns the list of valid page ranges for a page blob, version or snapshot of a
+     * page blob.
+     *
+     * @param containerName The container name.
+     * @param blob The blob name.
+     * @param snapshot The snapshot parameter is an opaque DateTime value that, when present, specifies the blob
+     * snapshot to retrieve. For more information on working with blob snapshots, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/creating-a-snapshot-of-a-blob"&gt;Creating a Snapshot
+     * of a Blob.&lt;/a&gt;.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param range Return only the bytes of the blob in the specified range.
+     * @param leaseId If specified, the operation only succeeds if the resource's lease is active and matches this ID.
+     * @param ifModifiedSince Specify this header value to operate only on a blob if it has been modified since the
+     * specified date/time.
+     * @param ifUnmodifiedSince Specify this header value to operate only on a blob if it has not been modified since
+     * the specified date/time.
+     * @param ifMatch Specify an ETag value to operate only on blobs with a matching value.
+     * @param ifNoneMatch Specify an ETag value to operate only on blobs without a matching value.
+     * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param marker A string value that identifies the portion of the list of containers to be returned with the next
      * listing operation. The operation returns the NextMarker value within the response body if the listing operation
      * did not return all containers remaining to be listed with the current page. The NextMarker value can be used as
@@ -4362,7 +4559,7 @@ public final class PageBlobsImpl {
     public Mono<Response<PageList>> getPageRangesNoCustomHeadersWithResponseAsync(String containerName, String blob,
         String snapshot, Integer timeout, String range, String leaseId, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        String marker, Integer maxresults, Context context) {
+        Integer requestPriority, String marker, Integer maxresults, Context context) {
         final String comp = "pagelist";
         final String accept = "application/xml";
         DateTimeRfc1123 ifModifiedSinceConverted
@@ -4372,7 +4569,7 @@ public final class PageBlobsImpl {
         return service
             .getPageRangesNoCustomHeaders(this.client.getUrl(), containerName, blob, comp, snapshot, timeout, range,
                 leaseId, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
-                this.client.getVersion(), requestId, marker, maxresults, accept, context)
+                this.client.getVersion(), requestId, requestPriority, marker, maxresults, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -4400,6 +4597,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param marker A string value that identifies the portion of the list of containers to be returned with the next
      * listing operation. The operation returns the NextMarker value within the response body if the listing operation
      * did not return all containers remaining to be listed with the current page. The NextMarker value can be used as
@@ -4420,7 +4620,7 @@ public final class PageBlobsImpl {
     public ResponseBase<PageBlobsGetPageRangesHeaders, PageList> getPageRangesWithResponse(String containerName,
         String blob, String snapshot, Integer timeout, String range, String leaseId, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        String marker, Integer maxresults, Context context) {
+        Integer requestPriority, String marker, Integer maxresults, Context context) {
         try {
             final String comp = "pagelist";
             final String accept = "application/xml";
@@ -4430,7 +4630,7 @@ public final class PageBlobsImpl {
                 = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
             return service.getPageRangesSync(this.client.getUrl(), containerName, blob, comp, snapshot, timeout, range,
                 leaseId, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
-                this.client.getVersion(), requestId, marker, maxresults, accept, context);
+                this.client.getVersion(), requestId, requestPriority, marker, maxresults, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -4460,6 +4660,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param marker A string value that identifies the portion of the list of containers to be returned with the next
      * listing operation. The operation returns the NextMarker value within the response body if the listing operation
      * did not return all containers remaining to be listed with the current page. The NextMarker value can be used as
@@ -4478,11 +4681,12 @@ public final class PageBlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public PageList getPageRanges(String containerName, String blob, String snapshot, Integer timeout, String range,
         String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch, String ifTags, String requestId, String marker, Integer maxresults) {
+        String ifNoneMatch, String ifTags, String requestId, Integer requestPriority, String marker,
+        Integer maxresults) {
         try {
             return getPageRangesWithResponse(containerName, blob, snapshot, timeout, range, leaseId, ifModifiedSince,
-                ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, marker, maxresults, Context.NONE)
-                    .getValue();
+                ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, marker, maxresults,
+                Context.NONE).getValue();
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -4512,6 +4716,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param marker A string value that identifies the portion of the list of containers to be returned with the next
      * listing operation. The operation returns the NextMarker value within the response body if the listing operation
      * did not return all containers remaining to be listed with the current page. The NextMarker value can be used as
@@ -4532,7 +4739,7 @@ public final class PageBlobsImpl {
     public Response<PageList> getPageRangesNoCustomHeadersWithResponse(String containerName, String blob,
         String snapshot, Integer timeout, String range, String leaseId, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        String marker, Integer maxresults, Context context) {
+        Integer requestPriority, String marker, Integer maxresults, Context context) {
         try {
             final String comp = "pagelist";
             final String accept = "application/xml";
@@ -4542,7 +4749,7 @@ public final class PageBlobsImpl {
                 = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
             return service.getPageRangesNoCustomHeadersSync(this.client.getUrl(), containerName, blob, comp, snapshot,
                 timeout, range, leaseId, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch,
-                ifTags, this.client.getVersion(), requestId, marker, maxresults, accept, context);
+                ifTags, this.client.getVersion(), requestId, requestPriority, marker, maxresults, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -4580,6 +4787,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param marker A string value that identifies the portion of the list of containers to be returned with the next
      * listing operation. The operation returns the NextMarker value within the response body if the listing operation
      * did not return all containers remaining to be listed with the current page. The NextMarker value can be used as
@@ -4600,11 +4810,11 @@ public final class PageBlobsImpl {
         String containerName, String blob, String snapshot, Integer timeout, String prevsnapshot,
         String prevSnapshotUrl, String range, String leaseId, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        String marker, Integer maxresults) {
+        Integer requestPriority, String marker, Integer maxresults) {
         return FluxUtil
             .withContext(context -> getPageRangesDiffWithResponseAsync(containerName, blob, snapshot, timeout,
                 prevsnapshot, prevSnapshotUrl, range, leaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch,
-                ifTags, requestId, marker, maxresults, context))
+                ifTags, requestId, requestPriority, marker, maxresults, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -4640,6 +4850,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param marker A string value that identifies the portion of the list of containers to be returned with the next
      * listing operation. The operation returns the NextMarker value within the response body if the listing operation
      * did not return all containers remaining to be listed with the current page. The NextMarker value can be used as
@@ -4661,7 +4874,7 @@ public final class PageBlobsImpl {
         String containerName, String blob, String snapshot, Integer timeout, String prevsnapshot,
         String prevSnapshotUrl, String range, String leaseId, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        String marker, Integer maxresults, Context context) {
+        Integer requestPriority, String marker, Integer maxresults, Context context) {
         final String comp = "pagelist";
         final String accept = "application/xml";
         DateTimeRfc1123 ifModifiedSinceConverted
@@ -4671,7 +4884,8 @@ public final class PageBlobsImpl {
         return service
             .getPageRangesDiff(this.client.getUrl(), containerName, blob, comp, snapshot, timeout, prevsnapshot,
                 prevSnapshotUrl, range, leaseId, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch,
-                ifNoneMatch, ifTags, this.client.getVersion(), requestId, marker, maxresults, accept, context)
+                ifNoneMatch, ifTags, this.client.getVersion(), requestId, requestPriority, marker, maxresults, accept,
+                context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -4707,6 +4921,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param marker A string value that identifies the portion of the list of containers to be returned with the next
      * listing operation. The operation returns the NextMarker value within the response body if the listing operation
      * did not return all containers remaining to be listed with the current page. The NextMarker value can be used as
@@ -4726,10 +4943,11 @@ public final class PageBlobsImpl {
     public Mono<PageList> getPageRangesDiffAsync(String containerName, String blob, String snapshot, Integer timeout,
         String prevsnapshot, String prevSnapshotUrl, String range, String leaseId, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        String marker, Integer maxresults) {
+        Integer requestPriority, String marker, Integer maxresults) {
         return getPageRangesDiffWithResponseAsync(containerName, blob, snapshot, timeout, prevsnapshot, prevSnapshotUrl,
-            range, leaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, marker,
-            maxresults).onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
+            range, leaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId,
+            requestPriority, marker, maxresults)
+                .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(res -> Mono.justOrEmpty(res.getValue()));
     }
 
@@ -4765,6 +4983,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param marker A string value that identifies the portion of the list of containers to be returned with the next
      * listing operation. The operation returns the NextMarker value within the response body if the listing operation
      * did not return all containers remaining to be listed with the current page. The NextMarker value can be used as
@@ -4785,10 +5006,11 @@ public final class PageBlobsImpl {
     public Mono<PageList> getPageRangesDiffAsync(String containerName, String blob, String snapshot, Integer timeout,
         String prevsnapshot, String prevSnapshotUrl, String range, String leaseId, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        String marker, Integer maxresults, Context context) {
+        Integer requestPriority, String marker, Integer maxresults, Context context) {
         return getPageRangesDiffWithResponseAsync(containerName, blob, snapshot, timeout, prevsnapshot, prevSnapshotUrl,
-            range, leaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, marker,
-            maxresults, context).onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
+            range, leaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId,
+            requestPriority, marker, maxresults, context)
+                .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(res -> Mono.justOrEmpty(res.getValue()));
     }
 
@@ -4824,6 +5046,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param marker A string value that identifies the portion of the list of containers to be returned with the next
      * listing operation. The operation returns the NextMarker value within the response body if the listing operation
      * did not return all containers remaining to be listed with the current page. The NextMarker value can be used as
@@ -4843,11 +5068,11 @@ public final class PageBlobsImpl {
     public Mono<Response<PageList>> getPageRangesDiffNoCustomHeadersWithResponseAsync(String containerName, String blob,
         String snapshot, Integer timeout, String prevsnapshot, String prevSnapshotUrl, String range, String leaseId,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String requestId, String marker, Integer maxresults) {
+        String ifTags, String requestId, Integer requestPriority, String marker, Integer maxresults) {
         return FluxUtil
             .withContext(context -> getPageRangesDiffNoCustomHeadersWithResponseAsync(containerName, blob, snapshot,
                 timeout, prevsnapshot, prevSnapshotUrl, range, leaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch,
-                ifNoneMatch, ifTags, requestId, marker, maxresults, context))
+                ifNoneMatch, ifTags, requestId, requestPriority, marker, maxresults, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -4883,6 +5108,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param marker A string value that identifies the portion of the list of containers to be returned with the next
      * listing operation. The operation returns the NextMarker value within the response body if the listing operation
      * did not return all containers remaining to be listed with the current page. The NextMarker value can be used as
@@ -4903,7 +5131,7 @@ public final class PageBlobsImpl {
     public Mono<Response<PageList>> getPageRangesDiffNoCustomHeadersWithResponseAsync(String containerName, String blob,
         String snapshot, Integer timeout, String prevsnapshot, String prevSnapshotUrl, String range, String leaseId,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String requestId, String marker, Integer maxresults, Context context) {
+        String ifTags, String requestId, Integer requestPriority, String marker, Integer maxresults, Context context) {
         final String comp = "pagelist";
         final String accept = "application/xml";
         DateTimeRfc1123 ifModifiedSinceConverted
@@ -4913,7 +5141,8 @@ public final class PageBlobsImpl {
         return service
             .getPageRangesDiffNoCustomHeaders(this.client.getUrl(), containerName, blob, comp, snapshot, timeout,
                 prevsnapshot, prevSnapshotUrl, range, leaseId, ifModifiedSinceConverted, ifUnmodifiedSinceConverted,
-                ifMatch, ifNoneMatch, ifTags, this.client.getVersion(), requestId, marker, maxresults, accept, context)
+                ifMatch, ifNoneMatch, ifTags, this.client.getVersion(), requestId, requestPriority, marker, maxresults,
+                accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -4949,6 +5178,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param marker A string value that identifies the portion of the list of containers to be returned with the next
      * listing operation. The operation returns the NextMarker value within the response body if the listing operation
      * did not return all containers remaining to be listed with the current page. The NextMarker value can be used as
@@ -4969,7 +5201,8 @@ public final class PageBlobsImpl {
     public ResponseBase<PageBlobsGetPageRangesDiffHeaders, PageList> getPageRangesDiffWithResponse(String containerName,
         String blob, String snapshot, Integer timeout, String prevsnapshot, String prevSnapshotUrl, String range,
         String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch, String ifTags, String requestId, String marker, Integer maxresults, Context context) {
+        String ifNoneMatch, String ifTags, String requestId, Integer requestPriority, String marker, Integer maxresults,
+        Context context) {
         try {
             final String comp = "pagelist";
             final String accept = "application/xml";
@@ -4979,7 +5212,8 @@ public final class PageBlobsImpl {
                 = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
             return service.getPageRangesDiffSync(this.client.getUrl(), containerName, blob, comp, snapshot, timeout,
                 prevsnapshot, prevSnapshotUrl, range, leaseId, ifModifiedSinceConverted, ifUnmodifiedSinceConverted,
-                ifMatch, ifNoneMatch, ifTags, this.client.getVersion(), requestId, marker, maxresults, accept, context);
+                ifMatch, ifNoneMatch, ifTags, this.client.getVersion(), requestId, requestPriority, marker, maxresults,
+                accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -5017,6 +5251,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param marker A string value that identifies the portion of the list of containers to be returned with the next
      * listing operation. The operation returns the NextMarker value within the response body if the listing operation
      * did not return all containers remaining to be listed with the current page. The NextMarker value can be used as
@@ -5036,11 +5273,11 @@ public final class PageBlobsImpl {
     public PageList getPageRangesDiff(String containerName, String blob, String snapshot, Integer timeout,
         String prevsnapshot, String prevSnapshotUrl, String range, String leaseId, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        String marker, Integer maxresults) {
+        Integer requestPriority, String marker, Integer maxresults) {
         try {
             return getPageRangesDiffWithResponse(containerName, blob, snapshot, timeout, prevsnapshot, prevSnapshotUrl,
-                range, leaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, marker,
-                maxresults, Context.NONE).getValue();
+                range, leaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId,
+                requestPriority, marker, maxresults, Context.NONE).getValue();
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -5078,6 +5315,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param marker A string value that identifies the portion of the list of containers to be returned with the next
      * listing operation. The operation returns the NextMarker value within the response body if the listing operation
      * did not return all containers remaining to be listed with the current page. The NextMarker value can be used as
@@ -5098,7 +5338,7 @@ public final class PageBlobsImpl {
     public Response<PageList> getPageRangesDiffNoCustomHeadersWithResponse(String containerName, String blob,
         String snapshot, Integer timeout, String prevsnapshot, String prevSnapshotUrl, String range, String leaseId,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String requestId, String marker, Integer maxresults, Context context) {
+        String ifTags, String requestId, Integer requestPriority, String marker, Integer maxresults, Context context) {
         try {
             final String comp = "pagelist";
             final String accept = "application/xml";
@@ -5108,8 +5348,8 @@ public final class PageBlobsImpl {
                 = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
             return service.getPageRangesDiffNoCustomHeadersSync(this.client.getUrl(), containerName, blob, comp,
                 snapshot, timeout, prevsnapshot, prevSnapshotUrl, range, leaseId, ifModifiedSinceConverted,
-                ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags, this.client.getVersion(), requestId, marker,
-                maxresults, accept, context);
+                ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags, this.client.getVersion(), requestId,
+                requestPriority, marker, maxresults, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -5135,6 +5375,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param encryptionScopeParam Parameter group.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -5146,10 +5389,10 @@ public final class PageBlobsImpl {
     public Mono<ResponseBase<PageBlobsResizeHeaders, Void>> resizeWithResponseAsync(String containerName, String blob,
         long blobContentLength, Integer timeout, String leaseId, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        CpkInfo cpkInfo, EncryptionScope encryptionScopeParam) {
+        Integer requestPriority, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam) {
         return FluxUtil
             .withContext(context -> resizeWithResponseAsync(containerName, blob, blobContentLength, timeout, leaseId,
-                ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, cpkInfo,
+                ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, cpkInfo,
                 encryptionScopeParam, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
@@ -5174,6 +5417,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param encryptionScopeParam Parameter group.
      * @param context The context to associate with this operation.
@@ -5186,7 +5432,7 @@ public final class PageBlobsImpl {
     public Mono<ResponseBase<PageBlobsResizeHeaders, Void>> resizeWithResponseAsync(String containerName, String blob,
         long blobContentLength, Integer timeout, String leaseId, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        CpkInfo cpkInfo, EncryptionScope encryptionScopeParam, Context context) {
+        Integer requestPriority, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam, Context context) {
         final String comp = "properties";
         final String accept = "application/xml";
         String encryptionKeyInternal = null;
@@ -5217,7 +5463,7 @@ public final class PageBlobsImpl {
             .resize(this.client.getUrl(), containerName, blob, comp, timeout, leaseId, encryptionKey,
                 encryptionKeySha256, encryptionAlgorithm, encryptionScope, ifModifiedSinceConverted,
                 ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags, blobContentLength, this.client.getVersion(),
-                requestId, accept, context)
+                requestId, requestPriority, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -5241,6 +5487,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param encryptionScopeParam Parameter group.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -5251,9 +5500,10 @@ public final class PageBlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Void> resizeAsync(String containerName, String blob, long blobContentLength, Integer timeout,
         String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch, String ifTags, String requestId, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam) {
+        String ifNoneMatch, String ifTags, String requestId, Integer requestPriority, CpkInfo cpkInfo,
+        EncryptionScope encryptionScopeParam) {
         return resizeWithResponseAsync(containerName, blob, blobContentLength, timeout, leaseId, ifModifiedSince,
-            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, cpkInfo, encryptionScopeParam)
+            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, cpkInfo, encryptionScopeParam)
                 .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
@@ -5278,6 +5528,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param encryptionScopeParam Parameter group.
      * @param context The context to associate with this operation.
@@ -5289,11 +5542,11 @@ public final class PageBlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Void> resizeAsync(String containerName, String blob, long blobContentLength, Integer timeout,
         String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch, String ifTags, String requestId, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam,
-        Context context) {
+        String ifNoneMatch, String ifTags, String requestId, Integer requestPriority, CpkInfo cpkInfo,
+        EncryptionScope encryptionScopeParam, Context context) {
         return resizeWithResponseAsync(containerName, blob, blobContentLength, timeout, leaseId, ifModifiedSince,
-            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, cpkInfo, encryptionScopeParam, context)
-                .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
+            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, cpkInfo, encryptionScopeParam,
+            context).onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
 
@@ -5317,6 +5570,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param encryptionScopeParam Parameter group.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -5328,11 +5584,11 @@ public final class PageBlobsImpl {
     public Mono<Response<Void>> resizeNoCustomHeadersWithResponseAsync(String containerName, String blob,
         long blobContentLength, Integer timeout, String leaseId, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        CpkInfo cpkInfo, EncryptionScope encryptionScopeParam) {
+        Integer requestPriority, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam) {
         return FluxUtil
             .withContext(context -> resizeNoCustomHeadersWithResponseAsync(containerName, blob, blobContentLength,
-                timeout, leaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, cpkInfo,
-                encryptionScopeParam, context))
+                timeout, leaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId,
+                requestPriority, cpkInfo, encryptionScopeParam, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -5356,6 +5612,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param encryptionScopeParam Parameter group.
      * @param context The context to associate with this operation.
@@ -5368,7 +5627,7 @@ public final class PageBlobsImpl {
     public Mono<Response<Void>> resizeNoCustomHeadersWithResponseAsync(String containerName, String blob,
         long blobContentLength, Integer timeout, String leaseId, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        CpkInfo cpkInfo, EncryptionScope encryptionScopeParam, Context context) {
+        Integer requestPriority, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam, Context context) {
         final String comp = "properties";
         final String accept = "application/xml";
         String encryptionKeyInternal = null;
@@ -5399,7 +5658,7 @@ public final class PageBlobsImpl {
             .resizeNoCustomHeaders(this.client.getUrl(), containerName, blob, comp, timeout, leaseId, encryptionKey,
                 encryptionKeySha256, encryptionAlgorithm, encryptionScope, ifModifiedSinceConverted,
                 ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags, blobContentLength, this.client.getVersion(),
-                requestId, accept, context)
+                requestId, requestPriority, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -5423,6 +5682,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param encryptionScopeParam Parameter group.
      * @param context The context to associate with this operation.
@@ -5435,7 +5697,7 @@ public final class PageBlobsImpl {
     public ResponseBase<PageBlobsResizeHeaders, Void> resizeWithResponse(String containerName, String blob,
         long blobContentLength, Integer timeout, String leaseId, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        CpkInfo cpkInfo, EncryptionScope encryptionScopeParam, Context context) {
+        Integer requestPriority, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam, Context context) {
         try {
             final String comp = "properties";
             final String accept = "application/xml";
@@ -5466,7 +5728,7 @@ public final class PageBlobsImpl {
             return service.resizeSync(this.client.getUrl(), containerName, blob, comp, timeout, leaseId, encryptionKey,
                 encryptionKeySha256, encryptionAlgorithm, encryptionScope, ifModifiedSinceConverted,
                 ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags, blobContentLength, this.client.getVersion(),
-                requestId, accept, context);
+                requestId, requestPriority, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -5492,6 +5754,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param encryptionScopeParam Parameter group.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
@@ -5501,9 +5766,10 @@ public final class PageBlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public void resize(String containerName, String blob, long blobContentLength, Integer timeout, String leaseId,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String requestId, CpkInfo cpkInfo, EncryptionScope encryptionScopeParam) {
+        String ifTags, String requestId, Integer requestPriority, CpkInfo cpkInfo,
+        EncryptionScope encryptionScopeParam) {
         resizeWithResponse(containerName, blob, blobContentLength, timeout, leaseId, ifModifiedSince, ifUnmodifiedSince,
-            ifMatch, ifNoneMatch, ifTags, requestId, cpkInfo, encryptionScopeParam, Context.NONE);
+            ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, cpkInfo, encryptionScopeParam, Context.NONE);
     }
 
     /**
@@ -5526,6 +5792,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param cpkInfo Parameter group.
      * @param encryptionScopeParam Parameter group.
      * @param context The context to associate with this operation.
@@ -5537,7 +5806,7 @@ public final class PageBlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Response<Void> resizeNoCustomHeadersWithResponse(String containerName, String blob, long blobContentLength,
         Integer timeout, String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince,
-        String ifMatch, String ifNoneMatch, String ifTags, String requestId, CpkInfo cpkInfo,
+        String ifMatch, String ifNoneMatch, String ifTags, String requestId, Integer requestPriority, CpkInfo cpkInfo,
         EncryptionScope encryptionScopeParam, Context context) {
         try {
             final String comp = "properties";
@@ -5569,7 +5838,7 @@ public final class PageBlobsImpl {
             return service.resizeNoCustomHeadersSync(this.client.getUrl(), containerName, blob, comp, timeout, leaseId,
                 encryptionKey, encryptionKeySha256, encryptionAlgorithm, encryptionScope, ifModifiedSinceConverted,
                 ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags, blobContentLength, this.client.getVersion(),
-                requestId, accept, context);
+                requestId, requestPriority, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -5598,6 +5867,9 @@ public final class PageBlobsImpl {
      * use to track requests. The value of the sequence number must be between 0 and 2^63 - 1.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -5607,11 +5879,11 @@ public final class PageBlobsImpl {
     public Mono<ResponseBase<PageBlobsUpdateSequenceNumberHeaders, Void>> updateSequenceNumberWithResponseAsync(
         String containerName, String blob, SequenceNumberActionType sequenceNumberAction, Integer timeout,
         String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch, String ifTags, Long blobSequenceNumber, String requestId) {
+        String ifNoneMatch, String ifTags, Long blobSequenceNumber, String requestId, Integer requestPriority) {
         return FluxUtil
             .withContext(context -> updateSequenceNumberWithResponseAsync(containerName, blob, sequenceNumberAction,
                 timeout, leaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, blobSequenceNumber,
-                requestId, context))
+                requestId, requestPriority, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -5638,6 +5910,9 @@ public final class PageBlobsImpl {
      * use to track requests. The value of the sequence number must be between 0 and 2^63 - 1.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -5648,17 +5923,17 @@ public final class PageBlobsImpl {
     public Mono<ResponseBase<PageBlobsUpdateSequenceNumberHeaders, Void>> updateSequenceNumberWithResponseAsync(
         String containerName, String blob, SequenceNumberActionType sequenceNumberAction, Integer timeout,
         String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch, String ifTags, Long blobSequenceNumber, String requestId, Context context) {
+        String ifNoneMatch, String ifTags, Long blobSequenceNumber, String requestId, Integer requestPriority,
+        Context context) {
         final String comp = "properties";
         final String accept = "application/xml";
         DateTimeRfc1123 ifModifiedSinceConverted
             = ifModifiedSince == null ? null : new DateTimeRfc1123(ifModifiedSince);
         DateTimeRfc1123 ifUnmodifiedSinceConverted
             = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
-        return service
-            .updateSequenceNumber(this.client.getUrl(), containerName, blob, comp, timeout, leaseId,
-                ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
-                sequenceNumberAction, blobSequenceNumber, this.client.getVersion(), requestId, accept, context)
+        return service.updateSequenceNumber(this.client.getUrl(), containerName, blob, comp, timeout, leaseId,
+            ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags, sequenceNumberAction,
+            blobSequenceNumber, this.client.getVersion(), requestId, requestPriority, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -5685,6 +5960,9 @@ public final class PageBlobsImpl {
      * use to track requests. The value of the sequence number must be between 0 and 2^63 - 1.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -5694,10 +5972,10 @@ public final class PageBlobsImpl {
     public Mono<Void> updateSequenceNumberAsync(String containerName, String blob,
         SequenceNumberActionType sequenceNumberAction, Integer timeout, String leaseId, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, Long blobSequenceNumber,
-        String requestId) {
+        String requestId, Integer requestPriority) {
         return updateSequenceNumberWithResponseAsync(containerName, blob, sequenceNumberAction, timeout, leaseId,
-            ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, blobSequenceNumber, requestId)
-                .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
+            ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, blobSequenceNumber, requestId,
+            requestPriority).onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
 
@@ -5724,6 +6002,9 @@ public final class PageBlobsImpl {
      * use to track requests. The value of the sequence number must be between 0 and 2^63 - 1.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -5734,9 +6015,10 @@ public final class PageBlobsImpl {
     public Mono<Void> updateSequenceNumberAsync(String containerName, String blob,
         SequenceNumberActionType sequenceNumberAction, Integer timeout, String leaseId, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, Long blobSequenceNumber,
-        String requestId, Context context) {
+        String requestId, Integer requestPriority, Context context) {
         return updateSequenceNumberWithResponseAsync(containerName, blob, sequenceNumberAction, timeout, leaseId,
-            ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, blobSequenceNumber, requestId, context)
+            ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, blobSequenceNumber, requestId,
+            requestPriority, context)
                 .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
@@ -5764,6 +6046,9 @@ public final class PageBlobsImpl {
      * use to track requests. The value of the sequence number must be between 0 and 2^63 - 1.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -5773,11 +6058,11 @@ public final class PageBlobsImpl {
     public Mono<Response<Void>> updateSequenceNumberNoCustomHeadersWithResponseAsync(String containerName, String blob,
         SequenceNumberActionType sequenceNumberAction, Integer timeout, String leaseId, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, Long blobSequenceNumber,
-        String requestId) {
+        String requestId, Integer requestPriority) {
         return FluxUtil
             .withContext(context -> updateSequenceNumberNoCustomHeadersWithResponseAsync(containerName, blob,
                 sequenceNumberAction, timeout, leaseId, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch,
-                ifTags, blobSequenceNumber, requestId, context))
+                ifTags, blobSequenceNumber, requestId, requestPriority, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -5804,6 +6089,9 @@ public final class PageBlobsImpl {
      * use to track requests. The value of the sequence number must be between 0 and 2^63 - 1.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -5814,7 +6102,7 @@ public final class PageBlobsImpl {
     public Mono<Response<Void>> updateSequenceNumberNoCustomHeadersWithResponseAsync(String containerName, String blob,
         SequenceNumberActionType sequenceNumberAction, Integer timeout, String leaseId, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, Long blobSequenceNumber,
-        String requestId, Context context) {
+        String requestId, Integer requestPriority, Context context) {
         final String comp = "properties";
         final String accept = "application/xml";
         DateTimeRfc1123 ifModifiedSinceConverted
@@ -5824,7 +6112,8 @@ public final class PageBlobsImpl {
         return service
             .updateSequenceNumberNoCustomHeaders(this.client.getUrl(), containerName, blob, comp, timeout, leaseId,
                 ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
-                sequenceNumberAction, blobSequenceNumber, this.client.getVersion(), requestId, accept, context)
+                sequenceNumberAction, blobSequenceNumber, this.client.getVersion(), requestId, requestPriority, accept,
+                context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -5851,6 +6140,9 @@ public final class PageBlobsImpl {
      * use to track requests. The value of the sequence number must be between 0 and 2^63 - 1.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -5861,7 +6153,8 @@ public final class PageBlobsImpl {
     public ResponseBase<PageBlobsUpdateSequenceNumberHeaders, Void> updateSequenceNumberWithResponse(
         String containerName, String blob, SequenceNumberActionType sequenceNumberAction, Integer timeout,
         String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch,
-        String ifNoneMatch, String ifTags, Long blobSequenceNumber, String requestId, Context context) {
+        String ifNoneMatch, String ifTags, Long blobSequenceNumber, String requestId, Integer requestPriority,
+        Context context) {
         try {
             final String comp = "properties";
             final String accept = "application/xml";
@@ -5871,7 +6164,8 @@ public final class PageBlobsImpl {
                 = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
             return service.updateSequenceNumberSync(this.client.getUrl(), containerName, blob, comp, timeout, leaseId,
                 ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
-                sequenceNumberAction, blobSequenceNumber, this.client.getVersion(), requestId, accept, context);
+                sequenceNumberAction, blobSequenceNumber, this.client.getVersion(), requestId, requestPriority, accept,
+                context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -5900,6 +6194,9 @@ public final class PageBlobsImpl {
      * use to track requests. The value of the sequence number must be between 0 and 2^63 - 1.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -5907,9 +6204,11 @@ public final class PageBlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public void updateSequenceNumber(String containerName, String blob, SequenceNumberActionType sequenceNumberAction,
         Integer timeout, String leaseId, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince,
-        String ifMatch, String ifNoneMatch, String ifTags, Long blobSequenceNumber, String requestId) {
+        String ifMatch, String ifNoneMatch, String ifTags, Long blobSequenceNumber, String requestId,
+        Integer requestPriority) {
         updateSequenceNumberWithResponse(containerName, blob, sequenceNumberAction, timeout, leaseId, ifModifiedSince,
-            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, blobSequenceNumber, requestId, Context.NONE);
+            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, blobSequenceNumber, requestId, requestPriority,
+            Context.NONE);
     }
 
     /**
@@ -5935,6 +6234,9 @@ public final class PageBlobsImpl {
      * use to track requests. The value of the sequence number must be between 0 and 2^63 - 1.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -5945,7 +6247,7 @@ public final class PageBlobsImpl {
     public Response<Void> updateSequenceNumberNoCustomHeadersWithResponse(String containerName, String blob,
         SequenceNumberActionType sequenceNumberAction, Integer timeout, String leaseId, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, Long blobSequenceNumber,
-        String requestId, Context context) {
+        String requestId, Integer requestPriority, Context context) {
         try {
             final String comp = "properties";
             final String accept = "application/xml";
@@ -5955,7 +6257,8 @@ public final class PageBlobsImpl {
                 = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
             return service.updateSequenceNumberNoCustomHeadersSync(this.client.getUrl(), containerName, blob, comp,
                 timeout, leaseId, ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags,
-                sequenceNumberAction, blobSequenceNumber, this.client.getVersion(), requestId, accept, context);
+                sequenceNumberAction, blobSequenceNumber, this.client.getVersion(), requestId, requestPriority, accept,
+                context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -5984,6 +6287,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -5992,10 +6298,11 @@ public final class PageBlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<ResponseBase<PageBlobsCopyIncrementalHeaders, Void>> copyIncrementalWithResponseAsync(
         String containerName, String blob, String copySource, Integer timeout, OffsetDateTime ifModifiedSince,
-        OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId) {
+        OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
+        Integer requestPriority) {
         return FluxUtil
             .withContext(context -> copyIncrementalWithResponseAsync(containerName, blob, copySource, timeout,
-                ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, context))
+                ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -6022,6 +6329,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -6032,7 +6342,7 @@ public final class PageBlobsImpl {
     public Mono<ResponseBase<PageBlobsCopyIncrementalHeaders, Void>> copyIncrementalWithResponseAsync(
         String containerName, String blob, String copySource, Integer timeout, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        Context context) {
+        Integer requestPriority, Context context) {
         final String comp = "incrementalcopy";
         final String accept = "application/xml";
         DateTimeRfc1123 ifModifiedSinceConverted
@@ -6042,7 +6352,7 @@ public final class PageBlobsImpl {
         return service
             .copyIncremental(this.client.getUrl(), containerName, blob, comp, timeout, ifModifiedSinceConverted,
                 ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags, copySource, this.client.getVersion(),
-                requestId, accept, context)
+                requestId, requestPriority, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -6069,6 +6379,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -6077,9 +6390,9 @@ public final class PageBlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Void> copyIncrementalAsync(String containerName, String blob, String copySource, Integer timeout,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String requestId) {
+        String ifTags, String requestId, Integer requestPriority) {
         return copyIncrementalWithResponseAsync(containerName, blob, copySource, timeout, ifModifiedSince,
-            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId)
+            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority)
                 .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
@@ -6107,6 +6420,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -6116,9 +6432,9 @@ public final class PageBlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Void> copyIncrementalAsync(String containerName, String blob, String copySource, Integer timeout,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String requestId, Context context) {
+        String ifTags, String requestId, Integer requestPriority, Context context) {
         return copyIncrementalWithResponseAsync(containerName, blob, copySource, timeout, ifModifiedSince,
-            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, context)
+            ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, context)
                 .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException)
                 .flatMap(ignored -> Mono.empty());
     }
@@ -6146,6 +6462,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -6154,10 +6473,11 @@ public final class PageBlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<Void>> copyIncrementalNoCustomHeadersWithResponseAsync(String containerName, String blob,
         String copySource, Integer timeout, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince,
-        String ifMatch, String ifNoneMatch, String ifTags, String requestId) {
+        String ifMatch, String ifNoneMatch, String ifTags, String requestId, Integer requestPriority) {
         return FluxUtil
             .withContext(context -> copyIncrementalNoCustomHeadersWithResponseAsync(containerName, blob, copySource,
-                timeout, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, context))
+                timeout, ifModifiedSince, ifUnmodifiedSince, ifMatch, ifNoneMatch, ifTags, requestId, requestPriority,
+                context))
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -6184,6 +6504,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -6193,7 +6516,7 @@ public final class PageBlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<Response<Void>> copyIncrementalNoCustomHeadersWithResponseAsync(String containerName, String blob,
         String copySource, Integer timeout, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince,
-        String ifMatch, String ifNoneMatch, String ifTags, String requestId, Context context) {
+        String ifMatch, String ifNoneMatch, String ifTags, String requestId, Integer requestPriority, Context context) {
         final String comp = "incrementalcopy";
         final String accept = "application/xml";
         DateTimeRfc1123 ifModifiedSinceConverted
@@ -6203,7 +6526,7 @@ public final class PageBlobsImpl {
         return service
             .copyIncrementalNoCustomHeaders(this.client.getUrl(), containerName, blob, comp, timeout,
                 ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags, copySource,
-                this.client.getVersion(), requestId, accept, context)
+                this.client.getVersion(), requestId, requestPriority, accept, context)
             .onErrorMap(BlobStorageExceptionInternal.class, ModelHelper::mapToBlobStorageException);
     }
 
@@ -6230,6 +6553,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -6240,7 +6566,7 @@ public final class PageBlobsImpl {
     public ResponseBase<PageBlobsCopyIncrementalHeaders, Void> copyIncrementalWithResponse(String containerName,
         String blob, String copySource, Integer timeout, OffsetDateTime ifModifiedSince,
         OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch, String ifTags, String requestId,
-        Context context) {
+        Integer requestPriority, Context context) {
         try {
             final String comp = "incrementalcopy";
             final String accept = "application/xml";
@@ -6250,7 +6576,7 @@ public final class PageBlobsImpl {
                 = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
             return service.copyIncrementalSync(this.client.getUrl(), containerName, blob, comp, timeout,
                 ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags, copySource,
-                this.client.getVersion(), requestId, accept, context);
+                this.client.getVersion(), requestId, requestPriority, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
@@ -6279,6 +6605,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
      * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
@@ -6286,9 +6615,9 @@ public final class PageBlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public void copyIncremental(String containerName, String blob, String copySource, Integer timeout,
         OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince, String ifMatch, String ifNoneMatch,
-        String ifTags, String requestId) {
+        String ifTags, String requestId, Integer requestPriority) {
         copyIncrementalWithResponse(containerName, blob, copySource, timeout, ifModifiedSince, ifUnmodifiedSince,
-            ifMatch, ifNoneMatch, ifTags, requestId, Context.NONE);
+            ifMatch, ifNoneMatch, ifTags, requestId, requestPriority, Context.NONE);
     }
 
     /**
@@ -6314,6 +6643,9 @@ public final class PageBlobsImpl {
      * @param ifTags Specify a SQL where clause on blob tags to operate only on blobs with a matching value.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the request priority from 0 through 7. Priority 0 is the highest priority, 3 is
+     * the default priority, and 7 is the lowest priority. Integers outside this range do not cause the request to fail;
+     * the service uses priority 3 instead.
      * @param context The context to associate with this operation.
      * @throws IllegalArgumentException thrown if parameters fail the validation.
      * @throws BlobStorageExceptionInternal thrown if the request is rejected by server.
@@ -6323,7 +6655,7 @@ public final class PageBlobsImpl {
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Response<Void> copyIncrementalNoCustomHeadersWithResponse(String containerName, String blob,
         String copySource, Integer timeout, OffsetDateTime ifModifiedSince, OffsetDateTime ifUnmodifiedSince,
-        String ifMatch, String ifNoneMatch, String ifTags, String requestId, Context context) {
+        String ifMatch, String ifNoneMatch, String ifTags, String requestId, Integer requestPriority, Context context) {
         try {
             final String comp = "incrementalcopy";
             final String accept = "application/xml";
@@ -6333,7 +6665,7 @@ public final class PageBlobsImpl {
                 = ifUnmodifiedSince == null ? null : new DateTimeRfc1123(ifUnmodifiedSince);
             return service.copyIncrementalNoCustomHeadersSync(this.client.getUrl(), containerName, blob, comp, timeout,
                 ifModifiedSinceConverted, ifUnmodifiedSinceConverted, ifMatch, ifNoneMatch, ifTags, copySource,
-                this.client.getVersion(), requestId, accept, context);
+                this.client.getVersion(), requestId, requestPriority, accept, context);
         } catch (BlobStorageExceptionInternal internalException) {
             throw ModelHelper.mapToBlobStorageException(internalException);
         }
