@@ -68,7 +68,8 @@ public final class ServicesImpl {
         Mono<ResponseBase<ServicesListFileSystemsHeaders, FileSystemList>> listFileSystems(@HostParam("url") String url,
             @QueryParam("resource") String resource, @QueryParam("prefix") String prefix,
             @QueryParam("continuation") String continuation, @QueryParam("maxResults") Integer maxResults,
-            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("Accept") String accept, Context context);
 
         @Get("/")
@@ -77,7 +78,8 @@ public final class ServicesImpl {
         Mono<Response<FileSystemList>> listFileSystemsNoCustomHeaders(@HostParam("url") String url,
             @QueryParam("resource") String resource, @QueryParam("prefix") String prefix,
             @QueryParam("continuation") String continuation, @QueryParam("maxResults") Integer maxResults,
-            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("Accept") String accept, Context context);
 
         @Get("/")
@@ -86,7 +88,8 @@ public final class ServicesImpl {
         ResponseBase<ServicesListFileSystemsHeaders, FileSystemList> listFileSystemsSync(@HostParam("url") String url,
             @QueryParam("resource") String resource, @QueryParam("prefix") String prefix,
             @QueryParam("continuation") String continuation, @QueryParam("maxResults") Integer maxResults,
-            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("Accept") String accept, Context context);
 
         @Get("/")
@@ -95,7 +98,8 @@ public final class ServicesImpl {
         Response<FileSystemList> listFileSystemsNoCustomHeadersSync(@HostParam("url") String url,
             @QueryParam("resource") String resource, @QueryParam("prefix") String prefix,
             @QueryParam("continuation") String continuation, @QueryParam("maxResults") Integer maxResults,
-            @HeaderParam("x-ms-client-request-id") String requestId, @QueryParam("timeout") Integer timeout,
+            @HeaderParam("x-ms-client-request-id") String requestId,
+            @HeaderParam("x-ms-request-priority") Integer requestPriority, @QueryParam("timeout") Integer timeout,
             @HeaderParam("x-ms-version") String version, @HeaderParam("Accept") String accept, Context context);
     }
 
@@ -113,6 +117,8 @@ public final class ServicesImpl {
      * than 5,000, the response will include up to 5,000 items.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -123,12 +129,12 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<PagedResponse<FileSystem>> listFileSystemsSinglePageAsync(String prefix, String continuation,
-        Integer maxResults, String requestId, Integer timeout) {
+        Integer maxResults, String requestId, Integer requestPriority, Integer timeout) {
         final String resource = "account";
         final String accept = "application/json";
         return FluxUtil
             .withContext(context -> service.listFileSystems(this.client.getUrl(), resource, prefix, continuation,
-                maxResults, requestId, timeout, this.client.getVersion(), accept, context))
+                maxResults, requestId, requestPriority, timeout, this.client.getVersion(), accept, context))
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException)
             .map(res -> new PagedResponseBase<>(res.getRequest(), res.getStatusCode(), res.getHeaders(),
                 res.getValue().getFilesystems(), null, res.getDeserializedHeaders()));
@@ -148,6 +154,8 @@ public final class ServicesImpl {
      * than 5,000, the response will include up to 5,000 items.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -159,12 +167,12 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<PagedResponse<FileSystem>> listFileSystemsSinglePageAsync(String prefix, String continuation,
-        Integer maxResults, String requestId, Integer timeout, Context context) {
+        Integer maxResults, String requestId, Integer requestPriority, Integer timeout, Context context) {
         final String resource = "account";
         final String accept = "application/json";
         return service
-            .listFileSystems(this.client.getUrl(), resource, prefix, continuation, maxResults, requestId, timeout,
-                this.client.getVersion(), accept, context)
+            .listFileSystems(this.client.getUrl(), resource, prefix, continuation, maxResults, requestId,
+                requestPriority, timeout, this.client.getVersion(), accept, context)
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException)
             .map(res -> new PagedResponseBase<>(res.getRequest(), res.getStatusCode(), res.getHeaders(),
                 res.getValue().getFilesystems(), null, res.getDeserializedHeaders()));
@@ -184,6 +192,8 @@ public final class ServicesImpl {
      * than 5,000, the response will include up to 5,000 items.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -194,9 +204,9 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.COLLECTION)
     public PagedFlux<FileSystem> listFileSystemsAsync(String prefix, String continuation, Integer maxResults,
-        String requestId, Integer timeout) {
-        return new PagedFlux<>(
-            () -> listFileSystemsSinglePageAsync(prefix, continuation, maxResults, requestId, timeout));
+        String requestId, Integer requestPriority, Integer timeout) {
+        return new PagedFlux<>(() -> listFileSystemsSinglePageAsync(prefix, continuation, maxResults, requestId,
+            requestPriority, timeout));
     }
 
     /**
@@ -213,6 +223,8 @@ public final class ServicesImpl {
      * than 5,000, the response will include up to 5,000 items.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -224,9 +236,9 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.COLLECTION)
     public PagedFlux<FileSystem> listFileSystemsAsync(String prefix, String continuation, Integer maxResults,
-        String requestId, Integer timeout, Context context) {
-        return new PagedFlux<>(
-            () -> listFileSystemsSinglePageAsync(prefix, continuation, maxResults, requestId, timeout, context));
+        String requestId, Integer requestPriority, Integer timeout, Context context) {
+        return new PagedFlux<>(() -> listFileSystemsSinglePageAsync(prefix, continuation, maxResults, requestId,
+            requestPriority, timeout, context));
     }
 
     /**
@@ -243,6 +255,8 @@ public final class ServicesImpl {
      * than 5,000, the response will include up to 5,000 items.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -253,12 +267,13 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<PagedResponse<FileSystem>> listFileSystemsNoCustomHeadersSinglePageAsync(String prefix,
-        String continuation, Integer maxResults, String requestId, Integer timeout) {
+        String continuation, Integer maxResults, String requestId, Integer requestPriority, Integer timeout) {
         final String resource = "account";
         final String accept = "application/json";
         return FluxUtil
-            .withContext(context -> service.listFileSystemsNoCustomHeaders(this.client.getUrl(), resource, prefix,
-                continuation, maxResults, requestId, timeout, this.client.getVersion(), accept, context))
+            .withContext(
+                context -> service.listFileSystemsNoCustomHeaders(this.client.getUrl(), resource, prefix, continuation,
+                    maxResults, requestId, requestPriority, timeout, this.client.getVersion(), accept, context))
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException)
             .map(res -> new PagedResponseBase<>(res.getRequest(), res.getStatusCode(), res.getHeaders(),
                 res.getValue().getFilesystems(), null, null));
@@ -278,6 +293,8 @@ public final class ServicesImpl {
      * than 5,000, the response will include up to 5,000 items.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -289,12 +306,13 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public Mono<PagedResponse<FileSystem>> listFileSystemsNoCustomHeadersSinglePageAsync(String prefix,
-        String continuation, Integer maxResults, String requestId, Integer timeout, Context context) {
+        String continuation, Integer maxResults, String requestId, Integer requestPriority, Integer timeout,
+        Context context) {
         final String resource = "account";
         final String accept = "application/json";
         return service
             .listFileSystemsNoCustomHeaders(this.client.getUrl(), resource, prefix, continuation, maxResults, requestId,
-                timeout, this.client.getVersion(), accept, context)
+                requestPriority, timeout, this.client.getVersion(), accept, context)
             .onErrorMap(DataLakeStorageExceptionInternal.class, ModelHelper::mapToDataLakeStorageException)
             .map(res -> new PagedResponseBase<>(res.getRequest(), res.getStatusCode(), res.getHeaders(),
                 res.getValue().getFilesystems(), null, null));
@@ -314,6 +332,8 @@ public final class ServicesImpl {
      * than 5,000, the response will include up to 5,000 items.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -324,39 +344,9 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.COLLECTION)
     public PagedFlux<FileSystem> listFileSystemsNoCustomHeadersAsync(String prefix, String continuation,
-        Integer maxResults, String requestId, Integer timeout) {
-        return new PagedFlux<>(
-            () -> listFileSystemsNoCustomHeadersSinglePageAsync(prefix, continuation, maxResults, requestId, timeout));
-    }
-
-    /**
-     * List FileSystems
-     *
-     * List filesystems and their properties in given account.
-     *
-     * @param prefix Filters results to filesystems within the specified prefix.
-     * @param continuation Optional. When deleting a directory, the number of paths that are deleted with each
-     * invocation is limited. If the number of paths to be deleted exceeds this limit, a continuation token is returned
-     * in this response header. When a continuation token is returned in the response, it must be specified in a
-     * subsequent invocation of the delete operation to continue deleting the directory.
-     * @param maxResults An optional value that specifies the maximum number of items to return. If omitted or greater
-     * than 5,000, the response will include up to 5,000 items.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param context The context to associate with this operation.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws DataLakeStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return the paginated response with {@link PagedFlux}.
-     */
-    @ServiceMethod(returns = ReturnType.COLLECTION)
-    public PagedFlux<FileSystem> listFileSystemsNoCustomHeadersAsync(String prefix, String continuation,
-        Integer maxResults, String requestId, Integer timeout, Context context) {
+        Integer maxResults, String requestId, Integer requestPriority, Integer timeout) {
         return new PagedFlux<>(() -> listFileSystemsNoCustomHeadersSinglePageAsync(prefix, continuation, maxResults,
-            requestId, timeout, context));
+            requestId, requestPriority, timeout));
     }
 
     /**
@@ -373,6 +363,40 @@ public final class ServicesImpl {
      * than 5,000, the response will include up to 5,000 items.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param context The context to associate with this operation.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws DataLakeStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return the paginated response with {@link PagedFlux}.
+     */
+    @ServiceMethod(returns = ReturnType.COLLECTION)
+    public PagedFlux<FileSystem> listFileSystemsNoCustomHeadersAsync(String prefix, String continuation,
+        Integer maxResults, String requestId, Integer requestPriority, Integer timeout, Context context) {
+        return new PagedFlux<>(() -> listFileSystemsNoCustomHeadersSinglePageAsync(prefix, continuation, maxResults,
+            requestId, requestPriority, timeout, context));
+    }
+
+    /**
+     * List FileSystems
+     *
+     * List filesystems and their properties in given account.
+     *
+     * @param prefix Filters results to filesystems within the specified prefix.
+     * @param continuation Optional. When deleting a directory, the number of paths that are deleted with each
+     * invocation is limited. If the number of paths to be deleted exceeds this limit, a continuation token is returned
+     * in this response header. When a continuation token is returned in the response, it must be specified in a
+     * subsequent invocation of the delete operation to continue deleting the directory.
+     * @param maxResults An optional value that specifies the maximum number of items to return. If omitted or greater
+     * than 5,000, the response will include up to 5,000 items.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -383,13 +407,13 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public PagedResponse<FileSystem> listFileSystemsSinglePage(String prefix, String continuation, Integer maxResults,
-        String requestId, Integer timeout) {
+        String requestId, Integer requestPriority, Integer timeout) {
         try {
             final String resource = "account";
             final String accept = "application/json";
             ResponseBase<ServicesListFileSystemsHeaders, FileSystemList> res
                 = service.listFileSystemsSync(this.client.getUrl(), resource, prefix, continuation, maxResults,
-                    requestId, timeout, this.client.getVersion(), accept, Context.NONE);
+                    requestId, requestPriority, timeout, this.client.getVersion(), accept, Context.NONE);
             return new PagedResponseBase<>(res.getRequest(), res.getStatusCode(), res.getHeaders(),
                 res.getValue().getFilesystems(), null, res.getDeserializedHeaders());
         } catch (DataLakeStorageExceptionInternal internalException) {
@@ -411,6 +435,8 @@ public final class ServicesImpl {
      * than 5,000, the response will include up to 5,000 items.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -422,13 +448,13 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public PagedResponse<FileSystem> listFileSystemsSinglePage(String prefix, String continuation, Integer maxResults,
-        String requestId, Integer timeout, Context context) {
+        String requestId, Integer requestPriority, Integer timeout, Context context) {
         try {
             final String resource = "account";
             final String accept = "application/json";
             ResponseBase<ServicesListFileSystemsHeaders, FileSystemList> res
                 = service.listFileSystemsSync(this.client.getUrl(), resource, prefix, continuation, maxResults,
-                    requestId, timeout, this.client.getVersion(), accept, context);
+                    requestId, requestPriority, timeout, this.client.getVersion(), accept, context);
             return new PagedResponseBase<>(res.getRequest(), res.getStatusCode(), res.getHeaders(),
                 res.getValue().getFilesystems(), null, res.getDeserializedHeaders());
         } catch (DataLakeStorageExceptionInternal internalException) {
@@ -450,6 +476,8 @@ public final class ServicesImpl {
      * than 5,000, the response will include up to 5,000 items.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -460,9 +488,9 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.COLLECTION)
     public PagedIterable<FileSystem> listFileSystems(String prefix, String continuation, Integer maxResults,
-        String requestId, Integer timeout) {
+        String requestId, Integer requestPriority, Integer timeout) {
         return new PagedIterable<>(
-            () -> listFileSystemsSinglePage(prefix, continuation, maxResults, requestId, timeout));
+            () -> listFileSystemsSinglePage(prefix, continuation, maxResults, requestId, requestPriority, timeout));
     }
 
     /**
@@ -479,6 +507,8 @@ public final class ServicesImpl {
      * than 5,000, the response will include up to 5,000 items.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -490,9 +520,9 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.COLLECTION)
     public PagedIterable<FileSystem> listFileSystems(String prefix, String continuation, Integer maxResults,
-        String requestId, Integer timeout, Context context) {
-        return new PagedIterable<>(
-            () -> listFileSystemsSinglePage(prefix, continuation, maxResults, requestId, timeout, context));
+        String requestId, Integer requestPriority, Integer timeout, Context context) {
+        return new PagedIterable<>(() -> listFileSystemsSinglePage(prefix, continuation, maxResults, requestId,
+            requestPriority, timeout, context));
     }
 
     /**
@@ -509,6 +539,8 @@ public final class ServicesImpl {
      * than 5,000, the response will include up to 5,000 items.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -519,12 +551,13 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public PagedResponse<FileSystem> listFileSystemsNoCustomHeadersSinglePage(String prefix, String continuation,
-        Integer maxResults, String requestId, Integer timeout) {
+        Integer maxResults, String requestId, Integer requestPriority, Integer timeout) {
         try {
             final String resource = "account";
             final String accept = "application/json";
-            Response<FileSystemList> res = service.listFileSystemsNoCustomHeadersSync(this.client.getUrl(), resource,
-                prefix, continuation, maxResults, requestId, timeout, this.client.getVersion(), accept, Context.NONE);
+            Response<FileSystemList> res
+                = service.listFileSystemsNoCustomHeadersSync(this.client.getUrl(), resource, prefix, continuation,
+                    maxResults, requestId, requestPriority, timeout, this.client.getVersion(), accept, Context.NONE);
             return new PagedResponseBase<>(res.getRequest(), res.getStatusCode(), res.getHeaders(),
                 res.getValue().getFilesystems(), null, null);
         } catch (DataLakeStorageExceptionInternal internalException) {
@@ -546,6 +579,8 @@ public final class ServicesImpl {
      * than 5,000, the response will include up to 5,000 items.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -557,12 +592,13 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.SINGLE)
     public PagedResponse<FileSystem> listFileSystemsNoCustomHeadersSinglePage(String prefix, String continuation,
-        Integer maxResults, String requestId, Integer timeout, Context context) {
+        Integer maxResults, String requestId, Integer requestPriority, Integer timeout, Context context) {
         try {
             final String resource = "account";
             final String accept = "application/json";
-            Response<FileSystemList> res = service.listFileSystemsNoCustomHeadersSync(this.client.getUrl(), resource,
-                prefix, continuation, maxResults, requestId, timeout, this.client.getVersion(), accept, context);
+            Response<FileSystemList> res
+                = service.listFileSystemsNoCustomHeadersSync(this.client.getUrl(), resource, prefix, continuation,
+                    maxResults, requestId, requestPriority, timeout, this.client.getVersion(), accept, context);
             return new PagedResponseBase<>(res.getRequest(), res.getStatusCode(), res.getHeaders(),
                 res.getValue().getFilesystems(), null, null);
         } catch (DataLakeStorageExceptionInternal internalException) {
@@ -584,6 +620,8 @@ public final class ServicesImpl {
      * than 5,000, the response will include up to 5,000 items.
      * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
      * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
      * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
      * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
      * Timeouts for Blob Service Operations.&lt;/a&gt;.
@@ -594,38 +632,40 @@ public final class ServicesImpl {
      */
     @ServiceMethod(returns = ReturnType.COLLECTION)
     public PagedIterable<FileSystem> listFileSystemsNoCustomHeaders(String prefix, String continuation,
-        Integer maxResults, String requestId, Integer timeout) {
-        return new PagedIterable<>(
-            () -> listFileSystemsNoCustomHeadersSinglePage(prefix, continuation, maxResults, requestId, timeout));
-    }
-
-    /**
-     * List FileSystems
-     *
-     * List filesystems and their properties in given account.
-     *
-     * @param prefix Filters results to filesystems within the specified prefix.
-     * @param continuation Optional. When deleting a directory, the number of paths that are deleted with each
-     * invocation is limited. If the number of paths to be deleted exceeds this limit, a continuation token is returned
-     * in this response header. When a continuation token is returned in the response, it must be specified in a
-     * subsequent invocation of the delete operation to continue deleting the directory.
-     * @param maxResults An optional value that specifies the maximum number of items to return. If omitted or greater
-     * than 5,000, the response will include up to 5,000 items.
-     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
-     * analytics logs when storage analytics logging is enabled.
-     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
-     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
-     * Timeouts for Blob Service Operations.&lt;/a&gt;.
-     * @param context The context to associate with this operation.
-     * @throws IllegalArgumentException thrown if parameters fail the validation.
-     * @throws DataLakeStorageExceptionInternal thrown if the request is rejected by server.
-     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
-     * @return the paginated response with {@link PagedIterable}.
-     */
-    @ServiceMethod(returns = ReturnType.COLLECTION)
-    public PagedIterable<FileSystem> listFileSystemsNoCustomHeaders(String prefix, String continuation,
-        Integer maxResults, String requestId, Integer timeout, Context context) {
+        Integer maxResults, String requestId, Integer requestPriority, Integer timeout) {
         return new PagedIterable<>(() -> listFileSystemsNoCustomHeadersSinglePage(prefix, continuation, maxResults,
-            requestId, timeout, context));
+            requestId, requestPriority, timeout));
+    }
+
+    /**
+     * List FileSystems
+     *
+     * List filesystems and their properties in given account.
+     *
+     * @param prefix Filters results to filesystems within the specified prefix.
+     * @param continuation Optional. When deleting a directory, the number of paths that are deleted with each
+     * invocation is limited. If the number of paths to be deleted exceeds this limit, a continuation token is returned
+     * in this response header. When a continuation token is returned in the response, it must be specified in a
+     * subsequent invocation of the delete operation to continue deleting the directory.
+     * @param maxResults An optional value that specifies the maximum number of items to return. If omitted or greater
+     * than 5,000, the response will include up to 5,000 items.
+     * @param requestId Provides a client-generated, opaque value with a 1 KB character limit that is recorded in the
+     * analytics logs when storage analytics logging is enabled.
+     * @param requestPriority Specifies the requested priority from 0 through 7. Integers outside this range do not
+     * cause the request to fail; the service uses priority 3 instead.
+     * @param timeout The timeout parameter is expressed in seconds. For more information, see &lt;a
+     * href="https://learn.microsoft.com/rest/api/storageservices/setting-timeouts-for-blob-service-operations"&gt;Setting
+     * Timeouts for Blob Service Operations.&lt;/a&gt;.
+     * @param context The context to associate with this operation.
+     * @throws IllegalArgumentException thrown if parameters fail the validation.
+     * @throws DataLakeStorageExceptionInternal thrown if the request is rejected by server.
+     * @throws RuntimeException all other wrapped checked exceptions if the request fails to be sent.
+     * @return the paginated response with {@link PagedIterable}.
+     */
+    @ServiceMethod(returns = ReturnType.COLLECTION)
+    public PagedIterable<FileSystem> listFileSystemsNoCustomHeaders(String prefix, String continuation,
+        Integer maxResults, String requestId, Integer requestPriority, Integer timeout, Context context) {
+        return new PagedIterable<>(() -> listFileSystemsNoCustomHeadersSinglePage(prefix, continuation, maxResults,
+            requestId, requestPriority, timeout, context));
     }
 }
