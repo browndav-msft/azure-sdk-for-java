@@ -41,6 +41,12 @@ public final class AppendBlobsSealHeaders {
     private String xMsRequestId;
 
     /*
+     * The x-ms-request-priority property.
+     */
+    @Generated
+    private Integer xMsRequestPriority;
+
+    /*
      * The x-ms-version property.
      */
     @Generated
@@ -58,6 +64,8 @@ public final class AppendBlobsSealHeaders {
     @Generated
     private Boolean xMsBlobSealed;
 
+    private static final HttpHeaderName X_MS_REQUEST_PRIORITY = HttpHeaderName.fromString("x-ms-request-priority");
+
     private static final HttpHeaderName X_MS_VERSION = HttpHeaderName.fromString("x-ms-version");
 
     private static final HttpHeaderName X_MS_BLOB_SEALED = HttpHeaderName.fromString("x-ms-blob-sealed");
@@ -65,7 +73,7 @@ public final class AppendBlobsSealHeaders {
     // HttpHeaders containing the raw property values.
     /**
      * Creates an instance of AppendBlobsSealHeaders class.
-     * 
+     *
      * @param rawHeaders The raw HttpHeaders that will be used to create the property values.
      */
     public AppendBlobsSealHeaders(HttpHeaders rawHeaders) {
@@ -78,6 +86,12 @@ public final class AppendBlobsSealHeaders {
         }
         this.xMsClientRequestId = rawHeaders.getValue(HttpHeaderName.X_MS_CLIENT_REQUEST_ID);
         this.xMsRequestId = rawHeaders.getValue(HttpHeaderName.X_MS_REQUEST_ID);
+        String xMsRequestPriority = rawHeaders.getValue(X_MS_REQUEST_PRIORITY);
+        if (xMsRequestPriority != null) {
+            this.xMsRequestPriority = Integer.parseInt(xMsRequestPriority);
+        } else {
+            this.xMsRequestPriority = null;
+        }
         this.xMsVersion = rawHeaders.getValue(X_MS_VERSION);
         String date = rawHeaders.getValue(HttpHeaderName.DATE);
         if (date != null) {
@@ -95,7 +109,7 @@ public final class AppendBlobsSealHeaders {
 
     /**
      * Get the eTag property: The ETag property.
-     * 
+     *
      * @return the eTag value.
      */
     @Generated
@@ -105,7 +119,7 @@ public final class AppendBlobsSealHeaders {
 
     /**
      * Set the eTag property: The ETag property.
-     * 
+     *
      * @param eTag the eTag value to set.
      * @return the AppendBlobsSealHeaders object itself.
      */
@@ -117,7 +131,7 @@ public final class AppendBlobsSealHeaders {
 
     /**
      * Get the lastModified property: The Last-Modified property.
-     * 
+     *
      * @return the lastModified value.
      */
     @Generated
@@ -130,7 +144,7 @@ public final class AppendBlobsSealHeaders {
 
     /**
      * Set the lastModified property: The Last-Modified property.
-     * 
+     *
      * @param lastModified the lastModified value to set.
      * @return the AppendBlobsSealHeaders object itself.
      */
@@ -146,7 +160,7 @@ public final class AppendBlobsSealHeaders {
 
     /**
      * Get the xMsClientRequestId property: The x-ms-client-request-id property.
-     * 
+     *
      * @return the xMsClientRequestId value.
      */
     @Generated
@@ -156,7 +170,7 @@ public final class AppendBlobsSealHeaders {
 
     /**
      * Set the xMsClientRequestId property: The x-ms-client-request-id property.
-     * 
+     *
      * @param xMsClientRequestId the xMsClientRequestId value to set.
      * @return the AppendBlobsSealHeaders object itself.
      */
@@ -168,7 +182,7 @@ public final class AppendBlobsSealHeaders {
 
     /**
      * Get the xMsRequestId property: The x-ms-request-id property.
-     * 
+     *
      * @return the xMsRequestId value.
      */
     @Generated
@@ -178,7 +192,7 @@ public final class AppendBlobsSealHeaders {
 
     /**
      * Set the xMsRequestId property: The x-ms-request-id property.
-     * 
+     *
      * @param xMsRequestId the xMsRequestId value to set.
      * @return the AppendBlobsSealHeaders object itself.
      */
@@ -189,8 +203,30 @@ public final class AppendBlobsSealHeaders {
     }
 
     /**
+     * Get the xMsRequestPriority property: The x-ms-request-priority property.
+     *
+     * @return the xMsRequestPriority value.
+     */
+    @Generated
+    public Integer getXMsRequestPriority() {
+        return this.xMsRequestPriority;
+    }
+
+    /**
+     * Set the xMsRequestPriority property: The x-ms-request-priority property.
+     *
+     * @param xMsRequestPriority the xMsRequestPriority value to set.
+     * @return the AppendBlobsSealHeaders object itself.
+     */
+    @Generated
+    public AppendBlobsSealHeaders setXMsRequestPriority(Integer xMsRequestPriority) {
+        this.xMsRequestPriority = xMsRequestPriority;
+        return this;
+    }
+
+    /**
      * Get the xMsVersion property: The x-ms-version property.
-     * 
+     *
      * @return the xMsVersion value.
      */
     @Generated
@@ -200,7 +236,7 @@ public final class AppendBlobsSealHeaders {
 
     /**
      * Set the xMsVersion property: The x-ms-version property.
-     * 
+     *
      * @param xMsVersion the xMsVersion value to set.
      * @return the AppendBlobsSealHeaders object itself.
      */
@@ -212,7 +248,7 @@ public final class AppendBlobsSealHeaders {
 
     /**
      * Get the date property: The Date property.
-     * 
+     *
      * @return the date value.
      */
     @Generated
@@ -225,7 +261,7 @@ public final class AppendBlobsSealHeaders {
 
     /**
      * Set the date property: The Date property.
-     * 
+     *
      * @param date the date value to set.
      * @return the AppendBlobsSealHeaders object itself.
      */
@@ -241,7 +277,7 @@ public final class AppendBlobsSealHeaders {
 
     /**
      * Get the xMsBlobSealed property: The x-ms-blob-sealed property.
-     * 
+     *
      * @return the xMsBlobSealed value.
      */
     @Generated
@@ -251,7 +287,7 @@ public final class AppendBlobsSealHeaders {
 
     /**
      * Set the xMsBlobSealed property: The x-ms-blob-sealed property.
-     * 
+     *
      * @param xMsBlobSealed the xMsBlobSealed value to set.
      * @return the AppendBlobsSealHeaders object itself.
      */

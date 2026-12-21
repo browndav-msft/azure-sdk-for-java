@@ -43,6 +43,12 @@ public final class BlobsCopyFromURLHeaders {
     private String xMsRequestId;
 
     /*
+     * The x-ms-request-priority property.
+     */
+    @Generated
+    private Integer xMsRequestPriority;
+
+    /*
      * The x-ms-version property.
      */
     @Generated
@@ -90,6 +96,8 @@ public final class BlobsCopyFromURLHeaders {
     @Generated
     private String xMsEncryptionScope;
 
+    private static final HttpHeaderName X_MS_REQUEST_PRIORITY = HttpHeaderName.fromString("x-ms-request-priority");
+
     private static final HttpHeaderName X_MS_VERSION = HttpHeaderName.fromString("x-ms-version");
 
     private static final HttpHeaderName X_MS_VERSION_ID = HttpHeaderName.fromString("x-ms-version-id");
@@ -105,7 +113,7 @@ public final class BlobsCopyFromURLHeaders {
     // HttpHeaders containing the raw property values.
     /**
      * Creates an instance of BlobsCopyFromURLHeaders class.
-     * 
+     *
      * @param rawHeaders The raw HttpHeaders that will be used to create the property values.
      */
     public BlobsCopyFromURLHeaders(HttpHeaders rawHeaders) {
@@ -118,6 +126,12 @@ public final class BlobsCopyFromURLHeaders {
         }
         this.xMsClientRequestId = rawHeaders.getValue(HttpHeaderName.X_MS_CLIENT_REQUEST_ID);
         this.xMsRequestId = rawHeaders.getValue(HttpHeaderName.X_MS_REQUEST_ID);
+        String xMsRequestPriority = rawHeaders.getValue(X_MS_REQUEST_PRIORITY);
+        if (xMsRequestPriority != null) {
+            this.xMsRequestPriority = Integer.parseInt(xMsRequestPriority);
+        } else {
+            this.xMsRequestPriority = null;
+        }
         this.xMsVersion = rawHeaders.getValue(X_MS_VERSION);
         this.xMsVersionId = rawHeaders.getValue(X_MS_VERSION_ID);
         String date = rawHeaders.getValue(HttpHeaderName.DATE);
@@ -145,7 +159,7 @@ public final class BlobsCopyFromURLHeaders {
 
     /**
      * Get the eTag property: The ETag property.
-     * 
+     *
      * @return the eTag value.
      */
     @Generated
@@ -155,7 +169,7 @@ public final class BlobsCopyFromURLHeaders {
 
     /**
      * Set the eTag property: The ETag property.
-     * 
+     *
      * @param eTag the eTag value to set.
      * @return the BlobsCopyFromURLHeaders object itself.
      */
@@ -167,7 +181,7 @@ public final class BlobsCopyFromURLHeaders {
 
     /**
      * Get the lastModified property: The Last-Modified property.
-     * 
+     *
      * @return the lastModified value.
      */
     @Generated
@@ -180,7 +194,7 @@ public final class BlobsCopyFromURLHeaders {
 
     /**
      * Set the lastModified property: The Last-Modified property.
-     * 
+     *
      * @param lastModified the lastModified value to set.
      * @return the BlobsCopyFromURLHeaders object itself.
      */
@@ -196,7 +210,7 @@ public final class BlobsCopyFromURLHeaders {
 
     /**
      * Get the xMsClientRequestId property: The x-ms-client-request-id property.
-     * 
+     *
      * @return the xMsClientRequestId value.
      */
     @Generated
@@ -206,7 +220,7 @@ public final class BlobsCopyFromURLHeaders {
 
     /**
      * Set the xMsClientRequestId property: The x-ms-client-request-id property.
-     * 
+     *
      * @param xMsClientRequestId the xMsClientRequestId value to set.
      * @return the BlobsCopyFromURLHeaders object itself.
      */
@@ -218,7 +232,7 @@ public final class BlobsCopyFromURLHeaders {
 
     /**
      * Get the xMsRequestId property: The x-ms-request-id property.
-     * 
+     *
      * @return the xMsRequestId value.
      */
     @Generated
@@ -228,7 +242,7 @@ public final class BlobsCopyFromURLHeaders {
 
     /**
      * Set the xMsRequestId property: The x-ms-request-id property.
-     * 
+     *
      * @param xMsRequestId the xMsRequestId value to set.
      * @return the BlobsCopyFromURLHeaders object itself.
      */
@@ -239,8 +253,30 @@ public final class BlobsCopyFromURLHeaders {
     }
 
     /**
+     * Get the xMsRequestPriority property: The x-ms-request-priority property.
+     *
+     * @return the xMsRequestPriority value.
+     */
+    @Generated
+    public Integer getXMsRequestPriority() {
+        return this.xMsRequestPriority;
+    }
+
+    /**
+     * Set the xMsRequestPriority property: The x-ms-request-priority property.
+     *
+     * @param xMsRequestPriority the xMsRequestPriority value to set.
+     * @return the BlobsCopyFromURLHeaders object itself.
+     */
+    @Generated
+    public BlobsCopyFromURLHeaders setXMsRequestPriority(Integer xMsRequestPriority) {
+        this.xMsRequestPriority = xMsRequestPriority;
+        return this;
+    }
+
+    /**
      * Get the xMsVersion property: The x-ms-version property.
-     * 
+     *
      * @return the xMsVersion value.
      */
     @Generated
@@ -250,7 +286,7 @@ public final class BlobsCopyFromURLHeaders {
 
     /**
      * Set the xMsVersion property: The x-ms-version property.
-     * 
+     *
      * @param xMsVersion the xMsVersion value to set.
      * @return the BlobsCopyFromURLHeaders object itself.
      */
@@ -262,7 +298,7 @@ public final class BlobsCopyFromURLHeaders {
 
     /**
      * Get the xMsVersionId property: The x-ms-version-id property.
-     * 
+     *
      * @return the xMsVersionId value.
      */
     @Generated
@@ -272,7 +308,7 @@ public final class BlobsCopyFromURLHeaders {
 
     /**
      * Set the xMsVersionId property: The x-ms-version-id property.
-     * 
+     *
      * @param xMsVersionId the xMsVersionId value to set.
      * @return the BlobsCopyFromURLHeaders object itself.
      */
@@ -284,7 +320,7 @@ public final class BlobsCopyFromURLHeaders {
 
     /**
      * Get the date property: The Date property.
-     * 
+     *
      * @return the date value.
      */
     @Generated
@@ -297,7 +333,7 @@ public final class BlobsCopyFromURLHeaders {
 
     /**
      * Set the date property: The Date property.
-     * 
+     *
      * @param date the date value to set.
      * @return the BlobsCopyFromURLHeaders object itself.
      */
@@ -313,7 +349,7 @@ public final class BlobsCopyFromURLHeaders {
 
     /**
      * Get the xMsCopyId property: The x-ms-copy-id property.
-     * 
+     *
      * @return the xMsCopyId value.
      */
     @Generated
@@ -323,7 +359,7 @@ public final class BlobsCopyFromURLHeaders {
 
     /**
      * Set the xMsCopyId property: The x-ms-copy-id property.
-     * 
+     *
      * @param xMsCopyId the xMsCopyId value to set.
      * @return the BlobsCopyFromURLHeaders object itself.
      */
@@ -335,7 +371,7 @@ public final class BlobsCopyFromURLHeaders {
 
     /**
      * Get the xMsCopyStatus property: The x-ms-copy-status property.
-     * 
+     *
      * @return the xMsCopyStatus value.
      */
     @Generated
@@ -345,7 +381,7 @@ public final class BlobsCopyFromURLHeaders {
 
     /**
      * Set the xMsCopyStatus property: The x-ms-copy-status property.
-     * 
+     *
      * @param xMsCopyStatus the xMsCopyStatus value to set.
      * @return the BlobsCopyFromURLHeaders object itself.
      */
@@ -357,7 +393,7 @@ public final class BlobsCopyFromURLHeaders {
 
     /**
      * Get the contentMD5 property: The Content-MD5 property.
-     * 
+     *
      * @return the contentMD5 value.
      */
     @Generated
@@ -367,7 +403,7 @@ public final class BlobsCopyFromURLHeaders {
 
     /**
      * Set the contentMD5 property: The Content-MD5 property.
-     * 
+     *
      * @param contentMD5 the contentMD5 value to set.
      * @return the BlobsCopyFromURLHeaders object itself.
      */
@@ -379,7 +415,7 @@ public final class BlobsCopyFromURLHeaders {
 
     /**
      * Get the xMsContentCrc64 property: The x-ms-content-crc64 property.
-     * 
+     *
      * @return the xMsContentCrc64 value.
      */
     @Generated
@@ -389,7 +425,7 @@ public final class BlobsCopyFromURLHeaders {
 
     /**
      * Set the xMsContentCrc64 property: The x-ms-content-crc64 property.
-     * 
+     *
      * @param xMsContentCrc64 the xMsContentCrc64 value to set.
      * @return the BlobsCopyFromURLHeaders object itself.
      */
@@ -401,7 +437,7 @@ public final class BlobsCopyFromURLHeaders {
 
     /**
      * Get the xMsEncryptionScope property: The x-ms-encryption-scope property.
-     * 
+     *
      * @return the xMsEncryptionScope value.
      */
     @Generated
@@ -411,7 +447,7 @@ public final class BlobsCopyFromURLHeaders {
 
     /**
      * Set the xMsEncryptionScope property: The x-ms-encryption-scope property.
-     * 
+     *
      * @param xMsEncryptionScope the xMsEncryptionScope value to set.
      * @return the BlobsCopyFromURLHeaders object itself.
      */

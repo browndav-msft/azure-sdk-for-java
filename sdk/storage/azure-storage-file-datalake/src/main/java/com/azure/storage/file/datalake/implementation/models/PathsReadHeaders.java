@@ -95,6 +95,12 @@ public final class PathsReadHeaders {
     private String xMsRequestId;
 
     /*
+     * The x-ms-request-priority property.
+     */
+    @Generated
+    private Integer xMsRequestPriority;
+
+    /*
      * The x-ms-version property.
      */
     @Generated
@@ -148,6 +154,8 @@ public final class PathsReadHeaders {
     @Generated
     private String xMsContentMd5;
 
+    private static final HttpHeaderName X_MS_REQUEST_PRIORITY = HttpHeaderName.fromString("x-ms-request-priority");
+
     private static final HttpHeaderName X_MS_VERSION = HttpHeaderName.fromString("x-ms-version");
 
     private static final HttpHeaderName X_MS_RESOURCE_TYPE = HttpHeaderName.fromString("x-ms-resource-type");
@@ -171,7 +179,7 @@ public final class PathsReadHeaders {
     // HttpHeaders containing the raw property values.
     /**
      * Creates an instance of PathsReadHeaders class.
-     * 
+     *
      * @param rawHeaders The raw HttpHeaders that will be used to create the property values.
      */
     public PathsReadHeaders(HttpHeaders rawHeaders) {
@@ -203,6 +211,12 @@ public final class PathsReadHeaders {
             this.lastModified = null;
         }
         this.xMsRequestId = rawHeaders.getValue(HttpHeaderName.X_MS_REQUEST_ID);
+        String xMsRequestPriority = rawHeaders.getValue(X_MS_REQUEST_PRIORITY);
+        if (xMsRequestPriority != null) {
+            this.xMsRequestPriority = Integer.parseInt(xMsRequestPriority);
+        } else {
+            this.xMsRequestPriority = null;
+        }
         this.xMsVersion = rawHeaders.getValue(X_MS_VERSION);
         this.xMsResourceType = rawHeaders.getValue(X_MS_RESOURCE_TYPE);
         this.xMsProperties = rawHeaders.getValue(X_MS_PROPERTIES);
@@ -221,7 +235,7 @@ public final class PathsReadHeaders {
 
     /**
      * Get the acceptRanges property: The Accept-Ranges property.
-     * 
+     *
      * @return the acceptRanges value.
      */
     @Generated
@@ -231,7 +245,7 @@ public final class PathsReadHeaders {
 
     /**
      * Set the acceptRanges property: The Accept-Ranges property.
-     * 
+     *
      * @param acceptRanges the acceptRanges value to set.
      * @return the PathsReadHeaders object itself.
      */
@@ -243,7 +257,7 @@ public final class PathsReadHeaders {
 
     /**
      * Get the cacheControl property: The Cache-Control property.
-     * 
+     *
      * @return the cacheControl value.
      */
     @Generated
@@ -253,7 +267,7 @@ public final class PathsReadHeaders {
 
     /**
      * Set the cacheControl property: The Cache-Control property.
-     * 
+     *
      * @param cacheControl the cacheControl value to set.
      * @return the PathsReadHeaders object itself.
      */
@@ -265,7 +279,7 @@ public final class PathsReadHeaders {
 
     /**
      * Get the contentDisposition property: The Content-Disposition property.
-     * 
+     *
      * @return the contentDisposition value.
      */
     @Generated
@@ -275,7 +289,7 @@ public final class PathsReadHeaders {
 
     /**
      * Set the contentDisposition property: The Content-Disposition property.
-     * 
+     *
      * @param contentDisposition the contentDisposition value to set.
      * @return the PathsReadHeaders object itself.
      */
@@ -287,7 +301,7 @@ public final class PathsReadHeaders {
 
     /**
      * Get the contentEncoding property: The Content-Encoding property.
-     * 
+     *
      * @return the contentEncoding value.
      */
     @Generated
@@ -297,7 +311,7 @@ public final class PathsReadHeaders {
 
     /**
      * Set the contentEncoding property: The Content-Encoding property.
-     * 
+     *
      * @param contentEncoding the contentEncoding value to set.
      * @return the PathsReadHeaders object itself.
      */
@@ -309,7 +323,7 @@ public final class PathsReadHeaders {
 
     /**
      * Get the contentLanguage property: The Content-Language property.
-     * 
+     *
      * @return the contentLanguage value.
      */
     @Generated
@@ -319,7 +333,7 @@ public final class PathsReadHeaders {
 
     /**
      * Set the contentLanguage property: The Content-Language property.
-     * 
+     *
      * @param contentLanguage the contentLanguage value to set.
      * @return the PathsReadHeaders object itself.
      */
@@ -331,7 +345,7 @@ public final class PathsReadHeaders {
 
     /**
      * Get the contentLength property: The Content-Length property.
-     * 
+     *
      * @return the contentLength value.
      */
     @Generated
@@ -341,7 +355,7 @@ public final class PathsReadHeaders {
 
     /**
      * Set the contentLength property: The Content-Length property.
-     * 
+     *
      * @param contentLength the contentLength value to set.
      * @return the PathsReadHeaders object itself.
      */
@@ -353,7 +367,7 @@ public final class PathsReadHeaders {
 
     /**
      * Get the contentRange property: The Content-Range property.
-     * 
+     *
      * @return the contentRange value.
      */
     @Generated
@@ -363,7 +377,7 @@ public final class PathsReadHeaders {
 
     /**
      * Set the contentRange property: The Content-Range property.
-     * 
+     *
      * @param contentRange the contentRange value to set.
      * @return the PathsReadHeaders object itself.
      */
@@ -375,7 +389,7 @@ public final class PathsReadHeaders {
 
     /**
      * Get the contentType property: The Content-Type property.
-     * 
+     *
      * @return the contentType value.
      */
     @Generated
@@ -385,7 +399,7 @@ public final class PathsReadHeaders {
 
     /**
      * Set the contentType property: The Content-Type property.
-     * 
+     *
      * @param contentType the contentType value to set.
      * @return the PathsReadHeaders object itself.
      */
@@ -397,7 +411,7 @@ public final class PathsReadHeaders {
 
     /**
      * Get the contentMD5 property: The Content-MD5 property.
-     * 
+     *
      * @return the contentMD5 value.
      */
     @Generated
@@ -407,7 +421,7 @@ public final class PathsReadHeaders {
 
     /**
      * Set the contentMD5 property: The Content-MD5 property.
-     * 
+     *
      * @param contentMD5 the contentMD5 value to set.
      * @return the PathsReadHeaders object itself.
      */
@@ -419,7 +433,7 @@ public final class PathsReadHeaders {
 
     /**
      * Get the date property: The Date property.
-     * 
+     *
      * @return the date value.
      */
     @Generated
@@ -432,7 +446,7 @@ public final class PathsReadHeaders {
 
     /**
      * Set the date property: The Date property.
-     * 
+     *
      * @param date the date value to set.
      * @return the PathsReadHeaders object itself.
      */
@@ -448,7 +462,7 @@ public final class PathsReadHeaders {
 
     /**
      * Get the eTag property: The ETag property.
-     * 
+     *
      * @return the eTag value.
      */
     @Generated
@@ -458,7 +472,7 @@ public final class PathsReadHeaders {
 
     /**
      * Set the eTag property: The ETag property.
-     * 
+     *
      * @param eTag the eTag value to set.
      * @return the PathsReadHeaders object itself.
      */
@@ -470,7 +484,7 @@ public final class PathsReadHeaders {
 
     /**
      * Get the lastModified property: The Last-Modified property.
-     * 
+     *
      * @return the lastModified value.
      */
     @Generated
@@ -483,7 +497,7 @@ public final class PathsReadHeaders {
 
     /**
      * Set the lastModified property: The Last-Modified property.
-     * 
+     *
      * @param lastModified the lastModified value to set.
      * @return the PathsReadHeaders object itself.
      */
@@ -499,7 +513,7 @@ public final class PathsReadHeaders {
 
     /**
      * Get the xMsRequestId property: The x-ms-request-id property.
-     * 
+     *
      * @return the xMsRequestId value.
      */
     @Generated
@@ -509,7 +523,7 @@ public final class PathsReadHeaders {
 
     /**
      * Set the xMsRequestId property: The x-ms-request-id property.
-     * 
+     *
      * @param xMsRequestId the xMsRequestId value to set.
      * @return the PathsReadHeaders object itself.
      */
@@ -520,8 +534,30 @@ public final class PathsReadHeaders {
     }
 
     /**
+     * Get the xMsRequestPriority property: The x-ms-request-priority property.
+     *
+     * @return the xMsRequestPriority value.
+     */
+    @Generated
+    public Integer getXMsRequestPriority() {
+        return this.xMsRequestPriority;
+    }
+
+    /**
+     * Set the xMsRequestPriority property: The x-ms-request-priority property.
+     *
+     * @param xMsRequestPriority the xMsRequestPriority value to set.
+     * @return the PathsReadHeaders object itself.
+     */
+    @Generated
+    public PathsReadHeaders setXMsRequestPriority(Integer xMsRequestPriority) {
+        this.xMsRequestPriority = xMsRequestPriority;
+        return this;
+    }
+
+    /**
      * Get the xMsVersion property: The x-ms-version property.
-     * 
+     *
      * @return the xMsVersion value.
      */
     @Generated
@@ -531,7 +567,7 @@ public final class PathsReadHeaders {
 
     /**
      * Set the xMsVersion property: The x-ms-version property.
-     * 
+     *
      * @param xMsVersion the xMsVersion value to set.
      * @return the PathsReadHeaders object itself.
      */
@@ -543,7 +579,7 @@ public final class PathsReadHeaders {
 
     /**
      * Get the xMsResourceType property: The x-ms-resource-type property.
-     * 
+     *
      * @return the xMsResourceType value.
      */
     @Generated
@@ -553,7 +589,7 @@ public final class PathsReadHeaders {
 
     /**
      * Set the xMsResourceType property: The x-ms-resource-type property.
-     * 
+     *
      * @param xMsResourceType the xMsResourceType value to set.
      * @return the PathsReadHeaders object itself.
      */
@@ -565,7 +601,7 @@ public final class PathsReadHeaders {
 
     /**
      * Get the xMsProperties property: The x-ms-properties property.
-     * 
+     *
      * @return the xMsProperties value.
      */
     @Generated
@@ -575,7 +611,7 @@ public final class PathsReadHeaders {
 
     /**
      * Set the xMsProperties property: The x-ms-properties property.
-     * 
+     *
      * @param xMsProperties the xMsProperties value to set.
      * @return the PathsReadHeaders object itself.
      */
@@ -587,7 +623,7 @@ public final class PathsReadHeaders {
 
     /**
      * Get the xMsLeaseDuration property: The x-ms-lease-duration property.
-     * 
+     *
      * @return the xMsLeaseDuration value.
      */
     @Generated
@@ -597,7 +633,7 @@ public final class PathsReadHeaders {
 
     /**
      * Set the xMsLeaseDuration property: The x-ms-lease-duration property.
-     * 
+     *
      * @param xMsLeaseDuration the xMsLeaseDuration value to set.
      * @return the PathsReadHeaders object itself.
      */
@@ -609,7 +645,7 @@ public final class PathsReadHeaders {
 
     /**
      * Get the xMsLeaseState property: The x-ms-lease-state property.
-     * 
+     *
      * @return the xMsLeaseState value.
      */
     @Generated
@@ -619,7 +655,7 @@ public final class PathsReadHeaders {
 
     /**
      * Set the xMsLeaseState property: The x-ms-lease-state property.
-     * 
+     *
      * @param xMsLeaseState the xMsLeaseState value to set.
      * @return the PathsReadHeaders object itself.
      */
@@ -631,7 +667,7 @@ public final class PathsReadHeaders {
 
     /**
      * Get the xMsLeaseStatus property: The x-ms-lease-status property.
-     * 
+     *
      * @return the xMsLeaseStatus value.
      */
     @Generated
@@ -641,7 +677,7 @@ public final class PathsReadHeaders {
 
     /**
      * Set the xMsLeaseStatus property: The x-ms-lease-status property.
-     * 
+     *
      * @param xMsLeaseStatus the xMsLeaseStatus value to set.
      * @return the PathsReadHeaders object itself.
      */
@@ -653,7 +689,7 @@ public final class PathsReadHeaders {
 
     /**
      * Get the xMsRequestServerEncrypted property: The x-ms-request-server-encrypted property.
-     * 
+     *
      * @return the xMsRequestServerEncrypted value.
      */
     @Generated
@@ -663,7 +699,7 @@ public final class PathsReadHeaders {
 
     /**
      * Set the xMsRequestServerEncrypted property: The x-ms-request-server-encrypted property.
-     * 
+     *
      * @param xMsRequestServerEncrypted the xMsRequestServerEncrypted value to set.
      * @return the PathsReadHeaders object itself.
      */
@@ -675,7 +711,7 @@ public final class PathsReadHeaders {
 
     /**
      * Get the xMsEncryptionKeySha256 property: The x-ms-encryption-key-sha256 property.
-     * 
+     *
      * @return the xMsEncryptionKeySha256 value.
      */
     @Generated
@@ -685,7 +721,7 @@ public final class PathsReadHeaders {
 
     /**
      * Set the xMsEncryptionKeySha256 property: The x-ms-encryption-key-sha256 property.
-     * 
+     *
      * @param xMsEncryptionKeySha256 the xMsEncryptionKeySha256 value to set.
      * @return the PathsReadHeaders object itself.
      */
@@ -697,7 +733,7 @@ public final class PathsReadHeaders {
 
     /**
      * Get the xMsContentMd5 property: The x-ms-content-md5 property.
-     * 
+     *
      * @return the xMsContentMd5 value.
      */
     @Generated
@@ -707,7 +743,7 @@ public final class PathsReadHeaders {
 
     /**
      * Set the xMsContentMd5 property: The x-ms-content-md5 property.
-     * 
+     *
      * @param xMsContentMd5 the xMsContentMd5 value to set.
      * @return the PathsReadHeaders object itself.
      */
